@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-11-28T06:08:24-08:00",
+ "updated_at": "2026-11-29T06:05:32-08:00",
  "source": "open-meteo+gordon",
  "fetch_error": null,
  "timezone": "America/Los_Angeles",
  "window": {
-  "start": "2026-11-28",
-  "end": "2026-12-04",
+  "start": "2026-11-29",
+  "end": "2026-12-05",
   "daytime": "07:00-17:00"
  },
  "low_wind_rule": {
@@ -217,8 +217,8 @@
   }
  ],
  "gordon": {
-  "file": "low-wind-2026-11-28.json",
-  "issued": "2026-11-28 06:07 PT",
+  "file": "low-wind-2026-11-29.json",
+  "issued": "2026-11-29 06:03 PT",
   "source": "GoodWeatherGordon",
   "window": "daytime 7am-5pm PT",
   "definitions": {
@@ -226,13 +226,12 @@
    "qualifies": "low wind and gust diff < 10 mph",
    "snow_depth_in": "Brian Head model snow base, mean over the 7am-5pm PT window, inches"
   },
-  "all_days": "0% precip in Vegas area through Nov 29; 6-14% on Nov 30; 95-96% on Dec 1; 82-85% on Dec 2; 13-16% on Dec 3; 19-21% on Dec 4; good for general outdoor activities except windy Nov 29, Nov 30, Dec 1",
+  "all_days": "0-1% on Nov 29; 6-13% on Nov 30; 91-95% on Dec 1; 91-94% on Dec 2; 12-14% on Dec 3; 32-34% on Dec 4; 32-34% on Dec 5; good for general outdoor activities except windy Nov 30, Dec 1, Dec 5",
   "top_picks": {
    "activities": "lake, drones, RC, paramotor",
    "dates": [
     "2026-12-04",
-    "2026-12-03",
-    "2026-11-28"
+    "2026-12-03"
    ]
   },
   "info": {
@@ -241,284 +240,102 @@
  },
  "days": [
   {
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "headline": {
-    "rating": "GOOD",
-    "label": "Low wind",
-    "note": "Mostly cloudy, dry; light winds but Desert Breeze Park gust spread near the 10 mph limit (gusts ~14)",
-    "wind_mph": "5-6",
-    "gust_mph": "6-14",
-    "gust_diff_mph": "3-9",
-    "highs_f": "70-73"
+    "rating": "MARGINAL",
+    "label": "Outdoors OK, marginal for flying",
+    "note": "Mostly cloudy, 1% precip chance; Lake Mead wind ~14 mph gusting 23; fine for general outdoors",
+    "wind_mph": "6-14",
+    "gust_mph": "11-23",
+    "gust_diff_mph": "6-10",
+    "highs_f": "65-70"
    },
-   "top_pick_rank": 3,
+   "top_pick_rank": null,
    "gordon_activities": {
     "general_outdoors": "YES",
-    "lake": "YES",
-    "drones": "YES",
-    "rc_airplanes": "YES",
-    "paramotor": "YES"
+    "lake": "CAUTION",
+    "drones": "CAUTION",
+    "rc_airplanes": "CAUTION",
+    "paramotor": "NO"
    },
    "locations": {
     "las_vegas": {
-     "sustained": 7,
-     "sustained_avg": 4,
-     "gust": 8,
-     "diff": 1,
-     "direction": 75,
+     "sustained": 6,
+     "sustained_avg": 5,
+     "gust": 12,
+     "diff": 7,
+     "direction": 82,
      "rain": 0,
-     "high": 73,
-     "low": 46,
-     "day_temp_max": 73,
+     "high": 66,
+     "low": 45,
+     "day_temp_max": 66,
      "code": 3,
      "hourly": [
       {
        "h": 7,
-       "w": 7,
-       "g": 8,
-       "dir": 19
-      },
-      {
-       "h": 8,
-       "w": 4,
-       "g": 5,
-       "dir": 286
-      },
-      {
-       "h": 9,
-       "w": 2,
-       "g": 3,
-       "dir": 339
-      },
-      {
-       "h": 10,
-       "w": 1,
-       "g": 4,
-       "dir": 90
-      },
-      {
-       "h": 11,
-       "w": 3,
-       "g": 6,
-       "dir": 59
-      },
-      {
-       "h": 12,
-       "w": 3,
-       "g": 6,
-       "dir": 59
-      },
-      {
-       "h": 13,
-       "w": 4,
-       "g": 8,
-       "dir": 91
-      },
-      {
-       "h": 14,
-       "w": 4,
-       "g": 7,
-       "dir": 115
-      },
-      {
-       "h": 15,
-       "w": 2,
-       "g": 7,
-       "dir": 85
-      },
-      {
-       "h": 16,
-       "w": 3,
-       "g": 6,
-       "dir": 130
-      },
-      {
-       "h": 17,
        "w": 5,
        "g": 5,
-       "dir": 154
-      }
-     ],
-     "condition": "Overcast",
-     "low_wind": true,
-     "ratings": {
-      "outdoors": "BEST",
-      "lake": "GOOD",
-      "drones": "GOOD",
-      "rc": "GOOD",
-      "paramotor": "GOOD",
-      "skiing": "N/A"
-     },
-     "skiing_source": null
-    },
-    "lake_mead": {
-     "sustained": 6,
-     "sustained_avg": 3,
-     "gust": 6,
-     "diff": 0,
-     "direction": 353,
-     "rain": 0,
-     "high": 72,
-     "low": 50,
-     "day_temp_max": 71,
-     "code": 3,
-     "hourly": [
-      {
-       "h": 7,
-       "w": 6,
-       "g": 6,
-       "dir": 298
+       "dir": 302
       },
       {
        "h": 8,
-       "w": 4,
-       "g": 4,
-       "dir": 307
-      },
-      {
-       "h": 9,
-       "w": 1,
-       "g": 4,
-       "dir": 349
-      },
-      {
-       "h": 10,
-       "w": 4,
-       "g": 5,
-       "dir": 13
-      },
-      {
-       "h": 11,
-       "w": 5,
-       "g": 4,
-       "dir": 18
-      },
-      {
-       "h": 12,
-       "w": 4,
-       "g": 4,
-       "dir": 25
-      },
-      {
-       "h": 13,
-       "w": 4,
-       "g": 5,
-       "dir": 21
-      },
-      {
-       "h": 14,
-       "w": 2,
-       "g": 4,
-       "dir": 34
-      },
-      {
-       "h": 15,
-       "w": 2,
-       "g": 6,
-       "dir": 354
-      },
-      {
-       "h": 16,
-       "w": 1,
-       "g": 3,
-       "dir": 349
-      },
-      {
-       "h": 17,
-       "w": 2,
-       "g": 3,
-       "dir": 300
-      }
-     ],
-     "condition": "Overcast",
-     "low_wind": true,
-     "ratings": {
-      "outdoors": "BEST",
-      "lake": "GOOD",
-      "drones": "GOOD",
-      "rc": "GOOD",
-      "paramotor": "GOOD",
-      "skiing": "N/A"
-     },
-     "skiing_source": null
-    },
-    "desert_breeze": {
-     "sustained": 6,
-     "sustained_avg": 3,
-     "gust": 14,
-     "diff": 8,
-     "direction": 66,
-     "rain": 0,
-     "high": 70,
-     "low": 50,
-     "day_temp_max": 70,
-     "code": 3,
-     "hourly": [
-      {
-       "h": 7,
-       "w": 2,
-       "g": 3,
-       "dir": 93
-      },
-      {
-       "h": 8,
-       "w": 6,
-       "g": 6,
-       "dir": 337
-      },
-      {
-       "h": 9,
        "w": 3,
-       "g": 2,
+       "g": 3,
        "dir": 277
       },
       {
+       "h": 9,
+       "w": 4,
+       "g": 10,
+       "dir": 173
+      },
+      {
        "h": 10,
-       "w": 1,
-       "g": 5,
-       "dir": 142
+       "w": 6,
+       "g": 12,
+       "dir": 84
       },
       {
        "h": 11,
-       "w": 4,
-       "g": 14,
-       "dir": 49
+       "w": 5,
+       "g": 7,
+       "dir": 102
       },
       {
        "h": 12,
-       "w": 4,
-       "g": 5,
-       "dir": 76
+       "w": 5,
+       "g": 7,
+       "dir": 124
       },
       {
        "h": 13,
-       "w": 3,
-       "g": 6,
-       "dir": 104
+       "w": 5,
+       "g": 10,
+       "dir": 124
       },
       {
        "h": 14,
-       "w": 3,
-       "g": 3,
-       "dir": 83
+       "w": 5,
+       "g": 7,
+       "dir": 94
       },
       {
        "h": 15,
-       "w": 2,
-       "g": 3,
-       "dir": 96
+       "w": 5,
+       "g": 10,
+       "dir": 79
       },
       {
        "h": 16,
-       "w": 3,
-       "g": 4,
-       "dir": 87
+       "w": 4,
+       "g": 7,
+       "dir": 17
       },
       {
        "h": 17,
-       "w": 0,
-       "g": 3,
-       "dir": 124
+       "w": 6,
+       "g": 7,
+       "dir": 337
       }
      ],
      "condition": "Overcast",
@@ -533,310 +350,89 @@
      },
      "skiing_source": null
     },
-    "brian_head": {
-     "sustained": 19,
-     "sustained_avg": 14,
-     "gust": 34,
-     "diff": 14,
-     "direction": 346,
-     "rain": 0,
-     "high": 33,
-     "low": 26,
-     "day_temp_max": 33,
-     "code": 0,
-     "hourly": [
-      {
-       "h": 7,
-       "w": 12,
-       "g": 23,
-       "dir": 308
-      },
-      {
-       "h": 8,
-       "w": 11,
-       "g": 23,
-       "dir": 311
-      },
-      {
-       "h": 9,
-       "w": 12,
-       "g": 23,
-       "dir": 328
-      },
-      {
-       "h": 10,
-       "w": 15,
-       "g": 28,
-       "dir": 350
-      },
-      {
-       "h": 11,
-       "w": 19,
-       "g": 32,
-       "dir": 349
-      },
-      {
-       "h": 12,
-       "w": 19,
-       "g": 34,
-       "dir": 348
-      },
-      {
-       "h": 13,
-       "w": 18,
-       "g": 32,
-       "dir": 345
-      },
-      {
-       "h": 14,
-       "w": 17,
-       "g": 31,
-       "dir": 352
-      },
-      {
-       "h": 15,
-       "w": 15,
-       "g": 31,
-       "dir": 357
-      },
-      {
-       "h": 16,
-       "w": 12,
-       "g": 24,
-       "dir": 9
-      },
-      {
-       "h": 17,
-       "w": 7,
-       "g": 17,
-       "dir": 39
-      }
-     ],
-     "condition": "Clear",
-     "snowfall_in": 0.0,
-     "snow_depth_in": 2.4,
-     "low_wind": false,
-     "ratings": {
-      "outdoors": "NO-GO",
-      "lake": "NO-GO",
-      "drones": "NO-GO",
-      "rc": "NO-GO",
-      "paramotor": "NO-GO",
-      "skiing": "NO-GO"
-     },
-     "skiing_derived": "NO-GO",
-     "skiing_source": "gordon"
-    }
-   },
-   "gordon_locations": {
-    "brian_head": {
-     "wind_mph": 19,
-     "gust_mph": 34,
-     "gust_diff_mph": 16,
-     "high_f": 33,
-     "low_f": 26,
-     "snowfall_in": 0.0,
-     "snow_depth_in": 2.0,
-     "low_wind": "NO",
-     "skiing": "NO-GO",
-     "skiing_note": "Model snow base about 2 inches and no new snow; short of a GOOD skiing day. Check resort for opening/snowmaking"
-    }
-   }
-  },
-  {
-   "date": "2026-11-29",
-   "headline": {
-    "rating": "NO-GO",
-    "label": "Windy",
-    "note": "Strong wind day: sustained 6-16 mph, gusts 11-26 mph",
-    "wind_mph": "6-16",
-    "gust_mph": "11-26",
-    "gust_diff_mph": "6-13",
-    "highs_f": "65-71"
-   },
-   "top_pick_rank": null,
-   "gordon_activities": {
-    "general_outdoors": "CAUTION",
-    "lake": "NO",
-    "drones": "NO",
-    "rc_airplanes": "NO",
-    "paramotor": "NO"
-   },
-   "locations": {
-    "las_vegas": {
-     "sustained": 7,
-     "sustained_avg": 5,
-     "gust": 11,
-     "diff": 4,
-     "direction": 101,
-     "rain": 0,
-     "high": 67,
-     "low": 49,
-     "day_temp_max": 66,
-     "code": 3,
-     "hourly": [
-      {
-       "h": 7,
-       "w": 7,
-       "g": 6,
-       "dir": 209
-      },
-      {
-       "h": 8,
-       "w": 5,
-       "g": 6,
-       "dir": 185
-      },
-      {
-       "h": 9,
-       "w": 3,
-       "g": 10,
-       "dir": 142
-      },
-      {
-       "h": 10,
-       "w": 4,
-       "g": 10,
-       "dir": 100
-      },
-      {
-       "h": 11,
-       "w": 4,
-       "g": 7,
-       "dir": 115
-      },
-      {
-       "h": 12,
-       "w": 5,
-       "g": 9,
-       "dir": 107
-      },
-      {
-       "h": 13,
-       "w": 5,
-       "g": 6,
-       "dir": 116
-      },
-      {
-       "h": 14,
-       "w": 5,
-       "g": 11,
-       "dir": 89
-      },
-      {
-       "h": 15,
-       "w": 5,
-       "g": 8,
-       "dir": 57
-      },
-      {
-       "h": 16,
-       "w": 6,
-       "g": 8,
-       "dir": 13
-      },
-      {
-       "h": 17,
-       "w": 6,
-       "g": 7,
-       "dir": 356
-      }
-     ],
-     "condition": "Overcast",
-     "low_wind": true,
-     "ratings": {
-      "outdoors": "BEST",
-      "lake": "GOOD",
-      "drones": "GOOD",
-      "rc": "GOOD",
-      "paramotor": "GOOD",
-      "skiing": "N/A"
-     },
-     "skiing_source": null
-    },
     "lake_mead": {
-     "sustained": 16,
+     "sustained": 14,
      "sustained_avg": 7,
-     "gust": 26,
+     "gust": 23,
      "diff": 9,
-     "direction": 169,
+     "direction": 167,
      "rain": 0,
      "high": 70,
-     "low": 54,
+     "low": 53,
      "day_temp_max": 70,
      "code": 3,
      "hourly": [
       {
        "h": 7,
-       "w": 7,
-       "g": 7,
-       "dir": 295
+       "w": 6,
+       "g": 6,
+       "dir": 291
       },
       {
        "h": 8,
        "w": 6,
        "g": 6,
-       "dir": 284
+       "dir": 294
       },
       {
        "h": 9,
-       "w": 4,
-       "g": 6,
-       "dir": 297
+       "w": 3,
+       "g": 4,
+       "dir": 326
       },
       {
        "h": 10,
-       "w": 2,
+       "w": 3,
        "g": 4,
-       "dir": 360
+       "dir": 22
       },
       {
        "h": 11,
        "w": 3,
        "g": 3,
-       "dir": 57
+       "dir": 44
       },
       {
        "h": 12,
        "w": 4,
-       "g": 6,
-       "dir": 53
+       "g": 5,
+       "dir": 44
       },
       {
        "h": 13,
        "w": 4,
-       "g": 10,
-       "dir": 46
+       "g": 8,
+       "dir": 57
       },
       {
        "h": 14,
-       "w": 5,
+       "w": 6,
        "g": 14,
-       "dir": 99
+       "dir": 115
       },
       {
        "h": 15,
-       "w": 12,
-       "g": 21,
-       "dir": 160
+       "w": 14,
+       "g": 23,
+       "dir": 166
       },
       {
        "h": 16,
        "w": 12,
-       "g": 26,
-       "dir": 172
+       "g": 22,
+       "dir": 176
       },
       {
        "h": 17,
-       "w": 16,
-       "g": 26,
-       "dir": 172
+       "w": 12,
+       "g": 20,
+       "dir": 180
       }
      ],
      "condition": "Overcast",
      "low_wind": false,
      "ratings": {
-      "outdoors": "MARGINAL",
+      "outdoors": "GOOD",
       "lake": "NO-GO",
       "drones": "NO-GO",
       "rc": "NO-GO",
@@ -850,78 +446,78 @@
      "sustained_avg": 5,
      "gust": 11,
      "diff": 5,
-     "direction": 75,
+     "direction": 79,
      "rain": 0,
-     "high": 66,
-     "low": 52,
-     "day_temp_max": 66,
+     "high": 65,
+     "low": 49,
+     "day_temp_max": 65,
      "code": 3,
      "hourly": [
       {
        "h": 7,
-       "w": 6,
-       "g": 7,
-       "dir": 239
+       "w": 5,
+       "g": 5,
+       "dir": 221
       },
       {
        "h": 8,
-       "w": 5,
-       "g": 7,
-       "dir": 236
+       "w": 6,
+       "g": 6,
+       "dir": 234
       },
       {
        "h": 9,
        "w": 3,
        "g": 7,
-       "dir": 138
+       "dir": 200
       },
       {
        "h": 10,
-       "w": 3,
+       "w": 4,
        "g": 6,
-       "dir": 100
+       "dir": 96
       },
       {
        "h": 11,
-       "w": 3,
-       "g": 5,
-       "dir": 90
+       "w": 4,
+       "g": 4,
+       "dir": 75
       },
       {
        "h": 12,
        "w": 4,
-       "g": 7,
-       "dir": 92
+       "g": 5,
+       "dir": 104
       },
       {
        "h": 13,
-       "w": 5,
+       "w": 4,
        "g": 8,
-       "dir": 96
+       "dir": 106
       },
       {
        "h": 14,
-       "w": 5,
-       "g": 11,
-       "dir": 84
+       "w": 6,
+       "g": 10,
+       "dir": 79
       },
       {
        "h": 15,
        "w": 5,
-       "g": 6,
-       "dir": 56
+       "g": 11,
+       "dir": 57
       },
       {
        "h": 16,
-       "w": 4,
-       "g": 6,
-       "dir": 9
+       "w": 5,
+       "g": 7,
+       "dir": 5
       },
       {
        "h": 17,
        "w": 6,
-       "g": 7,
-       "dir": 333
+       "g": 8,
+       "dir": 334
       }
      ],
      "condition": "Overcast",
@@ -937,87 +533,87 @@
      "skiing_source": null
     },
     "brian_head": {
-     "sustained": 28,
-     "sustained_avg": 20,
-     "gust": 40,
-     "diff": 12,
+     "sustained": 22,
+     "sustained_avg": 17,
+     "gust": 36,
+     "diff": 13,
      "direction": 188,
      "rain": 0,
-     "high": 34,
+     "high": 40,
      "low": 28,
-     "day_temp_max": 34,
+     "day_temp_max": 40,
      "code": 3,
      "hourly": [
       {
        "h": 7,
-       "w": 11,
-       "g": 12,
-       "dir": 176
+       "w": 10,
+       "g": 11,
+       "dir": 183
       },
       {
        "h": 8,
-       "w": 12,
-       "g": 15,
-       "dir": 180
+       "w": 11,
+       "g": 13,
+       "dir": 181
       },
       {
        "h": 9,
-       "w": 14,
-       "g": 21,
+       "w": 13,
+       "g": 19,
        "dir": 184
       },
       {
        "h": 10,
-       "w": 17,
-       "g": 26,
-       "dir": 188
-      },
-      {
-       "h": 11,
-       "w": 19,
-       "g": 31,
-       "dir": 194
-      },
-      {
-       "h": 12,
-       "w": 21,
-       "g": 36,
-       "dir": 198
-      },
-      {
-       "h": 13,
-       "w": 23,
-       "g": 39,
-       "dir": 195
-      },
-      {
-       "h": 14,
-       "w": 24,
-       "g": 40,
+       "w": 14,
+       "g": 22,
        "dir": 191
       },
       {
+       "h": 11,
+       "w": 16,
+       "g": 23,
+       "dir": 192
+      },
+      {
+       "h": 12,
+       "w": 18,
+       "g": 28,
+       "dir": 194
+      },
+      {
+       "h": 13,
+       "w": 20,
+       "g": 33,
+       "dir": 198
+      },
+      {
+       "h": 14,
+       "w": 20,
+       "g": 34,
+       "dir": 195
+      },
+      {
        "h": 15,
-       "w": 24,
-       "g": 40,
-       "dir": 186
+       "w": 19,
+       "g": 36,
+       "dir": 189
       },
       {
        "h": 16,
-       "w": 27,
-       "g": 38,
-       "dir": 184
+       "w": 21,
+       "g": 32,
+       "dir": 182
       },
       {
        "h": 17,
-       "w": 28,
-       "g": 39,
-       "dir": 182
+       "w": 22,
+       "g": 34,
+       "dir": 178
       }
      ],
      "condition": "Overcast",
      "snowfall_in": 0.0,
-     "snow_depth_in": 1.6,
+     "snow_depth_in": 0.0,
      "low_wind": false,
      "ratings": {
       "outdoors": "NO-GO",
@@ -1033,16 +629,16 @@
    },
    "gordon_locations": {
     "brian_head": {
-     "wind_mph": 28,
-     "gust_mph": 40,
+     "wind_mph": 22,
+     "gust_mph": 36,
      "gust_diff_mph": 16,
-     "high_f": 35,
+     "high_f": 40,
      "low_f": 28,
      "snowfall_in": 0.0,
-     "snow_depth_in": 1.2,
+     "snow_depth_in": 0.0,
      "low_wind": "NO",
      "skiing": "NO-GO",
-     "skiing_note": "Model snow base about 1.2 inches and no new snow; short of a GOOD skiing day. Check resort for opening/snowmaking"
+     "skiing_note": "Model snow base about 0 inches and no new snow; short of a GOOD skiing day. Check resort for opening/snowmaking"
     }
    }
   },
@@ -1051,11 +647,11 @@
    "headline": {
     "rating": "NO-GO",
     "label": "Windy",
-    "note": "Strong wind day: sustained 4-18 mph, gusts 5-22 mph; 6-14% rain chance",
-    "wind_mph": "4-18",
-    "gust_mph": "5-22",
-    "gust_diff_mph": "2-8",
-    "highs_f": "62-71"
+    "note": "Strong wind day: sustained 17-24 mph, gusts 30-35 mph; 6-13% rain chance",
+    "wind_mph": "17-24",
+    "gust_mph": "30-35",
+    "gust_diff_mph": "12-14",
+    "highs_f": "67-72"
    },
    "top_pick_rank": null,
    "gordon_activities": {
@@ -1067,173 +663,264 @@
    },
    "locations": {
     "las_vegas": {
-     "sustained": 7,
-     "sustained_avg": 5,
-     "gust": 5,
-     "diff": 0,
-     "direction": 30,
-     "rain": 1,
-     "high": 62,
-     "low": 54,
-     "day_temp_max": 62,
-     "code": 3,
-     "hourly": [
-      {
-       "h": 7,
-       "w": 7,
-       "g": 4,
-       "dir": 353
-      },
-      {
-       "h": 8,
-       "w": 4,
-       "g": 4,
-       "dir": 3
-      },
-      {
-       "h": 9,
-       "w": 3,
-       "g": 5,
-       "dir": 37
-      },
-      {
-       "h": 10,
-       "w": 5,
-       "g": 4,
-       "dir": 47
-      },
-      {
-       "h": 11,
-       "w": 3,
-       "g": 3,
-       "dir": 48
-      },
-      {
-       "h": 12,
-       "w": 4,
-       "g": 3,
-       "dir": 43
-      },
-      {
-       "h": 13,
-       "w": 5,
-       "g": 3,
-       "dir": 25
-      },
-      {
-       "h": 14,
-       "w": 5,
-       "g": 2,
-       "dir": 18
-      },
-      {
-       "h": 15,
-       "w": 4,
-       "g": 2,
-       "dir": 25
-      },
-      {
-       "h": 16,
-       "w": 6,
-       "g": 4,
-       "dir": 45
-      },
-      {
-       "h": 17,
-       "w": 6,
-       "g": 4,
-       "dir": 59
-      }
-     ],
-     "condition": "Overcast",
-     "low_wind": true,
-     "ratings": {
-      "outdoors": "BEST",
-      "lake": "GOOD",
-      "drones": "GOOD",
-      "rc": "GOOD",
-      "paramotor": "GOOD",
-      "skiing": "N/A"
-     },
-     "skiing_source": null
-    },
-    "lake_mead": {
-     "sustained": 18,
-     "sustained_avg": 13,
-     "gust": 22,
-     "diff": 4,
-     "direction": 223,
+     "sustained": 24,
+     "sustained_avg": 15,
+     "gust": 35,
+     "diff": 11,
+     "direction": 216,
      "rain": 1,
      "high": 69,
-     "low": 55,
+     "low": 50,
      "day_temp_max": 69,
      "code": 3,
      "hourly": [
       {
        "h": 7,
-       "w": 10,
-       "g": 14,
-       "dir": 175
+       "w": 6,
+       "g": 7,
+       "dir": 269
       },
       {
        "h": 8,
-       "w": 10,
-       "g": 16,
-       "dir": 192
+       "w": 3,
+       "g": 8,
+       "dir": 272
       },
       {
        "h": 9,
-       "w": 14,
-       "g": 22,
-       "dir": 213
+       "w": 3,
+       "g": 11,
+       "dir": 315
       },
       {
        "h": 10,
-       "w": 18,
-       "g": 19,
-       "dir": 226
+       "w": 9,
+       "g": 14,
+       "dir": 216
       },
       {
        "h": 11,
-       "w": 16,
+       "w": 24,
+       "g": 35,
+       "dir": 221
+      },
+      {
+       "h": 12,
+       "w": 20,
+       "g": 30,
+       "dir": 208
+      },
+      {
+       "h": 13,
+       "w": 17,
+       "g": 27,
+       "dir": 208
+      },
+      {
+       "h": 14,
+       "w": 19,
+       "g": 30,
+       "dir": 207
+      },
+      {
+       "h": 15,
+       "w": 20,
+       "g": 30,
+       "dir": 210
+      },
+      {
+       "h": 16,
+       "w": 22,
+       "g": 34,
+       "dir": 213
+      },
+      {
+       "h": 17,
+       "w": 18,
+       "g": 30,
+       "dir": 209
+      }
+     ],
+     "condition": "Overcast",
+     "low_wind": false,
+     "ratings": {
+      "outdoors": "NO-GO",
+      "lake": "NO-GO",
+      "drones": "NO-GO",
+      "rc": "NO-GO",
+      "paramotor": "NO-GO",
+      "skiing": "N/A"
+     },
+     "skiing_source": null
+    },
+    "lake_mead": {
+     "sustained": 22,
+     "sustained_avg": 17,
+     "gust": 34,
+     "diff": 13,
+     "direction": 169,
+     "rain": 1,
+     "high": 71,
+     "low": 56,
+     "day_temp_max": 71,
+     "code": 3,
+     "hourly": [
+      {
+       "h": 7,
+       "w": 15,
+       "g": 22,
+       "dir": 178
+      },
+      {
+       "h": 8,
+       "w": 14,
        "g": 19,
-       "dir": 238
+       "dir": 169
+      },
+      {
+       "h": 9,
+       "w": 12,
+       "g": 21,
+       "dir": 158
+      },
+      {
+       "h": 10,
+       "w": 9,
+       "g": 16,
+       "dir": 169
+      },
+      {
+       "h": 11,
+       "w": 14,
+       "g": 17,
+       "dir": 153
+      },
+      {
+       "h": 12,
+       "w": 21,
+       "g": 31,
+       "dir": 163
+      },
+      {
+       "h": 13,
+       "w": 21,
+       "g": 31,
+       "dir": 167
+      },
+      {
+       "h": 14,
+       "w": 22,
+       "g": 32,
+       "dir": 176
+      },
+      {
+       "h": 15,
+       "w": 20,
+       "g": 30,
+       "dir": 172
+      },
+      {
+       "h": 16,
+       "w": 18,
+       "g": 31,
+       "dir": 171
+      },
+      {
+       "h": 17,
+       "w": 20,
+       "g": 34,
+       "dir": 174
+      }
+     ],
+     "condition": "Overcast",
+     "low_wind": false,
+     "ratings": {
+      "outdoors": "NO-GO",
+      "lake": "NO-GO",
+      "drones": "NO-GO",
+      "rc": "NO-GO",
+      "paramotor": "NO-GO",
+      "skiing": "N/A"
+     },
+     "skiing_source": null
+    },
+    "desert_breeze": {
+     "sustained": 17,
+     "sustained_avg": 11,
+     "gust": 30,
+     "diff": 13,
+     "direction": 220,
+     "rain": 1,
+     "high": 67,
+     "low": 49,
+     "day_temp_max": 67,
+     "code": 3,
+     "hourly": [
+      {
+       "h": 7,
+       "w": 4,
+       "g": 12,
+       "dir": 274
+      },
+      {
+       "h": 8,
+       "w": 4,
+       "g": 7,
+       "dir": 6
+      },
+      {
+       "h": 9,
+       "w": 4,
+       "g": 16,
+       "dir": 262
+      },
+      {
+       "h": 10,
+       "w": 15,
+       "g": 26,
+       "dir": 234
+      },
+      {
+       "h": 11,
+       "w": 17,
+       "g": 30,
+       "dir": 217
       },
       {
        "h": 12,
        "w": 16,
-       "g": 17,
-       "dir": 239
+       "g": 26,
+       "dir": 203
       },
       {
        "h": 13,
-       "w": 14,
-       "g": 14,
-       "dir": 238
+       "w": 13,
+       "g": 21,
+       "dir": 210
       },
       {
        "h": 14,
-       "w": 17,
-       "g": 15,
-       "dir": 241
+       "w": 12,
+       "g": 22,
+       "dir": 219
       },
       {
        "h": 15,
-       "w": 14,
-       "g": 14,
-       "dir": 231
+       "w": 15,
+       "g": 26,
+       "dir": 225
       },
       {
        "h": 16,
-       "w": 10,
-       "g": 12,
-       "dir": 217
+       "w": 12,
+       "g": 25,
+       "dir": 210
       },
       {
        "h": 17,
-       "w": 8,
-       "g": 12,
-       "dir": 189
+       "w": 12,
+       "g": 26,
+       "dir": 208
       }
      ],
      "condition": "Overcast",
@@ -1248,186 +935,95 @@
      },
      "skiing_source": null
     },
-    "desert_breeze": {
-     "sustained": 4,
-     "sustained_avg": 3,
-     "gust": 11,
-     "diff": 7,
-     "direction": 78,
+    "brian_head": {
+     "sustained": 23,
+     "sustained_avg": 21,
+     "gust": 34,
+     "diff": 12,
+     "direction": 196,
      "rain": 1,
-     "high": 60,
-     "low": 52,
-     "day_temp_max": 60,
+     "high": 33,
+     "low": 26,
+     "day_temp_max": 33,
      "code": 3,
      "hourly": [
       {
        "h": 7,
-       "w": 2,
-       "g": 7,
-       "dir": 304
+       "w": 20,
+       "g": 30,
+       "dir": 181
       },
       {
        "h": 8,
-       "w": 1,
-       "g": 8,
-       "dir": 112
+       "w": 21,
+       "g": 33,
+       "dir": 186
       },
       {
        "h": 9,
-       "w": 3,
-       "g": 11,
-       "dir": 94
+       "w": 21,
+       "g": 32,
+       "dir": 198
       },
       {
        "h": 10,
-       "w": 4,
-       "g": 10,
-       "dir": 65
+       "w": 19,
+       "g": 29,
+       "dir": 202
       },
       {
        "h": 11,
-       "w": 4,
-       "g": 11,
-       "dir": 86
+       "w": 20,
+       "g": 33,
+       "dir": 203
       },
       {
        "h": 12,
-       "w": 4,
-       "g": 11,
-       "dir": 80
+       "w": 21,
+       "g": 32,
+       "dir": 206
       },
       {
        "h": 13,
-       "w": 4,
-       "g": 10,
-       "dir": 68
+       "w": 21,
+       "g": 31,
+       "dir": 204
       },
       {
        "h": 14,
-       "w": 3,
-       "g": 11,
-       "dir": 73
+       "w": 22,
+       "g": 33,
+       "dir": 198
       },
       {
        "h": 15,
-       "w": 3,
-       "g": 11,
-       "dir": 95
-      },
-      {
-       "h": 16,
-       "w": 4,
-       "g": 6,
-       "dir": 74
-      },
-      {
-       "h": 17,
-       "w": 3,
-       "g": 7,
-       "dir": 86
-      }
-     ],
-     "condition": "Overcast",
-     "low_wind": true,
-     "ratings": {
-      "outdoors": "BEST",
-      "lake": "GOOD",
-      "drones": "GOOD",
-      "rc": "GOOD",
-      "paramotor": "MARGINAL",
-      "skiing": "N/A"
-     },
-     "skiing_source": null
-    },
-    "brian_head": {
-     "sustained": 9,
-     "sustained_avg": 8,
-     "gust": 11,
-     "diff": 2,
-     "direction": 187,
-     "rain": 1,
-     "high": 35,
-     "low": 25,
-     "day_temp_max": 35,
-     "code": 3,
-     "hourly": [
-      {
-       "h": 7,
-       "w": 9,
-       "g": 7,
-       "dir": 174
-      },
-      {
-       "h": 8,
-       "w": 9,
-       "g": 7,
-       "dir": 183
-      },
-      {
-       "h": 9,
-       "w": 8,
-       "g": 8,
-       "dir": 185
-      },
-      {
-       "h": 10,
-       "w": 8,
-       "g": 10,
-       "dir": 190
-      },
-      {
-       "h": 11,
-       "w": 8,
-       "g": 10,
+       "w": 22,
+       "g": 32,
        "dir": 199
       },
       {
-       "h": 12,
-       "w": 8,
-       "g": 10,
-       "dir": 208
-      },
-      {
-       "h": 13,
-       "w": 7,
-       "g": 11,
-       "dir": 211
-      },
-      {
-       "h": 14,
-       "w": 8,
-       "g": 9,
-       "dir": 196
-      },
-      {
-       "h": 15,
-       "w": 7,
-       "g": 4,
-       "dir": 175
-      },
-      {
        "h": 16,
-       "w": 7,
-       "g": 2,
-       "dir": 165
+       "w": 22,
+       "g": 34,
+       "dir": 193
       },
       {
        "h": 17,
-       "w": 6,
-       "g": 3,
-       "dir": 162
+       "w": 23,
+       "g": 34,
+       "dir": 188
       }
      ],
      "condition": "Overcast",
-     "snowfall_in": 0.0,
+     "snowfall_in": 0.2,
      "snow_depth_in": 0.0,
      "low_wind": false,
      "ratings": {
-      "outdoors": "GOOD",
-      "lake": "GOOD",
-      "drones": "GOOD",
-      "rc": "MARGINAL",
-      "paramotor": "MARGINAL",
+      "outdoors": "NO-GO",
+      "lake": "NO-GO",
+      "drones": "NO-GO",
+      "rc": "NO-GO",
+      "paramotor": "NO-GO",
       "skiing": "NO-GO"
      },
      "skiing_derived": "NO-GO",
@@ -1436,16 +1032,16 @@
    },
    "gordon_locations": {
     "brian_head": {
-     "wind_mph": 9,
-     "gust_mph": 11,
-     "gust_diff_mph": 4,
-     "high_f": 35,
-     "low_f": 25,
-     "snowfall_in": 0.0,
+     "wind_mph": 23,
+     "gust_mph": 34,
+     "gust_diff_mph": 13,
+     "high_f": 33,
+     "low_f": 26,
+     "snowfall_in": 0.22,
      "snow_depth_in": 0.0,
      "low_wind": "NO",
      "skiing": "NO-GO",
-     "skiing_note": "Model snow base about 0 inches and no new snow; short of a GOOD skiing day. Check resort for opening/snowmaking"
+     "skiing_note": "Light snow (~0.2 inch) but model snow base is about 0 inches; short of a GOOD skiing day. Check resort for opening/snowmaking"
     }
    }
   },
@@ -1454,11 +1050,11 @@
    "headline": {
     "rating": "NO-GO",
     "label": "Windy",
-    "note": "Strong wind day: sustained 7-19 mph, gusts 6-27 mph; 95-96% rain chance",
-    "wind_mph": "7-19",
-    "gust_mph": "6-27",
-    "gust_diff_mph": "3-15",
-    "highs_f": "58-66"
+    "note": "Strong wind day: sustained 19-27 mph, gusts 28-39 mph; 91-95% rain chance",
+    "wind_mph": "19-27",
+    "gust_mph": "28-39",
+    "gust_diff_mph": "12-27",
+    "highs_f": "59-66"
    },
    "top_pick_rank": null,
    "gordon_activities": {
@@ -1470,85 +1066,85 @@
    },
    "locations": {
     "las_vegas": {
-     "sustained": 9,
-     "sustained_avg": 4,
-     "gust": 6,
-     "diff": 0,
-     "direction": 357,
-     "rain": 95,
-     "high": 59,
-     "low": 54,
-     "day_temp_max": 57,
-     "code": 51,
+     "sustained": 19,
+     "sustained_avg": 9,
+     "gust": 28,
+     "diff": 9,
+     "direction": 167,
+     "rain": 94,
+     "high": 62,
+     "low": 52,
+     "day_temp_max": 62,
+     "code": 80,
      "hourly": [
       {
        "h": 7,
        "w": 4,
-       "g": 3,
-       "dir": 357
+       "g": 6,
+       "dir": 47
       },
       {
        "h": 8,
        "w": 2,
-       "g": 4,
-       "dir": 17
+       "g": 5,
+       "dir": 130
       },
       {
        "h": 9,
-       "w": 3,
-       "g": 3,
-       "dir": 21
+       "w": 5,
+       "g": 9,
+       "dir": 208
       },
       {
        "h": 10,
-       "w": 4,
-       "g": 6,
-       "dir": 62
+       "w": 3,
+       "g": 7,
+       "dir": 189
       },
       {
        "h": 11,
-       "w": 4,
-       "g": 4,
-       "dir": 61
-      },
-      {
-       "h": 12,
-       "w": 1,
+       "w": 3,
        "g": 4,
        "dir": 31
       },
       {
+       "h": 12,
+       "w": 8,
+       "g": 15,
+       "dir": 170
+      },
+      {
        "h": 13,
-       "w": 6,
-       "g": 2,
-       "dir": 314
+       "w": 15,
+       "g": 18,
+       "dir": 170
       },
       {
        "h": 14,
-       "w": 9,
-       "g": 5,
-       "dir": 337
+       "w": 19,
+       "g": 26,
+       "dir": 160
       },
       {
        "h": 15,
-       "w": 3,
-       "g": 3,
-       "dir": 340
+       "w": 19,
+       "g": 28,
+       "dir": 170
       },
       {
        "h": 16,
-       "w": 2,
-       "g": 4,
-       "dir": 16
+       "w": 15,
+       "g": 27,
+       "dir": 172
       },
       {
        "h": 17,
-       "w": 4,
-       "g": 4,
-       "dir": 331
+       "w": 7,
+       "g": 8,
+       "dir": 175
       }
      ],
-     "condition": "Light drizzle",
+     "condition": "Showers",
      "low_wind": false,
      "ratings": {
       "outdoors": "NO-GO",
@@ -1561,82 +1157,82 @@
      "skiing_source": null
     },
     "lake_mead": {
-     "sustained": 19,
-     "sustained_avg": 12,
-     "gust": 27,
-     "diff": 8,
-     "direction": 161,
-     "rain": 96,
-     "high": 64,
-     "low": 55,
-     "day_temp_max": 64,
+     "sustained": 27,
+     "sustained_avg": 16,
+     "gust": 39,
+     "diff": 12,
+     "direction": 162,
+     "rain": 89,
+     "high": 63,
+     "low": 53,
+     "day_temp_max": 63,
      "code": 51,
      "hourly": [
       {
        "h": 7,
-       "w": 6,
-       "g": 11,
-       "dir": 131
+       "w": 4,
+       "g": 9,
+       "dir": 146
       },
       {
        "h": 8,
-       "w": 5,
-       "g": 20,
-       "dir": 151
+       "w": 4,
+       "g": 21,
+       "dir": 149
       },
       {
        "h": 9,
        "w": 11,
-       "g": 26,
-       "dir": 166
+       "g": 25,
+       "dir": 157
       },
       {
        "h": 10,
-       "w": 16,
-       "g": 27,
-       "dir": 168
-      },
-      {
-       "h": 11,
-       "w": 10,
-       "g": 20,
-       "dir": 174
-      },
-      {
-       "h": 12,
-       "w": 16,
-       "g": 25,
-       "dir": 168
-      },
-      {
-       "h": 13,
-       "w": 18,
-       "g": 26,
-       "dir": 167
-      },
-      {
-       "h": 14,
-       "w": 19,
-       "g": 27,
-       "dir": 167
-      },
-      {
-       "h": 15,
-       "w": 12,
-       "g": 22,
-       "dir": 169
-      },
-      {
-       "h": 16,
-       "w": 15,
-       "g": 24,
+       "w": 13,
+       "g": 28,
        "dir": 155
       },
       {
+       "h": 11,
+       "w": 16,
+       "g": 30,
+       "dir": 163
+      },
+      {
+       "h": 12,
+       "w": 22,
+       "g": 33,
+       "dir": 172
+      },
+      {
+       "h": 13,
+       "w": 22,
+       "g": 36,
+       "dir": 166
+      },
+      {
+       "h": 14,
+       "w": 27,
+       "g": 39,
+       "dir": 164
+      },
+      {
+       "h": 15,
+       "w": 21,
+       "g": 33,
+       "dir": 171
+      },
+      {
+       "h": 16,
+       "w": 14,
+       "g": 30,
+       "dir": 169
+      },
+      {
        "h": 17,
-       "w": 10,
-       "g": 17,
-       "dir": 118
+       "w": 22,
+       "g": 36,
+       "dir": 140
       }
      ],
      "condition": "Light drizzle",
@@ -1652,85 +1248,85 @@
      "skiing_source": null
     },
     "desert_breeze": {
-     "sustained": 7,
-     "sustained_avg": 3,
-     "gust": 20,
-     "diff": 13,
-     "direction": 2,
+     "sustained": 20,
+     "sustained_avg": 8,
+     "gust": 33,
+     "diff": 14,
+     "direction": 174,
      "rain": 95,
-     "high": 56,
-     "low": 50,
-     "day_temp_max": 52,
-     "code": 51,
+     "high": 57,
+     "low": 49,
+     "day_temp_max": 57,
+     "code": 53,
      "hourly": [
       {
        "h": 7,
        "w": 3,
        "g": 4,
-       "dir": 308
+       "dir": 42
       },
       {
        "h": 8,
-       "w": 1,
-       "g": 2,
-       "dir": 18
+       "w": 3,
+       "g": 8,
+       "dir": 32
       },
       {
        "h": 9,
        "w": 2,
-       "g": 3,
-       "dir": 41
+       "g": 12,
+       "dir": 270
       },
       {
        "h": 10,
-       "w": 3,
-       "g": 6,
-       "dir": 82
+       "w": 2,
+       "g": 16,
+       "dir": 225
       },
       {
        "h": 11,
-       "w": 4,
-       "g": 7,
-       "dir": 43
+       "w": 2,
+       "g": 19,
+       "dir": 36
       },
       {
        "h": 12,
-       "w": 3,
-       "g": 10,
-       "dir": 42
+       "w": 4,
+       "g": 31,
+       "dir": 130
       },
       {
        "h": 13,
-       "w": 4,
-       "g": 16,
-       "dir": 338
+       "w": 10,
+       "g": 32,
+       "dir": 166
       },
       {
        "h": 14,
-       "w": 5,
-       "g": 20,
-       "dir": 355
+       "w": 18,
+       "g": 32,
+       "dir": 169
       },
       {
        "h": 15,
-       "w": 1,
-       "g": 12,
-       "dir": 243
+       "w": 20,
+       "g": 33,
+       "dir": 176
       },
       {
        "h": 16,
-       "w": 3,
-       "g": 12,
-       "dir": 309
+       "w": 16,
+       "g": 26,
+       "dir": 183
       },
       {
        "h": 17,
-       "w": 7,
-       "g": 9,
-       "dir": 349
+       "w": 6,
+       "g": 15,
+       "dir": 216
       }
      ],
-     "condition": "Light drizzle",
+     "condition": "Drizzle",
      "low_wind": false,
      "ratings": {
       "outdoors": "NO-GO",
@@ -1743,87 +1339,87 @@
      "skiing_source": null
     },
     "brian_head": {
-     "sustained": 14,
-     "sustained_avg": 9,
-     "gust": 22,
-     "diff": 8,
-     "direction": 154,
-     "rain": 76,
+     "sustained": 25,
+     "sustained_avg": 13,
+     "gust": 37,
+     "diff": 12,
+     "direction": 159,
+     "rain": 58,
      "high": 30,
-     "low": 27,
+     "low": 26,
      "day_temp_max": 30,
      "code": 73,
      "hourly": [
       {
        "h": 7,
-       "w": 9,
-       "g": 8,
-       "dir": 154
+       "w": 7,
+       "g": 12,
+       "dir": 145
       },
       {
        "h": 8,
-       "w": 11,
-       "g": 12,
-       "dir": 160
+       "w": 9,
+       "g": 16,
+       "dir": 157
       },
       {
        "h": 9,
-       "w": 11,
-       "g": 15,
-       "dir": 158
+       "w": 8,
+       "g": 12,
+       "dir": 143
       },
       {
        "h": 10,
-       "w": 10,
-       "g": 19,
-       "dir": 147
+       "w": 8,
+       "g": 17,
+       "dir": 145
       },
       {
        "h": 11,
-       "w": 8,
+       "w": 10,
        "g": 18,
        "dir": 153
       },
       {
        "h": 12,
-       "w": 7,
-       "g": 10,
-       "dir": 145
+       "w": 13,
+       "g": 23,
+       "dir": 151
       },
       {
        "h": 13,
-       "w": 8,
-       "g": 14,
-       "dir": 143
-      },
-      {
-       "h": 14,
-       "w": 9,
-       "g": 20,
+       "w": 12,
+       "g": 24,
        "dir": 152
       },
       {
+       "h": 14,
+       "w": 15,
+       "g": 28,
+       "dir": 159
+      },
+      {
        "h": 15,
-       "w": 14,
-       "g": 22,
-       "dir": 168
+       "w": 18,
+       "g": 31,
+       "dir": 169
       },
       {
        "h": 16,
-       "w": 9,
-       "g": 11,
-       "dir": 149
+       "w": 20,
+       "g": 34,
+       "dir": 166
       },
       {
        "h": 17,
-       "w": 9,
-       "g": 11,
-       "dir": 149
+       "w": 25,
+       "g": 37,
+       "dir": 173
       }
      ],
      "condition": "Snow",
-     "snowfall_in": 2.1,
-     "snow_depth_in": 1.6,
+     "snowfall_in": 2.6,
+     "snow_depth_in": 2.0,
      "low_wind": false,
      "ratings": {
       "outdoors": "NO-GO",
@@ -1839,16 +1435,16 @@
    },
    "gordon_locations": {
     "brian_head": {
-     "wind_mph": 14,
-     "gust_mph": 22,
-     "gust_diff_mph": 11,
-     "high_f": 31,
-     "low_f": 27,
-     "snowfall_in": 2.12,
-     "snow_depth_in": 0.4,
+     "wind_mph": 25,
+     "gust_mph": 37,
+     "gust_diff_mph": 14,
+     "high_f": 30,
+     "low_f": 26,
+     "snowfall_in": 2.65,
+     "snow_depth_in": 1.3,
      "low_wind": "NO",
      "skiing": "GOOD",
-     "skiing_note": "About 2.1 inch(es) of new snow; model base about 0.4 inches."
+     "skiing_note": "About 2.6 inch(es) of new snow; model base about 1.3 inches."
     }
    }
   },
@@ -1857,11 +1453,11 @@
    "headline": {
     "rating": "MARGINAL",
     "label": "Outdoors OK, marginal for flying",
-    "note": "Rain showers, 85% precip chance; Las Vegas wind ~12 mph gusting 18; fine for general outdoors",
-    "wind_mph": "6-12",
-    "gust_mph": "14-18",
-    "gust_diff_mph": "7-10",
-    "highs_f": "57-60"
+    "note": "Rain showers, 94% precip chance; Lake Mead wind ~13 mph gusting 19; fine for general outdoors",
+    "wind_mph": "7-13",
+    "gust_mph": "9-19",
+    "gust_diff_mph": "2-8",
+    "highs_f": "54-57"
    },
    "top_pick_rank": null,
    "gordon_activities": {
@@ -1873,88 +1469,88 @@
    },
    "locations": {
     "las_vegas": {
-     "sustained": 12,
-     "sustained_avg": 7,
-     "gust": 14,
-     "diff": 1,
-     "direction": 338,
-     "rain": 58,
-     "high": 59,
-     "low": 53,
-     "day_temp_max": 59,
+     "sustained": 10,
+     "sustained_avg": 4,
+     "gust": 9,
+     "diff": 0,
+     "direction": 93,
+     "rain": 77,
+     "high": 56,
+     "low": 51,
+     "day_temp_max": 56,
      "code": 3,
      "hourly": [
       {
        "h": 7,
-       "w": 12,
-       "g": 11,
-       "dir": 317
+       "w": 9,
+       "g": 8,
+       "dir": 79
       },
       {
        "h": 8,
-       "w": 12,
-       "g": 13,
-       "dir": 313
+       "w": 10,
+       "g": 9,
+       "dir": 102
       },
       {
        "h": 9,
-       "w": 8,
-       "g": 9,
-       "dir": 316
+       "w": 4,
+       "g": 5,
+       "dir": 135
       },
       {
        "h": 10,
-       "w": 5,
-       "g": 7,
-       "dir": 355
+       "w": 2,
+       "g": 3,
+       "dir": 230
       },
       {
        "h": 11,
-       "w": 6,
-       "g": 6,
-       "dir": 42
+       "w": 4,
+       "g": 5,
+       "dir": 288
       },
       {
        "h": 12,
-       "w": 4,
-       "g": 6,
-       "dir": 38
+       "w": 6,
+       "g": 5,
+       "dir": 281
       },
       {
        "h": 13,
-       "w": 4,
-       "g": 10,
-       "dir": 315
+       "w": 3,
+       "g": 3,
+       "dir": 281
       },
       {
        "h": 14,
-       "w": 6,
-       "g": 12,
-       "dir": 324
+       "w": 0,
+       "g": 2,
+       "dir": 90
       },
       {
        "h": 15,
-       "w": 7,
-       "g": 14,
-       "dir": 333
+       "w": 3,
+       "g": 2,
+       "dir": 73
       },
       {
        "h": 16,
-       "w": 5,
-       "g": 10,
-       "dir": 353
+       "w": 3,
+       "g": 3,
+       "dir": 85
       },
       {
        "h": 17,
-       "w": 5,
-       "g": 8,
-       "dir": 35
+       "w": 2,
+       "g": 1,
+       "dir": 117
       }
      ],
      "condition": "Overcast",
      "low_wind": false,
      "ratings": {
-      "outdoors": "MARGINAL",
+      "outdoors": "NO-GO",
       "lake": "NO-GO",
       "drones": "NO-GO",
       "rc": "NO-GO",
@@ -1964,88 +1560,88 @@
      "skiing_source": null
     },
     "lake_mead": {
-     "sustained": 6,
-     "sustained_avg": 5,
-     "gust": 14,
-     "diff": 9,
-     "direction": 328,
-     "rain": 52,
-     "high": 57,
-     "low": 52,
-     "day_temp_max": 57,
+     "sustained": 13,
+     "sustained_avg": 4,
+     "gust": 19,
+     "diff": 6,
+     "direction": 120,
+     "rain": 71,
+     "high": 55,
+     "low": 50,
+     "day_temp_max": 55,
      "code": 3,
      "hourly": [
       {
        "h": 7,
+       "w": 13,
+       "g": 19,
+       "dir": 149
+      },
+      {
+       "h": 8,
+       "w": 7,
+       "g": 10,
+       "dir": 171
+      },
+      {
+       "h": 9,
+       "w": 4,
+       "g": 11,
+       "dir": 137
+      },
+      {
+       "h": 10,
+       "w": 5,
+       "g": 7,
+       "dir": 90
+      },
+      {
+       "h": 11,
+       "w": 3,
+       "g": 4,
+       "dir": 53
+      },
+      {
+       "h": 12,
+       "w": 2,
+       "g": 3,
+       "dir": 27
+      },
+      {
+       "h": 13,
+       "w": 4,
+       "g": 4,
+       "dir": 330
+      },
+      {
+       "h": 14,
+       "w": 4,
+       "g": 4,
+       "dir": 320
+      },
+      {
+       "h": 15,
        "w": 3,
        "g": 3,
        "dir": 321
       },
       {
-       "h": 8,
-       "w": 2,
-       "g": 4,
-       "dir": 343
-      },
-      {
-       "h": 9,
-       "w": 4,
-       "g": 8,
-       "dir": 342
-      },
-      {
-       "h": 10,
-       "w": 4,
-       "g": 7,
-       "dir": 344
-      },
-      {
-       "h": 11,
-       "w": 5,
-       "g": 8,
-       "dir": 340
-      },
-      {
-       "h": 12,
-       "w": 6,
-       "g": 8,
-       "dir": 317
-      },
-      {
-       "h": 13,
-       "w": 5,
-       "g": 10,
-       "dir": 324
-      },
-      {
-       "h": 14,
-       "w": 5,
-       "g": 14,
-       "dir": 350
-      },
-      {
-       "h": 15,
-       "w": 5,
-       "g": 12,
-       "dir": 330
-      },
-      {
        "h": 16,
-       "w": 6,
-       "g": 9,
-       "dir": 309
+       "w": 2,
+       "g": 3,
+       "dir": 333
       },
       {
        "h": 17,
-       "w": 6,
-       "g": 7,
-       "dir": 307
+       "w": 2,
+       "g": 1,
+       "dir": 310
       }
      ],
      "condition": "Overcast",
-     "low_wind": true,
+     "low_wind": false,
      "ratings": {
-      "outdoors": "MARGINAL",
+      "outdoors": "NO-GO",
       "lake": "NO-GO",
       "drones": "NO-GO",
       "rc": "NO-GO",
@@ -2055,88 +1651,88 @@
      "skiing_source": null
     },
     "desert_breeze": {
-     "sustained": 9,
-     "sustained_avg": 6,
-     "gust": 18,
-     "diff": 9,
-     "direction": 351,
-     "rain": 60,
-     "high": 55,
-     "low": 50,
-     "day_temp_max": 55,
-     "code": 3,
+     "sustained": 7,
+     "sustained_avg": 3,
+     "gust": 14,
+     "diff": 7,
+     "direction": 54,
+     "rain": 80,
+     "high": 52,
+     "low": 46,
+     "day_temp_max": 52,
+     "code": 51,
      "hourly": [
       {
        "h": 7,
-       "w": 9,
-       "g": 18,
-       "dir": 335
+       "w": 6,
+       "g": 14,
+       "dir": 42
       },
       {
        "h": 8,
-       "w": 9,
-       "g": 15,
-       "dir": 329
+       "w": 7,
+       "g": 14,
+       "dir": 61
       },
       {
        "h": 9,
-       "w": 6,
-       "g": 14,
-       "dir": 324
+       "w": 4,
+       "g": 11,
+       "dir": 80
       },
       {
        "h": 10,
-       "w": 5,
-       "g": 14,
-       "dir": 7
+       "w": 1,
+       "g": 9,
+       "dir": 338
       },
       {
        "h": 11,
-       "w": 6,
-       "g": 14,
-       "dir": 36
+       "w": 3,
+       "g": 7,
+       "dir": 321
       },
       {
        "h": 12,
-       "w": 4,
-       "g": 10,
-       "dir": 28
+       "w": 3,
+       "g": 5,
+       "dir": 290
       },
       {
        "h": 13,
-       "w": 5,
-       "g": 6,
-       "dir": 355
+       "w": 1,
+       "g": 4,
+       "dir": 279
       },
       {
        "h": 14,
-       "w": 7,
-       "g": 8,
-       "dir": 343
+       "w": 1,
+       "g": 2,
+       "dir": 108
       },
       {
        "h": 15,
-       "w": 7,
-       "g": 9,
-       "dir": 346
+       "w": 3,
+       "g": 3,
+       "dir": 82
       },
       {
        "h": 16,
-       "w": 6,
-       "g": 7,
-       "dir": 353
+       "w": 3,
+       "g": 2,
+       "dir": 90
       },
       {
        "h": 17,
-       "w": 4,
-       "g": 3,
-       "dir": 6
+       "w": 3,
+       "g": 1,
+       "dir": 110
       }
      ],
-     "condition": "Overcast",
-     "low_wind": false,
+     "condition": "Light drizzle",
+     "low_wind": true,
      "ratings": {
-      "outdoors": "MARGINAL",
+      "outdoors": "NO-GO",
       "lake": "NO-GO",
       "drones": "NO-GO",
       "rc": "NO-GO",
@@ -2146,88 +1742,88 @@
      "skiing_source": null
     },
     "brian_head": {
-     "sustained": 7,
-     "sustained_avg": 5,
-     "gust": 8,
-     "diff": 1,
-     "direction": 9,
+     "sustained": 6,
+     "sustained_avg": 3,
+     "gust": 17,
+     "diff": 12,
+     "direction": 300,
      "rain": 77,
-     "high": 31,
+     "high": 29,
      "low": 23,
-     "day_temp_max": 31,
-     "code": 85,
+     "day_temp_max": 29,
+     "code": 75,
      "hourly": [
       {
        "h": 7,
-       "w": 3,
-       "g": 6,
-       "dir": 67
+       "w": 6,
+       "g": 17,
+       "dir": 122
       },
       {
        "h": 8,
-       "w": 4,
-       "g": 6,
-       "dir": 57
+       "w": 3,
+       "g": 12,
+       "dir": 151
       },
       {
        "h": 9,
-       "w": 5,
-       "g": 8,
-       "dir": 43
+       "w": 2,
+       "g": 7,
+       "dir": 144
       },
       {
        "h": 10,
-       "w": 5,
-       "g": 7,
-       "dir": 30
+       "w": 2,
+       "g": 6,
+       "dir": 207
       },
       {
        "h": 11,
-       "w": 5,
-       "g": 7,
-       "dir": 24
+       "w": 0,
+       "g": 4,
+       "dir": 153
       },
       {
        "h": 12,
-       "w": 6,
-       "g": 7,
-       "dir": 13
+       "w": 2,
+       "g": 3,
+       "dir": 278
       },
       {
        "h": 13,
-       "w": 6,
-       "g": 7,
-       "dir": 5
+       "w": 4,
+       "g": 3,
+       "dir": 295
       },
       {
        "h": 14,
-       "w": 5,
-       "g": 6,
-       "dir": 358
+       "w": 4,
+       "g": 3,
+       "dir": 303
       },
       {
        "h": 15,
-       "w": 6,
-       "g": 6,
-       "dir": 339
+       "w": 4,
+       "g": 3,
+       "dir": 310
       },
       {
        "h": 16,
-       "w": 7,
-       "g": 7,
-       "dir": 333
+       "w": 4,
+       "g": 4,
+       "dir": 323
       },
       {
        "h": 17,
-       "w": 6,
-       "g": 8,
-       "dir": 337
+       "w": 5,
+       "g": 4,
+       "dir": 329
       }
      ],
-     "condition": "Snow showers",
-     "snowfall_in": 1.1,
-     "snow_depth_in": 3.1,
-     "low_wind": true,
+     "condition": "Heavy snow",
+     "snowfall_in": 5.8,
+     "snow_depth_in": 7.5,
+     "low_wind": false,
      "ratings": {
       "outdoors": "NO-GO",
       "lake": "NO-GO",
@@ -2242,16 +1838,16 @@
    },
    "gordon_locations": {
     "brian_head": {
-     "wind_mph": 7,
-     "gust_mph": 8,
-     "gust_diff_mph": 3,
-     "high_f": 31,
+     "wind_mph": 6,
+     "gust_mph": 17,
+     "gust_diff_mph": 12,
+     "high_f": 29,
      "low_f": 23,
-     "snowfall_in": 1.1,
-     "snow_depth_in": 2.7,
-     "low_wind": "YES",
+     "snowfall_in": 5.76,
+     "snow_depth_in": 6.9,
+     "low_wind": "NO",
      "skiing": "GOOD",
-     "skiing_note": "About 1.1 inch(es) of new snow; model base about 2.7 inches."
+     "skiing_note": "About 5.8 inch(es) of new snow; model base about 6.9 inches."
     }
    }
   },
@@ -2260,11 +1856,11 @@
    "headline": {
     "rating": "BEST",
     "label": "Near calm",
-    "note": "Mostly cloudy, 16% precip chance; near calm across all three spots",
-    "wind_mph": "3-5",
-    "gust_mph": "4-7",
-    "gust_diff_mph": "2",
-    "highs_f": "58-62"
+    "note": "Mostly cloudy, 14% precip chance; near calm across all three spots",
+    "wind_mph": "2-5",
+    "gust_mph": "2-5",
+    "gust_diff_mph": "0-2",
+    "highs_f": "57-62"
    },
    "top_pick_rank": 2,
    "gordon_activities": {
@@ -2278,83 +1874,83 @@
     "las_vegas": {
      "sustained": 5,
      "sustained_avg": 3,
-     "gust": 7,
-     "diff": 2,
-     "direction": 47,
-     "rain": 7,
-     "high": 60,
+     "gust": 4,
+     "diff": 0,
+     "direction": 81,
+     "rain": 6,
+     "high": 59,
      "low": 53,
-     "day_temp_max": 60,
-     "code": 0,
+     "day_temp_max": 59,
+     "code": 3,
      "hourly": [
       {
        "h": 7,
-       "w": 5,
-       "g": 7,
-       "dir": 317
+       "w": 1,
+       "g": 2,
+       "dir": 51
       },
       {
        "h": 8,
-       "w": 4,
-       "g": 5,
-       "dir": 327
+       "w": 2,
+       "g": 2,
+       "dir": 49
       },
       {
        "h": 9,
        "w": 2,
-       "g": 4,
-       "dir": 350
+       "g": 1,
+       "dir": 68
       },
       {
        "h": 10,
        "w": 2,
        "g": 2,
-       "dir": 32
+       "dir": 84
       },
       {
        "h": 11,
        "w": 3,
        "g": 2,
-       "dir": 55
+       "dir": 85
       },
       {
        "h": 12,
        "w": 3,
-       "g": 2,
-       "dir": 62
+       "g": 3,
+       "dir": 94
       },
       {
        "h": 13,
-       "w": 4,
-       "g": 2,
-       "dir": 68
+       "w": 2,
+       "g": 4,
+       "dir": 112
       },
       {
        "h": 14,
-       "w": 4,
-       "g": 2,
-       "dir": 79
+       "w": 3,
+       "g": 4,
+       "dir": 86
       },
       {
        "h": 15,
        "w": 4,
-       "g": 2,
-       "dir": 90
+       "g": 4,
+       "dir": 87
       },
       {
        "h": 16,
-       "w": 3,
-       "g": 3,
-       "dir": 98
+       "w": 5,
+       "g": 4,
+       "dir": 80
       },
       {
        "h": 17,
-       "w": 2,
-       "g": 3,
-       "dir": 107
+       "w": 4,
+       "g": 2,
+       "dir": 76
       }
      ],
-     "condition": "Clear",
+     "condition": "Overcast",
      "low_wind": true,
      "ratings": {
       "outdoors": "BEST",
@@ -2367,85 +1963,85 @@
      "skiing_source": null
     },
     "lake_mead": {
-     "sustained": 3,
-     "sustained_avg": 2,
-     "gust": 4,
-     "diff": 1,
-     "direction": 356,
-     "rain": 5,
-     "high": 60,
-     "low": 49,
-     "day_temp_max": 60,
-     "code": 0,
+     "sustained": 2,
+     "sustained_avg": 1,
+     "gust": 2,
+     "diff": 0,
+     "direction": 98,
+     "rain": 3,
+     "high": 59,
+     "low": 48,
+     "day_temp_max": 59,
+     "code": 3,
      "hourly": [
       {
        "h": 7,
-       "w": 2,
-       "g": 3,
-       "dir": 352
+       "w": 1,
+       "g": 1,
+       "dir": 127
       },
       {
        "h": 8,
-       "w": 2,
-       "g": 3,
-       "dir": 353
+       "w": 1,
+       "g": 1,
+       "dir": 121
       },
       {
        "h": 9,
-       "w": 2,
-       "g": 4,
-       "dir": 360
+       "w": 1,
+       "g": 1,
+       "dir": 99
       },
       {
        "h": 10,
-       "w": 2,
-       "g": 4,
-       "dir": 360
+       "w": 1,
+       "g": 1,
+       "dir": 90
       },
       {
        "h": 11,
-       "w": 3,
-       "g": 4,
-       "dir": 360
+       "w": 1,
+       "g": 2,
+       "dir": 72
       },
       {
        "h": 12,
-       "w": 3,
-       "g": 4,
-       "dir": 360
+       "w": 2,
+       "g": 2,
+       "dir": 69
       },
       {
        "h": 13,
-       "w": 3,
-       "g": 4,
-       "dir": 360
+       "w": 0,
+       "g": 1,
+       "dir": 63
       },
       {
        "h": 14,
-       "w": 3,
-       "g": 3,
-       "dir": 360
+       "w": 0,
+       "g": 0,
+       "dir": 90
       },
       {
        "h": 15,
-       "w": 2,
-       "g": 2,
-       "dir": 360
+       "w": 1,
+       "g": 1,
+       "dir": 135
       },
       {
        "h": 16,
        "w": 1,
-       "g": 2,
-       "dir": 349
+       "g": 1,
+       "dir": 112
       },
       {
        "h": 17,
        "w": 1,
-       "g": 2,
-       "dir": 315
+       "g": 1,
+       "dir": 124
       }
      ],
-     "condition": "Clear",
+     "condition": "Overcast",
      "low_wind": true,
      "ratings": {
       "outdoors": "BEST",
@@ -2458,85 +2054,85 @@
      "skiing_source": null
     },
     "desert_breeze": {
-     "sustained": 4,
+     "sustained": 5,
      "sustained_avg": 3,
-     "gust": 4,
+     "gust": 5,
      "diff": 0,
-     "direction": 80,
-     "rain": 7,
-     "high": 56,
-     "low": 50,
-     "day_temp_max": 56,
-     "code": 0,
+     "direction": 95,
+     "rain": 6,
+     "high": 55,
+     "low": 49,
+     "day_temp_max": 55,
+     "code": 3,
      "hourly": [
       {
        "h": 7,
-       "w": 4,
-       "g": 3,
-       "dir": 322
+       "w": 0,
+       "g": 2,
+       "dir": 333
       },
       {
        "h": 8,
-       "w": 2,
-       "g": 3,
-       "dir": 338
+       "w": 1,
+       "g": 1,
+       "dir": 34
       },
       {
        "h": 9,
        "w": 2,
-       "g": 3,
-       "dir": 34
+       "g": 2,
+       "dir": 80
       },
       {
        "h": 10,
-       "w": 2,
-       "g": 3,
-       "dir": 73
+       "w": 3,
+       "g": 1,
+       "dir": 99
       },
       {
        "h": 11,
-       "w": 3,
-       "g": 3,
-       "dir": 86
+       "w": 4,
+       "g": 2,
+       "dir": 97
       },
       {
        "h": 12,
        "w": 4,
        "g": 3,
-       "dir": 90
+       "dir": 103
       },
       {
        "h": 13,
        "w": 4,
-       "g": 3,
-       "dir": 93
+       "g": 2,
+       "dir": 125
       },
       {
        "h": 14,
-       "w": 4,
-       "g": 4,
-       "dir": 96
+       "w": 5,
+       "g": 2,
+       "dir": 103
       },
       {
        "h": 15,
-       "w": 4,
-       "g": 4,
-       "dir": 96
+       "w": 5,
+       "g": 3,
+       "dir": 98
       },
       {
        "h": 16,
-       "w": 4,
-       "g": 4,
-       "dir": 100
+       "w": 5,
+       "g": 5,
+       "dir": 85
       },
       {
        "h": 17,
-       "w": 3,
+       "w": 4,
        "g": 4,
-       "dir": 108
+       "dir": 79
       }
      ],
-     "condition": "Clear",
+     "condition": "Overcast",
      "low_wind": true,
      "ratings": {
       "outdoors": "BEST",
@@ -2551,92 +2147,92 @@
     "brian_head": {
      "sustained": 4,
      "sustained_avg": 3,
-     "gust": 3,
-     "diff": 0,
-     "direction": 191,
-     "rain": 13,
-     "high": 39,
-     "low": 19,
-     "day_temp_max": 38,
-     "code": 0,
+     "gust": 5,
+     "diff": 1,
+     "direction": 240,
+     "rain": 7,
+     "high": 31,
+     "low": 20,
+     "day_temp_max": 31,
+     "code": 3,
      "hourly": [
       {
        "h": 7,
        "w": 4,
        "g": 3,
-       "dir": 117
+       "dir": 90
       },
       {
        "h": 8,
-       "w": 3,
-       "g": 3,
-       "dir": 132
+       "w": 2,
+       "g": 2,
+       "dir": 96
       },
       {
        "h": 9,
-       "w": 3,
+       "w": 1,
        "g": 3,
-       "dir": 155
+       "dir": 180
       },
       {
        "h": 10,
        "w": 3,
        "g": 3,
-       "dir": 176
+       "dir": 247
       },
       {
        "h": 11,
-       "w": 3,
-       "g": 3,
-       "dir": 197
+       "w": 4,
+       "g": 5,
+       "dir": 264
       },
       {
        "h": 12,
        "w": 3,
        "g": 3,
-       "dir": 222
+       "dir": 270
       },
       {
        "h": 13,
-       "w": 4,
+       "w": 3,
        "g": 3,
-       "dir": 232
+       "dir": 279
       },
       {
        "h": 14,
-       "w": 4,
-       "g": 3,
-       "dir": 232
+       "w": 3,
+       "g": 2,
+       "dir": 270
       },
       {
        "h": 15,
-       "w": 4,
-       "g": 2,
-       "dir": 225
+       "w": 3,
+       "g": 3,
+       "dir": 265
       },
       {
        "h": 16,
-       "w": 3,
+       "w": 1,
        "g": 2,
-       "dir": 210
+       "dir": 211
       },
       {
        "h": 17,
        "w": 3,
        "g": 3,
-       "dir": 180
+       "dir": 156
       }
      ],
-     "condition": "Clear",
+     "condition": "Overcast",
      "snowfall_in": 0.0,
-     "snow_depth_in": 2.4,
+     "snow_depth_in": 7.5,
      "low_wind": true,
      "ratings": {
-      "outdoors": "GOOD",
+      "outdoors": "BEST",
       "lake": "BEST",
-      "drones": "GOOD",
-      "rc": "GOOD",
-      "paramotor": "MARGINAL",
+      "drones": "BEST",
+      "rc": "BEST",
+      "paramotor": "BEST",
       "skiing": "NO-GO"
      },
      "skiing_derived": "NO-GO",
@@ -2646,15 +2242,15 @@
    "gordon_locations": {
     "brian_head": {
      "wind_mph": 4,
-     "gust_mph": 3,
-     "gust_diff_mph": 0,
-     "high_f": 39,
-     "low_f": 19,
+     "gust_mph": 5,
+     "gust_diff_mph": 2,
+     "high_f": 31,
+     "low_f": 20,
      "snowfall_in": 0.0,
-     "snow_depth_in": 1.5,
+     "snow_depth_in": 6.0,
      "low_wind": "YES",
      "skiing": "NO-GO",
-     "skiing_note": "Model snow base about 1.5 inches and no new snow; short of a GOOD skiing day. Check resort for opening/snowmaking"
+     "skiing_note": "Model snow base about 6 inches and no new snow; short of a GOOD skiing day. Check resort for opening/snowmaking"
     }
    }
   },
@@ -2663,11 +2259,11 @@
    "headline": {
     "rating": "BEST",
     "label": "Near calm",
-    "note": "Mostly cloudy, 21% precip chance; near calm across all three spots",
-    "wind_mph": "2-3",
-    "gust_mph": "3",
-    "gust_diff_mph": "1-2",
-    "highs_f": "56-63"
+    "note": "Light drizzle, 34% precip chance; near calm across all three spots",
+    "wind_mph": "3-4",
+    "gust_mph": "4-6",
+    "gust_diff_mph": "2-3",
+    "highs_f": "56-62"
    },
    "top_pick_rank": 1,
    "gordon_activities": {
@@ -2679,92 +2275,92 @@
    },
    "locations": {
     "las_vegas": {
-     "sustained": 2,
-     "sustained_avg": 1,
-     "gust": 3,
-     "diff": 1,
-     "direction": 41,
-     "rain": 20,
-     "high": 59,
-     "low": 55,
-     "day_temp_max": 59,
+     "sustained": 4,
+     "sustained_avg": 3,
+     "gust": 6,
+     "diff": 2,
+     "direction": 56,
+     "rain": 27,
+     "high": 58,
+     "low": 53,
+     "day_temp_max": 58,
      "code": 3,
      "hourly": [
       {
        "h": 7,
-       "w": 2,
+       "w": 4,
        "g": 2,
-       "dir": 6
+       "dir": 353
       },
       {
        "h": 8,
-       "w": 2,
-       "g": 2,
-       "dir": 14
+       "w": 3,
+       "g": 3,
+       "dir": 8
       },
       {
        "h": 9,
-       "w": 2,
-       "g": 3,
-       "dir": 27
+       "w": 3,
+       "g": 4,
+       "dir": 38
       },
       {
        "h": 10,
-       "w": 1,
+       "w": 3,
+       "g": 5,
+       "dir": 70
+      },
+      {
+       "h": 11,
+       "w": 3,
+       "g": 5,
+       "dir": 90
+      },
+      {
+       "h": 12,
+       "w": 3,
+       "g": 6,
+       "dir": 110
+      },
+      {
+       "h": 13,
+       "w": 3,
+       "g": 6,
+       "dir": 114
+      },
+      {
+       "h": 14,
+       "w": 2,
+       "g": 5,
+       "dir": 95
+      },
+      {
+       "h": 15,
+       "w": 3,
+       "g": 4,
+       "dir": 66
+      },
+      {
+       "h": 16,
+       "w": 4,
        "g": 3,
        "dir": 45
       },
       {
-       "h": 11,
-       "w": 1,
-       "g": 3,
-       "dir": 53
-      },
-      {
-       "h": 12,
-       "w": 1,
-       "g": 3,
-       "dir": 63
-      },
-      {
-       "h": 13,
-       "w": 1,
-       "g": 3,
-       "dir": 63
-      },
-      {
-       "h": 14,
-       "w": 1,
-       "g": 3,
-       "dir": 68
-      },
-      {
-       "h": 15,
-       "w": 1,
-       "g": 2,
-       "dir": 72
-      },
-      {
-       "h": 16,
-       "w": 1,
-       "g": 2,
-       "dir": 59
-      },
-      {
        "h": 17,
-       "w": 1,
-       "g": 2,
-       "dir": 14
+       "w": 4,
+       "g": 3,
+       "dir": 36
       }
      ],
      "condition": "Overcast",
      "low_wind": true,
      "ratings": {
       "outdoors": "GOOD",
-      "lake": "BEST",
-      "drones": "GOOD",
-      "rc": "GOOD",
-      "paramotor": "MARGINAL",
+      "lake": "GOOD",
+      "drones": "MARGINAL",
+      "rc": "MARGINAL",
+      "paramotor": "NO-GO",
       "skiing": "N/A"
      },
      "skiing_source": null
@@ -2772,272 +2368,272 @@
     "lake_mead": {
      "sustained": 3,
      "sustained_avg": 2,
-     "gust": 3,
-     "diff": 0,
-     "direction": 27,
-     "rain": 17,
+     "gust": 4,
+     "diff": 1,
+     "direction": 121,
+     "rain": 27,
      "high": 60,
-     "low": 52,
+     "low": 51,
      "day_temp_max": 60,
      "code": 3,
      "hourly": [
       {
        "h": 7,
-       "w": 1,
-       "g": 1,
-       "dir": 37
+       "w": 2,
+       "g": 3,
+       "dir": 127
       },
       {
        "h": 8,
-       "w": 1,
+       "w": 2,
        "g": 2,
-       "dir": 31
+       "dir": 111
       },
       {
        "h": 9,
-       "w": 1,
+       "w": 2,
        "g": 2,
-       "dir": 39
+       "dir": 90
       },
       {
        "h": 10,
        "w": 2,
        "g": 2,
-       "dir": 45
+       "dir": 83
       },
       {
        "h": 11,
        "w": 1,
        "g": 2,
-       "dir": 51
+       "dir": 99
       },
       {
        "h": 12,
        "w": 1,
-       "g": 2,
-       "dir": 59
+       "g": 3,
+       "dir": 135
       },
       {
        "h": 13,
-       "w": 1,
-       "g": 2,
-       "dir": 53
+       "w": 2,
+       "g": 4,
+       "dir": 153
       },
       {
        "h": 14,
        "w": 2,
-       "g": 2,
-       "dir": 23
+       "g": 3,
+       "dir": 150
       },
       {
        "h": 15,
-       "w": 3,
+       "w": 2,
        "g": 3,
-       "dir": 9
+       "dir": 135
       },
       {
        "h": 16,
-       "w": 3,
+       "w": 2,
        "g": 3,
-       "dir": 8
+       "dir": 127
       },
       {
        "h": 17,
        "w": 3,
        "g": 3,
-       "dir": 9
+       "dir": 121
       }
      ],
      "condition": "Overcast",
      "low_wind": true,
      "ratings": {
       "outdoors": "GOOD",
-      "lake": "BEST",
-      "drones": "GOOD",
-      "rc": "GOOD",
-      "paramotor": "MARGINAL",
+      "lake": "GOOD",
+      "drones": "MARGINAL",
+      "rc": "MARGINAL",
+      "paramotor": "NO-GO",
       "skiing": "N/A"
      },
      "skiing_source": null
     },
     "desert_breeze": {
-     "sustained": 2,
-     "sustained_avg": 2,
-     "gust": 3,
-     "diff": 1,
-     "direction": 70,
-     "rain": 20,
+     "sustained": 4,
+     "sustained_avg": 3,
+     "gust": 5,
+     "diff": 2,
+     "direction": 75,
+     "rain": 29,
      "high": 54,
-     "low": 51,
+     "low": 49,
      "day_temp_max": 54,
      "code": 3,
      "hourly": [
       {
        "h": 7,
        "w": 2,
-       "g": 2,
-       "dir": 53
+       "g": 4,
+       "dir": 5
       },
       {
        "h": 8,
        "w": 2,
-       "g": 2,
-       "dir": 61
+       "g": 4,
+       "dir": 24
       },
       {
        "h": 9,
        "w": 2,
-       "g": 2,
-       "dir": 73
+       "g": 3,
+       "dir": 53
       },
       {
        "h": 10,
-       "w": 2,
+       "w": 3,
        "g": 2,
-       "dir": 85
+       "dir": 76
       },
       {
        "h": 11,
-       "w": 2,
-       "g": 2,
-       "dir": 85
+       "w": 3,
+       "g": 3,
+       "dir": 90
       },
       {
        "h": 12,
-       "w": 2,
-       "g": 1,
-       "dir": 84
+       "w": 4,
+       "g": 3,
+       "dir": 101
       },
       {
        "h": 13,
-       "w": 2,
-       "g": 1,
-       "dir": 77
+       "w": 4,
+       "g": 4,
+       "dir": 103
       },
       {
        "h": 14,
-       "w": 2,
-       "g": 2,
-       "dir": 72
+       "w": 4,
+       "g": 5,
+       "dir": 97
       },
       {
        "h": 15,
-       "w": 2,
-       "g": 3,
-       "dir": 63
+       "w": 3,
+       "g": 5,
+       "dir": 82
       },
       {
        "h": 16,
-       "w": 2,
-       "g": 3,
-       "dir": 60
+       "w": 3,
+       "g": 5,
+       "dir": 69
       },
       {
        "h": 17,
-       "w": 1,
-       "g": 3,
-       "dir": 37
+       "w": 3,
+       "g": 5,
+       "dir": 63
       }
      ],
      "condition": "Overcast",
      "low_wind": true,
      "ratings": {
       "outdoors": "GOOD",
-      "lake": "BEST",
-      "drones": "GOOD",
-      "rc": "GOOD",
-      "paramotor": "MARGINAL",
+      "lake": "GOOD",
+      "drones": "MARGINAL",
+      "rc": "MARGINAL",
+      "paramotor": "NO-GO",
       "skiing": "N/A"
      },
      "skiing_source": null
     },
     "brian_head": {
-     "sustained": 4,
-     "sustained_avg": 4,
-     "gust": 4,
+     "sustained": 7,
+     "sustained_avg": 6,
+     "gust": 6,
      "diff": 0,
-     "direction": 224,
-     "rain": 35,
-     "high": 36,
-     "low": 26,
-     "day_temp_max": 36,
+     "direction": 166,
+     "rain": 41,
+     "high": 32,
+     "low": 21,
+     "day_temp_max": 32,
      "code": 3,
      "hourly": [
       {
        "h": 7,
-       "w": 3,
-       "g": 3,
-       "dir": 172
+       "w": 7,
+       "g": 4,
+       "dir": 140
       },
       {
        "h": 8,
-       "w": 3,
-       "g": 2,
-       "dir": 193
+       "w": 6,
+       "g": 4,
+       "dir": 148
       },
       {
        "h": 9,
-       "w": 3,
-       "g": 2,
-       "dir": 231
+       "w": 5,
+       "g": 4,
+       "dir": 163
       },
       {
        "h": 10,
-       "w": 4,
-       "g": 2,
-       "dir": 249
+       "w": 5,
+       "g": 4,
+       "dir": 180
       },
       {
        "h": 11,
-       "w": 4,
-       "g": 3,
-       "dir": 257
+       "w": 5,
+       "g": 5,
+       "dir": 190
       },
       {
        "h": 12,
-       "w": 4,
-       "g": 4,
-       "dir": 260
+       "w": 5,
+       "g": 6,
+       "dir": 198
       },
       {
        "h": 13,
-       "w": 3,
-       "g": 4,
-       "dir": 259
+       "w": 5,
+       "g": 6,
+       "dir": 198
       },
       {
        "h": 14,
-       "w": 3,
-       "g": 3,
-       "dir": 245
+       "w": 5,
+       "g": 5,
+       "dir": 183
       },
       {
        "h": 15,
-       "w": 3,
-       "g": 2,
-       "dir": 219
+       "w": 6,
+       "g": 4,
+       "dir": 162
       },
       {
        "h": 16,
-       "w": 4,
-       "g": 2,
-       "dir": 197
+       "w": 7,
+       "g": 4,
+       "dir": 150
       },
       {
        "h": 17,
-       "w": 4,
-       "g": 2,
-       "dir": 177
+       "w": 7,
+       "g": 4,
+       "dir": 145
       }
      ],
      "condition": "Overcast",
      "snowfall_in": 0.0,
-     "snow_depth_in": 0.8,
+     "snow_depth_in": 4.7,
      "low_wind": true,
      "ratings": {
       "outdoors": "MARGINAL",
       "lake": "MARGINAL",
-      "drones": "MARGINAL",
+      "drones": "NO-GO",
       "rc": "NO-GO",
       "paramotor": "NO-GO",
       "skiing": "NO-GO"
@@ -3048,16 +2644,419 @@
    },
    "gordon_locations": {
     "brian_head": {
-     "wind_mph": 4,
-     "gust_mph": 4,
-     "gust_diff_mph": 0,
-     "high_f": 36,
-     "low_f": 26,
+     "wind_mph": 7,
+     "gust_mph": 6,
+     "gust_diff_mph": 1,
+     "high_f": 32,
+     "low_f": 21,
      "snowfall_in": 0.0,
-     "snow_depth_in": 0.6,
+     "snow_depth_in": 4.2,
      "low_wind": "YES",
      "skiing": "NO-GO",
-     "skiing_note": "Model snow base about 0.6 inches and no new snow; short of a GOOD skiing day. Check resort for opening/snowmaking"
+     "skiing_note": "Model snow base about 4.2 inches and no new snow; short of a GOOD skiing day. Check resort for opening/snowmaking"
+    }
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "headline": {
+    "rating": "NO-GO",
+    "label": "Windy",
+    "note": "Strong wind day: sustained 10-22 mph, gusts 10-27 mph; 32-34% rain chance",
+    "wind_mph": "10-22",
+    "gust_mph": "10-27",
+    "gust_diff_mph": "-2-17",
+    "highs_f": "55-62"
+   },
+   "top_pick_rank": null,
+   "gordon_activities": {
+    "general_outdoors": "CAUTION",
+    "lake": "NO",
+    "drones": "NO",
+    "rc_airplanes": "NO",
+    "paramotor": "NO"
+   },
+   "locations": {
+    "las_vegas": {
+     "sustained": 15,
+     "sustained_avg": 11,
+     "gust": 10,
+     "diff": 0,
+     "direction": 221,
+     "rain": 33,
+     "high": 58,
+     "low": 52,
+     "day_temp_max": 58,
+     "code": 1,
+     "hourly": [
+      {
+       "h": 7,
+       "w": 12,
+       "g": 4,
+       "dir": 216
+      },
+      {
+       "h": 8,
+       "w": 11,
+       "g": 3,
+       "dir": 218
+      },
+      {
+       "h": 9,
+       "w": 8,
+       "g": 3,
+       "dir": 222
+      },
+      {
+       "h": 10,
+       "w": 6,
+       "g": 4,
+       "dir": 226
+      },
+      {
+       "h": 11,
+       "w": 8,
+       "g": 6,
+       "dir": 227
+      },
+      {
+       "h": 12,
+       "w": 11,
+       "g": 8,
+       "dir": 227
+      },
+      {
+       "h": 13,
+       "w": 13,
+       "g": 10,
+       "dir": 225
+      },
+      {
+       "h": 14,
+       "w": 14,
+       "g": 10,
+       "dir": 221
+      },
+      {
+       "h": 15,
+       "w": 15,
+       "g": 9,
+       "dir": 217
+      },
+      {
+       "h": 16,
+       "w": 15,
+       "g": 8,
+       "dir": 215
+      },
+      {
+       "h": 17,
+       "w": 13,
+       "g": 8,
+       "dir": 219
+      }
+     ],
+     "condition": "Mostly clear",
+     "low_wind": false,
+     "ratings": {
+      "outdoors": "MARGINAL",
+      "lake": "MARGINAL",
+      "drones": "MARGINAL",
+      "rc": "NO-GO",
+      "paramotor": "NO-GO",
+      "skiing": "N/A"
+     },
+     "skiing_source": null
+    },
+    "lake_mead": {
+     "sustained": 22,
+     "sustained_avg": 16,
+     "gust": 27,
+     "diff": 5,
+     "direction": 216,
+     "rain": 32,
+     "high": 59,
+     "low": 50,
+     "day_temp_max": 59,
+     "code": 1,
+     "hourly": [
+      {
+       "h": 7,
+       "w": 9,
+       "g": 10,
+       "dir": 173
+      },
+      {
+       "h": 8,
+       "w": 12,
+       "g": 13,
+       "dir": 194
+      },
+      {
+       "h": 9,
+       "w": 17,
+       "g": 18,
+       "dir": 209
+      },
+      {
+       "h": 10,
+       "w": 20,
+       "g": 22,
+       "dir": 216
+      },
+      {
+       "h": 11,
+       "w": 22,
+       "g": 24,
+       "dir": 220
+      },
+      {
+       "h": 12,
+       "w": 22,
+       "g": 26,
+       "dir": 223
+      },
+      {
+       "h": 13,
+       "w": 20,
+       "g": 27,
+       "dir": 225
+      },
+      {
+       "h": 14,
+       "w": 18,
+       "g": 26,
+       "dir": 225
+      },
+      {
+       "h": 15,
+       "w": 16,
+       "g": 24,
+       "dir": 223
+      },
+      {
+       "h": 16,
+       "w": 13,
+       "g": 22,
+       "dir": 220
+      },
+      {
+       "h": 17,
+       "w": 11,
+       "g": 20,
+       "dir": 216
+      }
+     ],
+     "condition": "Mostly clear",
+     "low_wind": false,
+     "ratings": {
+      "outdoors": "NO-GO",
+      "lake": "NO-GO",
+      "drones": "NO-GO",
+      "rc": "NO-GO",
+      "paramotor": "NO-GO",
+      "skiing": "N/A"
+     },
+     "skiing_source": null
+    },
+    "desert_breeze": {
+     "sustained": 10,
+     "sustained_avg": 7,
+     "gust": 22,
+     "diff": 13,
+     "direction": 241,
+     "rain": 34,
+     "high": 53,
+     "low": 48,
+     "day_temp_max": 53,
+     "code": 2,
+     "hourly": [
+      {
+       "h": 7,
+       "w": 5,
+       "g": 22,
+       "dir": 248
+      },
+      {
+       "h": 8,
+       "w": 5,
+       "g": 22,
+       "dir": 251
+      },
+      {
+       "h": 9,
+       "w": 4,
+       "g": 22,
+       "dir": 255
+      },
+      {
+       "h": 10,
+       "w": 4,
+       "g": 21,
+       "dir": 258
+      },
+      {
+       "h": 11,
+       "w": 5,
+       "g": 22,
+       "dir": 253
+      },
+      {
+       "h": 12,
+       "w": 7,
+       "g": 22,
+       "dir": 245
+      },
+      {
+       "h": 13,
+       "w": 8,
+       "g": 22,
+       "dir": 241
+      },
+      {
+       "h": 14,
+       "w": 9,
+       "g": 20,
+       "dir": 235
+      },
+      {
+       "h": 15,
+       "w": 10,
+       "g": 17,
+       "dir": 230
+      },
+      {
+       "h": 16,
+       "w": 10,
+       "g": 15,
+       "dir": 228
+      },
+      {
+       "h": 17,
+       "w": 8,
+       "g": 14,
+       "dir": 235
+      }
+     ],
+     "condition": "Partly cloudy",
+     "low_wind": false,
+     "ratings": {
+      "outdoors": "MARGINAL",
+      "lake": "NO-GO",
+      "drones": "NO-GO",
+      "rc": "NO-GO",
+      "paramotor": "NO-GO",
+      "skiing": "N/A"
+     },
+     "skiing_source": null
+    },
+    "brian_head": {
+     "sustained": 10,
+     "sustained_avg": 9,
+     "gust": 16,
+     "diff": 5,
+     "direction": 193,
+     "rain": 53,
+     "high": 26,
+     "low": 19,
+     "day_temp_max": 26,
+     "code": 85,
+     "hourly": [
+      {
+       "h": 7,
+       "w": 10,
+       "g": 15,
+       "dir": 157
+      },
+      {
+       "h": 8,
+       "w": 10,
+       "g": 16,
+       "dir": 158
+      },
+      {
+       "h": 9,
+       "w": 10,
+       "g": 16,
+       "dir": 162
+      },
+      {
+       "h": 10,
+       "w": 10,
+       "g": 16,
+       "dir": 169
+      },
+      {
+       "h": 11,
+       "w": 9,
+       "g": 16,
+       "dir": 184
+      },
+      {
+       "h": 12,
+       "w": 9,
+       "g": 15,
+       "dir": 202
+      },
+      {
+       "h": 13,
+       "w": 10,
+       "g": 15,
+       "dir": 216
+      },
+      {
+       "h": 14,
+       "w": 10,
+       "g": 13,
+       "dir": 221
+      },
+      {
+       "h": 15,
+       "w": 9,
+       "g": 11,
+       "dir": 224
+      },
+      {
+       "h": 16,
+       "w": 8,
+       "g": 9,
+       "dir": 225
+      },
+      {
+       "h": 17,
+       "w": 7,
+       "g": 8,
+       "dir": 224
+      }
+     ],
+     "condition": "Snow showers",
+     "snowfall_in": 1.6,
+     "snow_depth_in": 5.1,
+     "low_wind": false,
+     "ratings": {
+      "outdoors": "MARGINAL",
+      "lake": "NO-GO",
+      "drones": "NO-GO",
+      "rc": "NO-GO",
+      "paramotor": "NO-GO",
+      "skiing": "GOOD"
+     },
+     "skiing_derived": "GOOD",
+     "skiing_source": "gordon"
+    }
+   },
+   "gordon_locations": {
+    "brian_head": {
+     "wind_mph": 10,
+     "gust_mph": 16,
+     "gust_diff_mph": 6,
+     "high_f": 26,
+     "low_f": 19,
+     "snowfall_in": 1.63,
+     "snow_depth_in": 4.5,
+     "low_wind": "NO",
+     "skiing": "GOOD",
+     "skiing_note": "About 1.6 inch(es) of new snow; model base about 4.5 inches."
     }
    }
   }
