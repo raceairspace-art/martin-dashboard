@@ -191,6 +191,30 @@ def main() -> int:
     for it in listings:
         it["changes"] = [] if diff["baseline"] else change_by_id.get(it["id"], [])
 
+    # Annotate status changes with Maggie's reason when she gives one (daily status_normalized).
+    why = {e.get("id"): e.get("why") for e in daily.get("status_normalized") or [] if isinstance(e, dict)}
+    for e in diff["status_changes"]:
+        if why.get(e["id"]):
+            e["why"] = why[e["id"]]
+
+    # Cross-check against the counts Maggie reports in the daily file (never forced to match).
+    check = {}
+    if not diff["baseline"] and any(k in daily for k in ("new_ids", "changed_ids", "removed_ids", "status_normalized")):
+        folded = linked_ids
+        m_new = {i for i in (daily.get("new_ids") or []) if isinstance(i, str)} - folded
+        m_changed = {e.get("id") for e in daily.get("changed_ids") or [] if isinstance(e, dict)}
+        m_removed = {(e.get("id") if isinstance(e, dict) else e) for e in daily.get("removed_ids") or []}
+        m_status = {e.get("id") for e in daily.get("status_normalized") or [] if isinstance(e, dict)}
+        o_new = {e["id"] for e in diff["new"]}
+        o_price = {e["id"] for e in diff["price_changes"]}
+        o_removed = {e["id"] for e in diff["dropped"]}
+        o_status = {e["id"] for e in diff["status_changes"]}
+        for name, a_, b_ in (("new", m_new, o_new), ("price_changed", m_changed, o_price),
+                             ("removed", m_removed, o_removed), ("status_changed", m_status, o_status)):
+            check[name] = {"maggie": len(a_), "ours": len(b_), "match": a_ == b_,
+                           "only_maggie": sorted(a_ - b_), "only_ours": sorted(b_ - a_)}
+    diff["maggie_check"] = check
+
     runs["runs"][run_at] = {"date": run_date, "listings": curr}
     for d in sorted(runs["runs"], key=run_key)[:-KEEP_RUNS]:
         del runs["runs"][d]
@@ -224,6 +248,8 @@ def main() -> int:
           f"grades {grade_counts}; diff vs {prev_date or 'none (baseline)'}: new {len(diff['new'])}, "
           f"price {len(diff['price_changes'])}, status {len(diff['status_changes'])}, dropped {len(diff['dropped'])}; "
           f"cross-listings folded: {diff['linked_cross_listings']}")
+    for k, v in (diff.get("maggie_check") or {}).items():
+        print(f"    check {k}: maggie {v['maggie']} / ours {v['ours']} -> {'MATCH' if v['match'] else 'MISMATCH ' + str(v['only_maggie']) + ' vs ' + str(v['only_ours'])}")
     return 0
 
 

@@ -478,6 +478,669 @@
           "model": "Callaway Paradym AI Smoke"
         }
       }
+    },
+    "2026-11-30T08:45:00-08:00": {
+      "date": "2026-11-30",
+      "listings": {
+        "fb-2213590446250340": {
+          "ask_price": 300,
+          "total_est": 300,
+          "status": "active",
+          "grade": "EXCEPTIONAL",
+          "model": "TaylorMade SIM MAX OS"
+        },
+        "pias-hv-S000068056": {
+          "ask_price": 279.99,
+          "total_est": 279.99,
+          "status": "active",
+          "grade": "STRONG",
+          "model": "Cobra King F9 Speedback"
+        },
+        "fb-2380661002706575": {
+          "ask_price": 200,
+          "total_est": 200,
+          "status": "active",
+          "grade": "STRONG",
+          "model": "Cobra MAX"
+        },
+        "ou-ce64fbdd-8d50-3983-922e-dbba4f280438": {
+          "ask_price": 200,
+          "total_est": 200,
+          "status": "active",
+          "grade": "STRONG",
+          "model": "Titleist AP1"
+        },
+        "ou-832689c3-3cc7-3ef4-b5dd-307c12767eec": {
+          "ask_price": 300,
+          "total_est": 300,
+          "status": "active",
+          "grade": "STRONG",
+          "model": "Cobra KING SpeedZone One Length"
+        },
+        "ou-92c545b4-8f17-3fe4-803b-4c76e0591708": {
+          "ask_price": 400,
+          "total_est": 400,
+          "status": "active",
+          "grade": "STRONG",
+          "model": "Titleist T300"
+        },
+        "cl-playadelrey-stealth-i7gaAdKHMWN6E8mTp3ZdVY": {
+          "ask_price": 400,
+          "total_est": 400,
+          "status": "active",
+          "grade": "STRONG",
+          "model": "TaylorMade Stealth"
+        },
+        "2s-mavrik-d-72648877343": {
+          "ask_price": 419.99,
+          "total_est": 419.99,
+          "status": "active",
+          "grade": "STRONG",
+          "model": "Callaway Mavrik"
+        },
+        "2s-mavrik-d-82649231661": {
+          "ask_price": 449.99,
+          "total_est": 449.99,
+          "status": "active",
+          "grade": "STRONG",
+          "model": "Callaway Mavrik"
+        },
+        "gg-1082387-AAX-3B1-AB2": {
+          "ask_price": 335.74,
+          "total_est": 335.74,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "Cleveland Launcher MAX"
+        },
+        "2s-b-t2649893099": {
+          "ask_price": 395.99,
+          "total_est": 395.99,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "Cleveland Launcher HB Turbo"
+        },
+        "pias-hv-S000065216": {
+          "ask_price": 499.99,
+          "total_est": 499.99,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "TaylorMade SIM2 Max"
+        },
+        "fb-1135565519335445": {
+          "ask_price": 180,
+          "total_est": 180,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "Adams Idea a12 OS"
+        },
+        "ou-e5cfd504-6d03-387a-8dcc-abf0eb93f834": {
+          "ask_price": 90,
+          "total_est": 90,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "King Cobra 3-PW + wedges + stand bag"
+        },
+        "ou-29248f55-6fbe-3020-9b40-4feb456ebf6f": {
+          "ask_price": 350,
+          "total_est": 350,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "Callaway Big Bertha (generation UNKNOWN)"
+        },
+        "fb-1141353655473232": {
+          "ask_price": 500,
+          "total_est": 500,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "TaylorMade SIM 2 MAX"
+        },
+        "2s-d-62648753237": {
+          "ask_price": 419.99,
+          "total_est": 419.99,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "Cleveland Launcher HB Turbo"
+        },
+        "2s-a-92649585349": {
+          "ask_price": 461.99,
+          "total_est": 461.99,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "Cleveland Launcher HB Turbo"
+        },
+        "2s-d-82649154584": {
+          "ask_price": 470.99,
+          "total_est": 470.99,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "Cobra Aerojet"
+        },
+        "pias-hv-S000065837": {
+          "ask_price": 499.99,
+          "total_est": 499.99,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "Callaway Paradym Ai Smoke HL"
+        },
+        "2s-b-t2649895152": {
+          "ask_price": 487.99,
+          "total_est": 487.99,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "TaylorMade SIM2 MAX"
+        },
+        "2s-w-t2649923406": {
+          "ask_price": 487.99,
+          "total_est": 487.99,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "TaylorMade SIM2 MAX"
+        },
+        "2s-mavrik-d-92649510812": {
+          "ask_price": 449.99,
+          "total_est": 449.99,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "Callaway Mavrik"
+        },
+        "2s-sim2max-d-82649239005": {
+          "ask_price": 487.99,
+          "total_est": 487.99,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "TaylorMade SIM2 Max"
+        },
+        "ou-d4e9e0bd-89e2-3377-9704-7058070d67f5": {
+          "ask_price": 120,
+          "total_est": 120,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "Ping G10"
+        },
+        "ou-01f426c8-7ea3-394d-bf66-89a84a56786d": {
+          "ask_price": 180,
+          "total_est": 180,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "Callaway Strata 6-PW"
+        },
+        "fb-1458370575815085": {
+          "ask_price": 250,
+          "total_est": 250,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "Callaway Strata Plus 12-piece set"
+        },
+        "cl-lv-ftibrid-rAiAkcT3N61PYxyPKTGyBj": {
+          "ask_price": 290,
+          "total_est": 290,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "Callaway FT-i-Brid"
+        },
+        "cl-lv-adams-complete-tauvLjYRZsDBRFgQLiiS2f": {
+          "ask_price": 300,
+          "total_est": 300,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "Adams A70S hybrid-iron combo + mixed woods (complete bag)"
+        },
+        "cl-lv-fullset-gZfFPC1WvY7NNtWM4NszK5": {
+          "ask_price": 325,
+          "total_est": 325,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "Mixed complete bag: MacGregor VIP irons + Callaway X460 woods"
+        },
+        "ou-bb83fb82-efee-3dae-8ec8-16ab157245d3": {
+          "ask_price": 350,
+          "total_est": 350,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "TaylorMade RAC (2-PW + 54/60, Nike bag)"
+        },
+        "2s-m-92649457457": {
+          "ask_price": 412.99,
+          "total_est": 412.99,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "Callaway Rogue"
+        },
+        "2s-d-52648502276": {
+          "ask_price": 412.99,
+          "total_est": 412.99,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "Callaway Rogue"
+        },
+        "2s-b-72649092156": {
+          "ask_price": 412.99,
+          "total_est": 412.99,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "Callaway Rogue"
+        },
+        "2s-d-82649187742": {
+          "ask_price": 412.99,
+          "total_est": 412.99,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "Callaway Rogue"
+        },
+        "2s-w-72649044459": {
+          "ask_price": 412.99,
+          "total_est": 412.99,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "Callaway Rogue"
+        },
+        "2s-d-72648857423": {
+          "ask_price": 453.99,
+          "total_est": 453.99,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "Callaway Rogue"
+        },
+        "2s-d-92649440090": {
+          "ask_price": 453.99,
+          "total_est": 453.99,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "Callaway Rogue"
+        },
+        "2s-d-t2649827250": {
+          "ask_price": 461.99,
+          "total_est": 461.99,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "Cleveland Launcher HB Turbo"
+        },
+        "2s-g410-d-82649172792": {
+          "ask_price": 497.99,
+          "total_est": 497.99,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "Ping G410"
+        },
+        "cl-anaheim-rogue-st-max-5pirwmMqxLuWiRnYVaSPBE": {
+          "ask_price": 500,
+          "total_est": 500,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "Callaway Rogue ST Max"
+        },
+        "2s-launcherxl-d-92649624453": {
+          "ask_price": 515.99,
+          "total_est": 515.99,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "Cleveland Launcher XL"
+        },
+        "2s-a-t2649802690": {
+          "ask_price": 516.99,
+          "total_est": 516.99,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "Cobra F-MAX Airspeed"
+        },
+        "2s-sim2max-d-52648555609": {
+          "ask_price": 536.99,
+          "total_est": 536.99,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "TaylorMade SIM2 Max"
+        },
+        "fb-1221162170313153": {
+          "ask_price": 550,
+          "total_est": 550,
+          "status": "active",
+          "grade": "FAIR",
+          "model": "Complete Cobra bag (AMP Cell woods, S3 irons) + Scotty Cameron putter"
+        },
+        "cl-lv-g425-4qV8S7rhBTowu6BPG4pHP8": {
+          "ask_price": 625,
+          "total_est": 625,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "Ping G425"
+        },
+        "pias-hv-nike-sasquatch-S000069195": {
+          "ask_price": 279.99,
+          "total_est": 279.99,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "Nike Sasquatch Machspeed"
+        },
+        "gg-sim2max-used-from-55499": {
+          "ask_price": 554.99,
+          "total_est": 554.99,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "TaylorMade SIM2 Max"
+        },
+        "cl-winnetka-stealth-heads-2rUMresEEwgHtahhHpQAhA": {
+          "ask_price": 199,
+          "total_est": null,
+          "status": "active",
+          "grade": "AVOID",
+          "model": "TaylorMade Stealth"
+        },
+        "cl-lv-clone-ap3-4NDZ5r5yjZfZKg9UcNxDgE": {
+          "ask_price": 275,
+          "total_est": null,
+          "status": "active",
+          "grade": "AVOID",
+          "model": "Clone Titleist AP3 718"
+        },
+        "cl-lacanada-simmax-missing9-ba1XkYNZMTYX6RuxiXi4dU": {
+          "ask_price": 200,
+          "total_est": null,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "TaylorMade SIM Max"
+        },
+        "pias-hv-cobra-airx-S000053880-oos": {
+          "ask_price": 349.99,
+          "total_est": null,
+          "status": "out_of_stock",
+          "grade": "WEAK",
+          "model": "Cobra AIR-X"
+        },
+        "pias-hv-mavrik-lh-S000067234-oos": {
+          "ask_price": 349.99,
+          "total_est": null,
+          "status": "out_of_stock",
+          "grade": "WEAK",
+          "model": "Callaway Mavrik"
+        },
+        "ebay-137956753621-unverified": {
+          "ask_price": 392.97,
+          "total_est": 422.92,
+          "status": "link_unverified",
+          "grade": "FAIR",
+          "model": "TaylorMade SIM2 Max"
+        },
+        "ebay-128205954070-unverified": {
+          "ask_price": 364.29,
+          "total_est": null,
+          "status": "link_unverified",
+          "grade": "FAIR",
+          "model": "TaylorMade SIM2 Max"
+        },
+        "fb-1127990920037041": {
+          "ask_price": 475,
+          "total_est": 475,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "Callaway Diablo Forged (14-club complete set)"
+        },
+        "fb-2198060107868737": {
+          "ask_price": 500,
+          "total_est": 500,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "Ping irons (model UNKNOWN) in a Titleist bag, with Ping putter, King Cobra driver, Big Bertha 3W"
+        },
+        "fb-1419671220155963": {
+          "ask_price": 600,
+          "total_est": 600,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "Ping i525"
+        },
+        "fb-1354676193349801": {
+          "ask_price": 300,
+          "total_est": 300,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "Mizuno T-Zoid MX-15 irons + Mizuno MP-T 52/56 + Vokey 60"
+        },
+        "fb-1912326083472407": {
+          "ask_price": 500,
+          "total_est": 500,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "TaylorMade P760"
+        },
+        "ou-99adffa6-da24-3cb5-9ee7-d82b51fa3d09": {
+          "ask_price": 150,
+          "total_est": 150,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "Wilson Staff Pi5"
+        },
+        "ou-db31d0a0-5c35-375e-b945-4865d41d7feb": {
+          "ask_price": 300,
+          "total_est": 300,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "Unbranded 7 chrome irons"
+        },
+        "ou-3e34f589-0d3d-3569-9929-0ed40009b188": {
+          "ask_price": 60,
+          "total_est": 60,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "Complete set with bag (brand UNKNOWN)"
+        },
+        "ou-07c688ae-5e04-32aa-a2e0-7b5cfe7e86d5": {
+          "ask_price": 150,
+          "total_est": 150,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "Graphite irons (brand UNKNOWN)"
+        },
+        "ou-1bafad3c-9c2d-3ffe-8f25-18acede391b4": {
+          "ask_price": 220,
+          "total_est": 220,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "Ping Eye 2"
+        },
+        "ou-873c01e1-7e1d-3bb2-9fb8-be8d068aa9c8": {
+          "ask_price": 110,
+          "total_est": 110,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "Ping Eye 2"
+        },
+        "ou-8bd90c42-162d-3066-969c-338868bf30fc": {
+          "ask_price": 200,
+          "total_est": 200,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "Ping Eye 2"
+        },
+        "ou-497c17db-6ca5-3e2f-a996-4bf7dffc3bd9": {
+          "ask_price": 700,
+          "total_est": 700,
+          "status": "active",
+          "grade": "AVOID",
+          "model": "Callaway Paradym AI Smoke"
+        },
+        "pias-hv-S000066784": {
+          "ask_price": 599.99,
+          "total_est": 599.99,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "TaylorMade SIM2 Max"
+        },
+        "pias-hv-S000067712": {
+          "ask_price": 599.99,
+          "total_est": 599.99,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "Mizuno JPX 921 Hot Metal"
+        },
+        "fb-1192937176519060": {
+          "ask_price": 400,
+          "total_est": 400,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "Callaway Rogue X"
+        },
+        "fb-1173824138514622": {
+          "ask_price": 600,
+          "total_est": 600,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "Cobra S3 Max (old model)"
+        },
+        "fb-1562623562603529": {
+          "ask_price": 300,
+          "total_est": 300,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "Titleist AP1 712"
+        },
+        "fb-1802664697623931": {
+          "ask_price": 550,
+          "total_est": 550,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "TaylorMade Burner Plus"
+        },
+        "fb-1484600706880406": {
+          "ask_price": 349,
+          "total_est": 349,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "TaylorMade R7 + RAC mixed irons"
+        },
+        "fb-1695180392067611": {
+          "ask_price": 595,
+          "total_est": 595,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "Callaway X20"
+        },
+        "fb-1177261211491844": {
+          "ask_price": 160,
+          "total_est": 160,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "Callaway (model UNKNOWN)"
+        },
+        "fb-1472054398387895": {
+          "ask_price": 175,
+          "total_est": 175,
+          "status": "active",
+          "grade": "AVOID",
+          "model": "Daiwa"
+        },
+        "fb-1130492793219526": {
+          "ask_price": 250,
+          "total_est": 250,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "Spalding irons, Callaway X460 driver"
+        },
+        "fb-1182602617465331": {
+          "ask_price": 400,
+          "total_est": 400,
+          "status": "active",
+          "grade": "AVOID",
+          "model": "UNKNOWN"
+        },
+        "fb-1918052049465435": {
+          "ask_price": 450,
+          "total_est": 450,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "Nike VRS irons"
+        },
+        "fb-974840188762513": {
+          "ask_price": 450,
+          "total_est": 450,
+          "status": "active",
+          "grade": "AVOID",
+          "model": "Dynacraft custom forged irons"
+        },
+        "fb-1160549859898107": {
+          "ask_price": 500,
+          "total_est": 500,
+          "status": "active",
+          "grade": "AVOID",
+          "model": "Helix 023LS"
+        },
+        "fb-2096544827724857": {
+          "ask_price": 150,
+          "total_est": 150,
+          "status": "active",
+          "grade": "AVOID",
+          "model": "UNKNOWN"
+        },
+        "ou-72895d53-577e-3d2d-85a1-84d95c66f2f4": {
+          "ask_price": 400,
+          "total_est": 400,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "TaylorMade SIM2 (Max vs non-Max UNKNOWN)"
+        },
+        "ou-e2bab060-ac92-3588-81fd-f16f14e35c4d": {
+          "ask_price": 500,
+          "total_est": 500,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "TaylorMade SIM / SIM2 Max (mixed)"
+        },
+        "ou-0abb1e31-1a02-3417-8b76-bacb6bb4d45f": {
+          "ask_price": 400,
+          "total_est": 400,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "Titleist 718 AP3"
+        },
+        "ou-e82e5822-d8fe-3963-831a-a98ad164b6dc": {
+          "ask_price": 260,
+          "total_est": 260,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "TaylorMade Burner"
+        },
+        "ou-6107cd97-1fd8-3a45-8cba-d11c58d293ed": {
+          "ask_price": 230,
+          "total_est": 230,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "Callaway X24"
+        },
+        "ou-9b469c74-68e6-3593-bbf8-17a4bda4bcb4": {
+          "ask_price": 275,
+          "total_est": 275,
+          "status": "active",
+          "grade": "AVOID",
+          "model": "UNKNOWN brand"
+        },
+        "ou-47b8a3dc-4fb8-3ad2-ac42-6404161d3ed2": {
+          "ask_price": 250,
+          "total_est": 250,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "Mizuno MX-25"
+        },
+        "ou-660e8038-2d08-34e7-8880-134992957b97": {
+          "ask_price": 550,
+          "total_est": 550,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "Callaway X-24"
+        },
+        "ou-49273d42-255d-32bf-ad22-0ec1d329bbb0": {
+          "ask_price": 400,
+          "total_est": 400,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "Callaway X-20"
+        },
+        "ou-6e6025d5-1854-3cb9-8369-7e90b8cd59c1": {
+          "ask_price": 500,
+          "total_est": 500,
+          "status": "active",
+          "grade": "WEAK",
+          "model": "Titleist AP2 + Scotty Cameron Phantom X7"
+        }
+      }
     }
   }
 }

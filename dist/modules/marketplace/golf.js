@@ -17,6 +17,20 @@
   }
   function isUnknown(s) { return !s || /^unknown\b/i.test(String(s).trim()); }
 
+  /* Site label from Maggie's source field (falls back to the id prefix). */
+  function siteLabel(c) {
+    const src = String(c.source || "").toLowerCase();
+    const id = String(c.id || "");
+    if (src.startsWith("facebook") || id.startsWith("fb-")) return "Facebook Marketplace";
+    if (src.startsWith("offerup") || id.startsWith("ou-")) return "OfferUp";
+    if (src.startsWith("2nd swing") || id.startsWith("2s-")) return "2nd Swing";
+    if (src.startsWith("play it again") || id.startsWith("pias-")) return "Play It Again Sports";
+    if (src.startsWith("global golf") || id.startsWith("gg-")) return "Global Golf";
+    if (src.startsWith("craigslist") || id.startsWith("cl-")) return "Craigslist";
+    if (src.startsWith("ebay") || id.startsWith("ebay-")) return "eBay";
+    return c.source || "";
+  }
+
   function photo(c) {
     if (Array.isArray(c.photos) && c.photos[0]) return c.photos[0];
     return c.image_url || c.image || null;
@@ -66,11 +80,10 @@
     const clubs = [c.included_clubs, c.n_clubs ? `${c.n_clubs} clubs` : null, c.hand && !isUnknown(c.hand) ? `${c.hand}-handed` : (c.hand ? "hand not stated" : null)].filter(Boolean).join(" · ");
     const shafts = [c.shafts, c.flex && !isUnknown(c.flex) ? `${c.flex} flex` : null].filter(Boolean).join(" · ");
     const link = c.url
-      ? `<a class="golf-link" href="${esc(c.url)}" target="_blank" rel="noopener">View listing ↗</a>${c.link_verified === false ? ' <span class="badge flag-muted">link unverified</span>' : ""}`
+      ? `<a class="golf-link" href="${esc(c.url)}" target="_blank" rel="noopener">View on ${esc(siteLabel(c) || "site")} ↗</a>${c.link_verified === false ? ' <span class="badge flag-muted">link unverified</span>' : ""}`
       : `<span class="muted">No link</span>`;
-    const SRC = { facebook: "Facebook Marketplace", offerup: "OfferUp", craigslist: "Craigslist", ebay: "eBay" };
     const linkedHtml = (c.linked_listings || []).map((l) => {
-      const where = SRC[String(l.source || "").toLowerCase()] || l.source || "another site";
+      const where = siteLabel(l) || "another site";
       const bits = [money2(l.ask_price), l.location].filter((x) => x && x !== "—").join(" · ");
       const a = l.url ? `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(where)} ↗</a>` : esc(where);
       return `<p class="golf-linked">🔗 Same set also listed on ${a}${bits ? ` (${esc(bits)})` : ""} — shown once.</p>`;
@@ -84,6 +97,7 @@
           <div class="chip-row golf-chips">
             <span class="badge ${GRADE_CHIP[c.grade] || "fair"}">${esc(c.grade || "—")}</span>
             ${c.rank ? `<span class="badge category-chip">Rank ${c.rank}</span>` : ""}
+            ${siteLabel(c) ? `<span class="badge golf-site">${esc(siteLabel(c))}</span>` : ""}
             ${/^private/i.test(c.seller_type || "") ? '<span class="badge private-badge">Private</span>' : ""}
             ${status ? `<span class="status-pill">${esc(status)}</span>` : ""}
             ${changeBadges(c)}
@@ -116,7 +130,7 @@
     const li = [];
     (d.new || []).forEach((e) => li.push(`<li><span class="badge flag-warn">NEW</span> ${esc(e.model)} · ${money2(e.ask_price)} · ${esc(e.grade || "")}</li>`));
     (d.price_changes || []).forEach((e) => li.push(`<li><span class="badge flag-warn">Price</span> ${esc(e.model)} · ${money2(e.from)} → ${money2(e.to)}</li>`));
-    (d.status_changes || []).forEach((e) => li.push(`<li><span class="badge flag-warn">Status</span> ${esc(e.model)} · ${esc(e.from)} → ${esc(e.to)}</li>`));
+    (d.status_changes || []).forEach((e) => li.push(`<li><span class="badge flag-warn">Status</span> ${esc(e.model)} · ${esc(e.from)} → ${esc(e.to)}${e.why ? ` <span class="muted">(${esc(e.why)})</span>` : ""}</li>`));
     (d.grade_changes || []).forEach((e) => li.push(`<li><span class="badge flag-muted">Grade</span> ${esc(e.model)} · ${esc(e.from)} → ${esc(e.to)}</li>`));
     (d.dropped || []).forEach((e) => li.push(`<li><span class="badge flag-muted">Gone</span> ${esc(e.model)} · last ${money2(e.last_price)} (no longer on the watchlist)</li>`));
     const parts = [["new", "new"], ["price_changes", "price changes"], ["status_changes", "status changes"], ["grade_changes", "grade changes"], ["dropped", "gone"]]
@@ -174,7 +188,7 @@
         </details>` : ""}
         ${other.length ? `
         <details class="golf-other">
-          <summary>Avoid, out of stock or unverified <span class="muted">(${other.length}, not ranked)</span></summary>
+          <summary>Not ranked: weak, avoid, out of stock or unverified <span class="muted">(${other.length})</span></summary>
           <div class="golf-grid">${other.map((c) => card(c, bench)).join("")}</div>
         </details>` : ""}
         ${notes || notChecked ? `
