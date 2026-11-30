@@ -1638,3 +1638,4 @@ a.mp-row { color: inherit; text-decoration: none; }
 .golf-home-card { min-height: 0; }
 .golf-linked { margin: 0; font-size: 0.78rem; background: #eef2ff; color: #3730a3; border-radius: 6px; padding: 0.3rem 0.5rem; }
 .golf-diff summary { cursor: pointer; }
+.badge.golf-site { background: #f1f5f9; color: #334155; }
