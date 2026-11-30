@@ -269,8 +269,9 @@
 
     if (MartinData.isMarketplacePaused && MartinData.isMarketplacePaused(data)) {
       const h = document.querySelector("#strip-marketplace h2");
-      if (h) h.textContent = "Marketplace";
-      el.innerHTML = pausedHtml(data, true);
+      const golf = global.MarketplaceGolf && data && data.golfIrons ? MarketplaceGolf.homeHtml(data) : "";
+      if (h) h.textContent = golf ? "Marketplace — Golf Irons" : "Marketplace";
+      el.innerHTML = golf || pausedHtml(data, true);
       return { banner: null };
     }
 

@@ -1,0 +1,160 @@
+{
+  "runs": {
+    "2026-11-29": {
+      "cl-playadelrey-stealth-i7gaAdKHMWN6E8mTp3ZdVY": {
+        "ask_price": 400,
+        "total_est": 400,
+        "status": "active",
+        "grade": "STRONG",
+        "model": "TaylorMade Stealth"
+      },
+      "2s-mavrik-d-72648877343": {
+        "ask_price": 419.99,
+        "total_est": 419.99,
+        "status": "active",
+        "grade": "STRONG",
+        "model": "Callaway Mavrik"
+      },
+      "2s-mavrik-d-82649231661": {
+        "ask_price": 449.99,
+        "total_est": 449.99,
+        "status": "active",
+        "grade": "STRONG",
+        "model": "Callaway Mavrik"
+      },
+      "2s-mavrik-d-92649510812": {
+        "ask_price": 449.99,
+        "total_est": 449.99,
+        "status": "active",
+        "grade": "FAIR",
+        "model": "Callaway Mavrik"
+      },
+      "2s-sim2max-d-82649239005": {
+        "ask_price": 487.99,
+        "total_est": 487.99,
+        "status": "active",
+        "grade": "FAIR",
+        "model": "TaylorMade SIM2 Max"
+      },
+      "2s-g410-d-82649172792": {
+        "ask_price": 497.99,
+        "total_est": 497.99,
+        "status": "active",
+        "grade": "FAIR",
+        "model": "Ping G410"
+      },
+      "2s-launcherxl-d-92649624453": {
+        "ask_price": 515.99,
+        "total_est": 515.99,
+        "status": "active",
+        "grade": "FAIR",
+        "model": "Cleveland Launcher XL"
+      },
+      "2s-sim2max-d-52648555609": {
+        "ask_price": 536.99,
+        "total_est": 536.99,
+        "status": "active",
+        "grade": "FAIR",
+        "model": "TaylorMade SIM2 Max"
+      },
+      "cl-anaheim-rogue-st-max-5pirwmMqxLuWiRnYVaSPBE": {
+        "ask_price": 500,
+        "total_est": 500,
+        "status": "active",
+        "grade": "FAIR",
+        "model": "Callaway Rogue ST Max"
+      },
+      "cl-lv-fullset-gZfFPC1WvY7NNtWM4NszK5": {
+        "ask_price": 325,
+        "total_est": 325,
+        "status": "active",
+        "grade": "FAIR",
+        "model": "Mixed complete bag: MacGregor VIP irons + Callaway X460 woods"
+      },
+      "cl-lv-adams-complete-tauvLjYRZsDBRFgQLiiS2f": {
+        "ask_price": 300,
+        "total_est": 300,
+        "status": "active",
+        "grade": "FAIR",
+        "model": "Adams A70S hybrid-iron combo + mixed woods (complete bag)"
+      },
+      "cl-lv-ftibrid-rAiAkcT3N61PYxyPKTGyBj": {
+        "ask_price": 290,
+        "total_est": 290,
+        "status": "active",
+        "grade": "FAIR",
+        "model": "Callaway FT-i-Brid"
+      },
+      "cl-lv-g425-4qV8S7rhBTowu6BPG4pHP8": {
+        "ask_price": 625,
+        "total_est": 625,
+        "status": "active",
+        "grade": "WEAK",
+        "model": "Ping G425"
+      },
+      "pias-hv-nike-sasquatch-S000069195": {
+        "ask_price": 279.99,
+        "total_est": 279.99,
+        "status": "active",
+        "grade": "WEAK",
+        "model": "Nike Sasquatch Machspeed"
+      },
+      "gg-sim2max-used-from-55499": {
+        "ask_price": 554.99,
+        "total_est": 554.99,
+        "status": "active",
+        "grade": "WEAK",
+        "model": "TaylorMade SIM2 Max"
+      },
+      "cl-winnetka-stealth-heads-2rUMresEEwgHtahhHpQAhA": {
+        "ask_price": 199,
+        "total_est": null,
+        "status": "active_avoid",
+        "grade": "AVOID",
+        "model": "TaylorMade Stealth"
+      },
+      "cl-lv-clone-ap3-4NDZ5r5yjZfZKg9UcNxDgE": {
+        "ask_price": 275,
+        "total_est": null,
+        "status": "active_avoid",
+        "grade": "AVOID",
+        "model": "Clone Titleist AP3 718"
+      },
+      "cl-lacanada-simmax-missing9-ba1XkYNZMTYX6RuxiXi4dU": {
+        "ask_price": 200,
+        "total_est": null,
+        "status": "active",
+        "grade": "WEAK",
+        "model": "TaylorMade SIM Max"
+      },
+      "pias-hv-cobra-airx-S000053880-oos": {
+        "ask_price": 349.99,
+        "total_est": null,
+        "status": "out_of_stock",
+        "grade": "WEAK",
+        "model": "Cobra AIR-X"
+      },
+      "pias-hv-mavrik-lh-S000067234-oos": {
+        "ask_price": 349.99,
+        "total_est": null,
+        "status": "out_of_stock",
+        "grade": "WEAK",
+        "model": "Callaway Mavrik"
+      },
+      "ebay-137956753621-unverified": {
+        "ask_price": 392.97,
+        "total_est": 422.92,
+        "status": "link_unverified",
+        "grade": "FAIR",
+        "model": "TaylorMade SIM2 Max"
+      },
+      "ebay-128205954070-unverified": {
+        "ask_price": 364.29,
+        "total_est": null,
+        "status": "link_unverified",
+        "grade": "FAIR",
+        "model": "TaylorMade SIM2 Max"
+      }
+    }
+  }
+}

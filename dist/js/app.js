@@ -102,6 +102,7 @@
       data.dailyHunt && data.dailyHunt.run_at,
       data.progress && data.progress.updated_at,
       data.feed && data.feed.updated_at,
+      data.golfIrons && data.golfIrons.updated_at,
     ]);
     el.textContent = best
       ? "Updated " + MartinData.formatTs(best.toISOString())

@@ -138,6 +138,16 @@ else
   echo "==> No weather data (Weather tab shows an empty state)"
 fi
 
+# Golf Irons (MarketPlaceMaggie): /workspace/golf-irons/watchlist.json + newest daily-YYYY-MM-DD.json
+# (read-only) -> data/marketplace/golf-irons.json. Independent of the car pause switch: no car data
+# is read or baked. Non-fatal: if the ingest fails, the last committed golf-irons.json is published.
+python3 "$ROOT/scripts/ingest_golf_irons.py" || echo "WARNING: golf irons ingest failed; using last data"
+if [[ -f "$ROOT/data/marketplace/golf-irons.json" ]]; then
+  cp "$ROOT/data/marketplace/golf-irons.json" "$DIST/data/marketplace/golf-irons.json"
+else
+  echo "==> No golf irons data (Golf Irons section shows an empty state)"
+fi
+
 # Marketplace status (always written; the SPA reads it before any car data).
 python3 - "$DIST/data/marketplace/status.json" <<'PY'
 import json, os, sys

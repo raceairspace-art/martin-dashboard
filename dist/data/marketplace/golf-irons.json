@@ -1,0 +1,1198 @@
+{
+  "updated_at": "2026-11-29T22:05:00-08:00",
+  "watchlist_updated_at": "2026-11-29T22:05:00-08:00",
+  "daily_file": "daily-2026-11-29.json",
+  "run_date": "2026-11-29",
+  "search_base": "Las Vegas, NV",
+  "benchmark_new_sim2_max": 650,
+  "criteria": {
+    "target": "Used forgiving game-improvement iron sets comparable to TaylorMade SIM2 Max, suited to a beginner. Also complete bags from people leaving the sport.",
+    "comparable_models": [
+      "TaylorMade SIM2 Max / SIM Max / M4 / M6 / Stealth / Qi",
+      "Callaway Rogue / Mavrik / Big Bertha / Paradym X",
+      "Ping G410 / G425 / G430",
+      "Cobra F-Max / T-Rail / Aerojet / Darkspeed / AIR-X",
+      "Titleist T300 / T350",
+      "Cleveland Launcher XL / HB Turbo",
+      "Mizuno JPX Hot Metal",
+      "Wilson D7 / D9 / Launch Pad"
+    ],
+    "price_target": [
+      350,
+      450
+    ],
+    "price_excellent_under": 350,
+    "price_stretch_max": 550,
+    "compare_vs_new_near": 650,
+    "benchmark_new_sim2_max": 650,
+    "shaft_flex": "open (no fitting yet); record flex and shaft",
+    "geo": "Las Vegas first; stretch ~250 mi only for clear value",
+    "title": "clean / authentic only; no clones, no single clubs posing as sets, no heads-only"
+  },
+  "market_notes": {
+    "used_sim2_max_avg_sold": {
+      "value": 438,
+      "source": "Golf Club Index, 142 sales through 2026-11-24",
+      "great_deal_threshold": 386,
+      "median_ask_2026-11-29": 457,
+      "n_live_bins_cited": 12
+    },
+    "new_sim2_max_globalgolf": 649.99
+  },
+  "sources_checked": [
+    "Craigslist SAPI sporting-goods and all-for-sale, postal 89101, 80 mi all sellers and 250 mi owner, max $650 (2026-11-29)",
+    "2nd Swing model pages and price-sorted iron-set tiles (SIM2 Max, Stealth, Stealth HD, SIM Max, M4, M6, Rogue ST Max / OS, Mavrik / Max, Paradym X, G410/G425/G430, JPX 921/923 HM, T300, Launcher XL)",
+    "Global Golf used iron-set catalog and SIM2 Max / Qi / Stealth / Launcher MAX model pages (category ranges; individual used SKUs not fully enumerable)",
+    "Play It Again Sports Henderson product pages and national iron-set catalog (Henderson in-stock and OOS items)",
+    "Golf Club Index SIM2 Max live-listing summary (eBay bins as of 2026-11-29) — used only as a lead; eBay item pages did not load"
+  ],
+  "sources_not_checked": [
+    "Facebook Marketplace — redirected to login (not checked)",
+    "OfferUp — pages loaded but geo filter failed (results were Wichita/Pretty Prairie, KS, not Las Vegas); treated as not reliably checked for LV",
+    "eBay item pages — search/index leads only; curl 403 and WebFetch timeout; no verified eBay listings in the ranked list",
+    "Callaway Golf Pre-Owned — curl hit Vercel security checkpoint; WebFetch returned the model page without a usable used-inventory grid",
+    "PGA TOUR Superstore — no public pre-owned iron catalog found (trade-in page only)",
+    "Golf Galaxy used — store page / used-club URL unavailable or no public used inventory",
+    "Edwin Watts, Golf Mart, and other LV shop used racks — no live online used inventory found this sweep"
+  ],
+  "run_notes": [
+    "No local (LV/Henderson) used SIM2 Max, Stealth, Rogue, or Mavrik iron set was found in stock and in the target band. The closest local modern comparable is a senior-flex Ping G425 at $625.",
+    "Best local options are older complete bags ($300-$325) and a ~2010 Nike set at Play It Again Sports Henderson ($279.99, in stock).",
+    "Play It Again Sports Henderson Cobra AIR-X $349.99 and LH Mavrik 5-AW $349.99 product pages exist but are Out of Stock.",
+    "eBay had promising SIM2 Max bins on Golf Club Index (from $364.29 / $392.97) but item pages could not be opened (403/timeout) and are not in the ranked list.",
+    "2nd Swing complete SIM2 Max sets in typical 5-PW or 6-PW+AW makeup started around $487.99 and were mostly $530-$570, i.e. stretch or near the new $650 benchmark.",
+    "Facebook Marketplace not checked (login). OfferUp not reliably checked (wrong geography)."
+  ],
+  "top_3": [
+    "cl-playadelrey-stealth-i7gaAdKHMWN6E8mTp3ZdVY",
+    "2s-mavrik-d-72648877343",
+    "2s-mavrik-d-82649231661"
+  ],
+  "counts": {
+    "total": 22,
+    "ranked": 15,
+    "other": 7,
+    "by_grade": {
+      "EXCEPTIONAL": 0,
+      "STRONG": 3,
+      "FAIR": 11,
+      "WEAK": 6,
+      "AVOID": 2
+    }
+  },
+  "diff": {
+    "baseline": true,
+    "prev_run": null,
+    "run": "2026-11-29",
+    "new": [
+      {
+        "id": "cl-playadelrey-stealth-i7gaAdKHMWN6E8mTp3ZdVY",
+        "model": "TaylorMade Stealth",
+        "ask_price": 400,
+        "grade": "STRONG"
+      },
+      {
+        "id": "2s-mavrik-d-72648877343",
+        "model": "Callaway Mavrik",
+        "ask_price": 419.99,
+        "grade": "STRONG"
+      },
+      {
+        "id": "2s-mavrik-d-82649231661",
+        "model": "Callaway Mavrik",
+        "ask_price": 449.99,
+        "grade": "STRONG"
+      },
+      {
+        "id": "2s-mavrik-d-92649510812",
+        "model": "Callaway Mavrik",
+        "ask_price": 449.99,
+        "grade": "FAIR"
+      },
+      {
+        "id": "2s-sim2max-d-82649239005",
+        "model": "TaylorMade SIM2 Max",
+        "ask_price": 487.99,
+        "grade": "FAIR"
+      },
+      {
+        "id": "2s-g410-d-82649172792",
+        "model": "Ping G410",
+        "ask_price": 497.99,
+        "grade": "FAIR"
+      },
+      {
+        "id": "2s-launcherxl-d-92649624453",
+        "model": "Cleveland Launcher XL",
+        "ask_price": 515.99,
+        "grade": "FAIR"
+      },
+      {
+        "id": "2s-sim2max-d-52648555609",
+        "model": "TaylorMade SIM2 Max",
+        "ask_price": 536.99,
+        "grade": "FAIR"
+      },
+      {
+        "id": "cl-anaheim-rogue-st-max-5pirwmMqxLuWiRnYVaSPBE",
+        "model": "Callaway Rogue ST Max",
+        "ask_price": 500,
+        "grade": "FAIR"
+      },
+      {
+        "id": "cl-lv-fullset-gZfFPC1WvY7NNtWM4NszK5",
+        "model": "Mixed complete bag: MacGregor VIP irons + Callaway X460 woods",
+        "ask_price": 325,
+        "grade": "FAIR"
+      },
+      {
+        "id": "cl-lv-adams-complete-tauvLjYRZsDBRFgQLiiS2f",
+        "model": "Adams A70S hybrid-iron combo + mixed woods (complete bag)",
+        "ask_price": 300,
+        "grade": "FAIR"
+      },
+      {
+        "id": "cl-lv-ftibrid-rAiAkcT3N61PYxyPKTGyBj",
+        "model": "Callaway FT-i-Brid",
+        "ask_price": 290,
+        "grade": "FAIR"
+      },
+      {
+        "id": "cl-lv-g425-4qV8S7rhBTowu6BPG4pHP8",
+        "model": "Ping G425",
+        "ask_price": 625,
+        "grade": "WEAK"
+      },
+      {
+        "id": "pias-hv-nike-sasquatch-S000069195",
+        "model": "Nike Sasquatch Machspeed",
+        "ask_price": 279.99,
+        "grade": "WEAK"
+      },
+      {
+        "id": "gg-sim2max-used-from-55499",
+        "model": "TaylorMade SIM2 Max",
+        "ask_price": 554.99,
+        "grade": "WEAK"
+      },
+      {
+        "id": "cl-winnetka-stealth-heads-2rUMresEEwgHtahhHpQAhA",
+        "model": "TaylorMade Stealth",
+        "ask_price": 199,
+        "grade": "AVOID"
+      },
+      {
+        "id": "cl-lv-clone-ap3-4NDZ5r5yjZfZKg9UcNxDgE",
+        "model": "Clone Titleist AP3 718",
+        "ask_price": 275,
+        "grade": "AVOID"
+      },
+      {
+        "id": "cl-lacanada-simmax-missing9-ba1XkYNZMTYX6RuxiXi4dU",
+        "model": "TaylorMade SIM Max",
+        "ask_price": 200,
+        "grade": "WEAK"
+      },
+      {
+        "id": "pias-hv-cobra-airx-S000053880-oos",
+        "model": "Cobra AIR-X",
+        "ask_price": 349.99,
+        "grade": "WEAK"
+      },
+      {
+        "id": "pias-hv-mavrik-lh-S000067234-oos",
+        "model": "Callaway Mavrik",
+        "ask_price": 349.99,
+        "grade": "WEAK"
+      },
+      {
+        "id": "ebay-137956753621-unverified",
+        "model": "TaylorMade SIM2 Max",
+        "ask_price": 392.97,
+        "grade": "FAIR"
+      },
+      {
+        "id": "ebay-128205954070-unverified",
+        "model": "TaylorMade SIM2 Max",
+        "ask_price": 364.29,
+        "grade": "FAIR"
+      }
+    ],
+    "price_changes": [],
+    "status_changes": [],
+    "grade_changes": [],
+    "dropped": []
+  },
+  "listings": [
+    {
+      "id": "cl-playadelrey-stealth-i7gaAdKHMWN6E8mTp3ZdVY",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "STRONG",
+      "model": "TaylorMade Stealth",
+      "year": 2022,
+      "condition": "Excellent (seller: barely used)",
+      "shafts": "UNKNOWN 80g (model not named)",
+      "flex": "Regular",
+      "included_clubs": "5-AW",
+      "n_clubs": 7,
+      "hand": "UNKNOWN",
+      "ask_price": 400,
+      "shipping": "UNKNOWN (local pickup likely; shipping not stated)",
+      "total_est": 400,
+      "currency": "USD",
+      "url": "https://www.craigslist.org/view/d/playa-del-rey-taylormade-stealth-golf/i7gaAdKHMWN6E8mTp3ZdVY",
+      "link_verified": true,
+      "seller_type": "private (CL by-owner)",
+      "location": "Playa del Rey, CA",
+      "distance_mi": 241,
+      "source": "Craigslist",
+      "value_vs_sim2_max_650": "About 38% under the $650 new SIM2 Max benchmark for a newer (2022) forgiving GI successor in the same family. 7-club 5-AW at $400 is in the target band and below typical used SIM2 Max (~$438 avg sold per Golf Club Index through Nov 24). Distance is ~241 mi from Las Vegas.",
+      "flags": [
+        "handedness not stated in ad",
+        "shaft model unknown (only 80g regular)",
+        "listing text is short",
+        "shipping/meetup UNKNOWN"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 400,
+          "shipping": "UNKNOWN (local pickup likely; shipping not stated)"
+        }
+      ],
+      "notes": "Ad posted 2026-10-31 11:43 AM PT. Standard length and lie, original grips in good condition. Page loaded 200 on 2026-11-29.",
+      "rank": 1,
+      "ranked": true,
+      "top_rank": 1,
+      "top_reason": "Newest comparable GI (2022 Stealth) in a 7-club 5-AW, regular 80g, $400 vs $650 new SIM2 Max — best raw value, if you will go to Playa del Rey or can arrange shipping; shaft model and handedness are not stated.",
+      "changes": []
+    },
+    {
+      "id": "2s-mavrik-d-72648877343",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "STRONG",
+      "model": "Callaway Mavrik",
+      "year": 2020,
+      "condition": "Below Average 7.0; seller notes a big chip on 7-iron sole",
+      "shafts": "True Temper XP 95 R300 steel",
+      "flex": "Regular",
+      "included_clubs": "5-PW, AW",
+      "n_clubs": 7,
+      "hand": "Right",
+      "ask_price": 419.99,
+      "shipping": "Tiles show Ships in 1 Business Day with a free-shipping badge; shipping not separately itemized",
+      "total_est": 419.99,
+      "currency": "USD",
+      "url": "https://www.2ndswing.com/golf-clubs/iron-sets/callaway-mavrik-iron-set/right-handed-regular-steel-37dot0in-d-72648877343",
+      "link_verified": true,
+      "seller_type": "retailer (2nd Swing, Scottsdale S)",
+      "location": "Scottsdale, AZ (ships)",
+      "distance_mi": null,
+      "source": "2nd Swing",
+      "value_vs_sim2_max_650": "Complete 7-club 2020 GI set at $419.99, ~35% under $650 new SIM2 Max. Cosmetics are Below Average with a noted chip, so this is a value play not a clean set. Verified retailer, ships quickly.",
+      "flags": [
+        "cosmetic chip on 7-iron sole",
+        "Below Average grade"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 419.99,
+          "shipping": "Tiles show Ships in 1 Business Day with a free-shipping badge; shipping not separately itemized"
+        }
+      ],
+      "notes": "",
+      "rank": 2,
+      "ranked": true,
+      "top_rank": 2,
+      "top_reason": "Complete 7-club 2020 Callaway Mavrik 5-PW+AW, regular steel, $419.99 from 2nd Swing with a verified page — best shippable complete set, discounted for Below Average cosmetics and a chip on the 7-iron.",
+      "changes": []
+    },
+    {
+      "id": "2s-mavrik-d-82649231661",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "STRONG",
+      "model": "Callaway Mavrik",
+      "year": 2020,
+      "condition": "Average",
+      "shafts": "FST KBS Max 80 steel",
+      "flex": "Regular",
+      "included_clubs": "6-PW, AW",
+      "n_clubs": 6,
+      "hand": "Right",
+      "ask_price": 449.99,
+      "shipping": "Tiles show Ships in 1 Business Day with a free-shipping badge; shipping not separately itemized",
+      "total_est": 449.99,
+      "currency": "USD",
+      "url": "https://www.2ndswing.com/golf-clubs/iron-sets/callaway-mavrik-iron-set/right-handed-regular-steel-37dot25in-d-82649231661",
+      "link_verified": true,
+      "seller_type": "retailer (2nd Swing)",
+      "location": "2nd Swing (ships; store UNKNOWN on tile)",
+      "distance_mi": null,
+      "source": "2nd Swing",
+      "value_vs_sim2_max_650": "Average-condition 6-club set with a lightweight KBS Max 80 regular shaft that is more beginner-typical than tour-weight steel. $449.99 is in the target band, ~31% under $650. Missing a 5-iron.",
+      "flags": [
+        "no 5-iron"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 449.99,
+          "shipping": "Tiles show Ships in 1 Business Day with a free-shipping badge; shipping not separately itemized"
+        }
+      ],
+      "notes": "",
+      "rank": 3,
+      "ranked": true,
+      "top_rank": 3,
+      "top_reason": "Cleaner Average-condition Mavrik 6-PW+AW with beginner-friendly KBS Max 80 regular steel at $449.99; one fewer long iron than the 5-PW+AW set but better cosmetics.",
+      "changes": []
+    },
+    {
+      "id": "2s-mavrik-d-92649510812",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "FAIR",
+      "model": "Callaway Mavrik",
+      "year": 2020,
+      "condition": "Average",
+      "shafts": "True Temper Elevate 95 VSS steel",
+      "flex": "Regular",
+      "included_clubs": "5-PW",
+      "n_clubs": 6,
+      "hand": "Right",
+      "ask_price": 449.99,
+      "shipping": "Tiles show Ships in 1 Business Day with a free-shipping badge; shipping not separately itemized",
+      "total_est": 449.99,
+      "currency": "USD",
+      "url": "https://www.2ndswing.com/golf-clubs/iron-sets/callaway-mavrik-iron-set/right-handed-regular-steel-37dot25in-d-92649510812",
+      "link_verified": true,
+      "seller_type": "retailer (2nd Swing, Hub)",
+      "location": "2nd Swing Hub (ships)",
+      "distance_mi": null,
+      "source": "2nd Swing",
+      "value_vs_sim2_max_650": "Price-drop 6-club 5-PW at $449.99 (was $494.99). Solid GI comparable, but no gap wedge and not cheaper than the 6-PW+AW KBS Max set.",
+      "flags": [
+        "no AW/gap wedge",
+        "price drop from $494.99"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 449.99,
+          "shipping": "Tiles show Ships in 1 Business Day with a free-shipping badge; shipping not separately itemized"
+        }
+      ],
+      "notes": "",
+      "rank": 4,
+      "ranked": true,
+      "top_rank": null,
+      "top_reason": null,
+      "changes": []
+    },
+    {
+      "id": "2s-sim2max-d-82649239005",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "FAIR",
+      "model": "TaylorMade SIM2 Max",
+      "year": 2021,
+      "condition": "Average",
+      "shafts": "Nippon NS Pro Modus 3 Tour 105 steel",
+      "flex": "Stiff",
+      "included_clubs": "5-PW",
+      "n_clubs": 6,
+      "hand": "Right",
+      "ask_price": 487.99,
+      "shipping": "Tiles show Ships in 1 Business Day with a free-shipping badge; shipping not separately itemized",
+      "total_est": 487.99,
+      "currency": "USD",
+      "url": "https://www.2ndswing.com/golf-clubs/iron-sets/taylormade-sim2-max-iron-set/right-handed-stiff-steel-36dot75in-d-82649239005",
+      "link_verified": true,
+      "seller_type": "retailer (2nd Swing)",
+      "location": "2nd Swing (ships; store UNKNOWN on tile)",
+      "distance_mi": null,
+      "source": "2nd Swing",
+      "value_vs_sim2_max_650": "Exact model, 6-club 5-PW, $487.99 is ~25% under $650 new and in the stretch band. Shaft is a tour-weight Modus 105 stiff and clubs are 1/2 in short — less ideal for an unfitted beginner than stock KBS Max.",
+      "flags": [
+        "stiff tour-weight shaft",
+        "1/2 inch short",
+        "no AW"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 487.99,
+          "shipping": "Tiles show Ships in 1 Business Day with a free-shipping badge; shipping not separately itemized"
+        }
+      ],
+      "notes": "",
+      "rank": 5,
+      "ranked": true,
+      "top_rank": null,
+      "top_reason": null,
+      "changes": []
+    },
+    {
+      "id": "2s-g410-d-82649172792",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "FAIR",
+      "model": "Ping G410",
+      "year": 2019,
+      "condition": "Below Average",
+      "shafts": "Ping AWT 2.0 steel",
+      "flex": "Stiff",
+      "included_clubs": "5-PW",
+      "n_clubs": 6,
+      "hand": "Right",
+      "ask_price": 497.99,
+      "shipping": "Tiles show Ships in 1 Business Day with a free-shipping badge; shipping not separately itemized",
+      "total_est": 497.99,
+      "currency": "USD",
+      "url": "https://www.2ndswing.com/golf-clubs/iron-sets/ping-g410-iron-set/right-handed-stiff-steel-37dot25in-d-82649172792",
+      "link_verified": true,
+      "seller_type": "retailer (2nd Swing)",
+      "location": "2nd Swing (ships; store UNKNOWN on tile)",
+      "distance_mi": null,
+      "source": "2nd Swing",
+      "value_vs_sim2_max_650": "Forgiving 2019 Ping GI, 6-club 5-PW at $497.99 (~23% under $650). Below Average cosmetics and stiff flex; most other complete G410s on 2nd Swing were over $600.",
+      "flags": [
+        "Below Average cosmetics",
+        "stiff flex",
+        "no AW"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 497.99,
+          "shipping": "Tiles show Ships in 1 Business Day with a free-shipping badge; shipping not separately itemized"
+        }
+      ],
+      "notes": "",
+      "rank": 6,
+      "ranked": true,
+      "top_rank": null,
+      "top_reason": null,
+      "changes": []
+    },
+    {
+      "id": "2s-launcherxl-d-92649624453",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "FAIR",
+      "model": "Cleveland Launcher XL",
+      "year": "UNKNOWN (model launched ~2022)",
+      "condition": "Below Average",
+      "shafts": "Project X Catalyst 60 graphite",
+      "flex": "Stiff",
+      "included_clubs": "5-PW, AW",
+      "n_clubs": 7,
+      "hand": "Right",
+      "ask_price": 515.99,
+      "shipping": "Tiles show Ships in 1 Business Day with a free-shipping badge; shipping not separately itemized",
+      "total_est": 515.99,
+      "currency": "USD",
+      "url": "https://www.2ndswing.com/golf-clubs/iron-sets/cleveland-launcher-xl-iron-set/right-handed-stiff-graphite-37dot5in-d-92649624453",
+      "link_verified": true,
+      "seller_type": "retailer (2nd Swing)",
+      "location": "2nd Swing (ships; store UNKNOWN on tile)",
+      "distance_mi": null,
+      "source": "2nd Swing",
+      "value_vs_sim2_max_650": "Super-forgiving 7-club set at $515.99 (price drop from $567.99), ~21% under $650. Stretch band, stiff graphite, Below Average condition, +1/2 in long.",
+      "flags": [
+        "Below Average",
+        "stiff flex",
+        "+1/2 in long",
+        "stretch price"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 515.99,
+          "shipping": "Tiles show Ships in 1 Business Day with a free-shipping badge; shipping not separately itemized"
+        }
+      ],
+      "notes": "",
+      "rank": 7,
+      "ranked": true,
+      "top_rank": null,
+      "top_reason": null,
+      "changes": []
+    },
+    {
+      "id": "2s-sim2max-d-52648555609",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "FAIR",
+      "model": "TaylorMade SIM2 Max",
+      "year": 2021,
+      "condition": "Average",
+      "shafts": "Mitsubishi MMT 105 graphite",
+      "flex": "Stiff",
+      "included_clubs": "6-PW, AW",
+      "n_clubs": 6,
+      "hand": "Right",
+      "ask_price": 536.99,
+      "shipping": "Tiles show Ships in 1 Business Day with a free-shipping badge; shipping not separately itemized",
+      "total_est": 536.99,
+      "currency": "USD",
+      "url": "https://www.2ndswing.com/golf-clubs/iron-sets/taylormade-sim2-max-iron-set/right-handed-stiff-graphite-37dot5in-d-52648555609",
+      "link_verified": true,
+      "seller_type": "retailer (2nd Swing)",
+      "location": "2nd Swing (ships; store UNKNOWN on tile)",
+      "distance_mi": null,
+      "source": "2nd Swing",
+      "value_vs_sim2_max_650": "Exact model, 6-club 6-PW+AW, $536.99 is ~17% under $650 and in the stretch-only zone. Aftermarket/alt MMT 105 stiff graphite; no 5-iron. Value is only modest vs a new $650 SIM2 Max.",
+      "flags": [
+        "stretch price",
+        "stiff flex",
+        "no 5-iron"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 536.99,
+          "shipping": "Tiles show Ships in 1 Business Day with a free-shipping badge; shipping not separately itemized"
+        }
+      ],
+      "notes": "",
+      "rank": 8,
+      "ranked": true,
+      "top_rank": null,
+      "top_reason": null,
+      "changes": []
+    },
+    {
+      "id": "cl-anaheim-rogue-st-max-5pirwmMqxLuWiRnYVaSPBE",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "FAIR",
+      "model": "Callaway Rogue ST Max",
+      "year": 2022,
+      "condition": "Seller: excellent / above average (played about a year)",
+      "shafts": "Mitsubishi Chemical Tensei Blue CR Series 55 graphite",
+      "flex": "Regular",
+      "included_clubs": "6-AW (6, 7, 8, 9, PW, AW)",
+      "n_clubs": 6,
+      "hand": "Right",
+      "ask_price": 500,
+      "shipping": "UNKNOWN (local pickup likely)",
+      "total_est": 500,
+      "currency": "USD",
+      "url": "https://www.craigslist.org/view/d/anaheim-callaway-rogue-st-max-iron-set/5pirwmMqxLuWiRnYVaSPBE",
+      "link_verified": true,
+      "seller_type": "private (CL by-owner)",
+      "location": "Anaheim, CA",
+      "distance_mi": 223,
+      "source": "Craigslist",
+      "value_vs_sim2_max_650": "2022 GI comparable, 6-club 6-AW, regular graphite, $500 (~23% under $650). Held back by distance, a Sept 5 ad, and the seller saying photos are of similar 2nd Swing sets, not this set.",
+      "flags": [
+        "photos are of similar sets, not this set",
+        "ad dated 2026-09-05",
+        "~223 mi from Las Vegas",
+        "no 5-iron"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 500,
+          "shipping": "UNKNOWN (local pickup likely)"
+        }
+      ],
+      "notes": "Golf Pride MCC +4 midsize grips. Casual golfer, bought new, played about a year. Page loaded 200.",
+      "rank": 9,
+      "ranked": true,
+      "top_rank": null,
+      "top_reason": null,
+      "changes": []
+    },
+    {
+      "id": "cl-lv-fullset-gZfFPC1WvY7NNtWM4NszK5",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "FAIR",
+      "model": "Mixed complete bag: MacGregor VIP irons + Callaway X460 woods",
+      "year": "UNKNOWN (older; X460 / VIP era)",
+      "condition": "Seller: excellent / close to new",
+      "shafts": "Irons: graphite (flex UNKNOWN); woods: graphite; wedges: steel",
+      "flex": "UNKNOWN",
+      "included_clubs": "Complete bag: Callaway X460 driver/3/5; MacGregor VIP cavity-back 3-PW; 3 wedges (56 & 64 mentioned, third UNKNOWN); 3 putters; new Callaway bag; 2 boxes of balls; extra Precept 8.5 driver",
+      "n_clubs": null,
+      "hand": "UNKNOWN (not stated)",
+      "ask_price": 325,
+      "shipping": "Local; delivery available (details UNKNOWN)",
+      "total_est": 325,
+      "currency": "USD",
+      "url": "https://www.craigslist.org/view/d/las-vegas-golf-full-set-woods-irons/gZfFPC1WvY7NNtWM4NszK5",
+      "link_verified": true,
+      "seller_type": "private (leaving sport — injured knee and shoulder)",
+      "location": "Las Vegas, NV (SW Trop/Durango per title)",
+      "distance_mi": 9,
+      "source": "Craigslist",
+      "value_vs_sim2_max_650": "Good local complete-bag deal under $350 from someone leaving the game, but the irons are older MacGregor VIPs, not a modern SIM2 Max comparable. Treat as a beginner starter kit, not a like-for-like iron upgrade.",
+      "flags": [
+        "irons are not a modern GI comparable",
+        "flex/hand not stated",
+        "wedge makeup partially unclear"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 325,
+          "shipping": "Local; delivery available (details UNKNOWN)"
+        }
+      ],
+      "notes": "Posted 2026-11-10 11:45 PM PT. Page loaded 200.",
+      "rank": 10,
+      "ranked": true,
+      "top_rank": null,
+      "top_reason": null,
+      "changes": []
+    },
+    {
+      "id": "cl-lv-adams-complete-tauvLjYRZsDBRFgQLiiS2f",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "FAIR",
+      "model": "Adams A70S hybrid-iron combo + mixed woods (complete bag)",
+      "year": "UNKNOWN (A70S is an older idea-style GI set)",
+      "condition": "Overall good (3H heavily scratched on crown; driver has small ding/chip; bag fair/sun-faded)",
+      "shafts": "Irons/hybrids: regular graphite; driver: Miyazaki 5R regular; 3-wood regular graphite",
+      "flex": "Regular",
+      "included_clubs": "Adams A70S 3,4,5 hybrids + 6,7,8,9,PW; Cleveland Classic XL 9.0 driver; Callaway Razr X 3-wood; 56 and 60 oil-quenched wedges; Ping Anser 4 I-Series 34in putter; used MG bag with balls/tees",
+      "n_clubs": null,
+      "hand": "UNKNOWN (not stated)",
+      "ask_price": 300,
+      "shipping": "Local pickup (not stated otherwise)",
+      "total_est": 300,
+      "currency": "USD",
+      "url": "https://www.craigslist.org/view/d/las-vegas-complete-golf-set-adams/tauvLjYRZsDBRFgQLiiS2f",
+      "link_verified": true,
+      "seller_type": "private",
+      "location": "Las Vegas, NV (SW)",
+      "distance_mi": 8,
+      "source": "Craigslist",
+      "value_vs_sim2_max_650": "Local complete beginner set at $300 (under $350 excellent-price band for a bag, not for modern irons). Forgiving hybrid-iron makeup is beginner-friendly, but this is a generation behind SIM2 Max. Ad dated Aug 27 — may be stale.",
+      "flags": [
+        "older model year",
+        "ad dated 2026-08-27",
+        "hand not stated"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 300,
+          "shipping": "Local pickup (not stated otherwise)"
+        }
+      ],
+      "notes": "Posted 2026-08-27 5:15 AM PT. Page loaded 200.",
+      "rank": 11,
+      "ranked": true,
+      "top_rank": null,
+      "top_reason": null,
+      "changes": []
+    },
+    {
+      "id": "cl-lv-ftibrid-rAiAkcT3N61PYxyPKTGyBj",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "FAIR",
+      "model": "Callaway FT-i-Brid",
+      "year": "UNKNOWN (~2007 era)",
+      "condition": "Seller: excellent",
+      "shafts": "Callaway Regular Mid Kick 75g graphite",
+      "flex": "Regular",
+      "included_clubs": "5-PW + SW, with used Callaway bag; no driver or putter",
+      "n_clubs": 7,
+      "hand": "UNKNOWN (not stated)",
+      "ask_price": 290,
+      "shipping": "Local pickup (not stated otherwise)",
+      "total_est": 290,
+      "currency": "USD",
+      "url": "https://www.craigslist.org/view/d/henderson-callaway-golf-iron-set-pw-sw/rAiAkcT3N61PYxyPKTGyBj",
+      "link_verified": true,
+      "seller_type": "private",
+      "location": "Henderson, NV",
+      "distance_mi": 11,
+      "source": "Craigslist",
+      "value_vs_sim2_max_650": "Cheap local 7-club set + bag under $350, but FT-i-Brid is roughly 15+ years older than SIM2 Max. Weak as a like-for-like comparable; only fair as a cheap starter. Ad dated Aug 20.",
+      "flags": [
+        "much older model",
+        "ad dated 2026-08-20",
+        "no driver/putter",
+        "hand not stated"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 290,
+          "shipping": "Local pickup (not stated otherwise)"
+        }
+      ],
+      "notes": "Posted 2026-08-20 9:43 AM PT. Page loaded 200.",
+      "rank": 12,
+      "ranked": true,
+      "top_rank": null,
+      "top_reason": null,
+      "changes": []
+    },
+    {
+      "id": "cl-lv-g425-4qV8S7rhBTowu6BPG4pHP8",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "WEAK",
+      "model": "Ping G425",
+      "year": 2021,
+      "condition": "Good (seller: heads show normal wear; shafts/grips very good)",
+      "shafts": "UST Mamiya Recoil 65 F2 graphite, midsize Golf Pride Tour Wrap grips",
+      "flex": "Senior (F2)",
+      "included_clubs": "5-PW + UW",
+      "n_clubs": 7,
+      "hand": "Right",
+      "ask_price": 625,
+      "shipping": "Local; seller says do not email (phone only)",
+      "total_est": 625,
+      "currency": "USD",
+      "url": "https://www.craigslist.org/view/d/las-vegas-golf-rh-ping-black-dot-g425/4qV8S7rhBTowu6BPG4pHP8",
+      "link_verified": true,
+      "seller_type": "local reseller (NW Painted Desert; many club ads; phone-only)",
+      "location": "Las Vegas, NV (NW Painted Desert)",
+      "distance_mi": 10,
+      "source": "Craigslist",
+      "value_vs_sim2_max_650": "Right model family and a complete 7-club local set, but $625 is only ~4% under the $650 new SIM2 Max benchmark and senior flex may not fit. 2nd Swing has cheaper incomplete/other G410 options; complete used G425s there were generally higher. Not enough value to stretch this far.",
+      "flags": [
+        "senior flex (unfitted)",
+        "price too close to new SIM2 Max $650",
+        "phone-only seller"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 625,
+          "shipping": "Local; seller says do not email (phone only)"
+        }
+      ],
+      "notes": "Posted 2026-10-11 1:29 PM PT. Page loaded 200. Black dot.",
+      "rank": 13,
+      "ranked": true,
+      "top_rank": null,
+      "top_reason": null,
+      "changes": []
+    },
+    {
+      "id": "pias-hv-nike-sasquatch-S000069195",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "WEAK",
+      "model": "Nike Sasquatch Machspeed",
+      "year": "UNKNOWN (~2010 era)",
+      "condition": "Used (PIAS used; detailed cosmetic grade UNKNOWN)",
+      "shafts": "UNKNOWN",
+      "flex": "UNKNOWN",
+      "included_clubs": "4-AW (8 clubs; title also says 4I-GW/AW)",
+      "n_clubs": 8,
+      "hand": "Right",
+      "ask_price": 279.99,
+      "shipping": "Local pickup available, or $37 shipping from the Henderson store",
+      "total_est": 279.99,
+      "currency": "USD",
+      "url": "https://playitagainsports.com/locations/henderson-nv/product/S000069195/NIKE-SASQUATCH-MACHSPEED-4I-AW-8PCS",
+      "link_verified": true,
+      "seller_type": "local shop (Play It Again Sports Henderson)",
+      "location": "Play It Again Sports, Henderson, NV",
+      "distance_mi": null,
+      "source": "Play It Again Sports Henderson",
+      "value_vs_sim2_max_650": "In-stock local 8-club set well under $350, but this is a ~2010 Nike set, not a modern SIM2 Max comparable. Cheap beater/starter only.",
+      "flags": [
+        "old model",
+        "shaft/flex UNKNOWN on the page",
+        "not a modern GI comparable"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 279.99,
+          "shipping": "Local pickup available, or $37 shipping from the Henderson store"
+        }
+      ],
+      "notes": "Confirmed instock=$279.99 on 2026-11-29. Local pickup available.",
+      "rank": 14,
+      "ranked": true,
+      "top_rank": null,
+      "top_reason": null,
+      "changes": []
+    },
+    {
+      "id": "gg-sim2max-used-from-55499",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "WEAK",
+      "model": "TaylorMade SIM2 Max",
+      "year": 2021,
+      "condition": "Value condition listed at $554.99 on the model page (specific SKU cosmetics UNKNOWN)",
+      "shafts": "UNKNOWN (configurator; stock options include KBS Max MT 85 steel and Fujikura Ventus Blue graphite)",
+      "flex": "UNKNOWN",
+      "included_clubs": "Page title 5-PW, AW; actual makeup depends on selected used SKU (UNKNOWN until configured)",
+      "n_clubs": null,
+      "hand": "UNKNOWN",
+      "ask_price": 554.99,
+      "shipping": "UNKNOWN (not itemized on the scraped model page)",
+      "total_est": 554.99,
+      "currency": "USD",
+      "url": "https://www.globalgolf.com/golf-clubs/1055889-taylormade-sim-2-max-iron-set/",
+      "link_verified": true,
+      "seller_type": "retailer (Global Golf)",
+      "location": "Global Golf (ships)",
+      "distance_mi": null,
+      "source": "Global Golf",
+      "value_vs_sim2_max_650": "Used starting price $554.99 is only ~15% under the $650 new SIM2 Max (Global Golf also lists new at $649.99). Stretch price without a verified specific complete SKU in this sweep. Other used GI ranges on Global Golf (e.g. Qi from $335.74, Launcher MAX from $191.24) were category ranges only and were not confirmed as complete sets.",
+      "flags": [
+        "individual used SKU not extracted from configurator",
+        "starting price only",
+        "near new-set pricing"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 554.99,
+          "shipping": "UNKNOWN (not itemized on the scraped model page)"
+        }
+      ],
+      "notes": "New on the same page $649.99. Used Value $554.99. Page loaded 200.",
+      "rank": 15,
+      "ranked": true,
+      "top_rank": null,
+      "top_reason": null,
+      "changes": []
+    },
+    {
+      "id": "cl-winnetka-stealth-heads-2rUMresEEwgHtahhHpQAhA",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active_avoid",
+      "grade": "AVOID",
+      "model": "TaylorMade Stealth",
+      "year": 2022,
+      "condition": "Fair / used but in good shape (seller)",
+      "shafts": "None — heads only",
+      "flex": "UNKNOWN",
+      "included_clubs": "6-AW heads only, no shafts",
+      "n_clubs": 6,
+      "hand": "Right",
+      "ask_price": 199,
+      "shipping": "UNKNOWN",
+      "total_est": null,
+      "currency": "USD",
+      "url": "https://www.craigslist.org/view/d/winnetka-taylormade-stealth-irons-rh-aw/2rUMresEEwgHtahhHpQAhA",
+      "link_verified": true,
+      "seller_type": "private",
+      "location": "Winnetka, CA (~237 mi)",
+      "distance_mi": 237,
+      "source": "Craigslist",
+      "value_vs_sim2_max_650": "Not a playable set. Heads only, no shafts.",
+      "flags": [
+        "heads only",
+        "not a complete playable set"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 199,
+          "shipping": "UNKNOWN"
+        }
+      ],
+      "notes": "Posted 2026-11-14. Page loaded 200.",
+      "rank_exclude": true,
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "changes": []
+    },
+    {
+      "id": "cl-lv-clone-ap3-4NDZ5r5yjZfZKg9UcNxDgE",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active_avoid",
+      "grade": "AVOID",
+      "model": "Clone Titleist AP3 718",
+      "year": "UNKNOWN",
+      "condition": "Seller: new clone",
+      "shafts": "UNKNOWN",
+      "flex": "UNKNOWN",
+      "included_clubs": "3-PW (claimed)",
+      "n_clubs": 7,
+      "hand": "UNKNOWN",
+      "ask_price": 275,
+      "shipping": "UNKNOWN",
+      "total_est": null,
+      "currency": "USD",
+      "url": "https://www.craigslist.org/view/d/las-vegas-golf-new-clone-titleist-ap3/4NDZ5r5yjZfZKg9UcNxDgE",
+      "link_verified": false,
+      "seller_type": "private",
+      "location": "Las Vegas, NV",
+      "distance_mi": 9,
+      "source": "Craigslist",
+      "value_vs_sim2_max_650": "Seller advertises a clone of Titleist AP3 irons. Counterfeit/replica — screened out.",
+      "flags": [
+        "clone / counterfeit"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 275,
+          "shipping": "UNKNOWN"
+        }
+      ],
+      "notes": "Title explicitly says New Clone Titleist AP3 718 Irons. Not fetched for body; title is sufficient to AVOID. Link may still be live.",
+      "rank_exclude": true,
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "changes": []
+    },
+    {
+      "id": "cl-lacanada-simmax-missing9-ba1XkYNZMTYX6RuxiXi4dU",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "WEAK",
+      "model": "TaylorMade SIM Max",
+      "year": 2020,
+      "condition": "Good (grooves and grips have life; 9-iron shaft broken)",
+      "shafts": "KBS Max 85 steel",
+      "flex": "Regular",
+      "included_clubs": "5-PW but 9-iron shaft broken (head only remains)",
+      "n_clubs": 5,
+      "hand": "Right",
+      "ask_price": 200,
+      "shipping": "UNKNOWN",
+      "total_est": null,
+      "currency": "USD",
+      "url": "https://www.craigslist.org/view/d/la-canada-flintridge-taylormade-sim-max/ba1XkYNZMTYX6RuxiXi4dU",
+      "link_verified": true,
+      "seller_type": "private",
+      "location": "La Canada Flintridge, CA",
+      "distance_mi": 219,
+      "source": "Craigslist",
+      "value_vs_sim2_max_650": "Low ask but incomplete (broken 9-iron shaft) and ~219 mi away. Not a ready-to-play set.",
+      "flags": [
+        "incomplete set",
+        "broken 9-iron shaft",
+        "ad dated 2026-09-04"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 200,
+          "shipping": "UNKNOWN"
+        }
+      ],
+      "notes": "Posted 2026-09-04. Page loaded 200.",
+      "rank_exclude": true,
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "changes": []
+    },
+    {
+      "id": "pias-hv-cobra-airx-S000053880-oos",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "out_of_stock",
+      "grade": "WEAK",
+      "model": "Cobra AIR-X",
+      "year": "UNKNOWN",
+      "condition": "Used (PIAS)",
+      "shafts": "UNKNOWN",
+      "flex": "UNKNOWN",
+      "included_clubs": "Title conflict: 5-PW vs 6I-SW — UNKNOWN which is correct",
+      "n_clubs": null,
+      "hand": "Right",
+      "ask_price": 349.99,
+      "shipping": "UNKNOWN",
+      "total_est": null,
+      "currency": "USD",
+      "url": "https://playitagainsports.com/locations/henderson-nv/product/S000053880/COBRA-AIR-X-IRONS-5-PW",
+      "link_verified": true,
+      "seller_type": "local shop (Play It Again Sports Henderson)",
+      "location": "Henderson, NV",
+      "distance_mi": null,
+      "source": "Play It Again Sports Henderson",
+      "value_vs_sim2_max_650": "Would have been a local SGI set in the excellent-price band, but the product page is Out of Stock as of 2026-11-29 (schema.org and BCData instock:false).",
+      "flags": [
+        "OUT OF STOCK",
+        "conflicting club makeup in the title"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 349.99,
+          "shipping": "UNKNOWN"
+        }
+      ],
+      "notes": "Do not present as a live buy. Page still exists at $349.99.",
+      "rank_exclude": true,
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "changes": []
+    },
+    {
+      "id": "pias-hv-mavrik-lh-S000067234-oos",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "out_of_stock",
+      "grade": "WEAK",
+      "model": "Callaway Mavrik",
+      "year": 2020,
+      "condition": "Used (PIAS)",
+      "shafts": "UNKNOWN",
+      "flex": "UNKNOWN",
+      "included_clubs": "5-AW, 7-piece, left-handed",
+      "n_clubs": 7,
+      "hand": "Left",
+      "ask_price": 349.99,
+      "shipping": "UNKNOWN",
+      "total_est": null,
+      "currency": "USD",
+      "url": "https://playitagainsports.com/locations/henderson-nv/product/S000067234/CALLAWAY-MAVRIK-5-AW-7PC-LH-IRON-SET",
+      "link_verified": true,
+      "seller_type": "local shop (Play It Again Sports Henderson)",
+      "location": "Henderson, NV",
+      "distance_mi": null,
+      "source": "Play It Again Sports Henderson",
+      "value_vs_sim2_max_650": "Attractive local price on a 7-club LH Mavrik, but Out of Stock as of 2026-11-29.",
+      "flags": [
+        "OUT OF STOCK",
+        "left-handed"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 349.99,
+          "shipping": "UNKNOWN"
+        }
+      ],
+      "notes": "BCData instock:false.",
+      "rank_exclude": true,
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "changes": []
+    },
+    {
+      "id": "ebay-137956753621-unverified",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "link_unverified",
+      "grade": "FAIR",
+      "model": "TaylorMade SIM2 Max",
+      "year": 2021,
+      "condition": "Used (condition grade UNKNOWN — item page not opened)",
+      "shafts": "KBS steel, stiff (search/Golf Club Index; exact KBS model UNKNOWN)",
+      "flex": "Stiff",
+      "included_clubs": "4-PW (7 clubs)",
+      "n_clubs": 7,
+      "hand": "UNKNOWN (not confirmed on a loaded page)",
+      "ask_price": 392.97,
+      "shipping": "$29.95 from Tampa, FL (from web search snippet; not confirmed on a loaded page)",
+      "total_est": 422.92,
+      "currency": "USD",
+      "url": "https://www.ebay.com/itm/137956753621",
+      "link_verified": false,
+      "seller_type": "eBay (seller UNKNOWN — page not opened)",
+      "location": "Tampa, FL (from search snippet)",
+      "distance_mi": null,
+      "source": "eBay (via web search / Golf Club Index; item page 403/timeout)",
+      "value_vs_sim2_max_650": "If accurate, a 7-club exact-model set around $423 landed, well in the target band vs $650 new. NOT independently verified this run (eBay pages returned 403).",
+      "flags": [
+        "LINK NOT VERIFIED this run",
+        "eBay item page 403 from this machine",
+        "details from Golf Club Index/search only"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 392.97,
+          "shipping": "$29.95 from Tampa, FL (from web search snippet; not confirmed on a loaded page)"
+        }
+      ],
+      "notes": "Golf Club Index listed this as live on 2026-11-29 at $392.97. Do not treat as confirmed until the item page loads.",
+      "rank_exclude": true,
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "changes": []
+    },
+    {
+      "id": "ebay-128205954070-unverified",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "link_unverified",
+      "grade": "FAIR",
+      "model": "TaylorMade SIM2 Max",
+      "year": 2021,
+      "condition": "Used (UNKNOWN — page not opened)",
+      "shafts": "Ventus 6R regular graphite (from search title)",
+      "flex": "Regular",
+      "included_clubs": "6-PW, AW",
+      "n_clubs": 6,
+      "hand": "UNKNOWN",
+      "ask_price": 364.29,
+      "shipping": "Search snippets cited C$55 shipping from Calgary, Canada; import/duty UNKNOWN",
+      "total_est": null,
+      "currency": "USD",
+      "url": "https://www.ebay.com/itm/128205954070",
+      "link_verified": false,
+      "seller_type": "eBay (page not opened)",
+      "location": "Canada (Calgary cited in search snippets)",
+      "distance_mi": null,
+      "source": "eBay (via web search / Golf Club Index; item page 403/timeout)",
+      "value_vs_sim2_max_650": "Golf Club Index showed $364.29 as the lowest live SIM2 Max bin on Nov 29, but it appears to be a Canadian listing. Landed US cost may include shipping, FX, and import fees and was not verified.",
+      "flags": [
+        "LINK NOT VERIFIED",
+        "possible cross-border shipping/import fees",
+        "eBay 403"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 364.29,
+          "shipping": "Search snippets cited C$55 shipping from Calgary, Canada; import/duty UNKNOWN"
+        }
+      ],
+      "notes": "Golf Club Index 'best buy' as of 2026-11-29. Not ranked until the page can be opened.",
+      "rank_exclude": true,
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "changes": []
+    }
+  ]
+}

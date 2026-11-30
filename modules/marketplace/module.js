@@ -907,13 +907,17 @@
       // falls back to the neutral paused state; no car data is loaded.
       state.selectedId = null;
       const lead = document.querySelector("#view-marketplace > .lead");
-      if (lead) lead.textContent = "";
+      const golf = global.MarketplaceGolf && data && data.golfIrons;
+      if (lead) lead.textContent = golf ? "Golf iron sets from Maggie, ranked against a $650 new TaylorMade SIM2 Max. The car search is paused." : "";
       const root = document.getElementById("marketplace-module-body");
       if (root) {
-        root.innerHTML =
+        const paused =
           global.MarketplaceHome && MarketplaceHome.pausedHtml
-            ? MarketplaceHome.pausedHtml(data, false)
+            ? MarketplaceHome.pausedHtml(data, !!golf)
             : `<p class="empty-state">Marketplace paused — no active searches</p>`;
+        root.innerHTML = golf
+          ? MarketplaceGolf.renderSection(data) + `<section class="golf-cars-paused"><h3>Cars</h3>${paused}</section>`
+          : paused;
       }
       return;
     }
@@ -931,6 +935,10 @@
         "Vehicle deals from Maggie — EVs, Hyundai/Mazda/Toyota SUVs, and Mach-E when it fits. $21k max · Las Vegas focus · private-party weighted. Favorites stay in localStorage.";
     }
     paint(data);
+    const body = document.getElementById("marketplace-module-body");
+    if (body && global.MarketplaceGolf && data && data.golfIrons) {
+      body.insertAdjacentHTML("afterbegin", MarketplaceGolf.renderSection(data));
+    }
   }
 
   global.MarketplaceModule = {buildSourceOutages, outageFor, 
