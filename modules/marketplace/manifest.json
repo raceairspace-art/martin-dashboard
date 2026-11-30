@@ -1,18 +1,31 @@
 {
   "id": "marketplace",
-  "title": "Marketplace — Vehicle deals",
+  "title": "Marketplace \u2014 Golf Irons (cars paused)",
   "bot": "maggie_marketplace",
   "version": "1.1",
   "data_paths": [
     "data/marketplace/watchlist.json",
     "data/marketplace/daily_hunt.json",
     "data/marketplace/favorites.json",
-    "data/marketplace/last_diff.json"
+    "data/marketplace/last_diff.json",
+    "data/marketplace/golf-irons.json"
   ],
   "home_component": "home.js",
   "module_route": "#/marketplace",
-  "owns_writes": ["favorites"],
-  "reads": ["marketplace_listing", "marketplace_run"],
+  "owns_writes": [
+    "favorites"
+  ],
+  "reads": [
+    "marketplace_listing",
+    "marketplace_run"
+  ],
   "product_budget_usd": 21000,
-  "categories": ["ev", "mach_e", "suv_hyundai", "suv_mazda", "suv_toyota"]
+  "categories": [
+    "ev",
+    "mach_e",
+    "suv_hyundai",
+    "suv_mazda",
+    "suv_toyota",
+    "golf_irons"
+  ]
 }
