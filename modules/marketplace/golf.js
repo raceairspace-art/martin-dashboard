@@ -6,7 +6,7 @@
   const GRADE_CHIP = { EXCEPTIONAL: "exceptional", STRONG: "strong", FAIR: "fair", WEAK: "weak", AVOID: "weak golf-avoid" };
   const STATUS_LABEL = {
     active: "", active_avoid: "Avoid", out_of_stock: "Out of stock", link_unverified: "Link unverified",
-    sold: "Sold", removed: "Removed", sold_or_removed: "Sold / removed",
+    sold: "Sold", removed: "Removed", sold_or_removed: "Sold / removed", over_budget: "Over budget",
   };
 
   const esc = (s) => MartinData.escapeHtml(s);
@@ -38,7 +38,8 @@
   function historyHint(c) {
     const h = (c.price_history || []).filter((x) => x && x.price != null);
     const first = c.first_seen ? MartinData.formatDate(c.first_seen) : "—";
-    if (h.length < 2) return `First seen ${esc(first)} · 1 price point`;
+    const prior = c.prior_price != null && h.length < 2 ? ` · prior ask ${money2(c.prior_price)}` : "";
+    if (h.length < 2) return `First seen ${esc(first)} · 1 price point${prior}`;
     const a = h[0], b = h[h.length - 1];
     const d = Number(b.price) - Number(a.price);
     const dir = d < 0 ? `↓ ${money2(-d)}` : d > 0 ? `↑ ${money2(d)}` : "unchanged";
@@ -67,6 +68,13 @@
     const link = c.url
       ? `<a class="golf-link" href="${esc(c.url)}" target="_blank" rel="noopener">View listing ↗</a>${c.link_verified === false ? ' <span class="badge flag-muted">link unverified</span>' : ""}`
       : `<span class="muted">No link</span>`;
+    const SRC = { facebook: "Facebook Marketplace", offerup: "OfferUp", craigslist: "Craigslist", ebay: "eBay" };
+    const linkedHtml = (c.linked_listings || []).map((l) => {
+      const where = SRC[String(l.source || "").toLowerCase()] || l.source || "another site";
+      const bits = [money2(l.ask_price), l.location].filter((x) => x && x !== "—").join(" · ");
+      const a = l.url ? `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(where)} ↗</a>` : esc(where);
+      return `<p class="golf-linked">🔗 Same set also listed on ${a}${bits ? ` (${esc(bits)})` : ""} — shown once.</p>`;
+    }).join("");
     const flags = (c.flags || []).slice(0, 4).map((f) => `<span class="golf-flag">${esc(f)}</span>`).join("");
     return `
       <article class="golf-card${top ? " golf-top" : ""}${c.ranked ? "" : " golf-dim"}" data-id="${esc(c.id)}">
@@ -80,7 +88,7 @@
             ${status ? `<span class="status-pill">${esc(status)}</span>` : ""}
             ${changeBadges(c)}
           </div>
-          <p class="golf-title">${esc([c.year, c.model].filter(Boolean).join(" "))}</p>
+          <p class="golf-title">${esc([isUnknown(c.year) ? null : c.year, c.model].filter(Boolean).join(" "))}</p>
           <div class="golf-price">${money2(c.ask_price)}${totalNote} ${benchmarkLine(c, bench)}</div>
           <div class="golf-ship muted">${esc(ship)}</div>
           ${top && c.top_reason ? `<p class="golf-reason">${esc(c.top_reason)}</p>` : ""}
@@ -92,6 +100,7 @@
             <dt>Clubs</dt><dd>${esc(clubs || "—")}</dd>
           </dl>
           ${c.value_vs_sim2_max_650 ? `<p class="golf-value"><span class="label">Value vs $650:</span> ${esc(c.value_vs_sim2_max_650)}</p>` : ""}
+          ${linkedHtml}
           ${flags ? `<div class="golf-flags">${flags}</div>` : ""}
           <div class="golf-foot"><span class="golf-hist">${historyHint(c)}</span>${link}</div>
         </div>
@@ -100,7 +109,7 @@
 
   function diffPanel(g) {
     const d = g.diff || {};
-    const fmtRun = (x) => (x ? esc(MartinData.formatDate(x)) : "—");
+    const fmtRun = (x) => (x ? esc(String(x).includes("T") ? MartinData.formatTs(x) : MartinData.formatDate(x)) : "—");
     if (d.baseline) {
       return `<div class="golf-diff"><strong>Changes since last run:</strong> first run (${fmtRun(d.run)}). All ${d.new ? d.new.length : 0} listings are the baseline; new listings, price changes and sold/removed will show from the next daily run.</div>`;
     }
@@ -110,7 +119,12 @@
     (d.status_changes || []).forEach((e) => li.push(`<li><span class="badge flag-warn">Status</span> ${esc(e.model)} · ${esc(e.from)} → ${esc(e.to)}</li>`));
     (d.grade_changes || []).forEach((e) => li.push(`<li><span class="badge flag-muted">Grade</span> ${esc(e.model)} · ${esc(e.from)} → ${esc(e.to)}</li>`));
     (d.dropped || []).forEach((e) => li.push(`<li><span class="badge flag-muted">Gone</span> ${esc(e.model)} · last ${money2(e.last_price)} (no longer on the watchlist)</li>`));
-    return `<div class="golf-diff"><strong>Changes since ${fmtRun(d.prev_run)}:</strong> ${li.length ? `<ul>${li.join("")}</ul>` : "no new listings, price changes or status changes."}</div>`;
+    const parts = [["new", "new"], ["price_changes", "price changes"], ["status_changes", "status changes"], ["grade_changes", "grade changes"], ["dropped", "gone"]]
+      .filter(([k]) => (d[k] || []).length).map(([k, lab]) => `${d[k].length} ${lab}`).join(" · ");
+    const head = `<strong>Changes since ${fmtRun(d.prev_run)}:</strong> `;
+    if (!li.length) return `<div class="golf-diff">${head}no new listings, price changes or status changes.</div>`;
+    if (li.length > 8) return `<details class="golf-diff"><summary>${head}${esc(parts)} <span class="muted">(show list)</span></summary><ul>${li.join("")}</ul></details>`;
+    return `<div class="golf-diff">${head}${esc(parts)}<ul>${li.join("")}</ul></div>`;
   }
 
   function renderSection(data) {
@@ -123,7 +137,9 @@
     const top = (g.top_3 || []).map((id) => byId.get(id)).filter(Boolean);
     const topIds = new Set(top.map((c) => c.id));
     const ranked = g.listings.filter((c) => c.ranked && !topIds.has(c.id));
-    const other = g.listings.filter((c) => !c.ranked);
+    const bucket = (c) => c.bucket || (c.ranked ? "ranked" : "avoid");
+    const other = g.listings.filter((c) => bucket(c) === "avoid");
+    const tracked = g.listings.filter((c) => bucket(c) === "other");
     const counts = (g.counts && g.counts.by_grade) || {};
     const gradeChips = GRADES.map((k) => `<span class="badge ${GRADE_CHIP[k]}">${k} ${counts[k] || 0}</span>`).join(" ");
     const mn = g.market_notes || {};
@@ -141,7 +157,7 @@
               <span>Latest run <strong>${esc(MartinData.formatTs(g.updated_at))}</strong></span>
               <span>Benchmark: <strong>$${bench || "—"}</strong> new SIM2 Max</span>
               ${market}
-              <span><strong>${g.listings.length}</strong> listings · ${(g.counts && g.counts.ranked) || 0} ranked</span>
+              <span><strong>${g.listings.length}</strong> listings · ${(g.counts && g.counts.ranked) || 0} ranked${g.counts && g.counts.linked_cross_listings ? ` · ${g.counts.linked_cross_listings} cross-listing merged` : ""}</span>
             </div>
             <div class="chip-row golf-grade-row">${gradeChips}</div>
           </div>
@@ -151,6 +167,11 @@
         <div class="golf-grid golf-grid-top">${top.map((c) => card(c, bench, { top: true })).join("") || '<p class="empty-state">No top picks this run.</p>'}</div>
         <h4 class="golf-h4">More ranked listings <span class="muted">(${ranked.length})</span></h4>
         <div class="golf-grid">${ranked.map((c) => card(c, bench)).join("")}</div>
+        ${tracked.length ? `
+        <details class="golf-other">
+          <summary>Also tracked, not in Maggie's ranked list <span class="muted">(${tracked.length})</span></summary>
+          <div class="golf-grid">${tracked.map((c) => card(c, bench)).join("")}</div>
+        </details>` : ""}
         ${other.length ? `
         <details class="golf-other">
           <summary>Avoid, out of stock or unverified <span class="muted">(${other.length}, not ranked)</span></summary>
@@ -179,7 +200,7 @@
       : `${(d.new || []).length} new · ${(d.price_changes || []).length} price changes · ${(d.status_changes || []).length + (d.dropped || []).length} sold/removed`;
     const cards = top.map((c) => `
       <a class="listing-card golf-home-card" href="${esc(c.url || "#/marketplace")}" target="_blank" rel="noopener">
-        <p class="title">#${c.top_rank} ${esc([c.year, c.model].filter(Boolean).join(" "))}</p>
+        <p class="title">#${c.top_rank} ${esc([isUnknown(c.year) ? null : c.year, c.model].filter(Boolean).join(" "))}</p>
         <div class="price">${money2(c.ask_price)} ${benchmarkLine(c, bench)}</div>
         <div class="sub">${esc(c.included_clubs || "")}${c.n_clubs ? ` · ${c.n_clubs} clubs` : ""}</div>
         <div class="sub">${esc(c.seller_type || "—")} · ${esc(c.location || "—")}</div>
@@ -188,7 +209,7 @@
     return `
       <div class="strip-meta">
         <span>Golf Irons · vs $${bench || "—"} new SIM2 Max</span>
-        <span><strong>${g.listings.length}</strong> listings · ${counts.STRONG || 0} Strong · ${counts.FAIR || 0} Fair</span>
+        <span><strong>${g.listings.length}</strong> listings · ${counts.EXCEPTIONAL ? `${counts.EXCEPTIONAL} Exceptional · ` : ""}${counts.STRONG || 0} Strong · ${counts.FAIR || 0} Fair</span>
         <span>${esc(MartinData.formatTs(g.updated_at))}</span>
       </div>
       <div class="stat-row"><span>Since last run: <strong>${esc(changes)}</strong></span></div>

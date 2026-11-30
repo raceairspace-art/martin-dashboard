@@ -9,14 +9,19 @@ Writes:
   data/marketplace/golf-irons.json                what the SPA renders (listings + diff + run meta)
   data/marketplace/golf-irons-runs.json           per-run snapshots (id -> price/total/status/grade)
 
-Diff (id + price + status): the current run is compared with the snapshot of the most recent
-EARLIER run date, so re-running the ingest/build on the same day is idempotent.
+Diff (id + price + status): each daily run is snapshotted by its run_at timestamp. The current run is
+compared with the most recent EARLIER run_at, so re-running the ingest/build for the same run is idempotent,
+a same-date rerun by Maggie (new run_at) diffs against the earlier run that day, and the next day's run
+diffs against the last run of the previous day.
   new            id not present in the previous run
   price_changes  ask_price or total_est changed
   status_changes status changed (e.g. active -> sold / removed / out_of_stock)
   grade_changes  grade changed (informational)
   dropped        id was in the previous run but is gone from the watchlist (treated as removed)
 The first run has no baseline: everything counts as new and is flagged baseline=true.
+
+Cross-listings: a row with `duplicate_of: <id>` (Maggie's field; `also_listed_as` is the reverse link) is
+folded into that primary listing as `linked_listings` and not shown or counted separately.
 
 Nothing is invented: every price, grade, value note and field is copied from Maggie's files.
 Car data is never read here (Marketplace cars stay paused).
@@ -44,6 +49,7 @@ FIELDS = [
     "flex", "included_clubs", "n_clubs", "hand", "ask_price", "shipping", "total_est", "currency",
     "url", "link_verified", "seller_type", "location", "distance_mi", "source",
     "value_vs_sim2_max_650", "flags", "price_history", "notes", "rank_exclude",
+    "prior_price", "also_listed_as", "duplicate_of",
     "photos", "image", "image_url",  # only passed through if Maggie ever provides them
 ]
 
@@ -63,6 +69,30 @@ def newest_daily(src: Path) -> Path | None:
             if best is None or k > best[0]:
                 best = (k, Path(f))
     return best[1] if best else None
+
+
+def run_key(ts) -> datetime:
+    try:
+        d = datetime.fromisoformat(str(ts))
+    except ValueError:
+        d = datetime.fromisoformat(str(ts)[:10])
+    if d.tzinfo is None:
+        from zoneinfo import ZoneInfo
+        d = d.replace(tzinfo=ZoneInfo("America/Los_Angeles"))
+    return d
+
+
+def migrate_runs(runs: dict) -> dict:
+    """Old format: runs[YYYY-MM-DD] = {id: snap}. New: runs[run_at] = {"date":..., "listings": {...}}."""
+    prior_out = load(OUT) if OUT.is_file() else {}
+    fixed = {}
+    for k, v in (runs.get("runs") or {}).items():
+        if isinstance(v, dict) and "listings" in v:
+            fixed[k] = v
+            continue
+        at = prior_out.get("updated_at") if prior_out.get("run_date") == k and prior_out.get("updated_at") else f"{k}T00:00:00-08:00"
+        fixed[at] = {"date": k, "listings": v}
+    return {"runs": fixed}
 
 
 def snap(c: dict) -> dict:
@@ -86,11 +116,13 @@ def main() -> int:
 
     cands = [c for c in (wl.get("candidates") or []) if isinstance(c, dict) and c.get("id")]
     by_id = {c["id"]: c for c in cands}
-    # Daily rows override watchlist rows for the same id (they are the newer snapshot of that run).
+    # The persistent watchlist is the source of truth for listing fields; daily rows only fill in
+    # fields (or ids) the watchlist lacks. The daily file supplies ranking order and top-3 reasons.
     for row in (daily.get("ranked_best") or []) + (daily.get("avoid_or_oos") or []):
         if isinstance(row, dict) and row.get("id"):
-            by_id[row["id"]] = {**by_id.get(row["id"], {}), **row}
+            by_id[row["id"]] = {**row, **by_id.get(row["id"], {})}
 
+    avoid_ids = {r["id"] for r in daily.get("avoid_or_oos") or [] if isinstance(r, dict) and r.get("id")}
     ranked_ids = [r["id"] for r in daily.get("ranked_best") or [] if isinstance(r, dict) and r.get("id") in by_id]
     top3 = [t for t in daily.get("top_3") or [] if isinstance(t, dict) and t.get("id") in by_id]
     top_rank = {t["id"]: i + 1 for i, t in enumerate(top3)}
@@ -107,14 +139,35 @@ def main() -> int:
         item["top_reason"] = top_reason.get(i)
         listings.append(item)
 
+    # ---- fold cross-listings (Maggie's duplicate_of) into their primary ----
+    ids_present = {x["id"] for x in listings}
+    linked = []
+    for it in listings:
+        primary = it.get("duplicate_of")
+        if primary and primary in ids_present and primary != it["id"]:
+            linked.append(it)
+    linked_ids = {x["id"] for x in linked}
+    for it in listings:
+        for dup in linked:
+            if dup["duplicate_of"] == it["id"]:
+                it.setdefault("linked_listings", []).append({
+                    k: dup.get(k) for k in ("id", "source", "url", "link_verified", "ask_price", "location",
+                                            "seller_type", "status", "grade")})
+    listings = [x for x in listings if x["id"] not in linked_ids]
+    for it in listings:
+        it["bucket"] = "ranked" if it["ranked"] else ("avoid" if it["id"] in avoid_ids else "other")
+
     # ---- diff vs previous run snapshot ----
-    runs = load(RUNS) if RUNS.is_file() else {"runs": {}}
-    prev_dates = sorted(d for d in runs.get("runs", {}) if d < run_date)
-    prev_date = prev_dates[-1] if prev_dates else None
-    prev = runs["runs"][prev_date] if prev_date else {}
+    runs = migrate_runs(load(RUNS)) if RUNS.is_file() else {"runs": {}}
+    run_at = daily.get("run_at") or wl.get("updated_at") or f"{run_date}T00:00:00-08:00"
+    me = run_key(run_at)
+    earlier = sorted((k for k in runs["runs"] if run_key(k) < me), key=run_key)
+    prev_date = earlier[-1] if earlier else None
+    prev = runs["runs"][prev_date]["listings"] if prev_date else {}
     curr = {c["id"]: snap(c) for c in listings}
 
-    diff = {"baseline": prev_date is None, "prev_run": prev_date, "run": run_date,
+    diff = {"baseline": prev_date is None, "prev_run": prev_date, "run": run_at, "run_date": run_date,
+            "linked_cross_listings": [[x["duplicate_of"], x["id"]] for x in linked],
             "new": [], "price_changes": [], "status_changes": [], "grade_changes": [], "dropped": []}
     for i, s in curr.items():
         p = prev.get(i)
@@ -138,8 +191,8 @@ def main() -> int:
     for it in listings:
         it["changes"] = [] if diff["baseline"] else change_by_id.get(it["id"], [])
 
-    runs.setdefault("runs", {})[run_date] = curr
-    for d in sorted(runs["runs"])[:-KEEP_RUNS]:
+    runs["runs"][run_at] = {"date": run_date, "listings": curr}
+    for d in sorted(runs["runs"], key=run_key)[:-KEEP_RUNS]:
         del runs["runs"][d]
 
     grade_counts = {g: sum(1 for x in listings if x.get("grade") == g) for g in GRADES}
@@ -156,7 +209,10 @@ def main() -> int:
         "sources_not_checked": daily.get("sources_not_checked") or wl.get("sources_not_checked_or_blocked"),
         "run_notes": daily.get("notes"),
         "top_3": [t["id"] for t in top3],
-        "counts": {"total": len(listings), "ranked": len(ranked_ids), "other": len(listings) - len(ranked_ids),
+        "counts": {"total": len(listings), "ranked": sum(1 for x in listings if x["bucket"] == "ranked"),
+                   "other": sum(1 for x in listings if x["bucket"] == "other"),
+                   "avoid": sum(1 for x in listings if x["bucket"] == "avoid"),
+                   "linked_cross_listings": len(linked), "source_rows": len(by_id),
                    "by_grade": grade_counts},
         "diff": diff,
         "listings": listings,
@@ -166,7 +222,8 @@ def main() -> int:
     RUNS.write_text(json.dumps(runs, indent=2, ensure_ascii=False) + "\n")
     print(f"==> Golf irons: {len(listings)} listings ({len(ranked_ids)} ranked) from {out['daily_file']}; "
           f"grades {grade_counts}; diff vs {prev_date or 'none (baseline)'}: new {len(diff['new'])}, "
-          f"price {len(diff['price_changes'])}, status {len(diff['status_changes'])}, dropped {len(diff['dropped'])}")
+          f"price {len(diff['price_changes'])}, status {len(diff['status_changes'])}, dropped {len(diff['dropped'])}; "
+          f"cross-listings folded: {diff['linked_cross_listings']}")
     return 0
 
 

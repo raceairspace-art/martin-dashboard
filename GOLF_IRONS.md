@@ -6,9 +6,12 @@ no car data is read or published. Golf Irons is independent of that switch.
 - Sources (read-only): `/workspace/golf-irons/watchlist.json` and the newest `/workspace/golf-irons/daily-YYYY-MM-DD.json`.
 - `scripts/ingest_golf_irons.py` writes `data/marketplace/golf-irons.json` (listings in Maggie's ranked order,
   top 3 with her reasons, grade counts, run notes, diff) and `data/marketplace/golf-irons-runs.json` (per-run snapshots).
-- Diff on id + price + status against the snapshot of the most recent *earlier* run date
-  (new, price changes, status changes, grade changes, dropped). Re-running on the same day is idempotent.
-  The first run (2026-11-29) is the baseline.
+- Diff on id + price + status against the snapshot of the most recent *earlier* run (keyed by the daily
+  file's `run_at`): new, price changes, status changes, grade changes, dropped. Rebuilding the same run is
+  idempotent; a same-date rerun by Maggie (new `run_at`) diffs against the earlier run that day; the next
+  day's run diffs against the last run of the previous day. The first run (2026-11-29 10:05 PM PT) is the baseline.
+- Cross-listings: a row with Maggie's `duplicate_of: <id>` is folded into that primary as `linked_listings`
+  (the card shows "Same set also listed on …") and is not shown or counted separately.
 - `scripts/build_dist.sh` runs the ingest automatically (non-fatal) and copies the JSON into dist.
 - Nothing is invented: prices, shipping, grades and value notes are Maggie's. The only derived number is
   `$650 − total_est` for the benchmark chip. No photos unless Maggie's data has `photos`/`image_url`.
