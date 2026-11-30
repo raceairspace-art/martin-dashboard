@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T22:05:00-08:00",
-  "watchlist_updated_at": "2026-11-29T22:05:00-08:00",
+  "updated_at": "2026-11-29T22:35:00-08:00",
+  "watchlist_updated_at": "2026-11-29T22:35:00-08:00",
   "daily_file": "daily-2026-11-29.json",
   "run_date": "2026-11-29",
   "search_base": "Las Vegas, NV",
@@ -44,11 +44,10 @@
     "2nd Swing model pages and price-sorted iron-set tiles (SIM2 Max, Stealth, Stealth HD, SIM Max, M4, M6, Rogue ST Max / OS, Mavrik / Max, Paradym X, G410/G425/G430, JPX 921/923 HM, T300, Launcher XL)",
     "Global Golf used iron-set catalog and SIM2 Max / Qi / Stealth / Launcher MAX model pages (category ranges; individual used SKUs not fully enumerable)",
     "Play It Again Sports Henderson product pages and national iron-set catalog (Henderson in-stock and OOS items)",
-    "Golf Club Index SIM2 Max live-listing summary (eBay bins as of 2026-11-29) — used only as a lead; eBay item pages did not load"
+    "Golf Club Index SIM2 Max live-listing summary (eBay bins as of 2026-11-29) — used only as a lead; eBay item pages did not load",
+    "Facebook Marketplace and OfferUp Las Vegas (OfferUp ~30 mi) browser sweep at 10:34 PM PT / America/Los_Angeles on 2026-11-29, after sign-in. Listings marked sold/pending were not included. Some OfferUp records are title/price only (not opened)."
   ],
   "sources_not_checked": [
-    "Facebook Marketplace — redirected to login (not checked)",
-    "OfferUp — pages loaded but geo filter failed (results were Wichita/Pretty Prairie, KS, not Las Vegas); treated as not reliably checked for LV",
     "eBay item pages — search/index leads only; curl 403 and WebFetch timeout; no verified eBay listings in the ranked list",
     "Callaway Golf Pre-Owned — curl hit Vercel security checkpoint; WebFetch returned the model page without a usable used-inventory grid",
     "PGA TOUR Superstore — no public pre-owned iron catalog found (trade-in page only)",
@@ -61,161 +60,180 @@
     "Play It Again Sports Henderson Cobra AIR-X $349.99 and LH Mavrik 5-AW $349.99 product pages exist but are Out of Stock.",
     "eBay had promising SIM2 Max bins on Golf Club Index (from $364.29 / $392.97) but item pages could not be opened (403/timeout) and are not in the ranked list.",
     "2nd Swing complete SIM2 Max sets in typical 5-PW or 6-PW+AW makeup started around $487.99 and were mostly $530-$570, i.e. stretch or near the new $650 benchmark.",
-    "Facebook Marketplace not checked (login). OfferUp not reliably checked (wrong geography)."
+    "Facebook Marketplace not checked (login). OfferUp not reliably checked (wrong geography).",
+    "Updated 10:35 PM PT after a 10:34 PM PT Facebook Marketplace and OfferUp Las Vegas browser sweep (user signed in). Facebook and OfferUp are now checked for this date.",
+    "New local #1 is a $300 firm TaylorMade SIM MAX OS 9-piece (fb-2213590446250340). A local $500 SIM 2 MAX (fb-1141353655473232) is Fair only until club makeup is confirmed.",
+    "Cobra MAX $200 is listed on both Facebook and OfferUp; ranked once (Facebook id) and cross-linked."
   ],
   "top_3": [
-    "cl-playadelrey-stealth-i7gaAdKHMWN6E8mTp3ZdVY",
-    "2s-mavrik-d-72648877343",
-    "2s-mavrik-d-82649231661"
+    "fb-2213590446250340",
+    "fb-2380661002706575",
+    "ou-ce64fbdd-8d50-3983-922e-dbba4f280438"
   ],
   "counts": {
-    "total": 22,
-    "ranked": 15,
-    "other": 7,
+    "total": 45,
+    "ranked": 18,
+    "other": 19,
+    "avoid": 8,
+    "linked_cross_listings": 1,
+    "source_rows": 46,
     "by_grade": {
-      "EXCEPTIONAL": 0,
-      "STRONG": 3,
-      "FAIR": 11,
-      "WEAK": 6,
-      "AVOID": 2
+      "EXCEPTIONAL": 1,
+      "STRONG": 5,
+      "FAIR": 18,
+      "WEAK": 18,
+      "AVOID": 3
     }
   },
   "diff": {
-    "baseline": true,
-    "prev_run": null,
-    "run": "2026-11-29",
+    "baseline": false,
+    "prev_run": "2026-11-29T22:05:00-08:00",
+    "run": "2026-11-29T22:35:00-08:00",
+    "run_date": "2026-11-29",
+    "linked_cross_listings": [
+      [
+        "fb-2380661002706575",
+        "ou-51a6304e-0a03-3030-85d9-df61751b4160"
+      ]
+    ],
     "new": [
       {
-        "id": "cl-playadelrey-stealth-i7gaAdKHMWN6E8mTp3ZdVY",
-        "model": "TaylorMade Stealth",
-        "ask_price": 400,
+        "id": "fb-2213590446250340",
+        "model": "TaylorMade SIM MAX OS",
+        "ask_price": 300,
+        "grade": "EXCEPTIONAL"
+      },
+      {
+        "id": "fb-2380661002706575",
+        "model": "Cobra MAX",
+        "ask_price": 200,
         "grade": "STRONG"
       },
       {
-        "id": "2s-mavrik-d-72648877343",
-        "model": "Callaway Mavrik",
-        "ask_price": 419.99,
+        "id": "ou-ce64fbdd-8d50-3983-922e-dbba4f280438",
+        "model": "Titleist AP1",
+        "ask_price": 200,
         "grade": "STRONG"
       },
       {
-        "id": "2s-mavrik-d-82649231661",
-        "model": "Callaway Mavrik",
-        "ask_price": 449.99,
-        "grade": "STRONG"
-      },
-      {
-        "id": "2s-mavrik-d-92649510812",
-        "model": "Callaway Mavrik",
-        "ask_price": 449.99,
-        "grade": "FAIR"
-      },
-      {
-        "id": "2s-sim2max-d-82649239005",
-        "model": "TaylorMade SIM2 Max",
-        "ask_price": 487.99,
-        "grade": "FAIR"
-      },
-      {
-        "id": "2s-g410-d-82649172792",
-        "model": "Ping G410",
-        "ask_price": 497.99,
-        "grade": "FAIR"
-      },
-      {
-        "id": "2s-launcherxl-d-92649624453",
-        "model": "Cleveland Launcher XL",
-        "ask_price": 515.99,
-        "grade": "FAIR"
-      },
-      {
-        "id": "2s-sim2max-d-52648555609",
-        "model": "TaylorMade SIM2 Max",
-        "ask_price": 536.99,
-        "grade": "FAIR"
-      },
-      {
-        "id": "cl-anaheim-rogue-st-max-5pirwmMqxLuWiRnYVaSPBE",
-        "model": "Callaway Rogue ST Max",
+        "id": "fb-1141353655473232",
+        "model": "TaylorMade SIM 2 MAX",
         "ask_price": 500,
         "grade": "FAIR"
       },
       {
-        "id": "cl-lv-fullset-gZfFPC1WvY7NNtWM4NszK5",
-        "model": "Mixed complete bag: MacGregor VIP irons + Callaway X460 woods",
-        "ask_price": 325,
+        "id": "fb-1458370575815085",
+        "model": "Callaway Strata Plus 12-piece set",
+        "ask_price": 250,
         "grade": "FAIR"
       },
       {
-        "id": "cl-lv-adams-complete-tauvLjYRZsDBRFgQLiiS2f",
-        "model": "Adams A70S hybrid-iron combo + mixed woods (complete bag)",
+        "id": "ou-e5cfd504-6d03-387a-8dcc-abf0eb93f834",
+        "model": "King Cobra 3-PW + wedges + stand bag",
+        "ask_price": 90,
+        "grade": "FAIR"
+      },
+      {
+        "id": "ou-01f426c8-7ea3-394d-bf66-89a84a56786d",
+        "model": "Callaway Strata 6-PW",
+        "ask_price": 180,
+        "grade": "FAIR"
+      },
+      {
+        "id": "fb-1221162170313153",
+        "model": "Complete Cobra bag (AMP Cell woods, S3 irons) + Scotty Cameron putter",
+        "ask_price": 550,
+        "grade": "FAIR"
+      },
+      {
+        "id": "fb-1127990920037041",
+        "model": "Callaway Diablo Forged (14-club complete set)",
+        "ask_price": 475,
+        "grade": "WEAK"
+      },
+      {
+        "id": "fb-2198060107868737",
+        "model": "Ping irons (model UNKNOWN) in a Titleist bag, with Ping putter, King Cobra driver, Big Bertha 3W",
+        "ask_price": 500,
+        "grade": "WEAK"
+      },
+      {
+        "id": "fb-1419671220155963",
+        "model": "Ping i525",
+        "ask_price": 600,
+        "grade": "WEAK"
+      },
+      {
+        "id": "fb-1354676193349801",
+        "model": "Mizuno T-Zoid MX-15 irons + Mizuno MP-T 52/56 + Vokey 60",
         "ask_price": 300,
+        "grade": "WEAK"
+      },
+      {
+        "id": "fb-1912326083472407",
+        "model": "TaylorMade P760",
+        "ask_price": 500,
+        "grade": "WEAK"
+      },
+      {
+        "id": "ou-99adffa6-da24-3cb5-9ee7-d82b51fa3d09",
+        "model": "Wilson Staff Pi5",
+        "ask_price": 150,
+        "grade": "WEAK"
+      },
+      {
+        "id": "ou-bb83fb82-efee-3dae-8ec8-16ab157245d3",
+        "model": "TaylorMade RAC (2-PW + 54/60, Nike bag)",
+        "ask_price": 350,
         "grade": "FAIR"
       },
       {
-        "id": "cl-lv-ftibrid-rAiAkcT3N61PYxyPKTGyBj",
-        "model": "Callaway FT-i-Brid",
-        "ask_price": 290,
-        "grade": "FAIR"
-      },
-      {
-        "id": "cl-lv-g425-4qV8S7rhBTowu6BPG4pHP8",
-        "model": "Ping G425",
-        "ask_price": 625,
+        "id": "ou-db31d0a0-5c35-375e-b945-4865d41d7feb",
+        "model": "Unbranded 7 chrome irons",
+        "ask_price": 300,
         "grade": "WEAK"
       },
       {
-        "id": "pias-hv-nike-sasquatch-S000069195",
-        "model": "Nike Sasquatch Machspeed",
-        "ask_price": 279.99,
+        "id": "ou-3e34f589-0d3d-3569-9929-0ed40009b188",
+        "model": "Complete set with bag (brand UNKNOWN)",
+        "ask_price": 80,
         "grade": "WEAK"
       },
       {
-        "id": "gg-sim2max-used-from-55499",
-        "model": "TaylorMade SIM2 Max",
-        "ask_price": 554.99,
+        "id": "ou-07c688ae-5e04-32aa-a2e0-7b5cfe7e86d5",
+        "model": "Graphite irons (brand UNKNOWN)",
+        "ask_price": 150,
         "grade": "WEAK"
       },
       {
-        "id": "cl-winnetka-stealth-heads-2rUMresEEwgHtahhHpQAhA",
-        "model": "TaylorMade Stealth",
-        "ask_price": 199,
-        "grade": "AVOID"
+        "id": "ou-1bafad3c-9c2d-3ffe-8f25-18acede391b4",
+        "model": "Ping Eye 2",
+        "ask_price": 220,
+        "grade": "WEAK"
       },
       {
-        "id": "cl-lv-clone-ap3-4NDZ5r5yjZfZKg9UcNxDgE",
-        "model": "Clone Titleist AP3 718",
-        "ask_price": 275,
-        "grade": "AVOID"
+        "id": "ou-873c01e1-7e1d-3bb2-9fb8-be8d068aa9c8",
+        "model": "Ping Eye 2",
+        "ask_price": 110,
+        "grade": "WEAK"
       },
       {
-        "id": "cl-lacanada-simmax-missing9-ba1XkYNZMTYX6RuxiXi4dU",
-        "model": "TaylorMade SIM Max",
+        "id": "ou-8bd90c42-162d-3066-969c-338868bf30fc",
+        "model": "Ping Eye 2",
         "ask_price": 200,
         "grade": "WEAK"
       },
       {
-        "id": "pias-hv-cobra-airx-S000053880-oos",
-        "model": "Cobra AIR-X",
-        "ask_price": 349.99,
-        "grade": "WEAK"
-      },
-      {
-        "id": "pias-hv-mavrik-lh-S000067234-oos",
-        "model": "Callaway Mavrik",
-        "ask_price": 349.99,
-        "grade": "WEAK"
-      },
-      {
-        "id": "ebay-137956753621-unverified",
-        "model": "TaylorMade SIM2 Max",
-        "ask_price": 392.97,
+        "id": "ou-d4e9e0bd-89e2-3377-9704-7058070d67f5",
+        "model": "Ping G10",
+        "ask_price": 120,
         "grade": "FAIR"
       },
       {
-        "id": "ebay-128205954070-unverified",
-        "model": "TaylorMade SIM2 Max",
-        "ask_price": 364.29,
-        "grade": "FAIR"
+        "id": "ou-497c17db-6ca5-3e2f-a996-4bf7dffc3bd9",
+        "model": "Callaway Paradym AI Smoke",
+        "ask_price": 700,
+        "grade": "AVOID"
       }
     ],
     "price_changes": [],
@@ -224,6 +242,167 @@
     "dropped": []
   },
   "listings": [
+    {
+      "id": "fb-2213590446250340",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "EXCEPTIONAL",
+      "model": "TaylorMade SIM MAX OS",
+      "year": "UNKNOWN",
+      "condition": "Used, good; sole scratch on a wedge",
+      "shafts": "Regular flex; material UNKNOWN",
+      "flex": "Regular",
+      "included_clubs": "9-piece 4-PW + AW + SW",
+      "n_clubs": 9,
+      "hand": "UNKNOWN",
+      "ask_price": 300,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 300,
+      "currency": "USD",
+      "url": "https://www.facebook.com/marketplace/item/2213590446250340/",
+      "link_verified": true,
+      "seller_type": "private",
+      "location": "Las Vegas, NV",
+      "distance_mi": null,
+      "source": "facebook",
+      "value_vs_sim2_max_650": "Local 9-club oversized SIM Max OS (more forgiving than standard SIM/SIM2 Max) at $300 firm, under the $350 excellent band and ~54% under $650 new SIM2 Max. Complete long-iron-through-wedges makeup. Best local value in this sweep, pending hand confirmation.",
+      "flags": [
+        "hand UNKNOWN",
+        "shaft material UNKNOWN",
+        "price is firm",
+        "sole scratch on a wedge"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 300,
+          "shipping": "UNKNOWN"
+        }
+      ],
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Winn grips. Not sold/pending at sweep time.",
+      "rank": 1,
+      "ranked": true,
+      "top_rank": 1,
+      "top_reason": "Local TaylorMade SIM MAX OS 9-piece (4-PW+AW+SW) at $300 firm — oversized, more forgiving than standard SIM2 Max, under the $350 excellent band, and about 54% under the $650 new benchmark. Confirm handedness.",
+      "bucket": "ranked",
+      "changes": [
+        "new"
+      ]
+    },
+    {
+      "id": "fb-2380661002706575",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "STRONG",
+      "model": "Cobra MAX",
+      "year": "UNKNOWN",
+      "condition": "UNKNOWN",
+      "shafts": "Steel irons, graphite hybrids; flex regular",
+      "flex": "Regular",
+      "included_clubs": "RH 4H, 5H, 6H, 7, 8, PW, GW (no 9-iron)",
+      "n_clubs": 7,
+      "hand": "Right",
+      "ask_price": 200,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 200,
+      "currency": "USD",
+      "url": "https://www.facebook.com/marketplace/item/2380661002706575/",
+      "link_verified": true,
+      "seller_type": "private",
+      "location": "UNKNOWN (Facebook city blank; same set listed on OfferUp in Las Vegas)",
+      "distance_mi": null,
+      "source": "facebook",
+      "value_vs_sim2_max_650": "Super game-improvement Cobra MAX hybrid-iron set at $200, well under the $350 excellent band and ~69% under $650. Beginner-friendly (hybrids in place of long irons). Missing the 9-iron is a real gap, but the price and local OfferUp confirm still make this a Strong value.",
+      "flags": [
+        "no 9-iron",
+        "Facebook city blank — location taken from the OfferUp duplicate",
+        "condition UNKNOWN",
+        "year UNKNOWN"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 200,
+          "shipping": "UNKNOWN"
+        }
+      ],
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Duplicate of OfferUp 51a6304e-0a03-3030-85d9-df61751b4160 (Las Vegas). Not sold/pending at sweep time.",
+      "also_listed_as": [
+        "ou-51a6304e-0a03-3030-85d9-df61751b4160"
+      ],
+      "rank": 2,
+      "ranked": true,
+      "top_rank": 2,
+      "top_reason": "Local Cobra MAX super-GI hybrid-iron set at $200 (also on OfferUp: ou-51a6304e-0a03-3030-85d9-df61751b4160). Beginner-friendly, well under $350; missing the 9-iron is the main caveat.",
+      "linked_listings": [
+        {
+          "id": "ou-51a6304e-0a03-3030-85d9-df61751b4160",
+          "source": "offerup",
+          "url": "https://offerup.com/item/detail/51a6304e-0a03-3030-85d9-df61751b4160",
+          "link_verified": true,
+          "ask_price": 200,
+          "location": "Las Vegas, NV",
+          "seller_type": "private",
+          "status": "active",
+          "grade": "STRONG"
+        }
+      ],
+      "bucket": "ranked",
+      "changes": [
+        "new"
+      ]
+    },
+    {
+      "id": "ou-ce64fbdd-8d50-3983-922e-dbba4f280438",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "STRONG",
+      "model": "Titleist AP1",
+      "year": "UNKNOWN",
+      "condition": "Great condition",
+      "shafts": "UNKNOWN",
+      "flex": "UNKNOWN",
+      "included_clubs": "5-PW + W wedge, plus a 4-iron head (no 4-iron shaft)",
+      "n_clubs": 7,
+      "hand": "UNKNOWN",
+      "ask_price": 200,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 200,
+      "currency": "USD",
+      "url": "https://offerup.com/item/detail/ce64fbdd-8d50-3983-922e-dbba4f280438",
+      "link_verified": true,
+      "seller_type": "private",
+      "location": "Henderson, NV",
+      "distance_mi": null,
+      "source": "offerup",
+      "value_vs_sim2_max_650": "Local game-improvement Titleist AP1 at $200 (excellent-price band, ~69% under $650) in great condition, 5-PW plus a gap/W wedge. Generation and shafts are UNKNOWN, and the 4-iron is a head only, but this is still a Strong local GI value.",
+      "flags": [
+        "AP1 generation UNKNOWN",
+        "shafts UNKNOWN",
+        "hand UNKNOWN",
+        "4-iron is a head only",
+        "Golf Pride MC4 Plus grips"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 200,
+          "shipping": "UNKNOWN"
+        }
+      ],
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Golf Pride MC4 Plus grips.",
+      "rank": 3,
+      "ranked": true,
+      "top_rank": 3,
+      "top_reason": "Henderson Titleist AP1 game-improvement 5-PW+W at $200 in great condition — excellent-price local GI. Generation and shafts are UNKNOWN, and the 4-iron is a head only.",
+      "bucket": "ranked",
+      "changes": [
+        "new"
+      ]
+    },
     {
       "id": "cl-playadelrey-stealth-i7gaAdKHMWN6E8mTp3ZdVY",
       "first_seen": "2026-11-29",
@@ -263,10 +442,11 @@
         }
       ],
       "notes": "Ad posted 2026-10-31 11:43 AM PT. Standard length and lie, original grips in good condition. Page loaded 200 on 2026-11-29.",
-      "rank": 1,
+      "rank": 4,
       "ranked": true,
-      "top_rank": 1,
-      "top_reason": "Newest comparable GI (2022 Stealth) in a 7-club 5-AW, regular 80g, $400 vs $650 new SIM2 Max — best raw value, if you will go to Playa del Rey or can arrange shipping; shaft model and handedness are not stated.",
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "ranked",
       "changes": []
     },
     {
@@ -306,10 +486,11 @@
         }
       ],
       "notes": "",
-      "rank": 2,
+      "rank": 5,
       "ranked": true,
-      "top_rank": 2,
-      "top_reason": "Complete 7-club 2020 Callaway Mavrik 5-PW+AW, regular steel, $419.99 from 2nd Swing with a verified page — best shippable complete set, discounted for Below Average cosmetics and a chip on the 7-iron.",
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "ranked",
       "changes": []
     },
     {
@@ -348,11 +529,60 @@
         }
       ],
       "notes": "",
-      "rank": 3,
+      "rank": 6,
       "ranked": true,
-      "top_rank": 3,
-      "top_reason": "Cleaner Average-condition Mavrik 6-PW+AW with beginner-friendly KBS Max 80 regular steel at $449.99; one fewer long iron than the 5-PW+AW set but better cosmetics.",
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "ranked",
       "changes": []
+    },
+    {
+      "id": "fb-1141353655473232",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "FAIR",
+      "model": "TaylorMade SIM 2 MAX",
+      "year": "UNKNOWN",
+      "condition": "Used, like new; new Golf Pride grips",
+      "shafts": "KBS Max MT 85g steel",
+      "flex": "Stiff",
+      "included_clubs": "UNKNOWN",
+      "n_clubs": null,
+      "hand": "UNKNOWN",
+      "ask_price": 500,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 500,
+      "currency": "USD",
+      "url": "https://www.facebook.com/marketplace/item/1141353655473232/",
+      "link_verified": true,
+      "seller_type": "private",
+      "location": "Las Vegas, NV",
+      "distance_mi": null,
+      "source": "facebook",
+      "value_vs_sim2_max_650": "Exact target model, local, like-new cosmetics, stock KBS Max MT 85 stiff, $500 (~23% under $650). Stretch price is reasonable IF this is a complete set, but included clubs are UNKNOWN, so it is not graded Strong until makeup is confirmed.",
+      "flags": [
+        "included clubs UNKNOWN",
+        "hand UNKNOWN",
+        "year UNKNOWN",
+        "stiff flex (unfitted)"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 500,
+          "shipping": "UNKNOWN"
+        }
+      ],
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Not sold/pending at sweep time.",
+      "rank": 7,
+      "ranked": true,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "ranked",
+      "changes": [
+        "new"
+      ]
     },
     {
       "id": "2s-mavrik-d-92649510812",
@@ -391,10 +621,11 @@
         }
       ],
       "notes": "",
-      "rank": 4,
+      "rank": 8,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
+      "bucket": "ranked",
       "changes": []
     },
     {
@@ -435,10 +666,11 @@
         }
       ],
       "notes": "",
-      "rank": 5,
+      "rank": 9,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
+      "bucket": "ranked",
       "changes": []
     },
     {
@@ -479,10 +711,11 @@
         }
       ],
       "notes": "",
-      "rank": 6,
+      "rank": 10,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
+      "bucket": "ranked",
       "changes": []
     },
     {
@@ -524,54 +757,11 @@
         }
       ],
       "notes": "",
-      "rank": 7,
+      "rank": 11,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
-      "changes": []
-    },
-    {
-      "id": "2s-sim2max-d-52648555609",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
-      "status": "active",
-      "grade": "FAIR",
-      "model": "TaylorMade SIM2 Max",
-      "year": 2021,
-      "condition": "Average",
-      "shafts": "Mitsubishi MMT 105 graphite",
-      "flex": "Stiff",
-      "included_clubs": "6-PW, AW",
-      "n_clubs": 6,
-      "hand": "Right",
-      "ask_price": 536.99,
-      "shipping": "Tiles show Ships in 1 Business Day with a free-shipping badge; shipping not separately itemized",
-      "total_est": 536.99,
-      "currency": "USD",
-      "url": "https://www.2ndswing.com/golf-clubs/iron-sets/taylormade-sim2-max-iron-set/right-handed-stiff-graphite-37dot5in-d-52648555609",
-      "link_verified": true,
-      "seller_type": "retailer (2nd Swing)",
-      "location": "2nd Swing (ships; store UNKNOWN on tile)",
-      "distance_mi": null,
-      "source": "2nd Swing",
-      "value_vs_sim2_max_650": "Exact model, 6-club 6-PW+AW, $536.99 is ~17% under $650 and in the stretch-only zone. Aftermarket/alt MMT 105 stiff graphite; no 5-iron. Value is only modest vs a new $650 SIM2 Max.",
-      "flags": [
-        "stretch price",
-        "stiff flex",
-        "no 5-iron"
-      ],
-      "price_history": [
-        {
-          "date": "2026-11-29",
-          "price": 536.99,
-          "shipping": "Tiles show Ships in 1 Business Day with a free-shipping badge; shipping not separately itemized"
-        }
-      ],
-      "notes": "",
-      "rank": 8,
-      "ranked": true,
-      "top_rank": null,
-      "top_reason": null,
+      "bucket": "ranked",
       "changes": []
     },
     {
@@ -613,11 +803,104 @@
         }
       ],
       "notes": "Golf Pride MCC +4 midsize grips. Casual golfer, bought new, played about a year. Page loaded 200.",
-      "rank": 9,
+      "rank": 12,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
+      "bucket": "ranked",
       "changes": []
+    },
+    {
+      "id": "2s-sim2max-d-52648555609",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "FAIR",
+      "model": "TaylorMade SIM2 Max",
+      "year": 2021,
+      "condition": "Average",
+      "shafts": "Mitsubishi MMT 105 graphite",
+      "flex": "Stiff",
+      "included_clubs": "6-PW, AW",
+      "n_clubs": 6,
+      "hand": "Right",
+      "ask_price": 536.99,
+      "shipping": "Tiles show Ships in 1 Business Day with a free-shipping badge; shipping not separately itemized",
+      "total_est": 536.99,
+      "currency": "USD",
+      "url": "https://www.2ndswing.com/golf-clubs/iron-sets/taylormade-sim2-max-iron-set/right-handed-stiff-graphite-37dot5in-d-52648555609",
+      "link_verified": true,
+      "seller_type": "retailer (2nd Swing)",
+      "location": "2nd Swing (ships; store UNKNOWN on tile)",
+      "distance_mi": null,
+      "source": "2nd Swing",
+      "value_vs_sim2_max_650": "Exact model, 6-club 6-PW+AW, $536.99 is ~17% under $650 and in the stretch-only zone. Aftermarket/alt MMT 105 stiff graphite; no 5-iron. Value is only modest vs a new $650 SIM2 Max.",
+      "flags": [
+        "stretch price",
+        "stiff flex",
+        "no 5-iron"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 536.99,
+          "shipping": "Tiles show Ships in 1 Business Day with a free-shipping badge; shipping not separately itemized"
+        }
+      ],
+      "notes": "",
+      "rank": 13,
+      "ranked": true,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "ranked",
+      "changes": []
+    },
+    {
+      "id": "fb-1458370575815085",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "FAIR",
+      "model": "Callaway Strata Plus 12-piece set",
+      "year": "UNKNOWN",
+      "condition": "New in wrap",
+      "shafts": "UNKNOWN",
+      "flex": "UNKNOWN",
+      "included_clubs": "12-piece (exact clubs UNKNOWN)",
+      "n_clubs": 12,
+      "hand": "UNKNOWN",
+      "ask_price": 250,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 250,
+      "currency": "USD",
+      "url": "https://www.facebook.com/marketplace/item/1458370575815085/",
+      "link_verified": true,
+      "seller_type": "private",
+      "location": "North Las Vegas, NV",
+      "distance_mi": null,
+      "source": "facebook",
+      "value_vs_sim2_max_650": "New-in-wrap beginner box set at $250 (excellent-price band). Useful as a cheap complete starter, but Strata is not a SIM2 Max-comparable GI iron set; included-club and shaft details are UNKNOWN.",
+      "flags": [
+        "box/starter set, not a named GI comparable",
+        "club makeup UNKNOWN",
+        "shafts/flex/hand UNKNOWN"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 250,
+          "shipping": "UNKNOWN"
+        }
+      ],
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Not sold/pending at sweep time.",
+      "rank": 14,
+      "ranked": true,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "ranked",
+      "changes": [
+        "new"
+      ]
     },
     {
       "id": "cl-lv-fullset-gZfFPC1WvY7NNtWM4NszK5",
@@ -657,11 +940,59 @@
         }
       ],
       "notes": "Posted 2026-11-10 11:45 PM PT. Page loaded 200.",
-      "rank": 10,
+      "rank": 15,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
+      "bucket": "ranked",
       "changes": []
+    },
+    {
+      "id": "ou-e5cfd504-6d03-387a-8dcc-abf0eb93f834",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "FAIR",
+      "model": "King Cobra 3-PW + wedges + stand bag",
+      "year": "UNKNOWN",
+      "condition": "UNKNOWN",
+      "shafts": "UNKNOWN",
+      "flex": "UNKNOWN",
+      "included_clubs": "3-PW + wedges + stand bag (wedge makeup UNKNOWN)",
+      "n_clubs": null,
+      "hand": "UNKNOWN",
+      "ask_price": 90,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 90,
+      "currency": "USD",
+      "url": "https://offerup.com/item/detail/e5cfd504-6d03-387a-8dcc-abf0eb93f834",
+      "link_verified": false,
+      "seller_type": "private",
+      "location": "Las Vegas, NV",
+      "distance_mi": null,
+      "source": "offerup",
+      "value_vs_sim2_max_650": "Very cheap local King Cobra iron set with wedges and a stand bag at $90. Fair as a low-cost starter kit only; it is an older line, and this record is title/price only, so shafts, hand, condition, and exact wedges are UNKNOWN.",
+      "flags": [
+        "title/price only — listing not opened",
+        "older King Cobra",
+        "shafts/hand/condition UNKNOWN"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 90,
+          "shipping": "UNKNOWN"
+        }
+      ],
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Title and price only; listing was not opened.",
+      "rank": 16,
+      "ranked": true,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "ranked",
+      "changes": [
+        "new"
+      ]
     },
     {
       "id": "cl-lv-adams-complete-tauvLjYRZsDBRFgQLiiS2f",
@@ -701,11 +1032,59 @@
         }
       ],
       "notes": "Posted 2026-08-27 5:15 AM PT. Page loaded 200.",
-      "rank": 11,
+      "rank": 17,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
+      "bucket": "ranked",
       "changes": []
+    },
+    {
+      "id": "ou-01f426c8-7ea3-394d-bf66-89a84a56786d",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "FAIR",
+      "model": "Callaway Strata 6-PW",
+      "year": "UNKNOWN",
+      "condition": "Barely used",
+      "shafts": "UNKNOWN",
+      "flex": "UNKNOWN",
+      "included_clubs": "6-PW",
+      "n_clubs": 5,
+      "hand": "UNKNOWN",
+      "ask_price": 180,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 180,
+      "currency": "USD",
+      "url": "https://offerup.com/item/detail/01f426c8-7ea3-394d-bf66-89a84a56786d",
+      "link_verified": true,
+      "seller_type": "private",
+      "location": "Las Vegas, NV",
+      "distance_mi": null,
+      "source": "offerup",
+      "value_vs_sim2_max_650": "Cheap barely-used starter irons at $180, but this is a short 5-club Strata box set, not a SIM2 Max-comparable GI set.",
+      "flags": [
+        "box/starter set",
+        "short set (6-PW only)",
+        "shafts/flex/hand UNKNOWN"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 180,
+          "shipping": "UNKNOWN"
+        }
+      ],
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles).",
+      "rank": 18,
+      "ranked": true,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "ranked",
+      "changes": [
+        "new"
+      ]
     },
     {
       "id": "cl-lv-ftibrid-rAiAkcT3N61PYxyPKTGyBj",
@@ -746,10 +1125,11 @@
         }
       ],
       "notes": "Posted 2026-08-20 9:43 AM PT. Page loaded 200.",
-      "rank": 12,
-      "ranked": true,
+      "rank": null,
+      "ranked": false,
       "top_rank": null,
       "top_reason": null,
+      "bucket": "other",
       "changes": []
     },
     {
@@ -790,10 +1170,11 @@
         }
       ],
       "notes": "Posted 2026-10-11 1:29 PM PT. Page loaded 200. Black dot.",
-      "rank": 13,
-      "ranked": true,
+      "rank": null,
+      "ranked": false,
       "top_rank": null,
       "top_reason": null,
+      "bucket": "other",
       "changes": []
     },
     {
@@ -834,10 +1215,11 @@
         }
       ],
       "notes": "Confirmed instock=$279.99 on 2026-11-29. Local pickup available.",
-      "rank": 14,
-      "ranked": true,
+      "rank": null,
+      "ranked": false,
       "top_rank": null,
       "top_reason": null,
+      "bucket": "other",
       "changes": []
     },
     {
@@ -878,10 +1260,11 @@
         }
       ],
       "notes": "New on the same page $649.99. Used Value $554.99. Page loaded 200.",
-      "rank": 15,
-      "ranked": true,
+      "rank": null,
+      "ranked": false,
       "top_rank": null,
       "top_reason": null,
+      "bucket": "other",
       "changes": []
     },
     {
@@ -926,6 +1309,7 @@
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
+      "bucket": "avoid",
       "changes": []
     },
     {
@@ -969,6 +1353,7 @@
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
+      "bucket": "avoid",
       "changes": []
     },
     {
@@ -1014,6 +1399,7 @@
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
+      "bucket": "avoid",
       "changes": []
     },
     {
@@ -1058,6 +1444,7 @@
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
+      "bucket": "avoid",
       "changes": []
     },
     {
@@ -1102,6 +1489,7 @@
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
+      "bucket": "avoid",
       "changes": []
     },
     {
@@ -1147,6 +1535,7 @@
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
+      "bucket": "avoid",
       "changes": []
     },
     {
@@ -1192,7 +1581,772 @@
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
+      "bucket": "avoid",
       "changes": []
+    },
+    {
+      "id": "fb-1221162170313153",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "FAIR",
+      "model": "Complete Cobra bag (AMP Cell woods, S3 irons) + Scotty Cameron putter",
+      "year": "UNKNOWN",
+      "condition": "Used, good",
+      "shafts": "5-iron True Temper Lite regular; driver listed as senior; other shafts UNKNOWN",
+      "flex": "Mixed (driver senior; 5-iron regular; others UNKNOWN)",
+      "included_clubs": "Stand bag, AMP Cell driver 12 senior, AMP Cell woods, S3 hybrids, 5-iron TT Lite regular, S3 6-GW; listing text truncated so full makeup UNKNOWN",
+      "n_clubs": null,
+      "hand": "UNKNOWN",
+      "ask_price": 550,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 550,
+      "currency": "USD",
+      "url": "https://www.facebook.com/marketplace/item/1221162170313153/",
+      "link_verified": true,
+      "seller_type": "private",
+      "location": "Las Vegas, NV",
+      "distance_mi": null,
+      "source": "facebook",
+      "value_vs_sim2_max_650": "Complete bag at the $550 stretch cap, and a Scotty Cameron putter (model UNKNOWN) adds residual value. Irons are older Cobra S3 / AMP Cell, not a modern SIM2 Max comparable, and flex is mixed. Value is only fair as a full kit, not as a like-for-like iron set.",
+      "flags": [
+        "listing text truncated",
+        "hand UNKNOWN",
+        "putter model UNKNOWN",
+        "mixed senior/regular flex",
+        "older Cobra models"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 550,
+          "shipping": "UNKNOWN"
+        }
+      ],
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Not sold/pending at sweep time.",
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "other",
+      "changes": [
+        "new"
+      ]
+    },
+    {
+      "id": "fb-1127990920037041",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "WEAK",
+      "model": "Callaway Diablo Forged (14-club complete set)",
+      "year": "UNKNOWN",
+      "condition": "Refurbished",
+      "shafts": "Nippon 1100 steel (irons); woods/hybrid/putter shafts UNKNOWN",
+      "flex": "UNKNOWN",
+      "included_clubs": "RH 14-club: Callaway Diablo Forged 4-PW + AW/SW, Affinity driver, 3W, 5W, hybrid, Top Flite putter, Callaway stand bag",
+      "n_clubs": null,
+      "hand": "Right",
+      "ask_price": 475,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 475,
+      "currency": "USD",
+      "url": "https://www.facebook.com/marketplace/item/1127990920037041/",
+      "link_verified": true,
+      "seller_type": "private",
+      "location": "Henderson, NV",
+      "distance_mi": null,
+      "source": "facebook",
+      "value_vs_sim2_max_650": "Local complete bag at $475, but Diablo Forged irons are less forgiving (forged, not beginner GI) and are a generation behind SIM2 Max. Weak as a comparable; only a maybe as a cheap full bag if the buyer wants forged heads.",
+      "flags": [
+        "forged / less forgiving than the brief",
+        "older model",
+        "refurbished"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 475,
+          "shipping": "UNKNOWN"
+        }
+      ],
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Not sold/pending at sweep time.",
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "other",
+      "changes": [
+        "new"
+      ]
+    },
+    {
+      "id": "fb-2198060107868737",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "WEAK",
+      "model": "Ping irons (model UNKNOWN) in a Titleist bag, with Ping putter, King Cobra driver, Big Bertha 3W",
+      "year": "UNKNOWN",
+      "condition": "UNKNOWN",
+      "shafts": "UNKNOWN",
+      "flex": "UNKNOWN",
+      "included_clubs": "Ping irons 2-PW, Ping putter, King Cobra driver, Big Bertha 3W, Titleist bag; exact iron model UNKNOWN",
+      "n_clubs": null,
+      "hand": "UNKNOWN",
+      "ask_price": 500,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 500,
+      "currency": "USD",
+      "url": "https://www.facebook.com/marketplace/item/2198060107868737/",
+      "link_verified": true,
+      "seller_type": "private",
+      "location": "Las Vegas, NV",
+      "distance_mi": null,
+      "source": "facebook",
+      "value_vs_sim2_max_650": "$500 is too much to pay when the Ping iron model, shafts, and hand are all UNKNOWN. Could be anything from an old Eye 2 to a modern GI set. Not gradable as a SIM2 Max comparable until the model is identified.",
+      "flags": [
+        "Ping iron model UNKNOWN",
+        "shafts UNKNOWN",
+        "hand UNKNOWN",
+        "condition UNKNOWN"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 500,
+          "shipping": "UNKNOWN"
+        }
+      ],
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Not sold/pending at sweep time.",
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "other",
+      "changes": [
+        "new"
+      ]
+    },
+    {
+      "id": "fb-1419671220155963",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "WEAK",
+      "model": "Ping i525",
+      "year": "UNKNOWN",
+      "condition": "Like new",
+      "shafts": "Dynamic Gold 105 R300 steel",
+      "flex": "Regular (R300)",
+      "included_clubs": "4-PW",
+      "n_clubs": 7,
+      "hand": "Right",
+      "ask_price": 600,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 600,
+      "currency": "USD",
+      "url": "https://www.facebook.com/marketplace/item/1419671220155963/",
+      "link_verified": true,
+      "seller_type": "private",
+      "location": "Las Vegas, NV",
+      "distance_mi": null,
+      "source": "facebook",
+      "value_vs_sim2_max_650": "Like-new 7-club 4-PW at $600 OBO, only ~8% under $650. i525 is a player's-distance iron, not a beginner game-improvement set, so it is a weak match to the brief even before price.",
+      "flags": [
+        "player's-distance, not beginner GI",
+        "price near the new SIM2 Max benchmark",
+        "OBO"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 600,
+          "shipping": "UNKNOWN"
+        }
+      ],
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Not sold/pending at sweep time.",
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "other",
+      "changes": [
+        "new"
+      ]
+    },
+    {
+      "id": "fb-1354676193349801",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "WEAK",
+      "model": "Mizuno T-Zoid MX-15 irons + Mizuno MP-T 52/56 + Vokey 60",
+      "year": "UNKNOWN (listing says ~20 years old)",
+      "condition": "UNKNOWN",
+      "shafts": "Dynalite Gold B300 steel",
+      "flex": "UNKNOWN (B300 listed; flex label not stated)",
+      "included_clubs": "MX-15 3-PW, MP-T 52 and 56, Vokey 60",
+      "n_clubs": 11,
+      "hand": "Right",
+      "ask_price": 300,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 300,
+      "currency": "USD",
+      "url": "https://www.facebook.com/marketplace/item/1354676193349801/",
+      "link_verified": true,
+      "seller_type": "private",
+      "location": "North Las Vegas, NV",
+      "distance_mi": null,
+      "source": "facebook",
+      "value_vs_sim2_max_650": "$300 is in the excellent-price band and the wedge package is complete, but the irons are ~20 years old and not a modern SIM2 Max comparable.",
+      "flags": [
+        "~20 years old",
+        "not a modern GI comparable",
+        "condition UNKNOWN"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 300,
+          "shipping": "UNKNOWN"
+        }
+      ],
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Not sold/pending at sweep time.",
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "other",
+      "changes": [
+        "new"
+      ]
+    },
+    {
+      "id": "fb-1912326083472407",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "WEAK",
+      "model": "TaylorMade P760",
+      "year": "UNKNOWN",
+      "condition": "Like new",
+      "shafts": "Dynamic Gold (model/flex UNKNOWN beyond the brand)",
+      "flex": "UNKNOWN",
+      "included_clubs": "UNKNOWN",
+      "n_clubs": null,
+      "hand": "UNKNOWN",
+      "ask_price": 500,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 500,
+      "currency": "USD",
+      "url": "https://www.facebook.com/marketplace/item/1912326083472407/",
+      "link_verified": true,
+      "seller_type": "private",
+      "location": "Las Vegas, NV",
+      "distance_mi": null,
+      "source": "facebook",
+      "value_vs_sim2_max_650": "Like-new P760 at $500 is a player's iron, not a beginner game-improvement set. Wrong category for the brief; included clubs also UNKNOWN.",
+      "flags": [
+        "player's iron, not beginner GI",
+        "included clubs UNKNOWN",
+        "flex UNKNOWN",
+        "hand UNKNOWN"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 500,
+          "shipping": "UNKNOWN"
+        }
+      ],
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Not sold/pending at sweep time.",
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "other",
+      "changes": [
+        "new"
+      ]
+    },
+    {
+      "id": "ou-99adffa6-da24-3cb5-9ee7-d82b51fa3d09",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "WEAK",
+      "model": "Wilson Staff Pi5",
+      "year": "UNKNOWN",
+      "condition": "UNKNOWN",
+      "shafts": "UNKNOWN",
+      "flex": "UNKNOWN",
+      "included_clubs": "4-PW",
+      "n_clubs": 7,
+      "hand": "UNKNOWN",
+      "ask_price": 150,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 150,
+      "currency": "USD",
+      "url": "https://offerup.com/item/detail/99adffa6-da24-3cb5-9ee7-d82b51fa3d09",
+      "link_verified": true,
+      "seller_type": "private",
+      "location": "Las Vegas, NV",
+      "distance_mi": null,
+      "source": "offerup",
+      "value_vs_sim2_max_650": "Dropped from $220 to $150, but Pi5 is a player's iron, not a beginner game-improvement set.",
+      "flags": [
+        "player's iron, not beginner GI",
+        "shafts/flex/hand/condition UNKNOWN",
+        "price drop from $220"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 150,
+          "shipping": "UNKNOWN"
+        }
+      ],
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Prior ask $220.",
+      "rank_exclude": true,
+      "prior_price": 220,
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "other",
+      "changes": [
+        "new"
+      ]
+    },
+    {
+      "id": "ou-bb83fb82-efee-3dae-8ec8-16ab157245d3",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "FAIR",
+      "model": "TaylorMade RAC (2-PW + 54/60, Nike bag)",
+      "year": "UNKNOWN (listing describes as older)",
+      "condition": "UNKNOWN",
+      "shafts": "Stiff (material/model UNKNOWN)",
+      "flex": "Stiff",
+      "included_clubs": "2-PW + 54 and 60 wedges, Nike bag",
+      "n_clubs": 11,
+      "hand": "UNKNOWN",
+      "ask_price": 350,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 350,
+      "currency": "USD",
+      "url": "https://offerup.com/item/detail/bb83fb82-efee-3dae-8ec8-16ab157245d3",
+      "link_verified": true,
+      "seller_type": "private",
+      "location": "UNKNOWN (OfferUp Las Vegas 30-mi sweep; city not specified)",
+      "distance_mi": null,
+      "source": "offerup",
+      "value_vs_sim2_max_650": "Complete older RAC iron-and-wedge set plus bag at $350, at the bottom of the target band. Fair as a full older kit, not as a modern SIM2 Max comparable.",
+      "flags": [
+        "older set",
+        "exact RAC model UNKNOWN",
+        "hand/condition/shaft model UNKNOWN"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 350,
+          "shipping": "UNKNOWN"
+        }
+      ],
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles).",
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "other",
+      "changes": [
+        "new"
+      ]
+    },
+    {
+      "id": "ou-db31d0a0-5c35-375e-b945-4865d41d7feb",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "WEAK",
+      "model": "Unbranded 7 chrome irons",
+      "year": "UNKNOWN",
+      "condition": "UNKNOWN",
+      "shafts": "Black shafts (brand/flex UNKNOWN)",
+      "flex": "UNKNOWN",
+      "included_clubs": "7 chrome irons (makeup UNKNOWN)",
+      "n_clubs": 7,
+      "hand": "UNKNOWN",
+      "ask_price": 300,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 300,
+      "currency": "USD",
+      "url": "https://offerup.com/item/detail/db31d0a0-5c35-375e-b945-4865d41d7feb",
+      "link_verified": true,
+      "seller_type": "private",
+      "location": "UNKNOWN (OfferUp Las Vegas 30-mi sweep; city not specified)",
+      "distance_mi": null,
+      "source": "offerup",
+      "value_vs_sim2_max_650": "Unbranded irons cannot be compared to a $650 SIM2 Max with any confidence. $300 is not cheap enough to overlook the missing brand, model, and makeup.",
+      "flags": [
+        "unbranded / unverifiable",
+        "makeup UNKNOWN",
+        "flex/hand/condition UNKNOWN"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 300,
+          "shipping": "UNKNOWN"
+        }
+      ],
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles).",
+      "rank_exclude": true,
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "other",
+      "changes": [
+        "new"
+      ]
+    },
+    {
+      "id": "ou-3e34f589-0d3d-3569-9929-0ed40009b188",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "WEAK",
+      "model": "Complete set with bag (brand UNKNOWN)",
+      "year": "UNKNOWN",
+      "condition": "UNKNOWN",
+      "shafts": "UNKNOWN",
+      "flex": "UNKNOWN",
+      "included_clubs": "Complete set with bag (exact clubs UNKNOWN)",
+      "n_clubs": null,
+      "hand": "UNKNOWN",
+      "ask_price": 80,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 80,
+      "currency": "USD",
+      "url": "https://offerup.com/item/detail/3e34f589-0d3d-3569-9929-0ed40009b188",
+      "link_verified": false,
+      "seller_type": "private",
+      "location": "Las Vegas, NV",
+      "distance_mi": null,
+      "source": "offerup",
+      "value_vs_sim2_max_650": "$80 is extremely cheap for a complete set with bag, but brand, model, clubs, and condition are all UNKNOWN (title/price only). Not gradable as a comparable until opened.",
+      "flags": [
+        "title/price only — listing not opened",
+        "brand/model UNKNOWN"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 80,
+          "shipping": "UNKNOWN"
+        }
+      ],
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Title and price only; listing was not opened.",
+      "rank_exclude": true,
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "other",
+      "changes": [
+        "new"
+      ]
+    },
+    {
+      "id": "ou-07c688ae-5e04-32aa-a2e0-7b5cfe7e86d5",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "WEAK",
+      "model": "Graphite irons (brand UNKNOWN)",
+      "year": "UNKNOWN",
+      "condition": "UNKNOWN",
+      "shafts": "Graphite (model/flex UNKNOWN)",
+      "flex": "UNKNOWN",
+      "included_clubs": "UNKNOWN",
+      "n_clubs": null,
+      "hand": "UNKNOWN",
+      "ask_price": 150,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 150,
+      "currency": "USD",
+      "url": "https://offerup.com/item/detail/07c688ae-5e04-32aa-a2e0-7b5cfe7e86d5",
+      "link_verified": false,
+      "seller_type": "private",
+      "location": "North Las Vegas, NV",
+      "distance_mi": null,
+      "source": "offerup",
+      "value_vs_sim2_max_650": "Title/price only: graphite irons at $150 with no brand, makeup, or condition. Not comparable until opened.",
+      "flags": [
+        "title/price only — listing not opened",
+        "brand/makeup UNKNOWN"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 150,
+          "shipping": "UNKNOWN"
+        }
+      ],
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Title and price only; listing was not opened.",
+      "rank_exclude": true,
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "other",
+      "changes": [
+        "new"
+      ]
+    },
+    {
+      "id": "ou-1bafad3c-9c2d-3ffe-8f25-18acede391b4",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "WEAK",
+      "model": "Ping Eye 2",
+      "year": "UNKNOWN",
+      "condition": "UNKNOWN",
+      "shafts": "UNKNOWN",
+      "flex": "UNKNOWN",
+      "included_clubs": "UNKNOWN",
+      "n_clubs": null,
+      "hand": "UNKNOWN",
+      "ask_price": 220,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 220,
+      "currency": "USD",
+      "url": "https://offerup.com/item/detail/1bafad3c-9c2d-3ffe-8f25-18acede391b4",
+      "link_verified": false,
+      "seller_type": "private",
+      "location": "Las Vegas, NV",
+      "distance_mi": null,
+      "source": "offerup",
+      "value_vs_sim2_max_650": "Ping Eye 2 at $220 is a classic but decades-old set, not a modern beginner GI comparable to a $650 SIM2 Max. Title/price only; makeup, shafts, and condition are UNKNOWN.",
+      "flags": [
+        "title/price only — listing not opened",
+        "decades-old model",
+        "not a modern GI comparable"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 220,
+          "shipping": "UNKNOWN"
+        }
+      ],
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Title and price only; listing was not opened.",
+      "rank_exclude": true,
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "other",
+      "changes": [
+        "new"
+      ]
+    },
+    {
+      "id": "ou-873c01e1-7e1d-3bb2-9fb8-be8d068aa9c8",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "WEAK",
+      "model": "Ping Eye 2",
+      "year": "UNKNOWN",
+      "condition": "UNKNOWN",
+      "shafts": "UNKNOWN",
+      "flex": "UNKNOWN",
+      "included_clubs": "UNKNOWN",
+      "n_clubs": null,
+      "hand": "UNKNOWN",
+      "ask_price": 110,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 110,
+      "currency": "USD",
+      "url": "https://offerup.com/item/detail/873c01e1-7e1d-3bb2-9fb8-be8d068aa9c8",
+      "link_verified": false,
+      "seller_type": "private",
+      "location": "North Las Vegas, NV",
+      "distance_mi": null,
+      "source": "offerup",
+      "value_vs_sim2_max_650": "Ping Eye 2 at $110 is a classic but decades-old set, not a modern beginner GI comparable to a $650 SIM2 Max. Title/price only; makeup, shafts, and condition are UNKNOWN.",
+      "flags": [
+        "title/price only — listing not opened",
+        "decades-old model",
+        "not a modern GI comparable"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 110,
+          "shipping": "UNKNOWN"
+        }
+      ],
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Title and price only; listing was not opened.",
+      "rank_exclude": true,
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "other",
+      "changes": [
+        "new"
+      ]
+    },
+    {
+      "id": "ou-8bd90c42-162d-3066-969c-338868bf30fc",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "WEAK",
+      "model": "Ping Eye 2",
+      "year": "UNKNOWN",
+      "condition": "UNKNOWN",
+      "shafts": "UNKNOWN",
+      "flex": "UNKNOWN",
+      "included_clubs": "UNKNOWN",
+      "n_clubs": null,
+      "hand": "UNKNOWN",
+      "ask_price": 200,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 200,
+      "currency": "USD",
+      "url": "https://offerup.com/item/detail/8bd90c42-162d-3066-969c-338868bf30fc",
+      "link_verified": false,
+      "seller_type": "private",
+      "location": "Enterprise, NV",
+      "distance_mi": null,
+      "source": "offerup",
+      "value_vs_sim2_max_650": "Ping Eye 2 at $200 is a classic but decades-old set, not a modern beginner GI comparable to a $650 SIM2 Max. Title/price only; makeup, shafts, and condition are UNKNOWN.",
+      "flags": [
+        "title/price only — listing not opened",
+        "decades-old model",
+        "not a modern GI comparable"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 200,
+          "shipping": "UNKNOWN"
+        }
+      ],
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Title and price only; listing was not opened.",
+      "rank_exclude": true,
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "other",
+      "changes": [
+        "new"
+      ]
+    },
+    {
+      "id": "ou-d4e9e0bd-89e2-3377-9704-7058070d67f5",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "active",
+      "grade": "FAIR",
+      "model": "Ping G10",
+      "year": "UNKNOWN",
+      "condition": "UNKNOWN",
+      "shafts": "UNKNOWN",
+      "flex": "UNKNOWN",
+      "included_clubs": "3-PW",
+      "n_clubs": 8,
+      "hand": "Left",
+      "ask_price": 120,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 120,
+      "currency": "USD",
+      "url": "https://offerup.com/item/detail/d4e9e0bd-89e2-3377-9704-7058070d67f5",
+      "link_verified": false,
+      "seller_type": "private",
+      "location": "Las Vegas, NV",
+      "distance_mi": null,
+      "source": "offerup",
+      "value_vs_sim2_max_650": "Left-handed Ping G10 3-PW at $120 is a cheap older game-improvement set (excellent-price band). Fair only if the buyer is left-handed; title/price only, so shafts and condition are UNKNOWN. Right-handed buyers should skip it.",
+      "flags": [
+        "title/price only — listing not opened",
+        "left-handed",
+        "older GI",
+        "shafts/condition UNKNOWN"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 120,
+          "shipping": "UNKNOWN"
+        }
+      ],
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Title and price only; listing was not opened.",
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "other",
+      "changes": [
+        "new"
+      ]
+    },
+    {
+      "id": "ou-497c17db-6ca5-3e2f-a996-4bf7dffc3bd9",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "over_budget",
+      "grade": "AVOID",
+      "model": "Callaway Paradym AI Smoke",
+      "year": "UNKNOWN",
+      "condition": "UNKNOWN",
+      "shafts": "UNKNOWN",
+      "flex": "UNKNOWN",
+      "included_clubs": "UNKNOWN (could be irons or another club type; title only)",
+      "n_clubs": null,
+      "hand": "UNKNOWN",
+      "ask_price": 700,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 700,
+      "currency": "USD",
+      "url": "https://offerup.com/item/detail/497c17db-6ca5-3e2f-a996-4bf7dffc3bd9",
+      "link_verified": false,
+      "seller_type": "private",
+      "location": "Las Vegas, NV",
+      "distance_mi": null,
+      "source": "offerup",
+      "value_vs_sim2_max_650": "$700 is over the $550 stretch cap and above the $650 new SIM2 Max benchmark. Not a value, even before club type/makeup is confirmed.",
+      "flags": [
+        "over budget",
+        "title/price only — listing not opened",
+        "club type/makeup UNKNOWN"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 700,
+          "shipping": "UNKNOWN"
+        }
+      ],
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Title and price only; listing was not opened.",
+      "rank_exclude": true,
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "avoid",
+      "changes": [
+        "new"
+      ]
     }
   ]
 }
