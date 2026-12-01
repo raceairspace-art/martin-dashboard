@@ -1,234 +1,18 @@
 {
-  "generated_at": "2026-11-27T05:58:58-08:00",
+  "generated_at": "2026-12-01T06:02:21-08:00",
   "timezone": "America/Los_Angeles",
   "end_is_inclusive": true,
   "months": [
-    "2026-10",
     "2026-11",
     "2026-12",
-    "2027-01"
+    "2027-01",
+    "2027-02"
   ],
   "events": [
-    {
-      "title": "The Big E",
-      "start": "2026-09-18",
-      "end": "2026-10-04",
-      "all_day": false
-    },
-    {
-      "title": "State Fair of Texas",
-      "start": "2026-09-25",
-      "end": "2026-10-18",
-      "all_day": false
-    },
     {
       "title": "Arizona State Fair",
       "start": "2026-10-01",
       "end": "2026-11-01",
-      "all_day": false
-    },
-    {
-      "title": "Aftershock Festival",
-      "start": "2026-10-01",
-      "end": "2026-10-04",
-      "all_day": false
-    },
-    {
-      "title": "Nall in the Fall",
-      "start": "2026-10-02",
-      "end": "2026-10-09",
-      "all_day": false
-    },
-    {
-      "title": "Austin City Limits Music Festival — Weekend 1",
-      "start": "2026-10-02",
-      "end": "2026-10-04",
-      "all_day": false
-    },
-    {
-      "title": "Hardly Strictly Bluegrass",
-      "start": "2026-10-02",
-      "end": "2026-10-04",
-      "all_day": false
-    },
-    {
-      "title": "Pacific Airshow Huntington Beach",
-      "start": "2026-10-02",
-      "end": "2026-10-04",
-      "all_day": true
-    },
-    {
-      "title": "IJSBA World Finals",
-      "start": "2026-10-03",
-      "end": "2026-10-11",
-      "all_day": false
-    },
-    {
-      "title": "Las Vegas BikeFest",
-      "start": "2026-10-08",
-      "end": "2026-10-11",
-      "all_day": false
-    },
-    {
-      "title": "Austin City Limits Music Festival — Weekend 2",
-      "start": "2026-10-09",
-      "end": "2026-10-11",
-      "all_day": false
-    },
-    {
-      "title": "San Francisco Fleet Week",
-      "start": "2026-10-09",
-      "end": "2026-10-11",
-      "all_day": false
-    },
-    {
-      "title": "Friday Night Flights | SquadFlight Labs | Session 06",
-      "start": "2026-10-09",
-      "end": "2026-10-09",
-      "all_day": false
-    },
-    {
-      "title": "Arizona High Desert Pattern Challenge",
-      "start": "2026-10-10",
-      "end": "2026-10-11",
-      "all_day": true
-    },
-    {
-      "title": "REggie RiseUp (Vegas Vibes)",
-      "start": "2026-10-10",
-      "end": "2026-10-11",
-      "all_day": true
-    },
-    {
-      "title": "Apple Valley Airshow + NAPA Car Show",
-      "start": "2026-10-10",
-      "end": "2026-10-10",
-      "all_day": false
-    },
-    {
-      "title": "Fall Swap Meet",
-      "start": "2026-10-10",
-      "end": "2026-10-10",
-      "all_day": true
-    },
-    {
-      "title": "Sedona Wings & Wheels",
-      "start": "2026-10-10",
-      "end": "2026-10-10",
-      "all_day": true
-    },
-    {
-      "title": "Las Vegas BiWeekly Drone Race Event",
-      "start": "2026-10-11",
-      "end": "2026-10-11",
-      "all_day": false
-    },
-    {
-      "title": "Los Angeles Tech Week",
-      "start": "2026-10-12",
-      "end": "2026-10-18",
-      "all_day": false
-    },
-    {
-      "title": "Indian National Finals Rodeo",
-      "start": "2026-10-13",
-      "end": "2026-10-17",
-      "all_day": false
-    },
-    {
-      "title": "Tucson Aerobatic Shootout",
-      "start": "2026-10-14",
-      "end": "2026-10-18",
-      "all_day": false
-    },
-    {
-      "title": "Daytona Biketoberfest",
-      "start": "2026-10-15",
-      "end": "2026-10-18",
-      "all_day": false
-    },
-    {
-      "title": "MultiGP Championship",
-      "start": "2026-10-15",
-      "end": "2026-10-17",
-      "all_day": false
-    },
-    {
-      "title": "Grapevine Fly-In Weekend",
-      "start": "2026-10-16",
-      "end": "2026-10-18",
-      "all_day": true
-    },
-    {
-      "title": "Minden-Tahoe SkyFest",
-      "start": "2026-10-16",
-      "end": "2026-10-18",
-      "all_day": true
-    },
-    {
-      "title": "Las Vegas Drones Monthly Meetup",
-      "start": "2026-10-17",
-      "end": "2026-10-17",
-      "all_day": false
-    },
-    {
-      "title": "Perkins Field Open House + Young Eagles",
-      "start": "2026-10-17",
-      "end": "2026-10-17",
-      "all_day": true
-    },
-    {
-      "title": "Vintage and Valor Over Vegas",
-      "start": "2026-10-17",
-      "end": "2026-10-17",
-      "all_day": true
-    },
-    {
-      "title": "NBAA-BACE",
-      "start": "2026-10-20",
-      "end": "2026-10-22",
-      "all_day": true
-    },
-    {
-      "title": "ADV Pahrump Rally",
-      "start": "2026-10-21",
-      "end": "2026-10-25",
-      "all_day": true
-    },
-    {
-      "title": "AMPS Warbirds and Classics",
-      "start": "2026-10-22",
-      "end": "2026-10-24",
-      "all_day": true
-    },
-    {
-      "title": "Sun Valley Jets",
-      "start": "2026-10-22",
-      "end": "2026-10-24",
-      "all_day": true
-    },
-    {
-      "title": "Las Vegas 300 Dual Sport Adventure",
-      "start": "2026-10-23",
-      "end": "2026-10-25",
-      "all_day": true
-    },
-    {
-      "title": "Las Vegas BiWeekly Drone Race Event",
-      "start": "2026-10-25",
-      "end": "2026-10-25",
-      "all_day": false
-    },
-    {
-      "title": "Sin City FPV – Sunday Race (MultiGP)",
-      "start": "2026-10-25",
-      "end": "2026-10-25",
-      "all_day": false
-    },
-    {
-      "title": "Prop Nuts of Las Vegas Meeting",
-      "start": "2026-10-28",
-      "end": "2026-10-28",
       "all_day": false
     },
     {
@@ -248,12 +32,6 @@
       "start": "2026-10-31",
       "end": "2026-11-01",
       "all_day": false
-    },
-    {
-      "title": "Vintage Wings & Wheels (CAF Mesa)",
-      "start": "2026-10-31",
-      "end": "2026-10-31",
-      "all_day": true
     },
     {
       "title": "SEMA CAr Show open to public on 6th",
@@ -682,6 +460,12 @@
       "all_day": false
     },
     {
+      "title": "Vegas Valley Trikers – Breakfast & ride to Moapa Valley NWR",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "all_day": false
+    },
+    {
       "title": "Ironcrossmen MC Toy Run (tentative – ride time TBA)",
       "start": "2026-12-06",
       "end": "2026-12-06",
@@ -748,10 +532,22 @@
       "all_day": true
     },
     {
+      "title": "Vegas Valley Trikers – Mystery Dinner Run",
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "all_day": false
+    },
+    {
       "title": "Eagles at Sphere",
       "start": "2026-12-10",
       "end": "2026-12-11",
       "all_day": true
+    },
+    {
+      "title": "LV Robotics Meetup – Building Humanoids",
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "all_day": false
     },
     {
       "title": "Riley Green – Resorts World Theatre (NFR week, 2nd show)",
@@ -850,6 +646,12 @@
       "all_day": false
     },
     {
+      "title": "EAA 163 Young Eagles Rally – North Las Vegas Airport",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "all_day": false
+    },
+    {
       "title": "Havasu Hoedown (barrel racing fundraiser)",
       "start": "2026-12-19",
       "end": "2026-12-19",
@@ -869,6 +671,12 @@
     },
     {
       "title": "Tech Alley Vegas",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "all_day": false
+    },
+    {
+      "title": "Tripoli Vegas rocket launch – Jean Dry Lake",
       "start": "2026-12-19",
       "end": "2026-12-19",
       "all_day": false
@@ -919,6 +727,12 @@
       "title": "Third Eye Blind – New Year's Eve at Resorts World",
       "start": "2026-12-31",
       "end": "2026-12-31",
+      "all_day": true
+    },
+    {
+      "title": "Tusk #MOTO86 Series Rd 4 – New Year's MX race (Mesquite MX)",
+      "start": "2027-01-02",
+      "end": "2027-01-03",
       "all_day": true
     },
     {
@@ -1024,6 +838,12 @@
       "all_day": true
     },
     {
+      "title": "The Gathering Car Show & Swap Meet – Havasu 95 Speedway",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "all_day": false
+    },
+    {
       "title": "LVRC Monday Morning Mayhem – indoor gym fun fly",
       "start": "2027-01-11",
       "end": "2027-01-11",
@@ -1032,6 +852,18 @@
     {
       "title": "Parker 400 (Best in the Desert)",
       "start": "2027-01-13",
+      "end": "2027-01-17",
+      "all_day": true
+    },
+    {
+      "title": "Vegas Valley Trikers – Mystery Dinner Run",
+      "start": "2027-01-13",
+      "end": "2027-01-13",
+      "all_day": false
+    },
+    {
+      "title": "Buses by the Bridge – VW bus gathering (Lake Havasu)",
+      "start": "2027-01-14",
       "end": "2027-01-17",
       "all_day": true
     },
@@ -1078,6 +910,12 @@
       "all_day": true
     },
     {
+      "title": "EAA 163 Young Eagles Rally – North Las Vegas Airport",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "all_day": false
+    },
+    {
       "title": "Kansas – Rio Penn & Teller Theater",
       "start": "2027-01-16",
       "end": "2027-01-16",
@@ -1114,6 +952,12 @@
       "all_day": true
     },
     {
+      "title": "Tripoli Vegas rocket launch – Jean Dry Lake (tentative)",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "all_day": false
+    },
+    {
       "title": "Gears & Grinds Vegas car meet",
       "start": "2027-01-17",
       "end": "2027-01-17",
@@ -1127,6 +971,12 @@
     },
     {
       "title": "Pomona Swap Meet & Classic Car Show",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "all_day": false
+    },
+    {
+      "title": "Vegas Valley Trikers – Ride to Rt 66 Motoporium, Seligman AZ",
       "start": "2027-01-17",
       "end": "2027-01-17",
       "all_day": false
@@ -1297,6 +1147,300 @@
       "title": "So-Cal Cycle Show & Swap Meet (Long Beach)",
       "start": "2027-01-31",
       "end": "2027-01-31",
+      "all_day": false
+    },
+    {
+      "title": "LVRC Monday Morning Mayhem – indoor gym fun fly",
+      "start": "2027-02-01",
+      "end": "2027-02-01",
+      "all_day": false
+    },
+    {
+      "title": "Mecum Las Vegas Vintage & Antique Motorcycle Auction",
+      "start": "2027-02-03",
+      "end": "2027-02-06",
+      "all_day": true
+    },
+    {
+      "title": "Styx at The Venetian Theatre",
+      "start": "2027-02-03",
+      "end": "2027-02-03",
+      "all_day": false
+    },
+    {
+      "title": "Vegas Bitcoiners Happy Hour",
+      "start": "2027-02-03",
+      "end": "2027-02-03",
+      "all_day": false
+    },
+    {
+      "title": "Metallica at Sphere",
+      "start": "2027-02-04",
+      "end": "2027-02-04",
+      "all_day": true
+    },
+    {
+      "title": "Arizona Electric Festival (23rd, RC)",
+      "start": "2027-02-05",
+      "end": "2027-02-07",
+      "all_day": true
+    },
+    {
+      "title": "Death Valley Dark Sky Festival",
+      "start": "2027-02-05",
+      "end": "2027-02-07",
+      "all_day": true
+    },
+    {
+      "title": "Styx at The Venetian Theatre",
+      "start": "2027-02-05",
+      "end": "2027-02-05",
+      "all_day": false
+    },
+    {
+      "title": "Cave Creek Winter Rodeo Series",
+      "start": "2027-02-06",
+      "end": "2027-02-07",
+      "all_day": true
+    },
+    {
+      "title": "David Mann Chopper Fest – Ventura",
+      "start": "2027-02-06",
+      "end": "2027-02-07",
+      "all_day": true
+    },
+    {
+      "title": "Metallica at Sphere",
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "all_day": true
+    },
+    {
+      "title": "Styx at The Venetian Theatre",
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "all_day": false
+    },
+    {
+      "title": "Vegas Valley Trikers – Breakfast & ride to Shoshone Museum",
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "all_day": false
+    },
+    {
+      "title": "LVRC Monday Morning Mayhem – indoor gym fun fly",
+      "start": "2027-02-08",
+      "end": "2027-02-08",
+      "all_day": false
+    },
+    {
+      "title": "Collective Soul (w/ Edwin McCain) – Venetian Theatre",
+      "start": "2027-02-10",
+      "end": "2027-02-10",
+      "all_day": false
+    },
+    {
+      "title": "Vegas Valley Trikers – Mystery Dinner Run",
+      "start": "2027-02-10",
+      "end": "2027-02-10",
+      "all_day": false
+    },
+    {
+      "title": "Riverside County Fair & National Date Festival (Indio)",
+      "start": "2027-02-11",
+      "end": "2027-02-28",
+      "all_day": true
+    },
+    {
+      "title": "Arizona Flying Circus",
+      "start": "2027-02-11",
+      "end": "2027-02-14",
+      "all_day": true
+    },
+    {
+      "title": "Western Winter Blast pyrotechnics (Lake Havasu)",
+      "start": "2027-02-11",
+      "end": "2027-02-14",
+      "all_day": true
+    },
+    {
+      "title": "Wickenburg Gold Rush Days & Senior Pro Rodeo",
+      "start": "2027-02-11",
+      "end": "2027-02-14",
+      "all_day": true
+    },
+    {
+      "title": "John Fogerty – Live in Las Vegas (PH Live)",
+      "start": "2027-02-11",
+      "end": "2027-02-13",
+      "all_day": true
+    },
+    {
+      "title": "Yuma Silver Spur Rodeo (82nd)",
+      "start": "2027-02-12",
+      "end": "2027-02-14",
+      "all_day": true
+    },
+    {
+      "title": "Collective Soul (w/ Edwin McCain) – Venetian Theatre",
+      "start": "2027-02-12",
+      "end": "2027-02-12",
+      "all_day": false
+    },
+    {
+      "title": "Biker/Triker Breakfast – Retreat on Charleston Peak",
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "all_day": false
+    },
+    {
+      "title": "Collective Soul (w/ Edwin McCain) – Venetian Theatre",
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "all_day": false
+    },
+    {
+      "title": "Foo Fighters – Super Bowl Studio 61 (Hollywood Palladium)",
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "all_day": true
+    },
+    {
+      "title": "Super Saturday Car, Bike & Truck Show",
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "all_day": false
+    },
+    {
+      "title": "Las Vegas BiWeekly Drone Race Event",
+      "start": "2027-02-14",
+      "end": "2027-02-14",
+      "all_day": false
+    },
+    {
+      "title": "LVRC Monday Morning Mayhem – indoor gym fun fly",
+      "start": "2027-02-15",
+      "end": "2027-02-15",
+      "all_day": false
+    },
+    {
+      "title": "Speedworld Desert Jet Storm 2027 (RC)",
+      "start": "2027-02-17",
+      "end": "2027-02-20",
+      "all_day": true
+    },
+    {
+      "title": "Vegas Bitcoiners Happy Hour",
+      "start": "2027-02-17",
+      "end": "2027-02-17",
+      "all_day": false
+    },
+    {
+      "title": "Warbirds Over Florence (RC)",
+      "start": "2027-02-18",
+      "end": "2027-02-21",
+      "all_day": true
+    },
+    {
+      "title": "Metallica at Sphere",
+      "start": "2027-02-18",
+      "end": "2027-02-18",
+      "all_day": true
+    },
+    {
+      "title": "Grapevine Fly-In (Roosevelt Lake)",
+      "start": "2027-02-19",
+      "end": "2027-02-21",
+      "all_day": true
+    },
+    {
+      "title": "Tucson Rodeo – La Fiesta de los Vaqueros",
+      "start": "2027-02-20",
+      "end": "2027-02-28",
+      "all_day": true
+    },
+    {
+      "title": "Metallica at Sphere",
+      "start": "2027-02-20",
+      "end": "2027-02-20",
+      "all_day": true
+    },
+    {
+      "title": "MLDR Nevada State Championship (FPV drone racing)",
+      "start": "2027-02-20",
+      "end": "2027-02-20",
+      "all_day": false
+    },
+    {
+      "title": "Tripoli Vegas rocket launch – Jean Dry Lake (tentative)",
+      "start": "2027-02-20",
+      "end": "2027-02-20",
+      "all_day": false
+    },
+    {
+      "title": "Vegas Valley Trikers – Ride to Lake Havasu",
+      "start": "2027-02-21",
+      "end": "2027-02-21",
+      "all_day": false
+    },
+    {
+      "title": "LVRC Monday Morning Mayhem – indoor gym fun fly",
+      "start": "2027-02-22",
+      "end": "2027-02-22",
+      "all_day": false
+    },
+    {
+      "title": "Prop Nuts of Las Vegas Meeting",
+      "start": "2027-02-24",
+      "end": "2027-02-24",
+      "all_day": false
+    },
+    {
+      "title": "Metallica at Sphere",
+      "start": "2027-02-25",
+      "end": "2027-02-25",
+      "all_day": true
+    },
+    {
+      "title": "Buckeye Air Fair",
+      "start": "2027-02-26",
+      "end": "2027-02-28",
+      "all_day": true
+    },
+    {
+      "title": "Lost Dutchman Days Rodeo",
+      "start": "2027-02-26",
+      "end": "2027-02-28",
+      "all_day": true
+    },
+    {
+      "title": "Doobie Brothers – BleauLive Theater (Fontainebleau)",
+      "start": "2027-02-26",
+      "end": "2027-02-27",
+      "all_day": true
+    },
+    {
+      "title": "Havasu 300 PWC Race",
+      "start": "2027-02-27",
+      "end": "2027-02-27",
+      "all_day": true
+    },
+    {
+      "title": "Lugnut Charity Car Show – Nostalgia Street Rods",
+      "start": "2027-02-27",
+      "end": "2027-02-27",
+      "all_day": false
+    },
+    {
+      "title": "Metallica at Sphere",
+      "start": "2027-02-27",
+      "end": "2027-02-27",
+      "all_day": true
+    },
+    {
+      "title": "Las Vegas BiWeekly Drone Race Event",
+      "start": "2027-02-28",
+      "end": "2027-02-28",
       "all_day": false
     }
   ]
