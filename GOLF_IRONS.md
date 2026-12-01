@@ -19,3 +19,9 @@ no car data is read or published. Golf Irons is independent of that switch.
 Daily update: `cd /workspace/martin-dashboard && git pull --ff-only && scripts/build_dist.sh`, restore
 `data/weather/forecast.json` + `dist/data/weather/forecast.json` from HEAD, commit `data/marketplace/golf-irons*.json` + `dist/`,
 push main, then publish dist to gh-pages.
+- Sold/removed (`status` sold / removed / sold_or_removed): shown in a collapsed "Sold / removed" group, counted in the
+  diff as `removed`, excluded from the listing and grade counts.
+- The ingest cross-checks its diff against Maggie's `new_ids` / `changed_ids` (per field) / `removed_ids` /
+  `status_normalized` and prints MATCH or MISMATCH; it never forces a match. Field changes we don't diff (e.g. `hand`)
+  are listed as info only.
+- 2026-12-01: the stored Nov 30 snapshot was relabeled from 08:45 to 08:14 PT (Maggie's corrected run_at); contents unchanged.

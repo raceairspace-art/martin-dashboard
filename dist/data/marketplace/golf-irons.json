@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-30T08:45:00-08:00",
-  "watchlist_updated_at": "2026-11-30T08:45:00-08:00",
-  "daily_file": "daily-2026-11-30.json",
-  "run_date": "2026-11-30",
+  "updated_at": "2026-12-01T08:15:00-08:00",
+  "watchlist_updated_at": "2026-12-01T09:00:00-08:00",
+  "daily_file": "daily-2026-12-01.json",
+  "run_date": "2026-12-01",
   "search_base": "Las Vegas, NV",
   "benchmark_new_sim2_max": 650,
   "criteria": {
@@ -40,31 +40,31 @@
     "new_sim2_max_globalgolf": 649.99
   },
   "sources_checked": [
-    "2026-11-30 existing-URL recheck (curl): 9 Craigslist, 7 2nd Swing, 3 PIAS Henderson, 1 Global Golf (2 eBay attempted, 403)",
-    "2026-11-30 Craigslist SAPI v8: 104 queries, all HTTP 200, 930 unique items; 16 new golf-related pids, 0 relevant (raw/cl-sapi-2026-11-30.json)",
-    "2026-11-30 2nd Swing: iron-sets price-ascending p1-5, price 0-550 p1-3, and 41 model pages (639 unique tiles); 70 new matching sets, all item pages verified InStock; best 15 added to the watchlist",
-    "2026-11-30 Play It Again Sports Henderson: national iron-set catalog with the Henderson store filter + golf category; 5 new in-stock sets",
-    "2026-11-30 Global Golf: used iron-set catalog and SIM2 Max / Qi / Stealth / Launcher MAX model pages; 1 concrete configurator SKU (Launcher MAX)",
-    "2026-11-30 Facebook Marketplace + OfferUp Las Vegas browser sweep (~08:40 AM PT): all 24 prior FB/OU ids rechecked (all live); 28 new listings recorded"
+    "2026-12-01 existing-URL recheck: 9 Craigslist, 22 2nd Swing, 8 PIAS Henderson, 2 Global Golf (curl); 2 eBay items via WebFetch (curl 403). 2 CL posts deleted (410), PIAS Mizuno JPX 921 sold out",
+    "2026-12-01 Craigslist SAPI v8: 104 queries, all HTTP 200, 932 unique items; 16 new golf-related pids, 1 relevant (Callaway Strata $150)",
+    "2026-12-01 2nd Swing: iron-sets price-ascending p1-5, price 0-550 p1-3, 41 model pages; 2 new matching sets (both senior flex/Below Average) + Rogue X D-T2649878915 price drop $510.99->$464.99 (added)",
+    "2026-12-01 Play It Again Sports Henderson: iron-sets with store filter p1-3 + golf category; 3 unseen sets screened out",
+    "2026-12-01 Global Golf: used catalogs + Rogue / Rogue X / G410 / SIM Max OS / SIM2 Max OS / Launcher XL / Stealth / Qi model pages; 4 new configurator defaults added",
+    "2026-12-01 Facebook Marketplace + OfferUp Las Vegas browser sweep (partial: OfferUp 429/time budget): all 25 FB ids opened (all live); 6 OU ids opened, 20 OU ids status from search list only, ou-660e8038 not seen/not checked; 1 FB + 14 OU new listings recorded"
   ],
   "sources_not_checked": [
-    "eBay: search page and item pages 137956753621 / 128205954070 HTTP 403 (curl); WebFetch timed out. eBay items remain link_unverified",
-    "OfferUp: background GraphQL HTTP 429 (Cloudflare); q=golf+iron+set and q=golf+clubs+set searches NOT run. Prior OU items were status-checked from the search-results list (not every detail page was opened)",
-    "Facebook: some cards skimmed but not opened (Callaway X-24 ships $500 id 1630244684980137; Srixon ZX7 $550-600 id 1148268051322144; women's/kids/Top Flite sets; Rogue hybrids)",
-    "OfferUp over-budget, not recorded: Ping G410 set+bag $999 (235e63c6-ec4a-33e1-9cb3-1b15ad111e46), G440 $750, Qi $700, P790 $750-900",
-    "Global Golf: individual used SKUs only visible as the configurator default; category pages show ranges only",
-    "PIAS Henderson complete bags (mens-club-sets) not listed online",
-    "2nd Swing model pages 404 today: Wilson Launch Pad / Launch Pad 2 / D7 / D9, Titleist T350 / AP1 718, Cobra Radspeed, Big Bertha (sort params); cobra-f-max zero tiles",
-    "Callaway Pre-Owned (Vercel checkpoint), PGA TOUR Superstore, Golf Galaxy, Edwin Watts / Golf Mart used racks: not re-checked today (no usable online used inventory on 11-29)"
+    "OfferUp: Cloudflare HTTP 429 (retry-after ~595s) and time budget. Not every OfferUp detail page was opened: 20 prior OU ids were status-checked from the search list only, and ou-660e8038 was not seen or checked (prior status kept). Search-only partial OU ids (no full id/link) were not recorded: Callaway/Ping/Cleveland set $195, Top Flite $220/$250, Orlimar $250, TaylorMade set $200, Tommy Armour 845 Ti $130, ~15 identical \"Golf Clubs $100\" (spam pattern)",
+    "eBay: search via WebFetch returned no item links or IDs, so no new eBay items. Search and item pages are HTTP 403 to curl (the 2 tracked items were verified via WebFetch)",
+    "Global Golf: configurator only. Individual used SKUs are visible only as each model page's default config; category pages show price ranges only; shipping not itemized",
+    "Play It Again Sports Henderson: complete sets (mens-club-sets) are not listed online; /golf/golf-club-sets/?brand=301 is 404",
+    "2nd Swing model pages 404: Callaway Big Bertha, Cobra Radspeed, Titleist T350 / AP1 718, Wilson Launch Pad / Launch Pad 2 / D7 / D9",
+    "PGA TOUR Superstore, Golf Galaxy, Edwin Watts / Golf Mart used racks, and Callaway Pre-Owned: not checked",
+    "Facebook: \"Today's picks\" Ultimate Golf Club Set $220 and Titleist Complete Set & More $1 not opened (ids not captured); women's/kids sets and singles skipped"
   ],
   "run_notes": [
-    "Top 3 changed vs 11-29: Titleist AP1 (ou-ce64fbdd-8d50-3983-922e-dbba4f280438, still live at $200) drops to #4. It is replaced by the new Play It Again Sports Henderson Cobra King F9 Speedback 5-PW+GW at $279.99 (RH and regular flex confirmed, 7 clubs, inspectable locally).",
-    "New local STRONGs: OfferUp Titleist T300 5-AW $400 (Las Vegas; hand UNKNOWN) and OfferUp Cobra KING SpeedZone One Length 6-GW $300 (Henderson, RH regular).",
-    "Only price change: ou-3e34f589-0d3d-3569-9929-0ed40009b188 dropped $80->$60 (still WEAK; brand UNKNOWN). No listings sold or removed. All 24 FB/OU prior ids and all non-eBay shop/CL ids are live; the two PIAS OOS pages are still out of stock.",
-    "Local exact-model options now exist: PIAS Henderson SIM2 Max 5-PW+AW $499.99 (FAIR, stiff) and $599.99 (WEAK). OfferUp SIM2 6-PW $400 is WEAK until Max vs non-Max and handedness are confirmed.",
-    "Statuses active_avoid / over_budget were normalized to active (grades unchanged: AVOID). Status values now in use: active / out_of_stock / link_unverified / sold_or_removed.",
-    "Craigslist: 0 relevant new posts today (16 new golf-related pids screened out).",
-    "OfferUp q=golf+iron+set and q=golf+clubs+set were not run (Cloudflare 429); q=golf+irons was covered.",
+    "Top 3 unchanged vs 11-30 and all three still live: FB SIM MAX OS $300 (EXCEPTIONAL), PIAS Henderson Cobra F9 Speedback $279.99, FB Cobra MAX $200. No top pick sold.",
+    "No new STRONG or EXCEPTIONAL today. Best new adds are FAIR: Global Golf SIM Max OS $384.99 / Launcher XL $394.99 / Rogue $394.99 / SIM2 Max OS $484.99 (all configurator defaults, shipping not itemized), 2nd Swing Rogue X $464.99, OfferUp Adams Redline hybrid-iron set $150, OfferUp RAZR X + driver + hybrid bag $300.",
+    "fb-1141353655473232 SIM2 Max: price $500->$480, but the sweep confirmed it is LEFT-HANDED. Downgraded FAIR->WEAK while Michael's handedness is UNKNOWN. Upgrade it back if he plays left-handed.",
+    "eBay SIM2 Max 4-PW (ebay-137956753621-unverified) now verified live: $392.97 + $29.95 ship = $422.92 landed, RH stiff, no returns. Now ranked as the top FAIR. The Canadian 6-PW+AW (ebay-128205954070-unverified) is also verified live (C$519, shipping/customs UNKNOWN). Ids keep their old \"-unverified\" suffix for continuity.",
+    "Price changes: cl-lv-fullset $325->$280 (FAIR); fb-1141353655473232 $500->$480; ou-3e34f589 $60->$50 (WEAK). The \"was $X\" notes on ou-92c545b4 / ou-832689c3 / ou-ce64fbdd / ou-72895d53 / fb-2096544827724857 / fb-1484600706880406 / fb-1130492793219526 are older drops already recorded, not new changes. No price drop on any STRONG or top-3 item.",
+    "Removed: Craigslist G425 (cl-lv-g425, $625) and La Canada SIM Max missing-9 (cl-lacanada-simmax-missing9, $200), both HTTP 410 (deleted by author). PIAS Henderson Mizuno JPX 921 Hot Metal ($599.99) is now out of stock.",
+    "OfferUp: 20 prior ids are active based only on the search list (detail pages not opened, 429). ou-660e8038 (X-24 $550) was not seen; it keeps its prior status and was NOT marked sold.",
+    "Craigslist: 1 relevant new post (Callaway Strata $150, WEAK).",
     "All times America/Los_Angeles (PT)."
   ],
   "top_3": [
@@ -73,25 +73,26 @@
     "fb-2380661002706575"
   ],
   "counts": {
-    "total": 94,
-    "ranked": 45,
+    "total": 115,
+    "removed": 2,
+    "ranked": 53,
     "other": 0,
-    "avoid": 49,
+    "avoid": 62,
     "linked_cross_listings": 1,
-    "source_rows": 95,
+    "source_rows": 118,
     "by_grade": {
       "EXCEPTIONAL": 1,
       "STRONG": 8,
-      "FAIR": 38,
-      "WEAK": 38,
-      "AVOID": 9
+      "FAIR": 44,
+      "WEAK": 51,
+      "AVOID": 11
     }
   },
   "diff": {
     "baseline": false,
-    "prev_run": "2026-11-29T22:35:00-08:00",
-    "run": "2026-11-30T08:45:00-08:00",
-    "run_date": "2026-11-30",
+    "prev_run": "2026-11-30T08:14:00-08:00",
+    "run": "2026-12-01T08:15:00-08:00",
+    "run_date": "2026-12-01",
     "linked_cross_listings": [
       [
         "fb-2380661002706575",
@@ -100,353 +101,226 @@
     ],
     "new": [
       {
-        "id": "pias-hv-S000068056",
-        "model": "Cobra King F9 Speedback",
-        "ask_price": 279.99,
-        "grade": "STRONG"
+        "id": "gg-1050728-default",
+        "model": "TaylorMade SIM Max OS",
+        "ask_price": 384.99,
+        "grade": "FAIR"
       },
       {
-        "id": "ou-832689c3-3cc7-3ef4-b5dd-307c12767eec",
-        "model": "Cobra KING SpeedZone One Length",
+        "id": "gg-1059017-default",
+        "model": "Cleveland Launcher XL",
+        "ask_price": 394.99,
+        "grade": "FAIR"
+      },
+      {
+        "id": "gg-1042820-default",
+        "model": "Callaway Rogue",
+        "ask_price": 394.99,
+        "grade": "FAIR"
+      },
+      {
+        "id": "ou-7cc7e917-61d3-3a7b-942e-2ddb748b046d",
+        "model": "Adams Redline hybrid-iron set",
+        "ask_price": 150,
+        "grade": "FAIR"
+      },
+      {
+        "id": "ou-a36e9ef6-e2b4-35ec-9852-0dc1354ee298",
+        "model": "Callaway RAZR X (+ driver, hybrid, bag)",
         "ask_price": 300,
-        "grade": "STRONG"
-      },
-      {
-        "id": "ou-92c545b4-8f17-3fe4-803b-4c76e0591708",
-        "model": "Titleist T300",
-        "ask_price": 400,
-        "grade": "STRONG"
-      },
-      {
-        "id": "gg-1082387-AAX-3B1-AB2",
-        "model": "Cleveland Launcher MAX",
-        "ask_price": 335.74,
         "grade": "FAIR"
       },
       {
-        "id": "2s-b-t2649893099",
-        "model": "Cleveland Launcher HB Turbo",
-        "ask_price": 395.99,
-        "grade": "FAIR"
-      },
-      {
-        "id": "pias-hv-S000065216",
-        "model": "TaylorMade SIM2 Max",
-        "ask_price": 499.99,
-        "grade": "FAIR"
-      },
-      {
-        "id": "fb-1135565519335445",
-        "model": "Adams Idea a12 OS",
-        "ask_price": 180,
-        "grade": "FAIR"
-      },
-      {
-        "id": "ou-29248f55-6fbe-3020-9b40-4feb456ebf6f",
-        "model": "Callaway Big Bertha (generation UNKNOWN)",
-        "ask_price": 350,
-        "grade": "FAIR"
-      },
-      {
-        "id": "2s-d-62648753237",
-        "model": "Cleveland Launcher HB Turbo",
-        "ask_price": 419.99,
-        "grade": "FAIR"
-      },
-      {
-        "id": "2s-a-92649585349",
-        "model": "Cleveland Launcher HB Turbo",
-        "ask_price": 461.99,
-        "grade": "FAIR"
-      },
-      {
-        "id": "2s-d-82649154584",
-        "model": "Cobra Aerojet",
-        "ask_price": 470.99,
-        "grade": "FAIR"
-      },
-      {
-        "id": "pias-hv-S000065837",
-        "model": "Callaway Paradym Ai Smoke HL",
-        "ask_price": 499.99,
-        "grade": "FAIR"
-      },
-      {
-        "id": "2s-b-t2649895152",
-        "model": "TaylorMade SIM2 MAX",
-        "ask_price": 487.99,
-        "grade": "FAIR"
-      },
-      {
-        "id": "2s-w-t2649923406",
-        "model": "TaylorMade SIM2 MAX",
-        "ask_price": 487.99,
-        "grade": "FAIR"
-      },
-      {
-        "id": "2s-m-92649457457",
-        "model": "Callaway Rogue",
-        "ask_price": 412.99,
-        "grade": "FAIR"
-      },
-      {
-        "id": "2s-d-52648502276",
-        "model": "Callaway Rogue",
-        "ask_price": 412.99,
-        "grade": "FAIR"
-      },
-      {
-        "id": "2s-b-72649092156",
-        "model": "Callaway Rogue",
-        "ask_price": 412.99,
-        "grade": "FAIR"
-      },
-      {
-        "id": "2s-d-82649187742",
-        "model": "Callaway Rogue",
-        "ask_price": 412.99,
-        "grade": "FAIR"
-      },
-      {
-        "id": "2s-w-72649044459",
-        "model": "Callaway Rogue",
-        "ask_price": 412.99,
-        "grade": "FAIR"
-      },
-      {
-        "id": "2s-d-72648857423",
-        "model": "Callaway Rogue",
-        "ask_price": 453.99,
-        "grade": "FAIR"
-      },
-      {
-        "id": "2s-d-92649440090",
-        "model": "Callaway Rogue",
-        "ask_price": 453.99,
-        "grade": "FAIR"
-      },
-      {
-        "id": "2s-d-t2649827250",
-        "model": "Cleveland Launcher HB Turbo",
-        "ask_price": 461.99,
-        "grade": "FAIR"
-      },
-      {
-        "id": "2s-a-t2649802690",
-        "model": "Cobra F-MAX Airspeed",
-        "ask_price": 516.99,
-        "grade": "FAIR"
-      },
-      {
-        "id": "pias-hv-S000066784",
-        "model": "TaylorMade SIM2 Max",
-        "ask_price": 599.99,
-        "grade": "WEAK"
-      },
-      {
-        "id": "pias-hv-S000067712",
-        "model": "Mizuno JPX 921 Hot Metal",
-        "ask_price": 599.99,
-        "grade": "WEAK"
-      },
-      {
-        "id": "fb-1192937176519060",
+        "id": "2s-d-t2649878915",
         "model": "Callaway Rogue X",
-        "ask_price": 400,
+        "ask_price": 464.99,
+        "grade": "FAIR"
+      },
+      {
+        "id": "gg-1055892-default",
+        "model": "TaylorMade SIM2 Max OS",
+        "ask_price": 484.99,
+        "grade": "FAIR"
+      },
+      {
+        "id": "cl-lv-strata-eBB7vS5xhP39BoAJXgBgUc",
+        "model": "Callaway Strata (complete set)",
+        "ask_price": 150,
         "grade": "WEAK"
       },
       {
-        "id": "fb-1173824138514622",
-        "model": "Cobra S3 Max (old model)",
+        "id": "2s-d-n2650136879",
+        "model": "Callaway Rogue X",
+        "ask_price": 491.99,
+        "grade": "WEAK"
+      },
+      {
+        "id": "2s-d-n2650163737",
+        "model": "TaylorMade Qi",
+        "ask_price": 541.99,
+        "grade": "WEAK"
+      },
+      {
+        "id": "fb-1687226572751492",
+        "model": "Mixed brands (\"power Plus\" irons 5-9, Golden Bear PW)",
+        "ask_price": 225,
+        "grade": "WEAK"
+      },
+      {
+        "id": "ou-6d0b75d1-50a0-362a-bdad-89c1ea98374c",
+        "model": "Kirkland Signature irons",
+        "ask_price": 475,
+        "grade": "WEAK"
+      },
+      {
+        "id": "ou-8fcbe335-95b1-3282-bdd8-cc0e89a1eca6",
+        "model": "Mizuno (model UNKNOWN)",
+        "ask_price": 300,
+        "grade": "WEAK"
+      },
+      {
+        "id": "ou-b1bb3fe1-8ecb-3e43-9468-4ab79fc18336",
+        "model": "PXG Gen5 Black Label Elite",
         "ask_price": 600,
         "grade": "WEAK"
       },
       {
-        "id": "fb-1562623562603529",
-        "model": "Titleist AP1 712",
-        "ask_price": 300,
+        "id": "ou-5a28bfaf-c97f-3f38-b625-e10fb9f2774d",
+        "model": "Srixon Z765/Z565 combo",
+        "ask_price": 350,
         "grade": "WEAK"
       },
       {
-        "id": "fb-1802664697623931",
-        "model": "TaylorMade Burner Plus",
-        "ask_price": 550,
+        "id": "ou-100981e1-35bf-3b19-a9f3-c9e46f60424f",
+        "model": "\"Pro Select\" (likely low-end brand)",
+        "ask_price": 110,
         "grade": "WEAK"
       },
       {
-        "id": "fb-1484600706880406",
-        "model": "TaylorMade R7 + RAC mixed irons",
-        "ask_price": 349,
+        "id": "ou-aa833ee8-a6be-3890-85d1-bb6ed1e362be",
+        "model": "Yamaha Secret (carbon)",
+        "ask_price": 180,
         "grade": "WEAK"
       },
       {
-        "id": "fb-1695180392067611",
-        "model": "Callaway X20",
-        "ask_price": 595,
-        "grade": "WEAK"
-      },
-      {
-        "id": "fb-1177261211491844",
-        "model": "Callaway (model UNKNOWN)",
-        "ask_price": 160,
-        "grade": "WEAK"
-      },
-      {
-        "id": "fb-1472054398387895",
-        "model": "Daiwa",
-        "ask_price": 175,
+        "id": "ou-8db1fa7f-ec8d-328f-b9a3-1d3dcb578e2c",
+        "model": "Ping (black dot; model UNKNOWN)",
+        "ask_price": 350,
         "grade": "AVOID"
       },
       {
-        "id": "fb-1130492793219526",
-        "model": "Spalding irons, Callaway X460 driver",
+        "id": "ou-ec89b68e-b479-34d5-857d-5cfbc038cb2f",
+        "model": "TaylorMade Qi",
+        "ask_price": 700,
+        "grade": "WEAK"
+      },
+      {
+        "id": "ou-25edfba1-63da-3bd8-9fc5-714e4b569606",
+        "model": "Titleist 710 CB",
+        "ask_price": 350,
+        "grade": "WEAK"
+      },
+      {
+        "id": "ou-00bde8d5-dd67-3106-a543-d6eede71c36b",
+        "model": "Callaway Apex (generation UNKNOWN)",
         "ask_price": 250,
         "grade": "WEAK"
       },
       {
-        "id": "fb-1182602617465331",
-        "model": "UNKNOWN",
-        "ask_price": 400,
-        "grade": "AVOID"
-      },
-      {
-        "id": "fb-1918052049465435",
-        "model": "Nike VRS irons",
-        "ask_price": 450,
+        "id": "ou-700d3391-11c8-3b42-a852-ea01950bd7f5",
+        "model": "Mixed Callaway/Ping complete set (iron model UNKNOWN)",
+        "ask_price": 600,
         "grade": "WEAK"
       },
       {
-        "id": "fb-974840188762513",
-        "model": "Dynacraft custom forged irons",
-        "ask_price": 450,
-        "grade": "AVOID"
-      },
-      {
-        "id": "fb-1160549859898107",
-        "model": "Helix 023LS",
+        "id": "ou-eca2a764-6f5a-3531-a877-792ec6131002",
+        "model": "TaylorMade woods + \"multiple irons\" (iron model UNKNOWN)",
         "ask_price": 500,
         "grade": "AVOID"
-      },
-      {
-        "id": "fb-2096544827724857",
-        "model": "UNKNOWN",
-        "ask_price": 150,
-        "grade": "AVOID"
-      },
-      {
-        "id": "ou-72895d53-577e-3d2d-85a1-84d95c66f2f4",
-        "model": "TaylorMade SIM2 (Max vs non-Max UNKNOWN)",
-        "ask_price": 400,
-        "grade": "WEAK"
-      },
-      {
-        "id": "ou-e2bab060-ac92-3588-81fd-f16f14e35c4d",
-        "model": "TaylorMade SIM / SIM2 Max (mixed)",
-        "ask_price": 500,
-        "grade": "WEAK"
-      },
-      {
-        "id": "ou-0abb1e31-1a02-3417-8b76-bacb6bb4d45f",
-        "model": "Titleist 718 AP3",
-        "ask_price": 400,
-        "grade": "WEAK"
-      },
-      {
-        "id": "ou-e82e5822-d8fe-3963-831a-a98ad164b6dc",
-        "model": "TaylorMade Burner",
-        "ask_price": 260,
-        "grade": "WEAK"
-      },
-      {
-        "id": "ou-6107cd97-1fd8-3a45-8cba-d11c58d293ed",
-        "model": "Callaway X24",
-        "ask_price": 230,
-        "grade": "WEAK"
-      },
-      {
-        "id": "ou-9b469c74-68e6-3593-bbf8-17a4bda4bcb4",
-        "model": "UNKNOWN brand",
-        "ask_price": 275,
-        "grade": "AVOID"
-      },
-      {
-        "id": "ou-47b8a3dc-4fb8-3ad2-ac42-6404161d3ed2",
-        "model": "Mizuno MX-25",
-        "ask_price": 250,
-        "grade": "WEAK"
-      },
-      {
-        "id": "ou-660e8038-2d08-34e7-8880-134992957b97",
-        "model": "Callaway X-24",
-        "ask_price": 550,
-        "grade": "WEAK"
-      },
-      {
-        "id": "ou-49273d42-255d-32bf-ad22-0ec1d329bbb0",
-        "model": "Callaway X-20",
-        "ask_price": 400,
-        "grade": "WEAK"
-      },
-      {
-        "id": "ou-6e6025d5-1854-3cb9-8369-7e90b8cd59c1",
-        "model": "Titleist AP2 + Scotty Cameron Phantom X7",
-        "ask_price": 500,
-        "grade": "WEAK"
       }
     ],
     "price_changes": [
       {
+        "id": "cl-lv-fullset-gZfFPC1WvY7NNtWM4NszK5",
+        "model": "Mixed complete bag: MacGregor VIP irons + Callaway X460 woods",
+        "from": 325,
+        "to": 280.0,
+        "total_from": 325,
+        "total_to": 280.0
+      },
+      {
+        "id": "fb-1141353655473232",
+        "model": "TaylorMade SIM 2 MAX",
+        "from": 500,
+        "to": 480,
+        "total_from": 500,
+        "total_to": 480
+      },
+      {
         "id": "ou-3e34f589-0d3d-3569-9929-0ed40009b188",
         "model": "Complete set with bag (brand UNKNOWN)",
-        "from": 80,
-        "to": 60,
-        "total_from": 80,
-        "total_to": 60
+        "from": 60,
+        "to": 50,
+        "total_from": 60,
+        "total_to": 50
       }
     ],
     "status_changes": [
       {
-        "id": "cl-winnetka-stealth-heads-2rUMresEEwgHtahhHpQAhA",
-        "model": "TaylorMade Stealth",
-        "from": "active_avoid",
-        "to": "active",
-        "why": "schema normalization (listing still live; grade unchanged)"
+        "id": "ebay-137956753621-unverified",
+        "model": "TaylorMade SIM2 Max",
+        "from": "link_unverified",
+        "to": "active"
       },
       {
-        "id": "cl-lv-clone-ap3-4NDZ5r5yjZfZKg9UcNxDgE",
-        "model": "Clone Titleist AP3 718",
-        "from": "active_avoid",
-        "to": "active",
-        "why": "schema normalization (listing still live; grade unchanged)"
+        "id": "ebay-128205954070-unverified",
+        "model": "TaylorMade SIM2 Max",
+        "from": "link_unverified",
+        "to": "active"
       },
       {
-        "id": "ou-497c17db-6ca5-3e2f-a996-4bf7dffc3bd9",
-        "model": "Callaway Paradym AI Smoke",
-        "from": "over_budget",
-        "to": "active",
-        "why": "schema normalization (listing still live; grade unchanged)"
+        "id": "pias-hv-S000067712",
+        "model": "Mizuno JPX 921 Hot Metal",
+        "from": "active",
+        "to": "out_of_stock"
       }
     ],
-    "grade_changes": [],
+    "grade_changes": [
+      {
+        "id": "fb-1141353655473232",
+        "model": "TaylorMade SIM 2 MAX",
+        "from": "FAIR",
+        "to": "WEAK"
+      }
+    ],
+    "removed": [
+      {
+        "id": "cl-lv-g425-4qV8S7rhBTowu6BPG4pHP8",
+        "model": "Ping G425",
+        "from": "active",
+        "to": "sold_or_removed",
+        "last_price": 625
+      },
+      {
+        "id": "cl-lacanada-simmax-missing9-ba1XkYNZMTYX6RuxiXi4dU",
+        "model": "TaylorMade SIM Max",
+        "from": "active",
+        "to": "sold_or_removed",
+        "last_price": 200
+      }
+    ],
     "dropped": [],
     "maggie_check": {
       "new": {
-        "maggie": 49,
-        "ours": 49,
+        "maggie": 23,
+        "ours": 23,
         "match": true,
         "only_maggie": [],
         "only_ours": []
       },
       "price_changed": {
-        "maggie": 1,
-        "ours": 1,
-        "match": true,
-        "only_maggie": [],
-        "only_ours": []
-      },
-      "removed": {
-        "maggie": 0,
-        "ours": 0,
+        "maggie": 3,
+        "ours": 3,
         "match": true,
         "only_maggie": [],
         "only_ours": []
@@ -457,6 +331,31 @@
         "match": true,
         "only_maggie": [],
         "only_ours": []
+      },
+      "removed": {
+        "maggie": 2,
+        "ours": 2,
+        "match": true,
+        "only_maggie": [],
+        "only_ours": []
+      },
+      "grade_changed": {
+        "maggie": 1,
+        "ours": 1,
+        "match": true,
+        "only_maggie": [],
+        "only_ours": []
+      },
+      "other_fields_not_diffed": {
+        "maggie": 3,
+        "ours": null,
+        "match": null,
+        "only_maggie": [
+          "ebay-128205954070-unverified:hand",
+          "ebay-137956753621-unverified:hand",
+          "fb-1141353655473232:hand"
+        ],
+        "only_ours": []
       }
     }
   },
@@ -464,7 +363,7 @@
     {
       "id": "fb-2213590446250340",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "EXCEPTIONAL",
       "model": "TaylorMade SIM MAX OS",
@@ -499,18 +398,18 @@
           "shipping": "UNKNOWN"
         }
       ],
-      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Winn grips. Not sold/pending at sweep time. | 2026-11-30 (browser sweep): still listed at same price",
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Winn grips. Not sold/pending at sweep time. | 2026-11-30 (browser sweep): still listed at same price | 2026-12-01 (browser sweep): Opened; live, Message button present. SIM MAX OS 4-PW+AW+SW (9 pcs), regular shafts, used-good. Seller says price is firm.",
       "rank": 1,
       "ranked": true,
       "top_rank": 1,
-      "top_reason": "Still live, still #1. Local Las Vegas TaylorMade SIM MAX OS 9-piece (4-PW+AW+SW) at $300 firm. Oversized and more forgiving than SIM2 Max, under the $350 excellent band, ~54% under $650 new. Confirm handedness.",
+      "top_reason": "Still live (opened 12-01), still #1. Local Las Vegas TaylorMade SIM MAX OS 9-piece (4-PW+AW+SW), regular, used-good, $300 firm. Oversized and more forgiving than SIM2 Max, under the $350 excellent band, ~54% under $650 new. Confirm handedness.",
       "bucket": "ranked",
       "changes": []
     },
     {
       "id": "pias-hv-S000068056",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "STRONG",
       "model": "Cobra King F9 Speedback",
@@ -544,20 +443,18 @@
           "shipping": "$37 ship, or free local pickup in Henderson"
         }
       ],
-      "notes": "Non-browser refresh 2026-11-30. Availability: InStock (schema) - \"Local Pickup Available / Available to Ship\". Not in the watchlist. Found today through the Henderson store filter (brand=301) on the PIAS iron-set catalog. Online listing date is older, so this was missed on 11-29, not newly listed. Listed online 2026-11-10 12:21 PM PT. Year inferred from model line, not stated on page. total_est assumes free local pickup in Henderson (shipping $37 otherwise).",
+      "notes": "Non-browser refresh 2026-11-30. Availability: InStock (schema) - \"Local Pickup Available / Available to Ship\". Not in the watchlist. Found today through the Henderson store filter (brand=301) on the PIAS iron-set catalog. Online listing date is older, so this was missed on 11-29, not newly listed. Listed online 2026-11-10 12:21 PM PT. Year inferred from model line, not stated on page. total_est assumes free local pickup in Henderson (shipping $37 otherwise). | 2026-12-01 (nonbrowser curl/WebFetch): Product page loads, isInStock true, Henderson location; shipping $37 or local pickup. Price unchanged.",
       "rank": 2,
       "ranked": true,
       "top_rank": 2,
-      "top_reason": "NEW. In stock at Play It Again Sports Henderson: Cobra King F9 Speedback GI 5-PW+GW, RH regular steel, 7 clubs, $279.99 with local pickup. A complete modern-ish GI set you can inspect in person, well under $350. Cosmetic grade UNKNOWN; call to confirm stock.",
+      "top_reason": "Still in stock at Play It Again Sports Henderson: Cobra King F9 Speedback GI 5-PW+GW, RH regular steel, 7 clubs, $279.99 with local pickup. A modern GI set you can inspect in person, well under $350. Call to confirm stock.",
       "bucket": "ranked",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "fb-2380661002706575",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "STRONG",
       "model": "Cobra MAX",
@@ -592,14 +489,14 @@
           "shipping": "UNKNOWN"
         }
       ],
-      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Duplicate of OfferUp 51a6304e-0a03-3030-85d9-df61751b4160 (Las Vegas). Not sold/pending at sweep time. | 2026-11-30 (browser sweep): still listed at same price",
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Duplicate of OfferUp 51a6304e-0a03-3030-85d9-df61751b4160 (Las Vegas). Not sold/pending at sweep time. | 2026-11-30 (browser sweep): still listed at same price | 2026-12-01 (browser sweep): Opened; live. Cobra MAX 4H/5H/6H + 7, 8, PW, GW (no 9-iron). RH, regular flex.",
       "also_listed_as": [
         "ou-51a6304e-0a03-3030-85d9-df61751b4160"
       ],
       "rank": 3,
       "ranked": true,
       "top_rank": 3,
-      "top_reason": "Still live. Local Cobra MAX super-GI hybrid-iron set at $200 (also OfferUp ou-51a6304e-0a03-3030-85d9-df61751b4160). Beginner-friendly and far under budget; missing the 9-iron is the main caveat.",
+      "top_reason": "Still live (opened 12-01). Local Cobra MAX super-GI hybrid-iron set (4H/5H/6H, 7, 8, PW, GW), RH regular, $200. Beginner-friendly and far under budget; no 9-iron is the main caveat. Also on OfferUp as ou-51a6304e-0a03-3030-85d9-df61751b4160.",
       "linked_listings": [
         {
           "id": "ou-51a6304e-0a03-3030-85d9-df61751b4160",
@@ -619,7 +516,7 @@
     {
       "id": "ou-ce64fbdd-8d50-3983-922e-dbba4f280438",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "STRONG",
       "model": "Titleist AP1",
@@ -655,7 +552,7 @@
           "shipping": "UNKNOWN"
         }
       ],
-      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Golf Pride MC4 Plus grips. | 2026-11-30 (browser sweep): still listed at same price OfferUp status taken from the search-results list (sweep did not open every OU detail page; sold/pending only checked by absence of sold text).",
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Golf Pride MC4 Plus grips. | 2026-11-30 (browser sweep): still listed at same price OfferUp status taken from the search-results list (sweep did not open every OU detail page; sold/pending only checked by absence of sold text). | 2026-12-01 (browser sweep): Opened; live. Titleist AP1 5-PW. Shows \"was $250\" (drop already recorded); price unchanged.",
       "rank": 4,
       "ranked": true,
       "top_rank": null,
@@ -666,7 +563,7 @@
     {
       "id": "ou-832689c3-3cc7-3ef4-b5dd-307c12767eec",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "STRONG",
       "model": "Cobra KING SpeedZone One Length",
@@ -699,20 +596,18 @@
           "shipping": "UNKNOWN (local pickup typical; not stated)"
         }
       ],
-      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Cobra KING SpeedZone One Length Irons 6-GW. Listed: updated 6 days ago.",
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Cobra KING SpeedZone One Length Irons 6-GW. Listed: updated 6 days ago. | 2026-12-01 (browser sweep): Opened; live. Cobra KING SpeedZone One Length 6-GW; last updated 7 days ago. Shows \"was $350\" (drop already recorded); price unchanged.",
       "rank": 5,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
       "bucket": "ranked",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "ou-92c545b4-8f17-3fe4-803b-4c76e0591708",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "STRONG",
       "model": "Titleist T300",
@@ -745,20 +640,18 @@
           "shipping": "UNKNOWN (local pickup typical; not stated)"
         }
       ],
-      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Titleist T300 Iron Set 5-Aw regular flex. Listed: updated ~11 hours ago.",
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Titleist T300 Iron Set 5-Aw regular flex. Listed: updated ~11 hours ago. | 2026-12-01 (browser sweep): Opened; live. Titleist T300 5-AW, regular flex. Shows \"was $450\" (drop already recorded); price unchanged.",
       "rank": 6,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
       "bucket": "ranked",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "cl-playadelrey-stealth-i7gaAdKHMWN6E8mTp3ZdVY",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "STRONG",
       "model": "TaylorMade Stealth",
@@ -793,7 +686,7 @@
           "shipping": "UNKNOWN (local pickup likely; shipping not stated)"
         }
       ],
-      "notes": "Ad posted 2026-10-31 11:43 AM PT. Standard length and lie, original grips in good condition. Page loaded 200 on 2026-11-29. | 2026-11-30 (nonbrowser curl): Posting live; title unchanged; last updated 2026-11-15 11:08 AM PT. Price unchanged.",
+      "notes": "Ad posted 2026-10-31 11:43 AM PT. Standard length and lie, original grips in good condition. Page loaded 200 on 2026-11-29. | 2026-11-30 (nonbrowser curl): Posting live; title unchanged; last updated 2026-11-15 11:08 AM PT. Price unchanged. | 2026-12-01 (nonbrowser curl/WebFetch): Posting live; title \"taylormade stealth golf iron set\"; updated 2026-11-30 12:26 PM PT. Price unchanged.",
       "rank": 7,
       "ranked": true,
       "top_rank": null,
@@ -804,7 +697,7 @@
     {
       "id": "2s-mavrik-d-72648877343",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "STRONG",
       "model": "Callaway Mavrik",
@@ -837,7 +730,7 @@
           "shipping": "Tiles show Ships in 1 Business Day with a free-shipping badge; shipping not separately itemized"
         }
       ],
-      "notes": "2026-11-30 (nonbrowser curl): Product page loads, schema InStock, Add to Cart present. Price unchanged.",
+      "notes": "2026-11-30 (nonbrowser curl): Product page loads, schema InStock, Add to Cart present. Price unchanged. | 2026-12-01 (nonbrowser curl/WebFetch): Product page loads, schema InStock, Add to Cart present. Price unchanged.",
       "rank": 8,
       "ranked": true,
       "top_rank": null,
@@ -848,7 +741,7 @@
     {
       "id": "2s-mavrik-d-82649231661",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "STRONG",
       "model": "Callaway Mavrik",
@@ -880,7 +773,7 @@
           "shipping": "Tiles show Ships in 1 Business Day with a free-shipping badge; shipping not separately itemized"
         }
       ],
-      "notes": "2026-11-30 (nonbrowser curl): Product page loads, schema InStock, Add to Cart present. Price unchanged.",
+      "notes": "2026-11-30 (nonbrowser curl): Product page loads, schema InStock, Add to Cart present. Price unchanged. | 2026-12-01 (nonbrowser curl/WebFetch): Product page loads, schema InStock, Add to Cart present. Price unchanged.",
       "rank": 9,
       "ranked": true,
       "top_rank": null,
@@ -889,9 +782,57 @@
       "changes": []
     },
     {
+      "id": "ebay-137956753621-unverified",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-12-01",
+      "status": "active",
+      "grade": "FAIR",
+      "model": "TaylorMade SIM2 Max",
+      "year": 2021,
+      "condition": "Used (condition grade UNKNOWN — item page not opened)",
+      "shafts": "KBS steel, stiff (search/Golf Club Index; exact KBS model UNKNOWN)",
+      "flex": "Stiff",
+      "included_clubs": "4-PW (7 clubs)",
+      "n_clubs": 7,
+      "hand": "Right",
+      "ask_price": 392.97,
+      "shipping": "$29.95 from Tampa, FL (from web search snippet; not confirmed on a loaded page)",
+      "total_est": 422.92,
+      "currency": "USD",
+      "url": "https://www.ebay.com/itm/137956753621",
+      "link_verified": true,
+      "seller_type": "eBay (seller UNKNOWN — page not opened)",
+      "location": "Tampa, FL (from search snippet)",
+      "distance_mi": null,
+      "source": "eBay (via web search / Golf Club Index; item page 403/timeout)",
+      "value_vs_sim2_max_650": "Exact model SIM2 Max 4-PW (7 clubs), RH, KBS stiff steel, $392.97 + $29.95 shipping = $422.92 landed. Page now verified live (WebFetch). In the $350-450 target band, ~35% under $650 new and below the ~$438 used avg. Stays FAIR (not STRONG) because of stiff flex for an unfitted beginner, no returns, and an online-only purchase.",
+      "flags": [
+        "eBay item page verified 2026-12-01 via WebFetch (curl still 403)",
+        "stiff flex (unfitted beginner)",
+        "no returns",
+        "seller golfclubdealz 32463 feedback, 100%"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 392.97,
+          "shipping": "$29.95 from Tampa, FL (from web search snippet; not confirmed on a loaded page)"
+        }
+      ],
+      "notes": "Golf Club Index listed this as live on 2026-11-29 at $392.97. Do not treat as confirmed until the item page loads. | 2026-11-30 (nonbrowser curl): eBay item page is 403 to curl, and WebFetch timed out. Not verified. | 2026-12-01 (nonbrowser curl/WebFetch): curl still 403, but WebFetch loaded the item page: \"Taylormade Sim 2 SIM2 MAX 4-PW Irons KBS Stiff Steel 7 Club Golf Set V9048\", seller golfclubdealz (32463, 100%), US $392.97 (Was $654.95), shipping US $29.95 UPS Ground from Tampa FL (total $422.92), no returns, 22 watchers, last updated Nov 23, 2026 12:36 PM PT. Used, RH, Stiff steel, 4-PW (7 clubs). Status changed unverifiable -> live.",
+      "rank": 10,
+      "ranked": true,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "ranked",
+      "changes": [
+        "status_changes"
+      ]
+    },
+    {
       "id": "gg-1082387-AAX-3B1-AB2",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "FAIR",
       "model": "Cleveland Launcher MAX",
@@ -927,8 +868,103 @@
           "shipping": "UNKNOWN (not itemized on page)"
         }
       ],
-      "notes": "Non-browser refresh 2026-11-30. Availability: \"Only 4 In Stock! Ships Today!\". Range was noted on 11-29 but no specific SKU was tracked. Today the page shows a concrete default configuration.",
+      "notes": "Non-browser refresh 2026-11-30. Availability: \"Only 4 In Stock! Ships Today!\". Range was noted on 11-29 but no specific SKU was tracked. Today the page shows a concrete default configuration. | 2026-12-01 (nonbrowser curl/WebFetch): Model page loads; default config still SKU AAX-3B1-AB2, Value Condition Total $335.74 (Very Good $378.24, Certified Preowned $433.49); Only 4 In Stock! Ships Today! Price unchanged.",
       "rank": 11,
+      "ranked": true,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "ranked",
+      "changes": []
+    },
+    {
+      "id": "gg-1050728-default",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "status": "active",
+      "grade": "FAIR",
+      "model": "TaylorMade SIM Max OS",
+      "year": 2020,
+      "condition": "Value (Global Golf grade: played frequently, 100% playable)",
+      "shafts": "FST KBS Max 85 steel, Stiff",
+      "flex": "UNKNOWN",
+      "included_clubs": "5-PW",
+      "n_clubs": 6,
+      "hand": "Right",
+      "ask_price": 384.99,
+      "shipping": "UNKNOWN (not itemized on page)",
+      "total_est": 384.99,
+      "currency": "USD",
+      "url": "https://www.globalgolf.com/golf-clubs/1050728-taylormade-sim-max-os-iron-set/used/",
+      "link_verified": true,
+      "seller_type": "retailer (Global Golf)",
+      "location": "Global Golf (ships)",
+      "distance_mi": null,
+      "source": "Global Golf",
+      "value_vs_sim2_max_650": "TaylorMade SIM Max OS (2020, oversize and very forgiving) 5-PW, 6 clubs, RH, KBS Max 85 stiff, $384.99 at Global Golf. In the target band, ~41% under $650 new. Value cosmetics, stiff flex, no gap wedge, shipping not itemized, configurator default.",
+      "flags": [
+        "configurator default SKU on the model page, not a unique listing URL; confirm config at cart",
+        "6 clubs, no gap wedge",
+        "Value (lowest) cosmetic grade",
+        "DEAL15 (15% off order) banner on site; exclusions UNKNOWN, may not apply to pre-owned"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-01",
+          "price": 384.99,
+          "shipping": "UNKNOWN (not itemized on page)"
+        }
+      ],
+      "notes": "Non-browser refresh 2026-12-01. Availability: \"Only 1 In Stock! Ships Today!\". Not in the watchlist. This model page was not checked on 11-30 (only SIM2 Max / Qi / Stealth / Launcher MAX were). Listing date UNKNOWN. Year inferred from model line, not stated on page. total_est excludes shipping (not itemized).",
+      "rank": 12,
+      "ranked": true,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "ranked",
+      "changes": [
+        "new"
+      ]
+    },
+    {
+      "id": "gg-1059017-default",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "status": "active",
+      "grade": "FAIR",
+      "model": "Cleveland Launcher XL",
+      "year": 2021,
+      "condition": "Very Good (Global Golf grade)",
+      "shafts": "Project X Catalyst 60 graphite, Stiff",
+      "flex": "UNKNOWN",
+      "included_clubs": "5-PW",
+      "n_clubs": 6,
+      "hand": "Right",
+      "ask_price": 394.99,
+      "shipping": "UNKNOWN (not itemized on page)",
+      "total_est": 394.99,
+      "currency": "USD",
+      "url": "https://www.globalgolf.com/golf-clubs/1059017-cleveland-launcher-xl-iron-set/used/",
+      "link_verified": true,
+      "seller_type": "retailer (Global Golf)",
+      "location": "Global Golf (ships)",
+      "distance_mi": null,
+      "source": "Global Golf",
+      "value_vs_sim2_max_650": "Cleveland Launcher XL (2021 GI) 5-PW, 6 clubs, RH, Project X Catalyst graphite stiff, Very Good cosmetics, $394.99 at Global Golf (a Value-grade config shows $344.99). In the band, ~39% under $650 new. Stiff flex, no GW, configurator default.",
+      "flags": [
+        "configurator default SKU on the model page, not a unique listing URL; confirm config at cart",
+        "6 clubs, no gap wedge",
+        "graphite stiff",
+        "Value-grade option of another config listed at $344.99",
+        "DEAL15 (15% off order) banner on site; exclusions UNKNOWN, may not apply to pre-owned"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-01",
+          "price": 394.99,
+          "shipping": "UNKNOWN (not itemized on page)"
+        }
+      ],
+      "notes": "Non-browser refresh 2026-12-01. Availability: \"In Stock. Ships Today!\". Not in the watchlist. This model page was not checked on 11-30 (only SIM2 Max / Qi / Stealth / Launcher MAX were). Listing date UNKNOWN. Year inferred from model line, not stated on page. total_est excludes shipping (not itemized).",
+      "rank": 13,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
@@ -940,7 +976,7 @@
     {
       "id": "2s-b-t2649893099",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "FAIR",
       "model": "Cleveland Launcher HB Turbo",
@@ -973,8 +1009,55 @@
           "shipping": "Ships in 1 business day (per page); shipping cost not itemized (2nd Swing usually offers free shipping on sets; not verified per item)"
         }
       ],
-      "notes": "Non-browser refresh 2026-11-30. Availability: InStock. Not in the watchlist and not among the 2026-11-29 parsed 2nd Swing tiles. Actual listing date UNKNOWN. 2nd Swing was-price $435.99.",
-      "rank": 12,
+      "notes": "Non-browser refresh 2026-11-30. Availability: InStock. Not in the watchlist and not among the 2026-11-29 parsed 2nd Swing tiles. Actual listing date UNKNOWN. 2nd Swing was-price $435.99. | 2026-12-01 (nonbrowser curl/WebFetch): Product page loads, schema InStock, Add to Cart present. Price unchanged.",
+      "rank": 14,
+      "ranked": true,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "ranked",
+      "changes": []
+    },
+    {
+      "id": "gg-1042820-default",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "status": "active",
+      "grade": "FAIR",
+      "model": "Callaway Rogue",
+      "year": 2018,
+      "condition": "Value (Global Golf grade: played frequently, 100% playable)",
+      "shafts": "No Label steel shaft, Stiff",
+      "flex": "UNKNOWN",
+      "included_clubs": "4-PW",
+      "n_clubs": 7,
+      "hand": "Right",
+      "ask_price": 394.99,
+      "shipping": "UNKNOWN (not itemized on page)",
+      "total_est": 394.99,
+      "currency": "USD",
+      "url": "https://www.globalgolf.com/golf-clubs/1042820-callaway-rogue-iron-set/used/",
+      "link_verified": true,
+      "seller_type": "retailer (Global Golf)",
+      "location": "Global Golf (ships)",
+      "distance_mi": null,
+      "source": "Global Golf",
+      "value_vs_sim2_max_650": "Callaway Rogue (2018 GI) 4-PW, 7 clubs, RH, stiff, $394.99 at Global Golf. In the target band, ~39% under $650 new. Value (lowest) cosmetic grade, an unbranded \"No Label\" steel shaft, stiff flex, shipping not itemized, and it is a configurator default rather than a unique listing.",
+      "flags": [
+        "configurator default SKU on the model page, not a unique listing URL; confirm config at cart",
+        "shaft is \"No Label Steel\" (unbranded/unknown model)",
+        "4-iron included, no gap wedge",
+        "Value (lowest) cosmetic grade",
+        "DEAL15 (15% off order) banner on site; exclusions UNKNOWN, may not apply to pre-owned"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-01",
+          "price": 394.99,
+          "shipping": "UNKNOWN (not itemized on page)"
+        }
+      ],
+      "notes": "Non-browser refresh 2026-12-01. Availability: \"Only 1 In Stock! Ships Today!\". Not in the watchlist. This model page was not checked on 11-30 (only SIM2 Max / Qi / Stealth / Launcher MAX were). Listing date UNKNOWN. Year inferred from model line, not stated on page. total_est excludes shipping (not itemized).",
+      "rank": 15,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
@@ -986,7 +1069,7 @@
     {
       "id": "pias-hv-S000065216",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "FAIR",
       "model": "TaylorMade SIM2 Max",
@@ -1021,20 +1104,18 @@
           "shipping": "$37 ship, or free local pickup in Henderson"
         }
       ],
-      "notes": "Non-browser refresh 2026-11-30. Availability: InStock (schema) - \"Local Pickup Available / Available to Ship\". Not in the watchlist. Found today through the Henderson store filter (brand=301) on the PIAS iron-set catalog. Online listing date is older, so this was missed on 11-29, not newly listed. Listed online 2026-09-14 1:57 PM PT. Year inferred from model line, not stated on page. total_est assumes free local pickup in Henderson (shipping $37 otherwise).",
-      "rank": 13,
+      "notes": "Non-browser refresh 2026-11-30. Availability: InStock (schema) - \"Local Pickup Available / Available to Ship\". Not in the watchlist. Found today through the Henderson store filter (brand=301) on the PIAS iron-set catalog. Online listing date is older, so this was missed on 11-29, not newly listed. Listed online 2026-09-14 1:57 PM PT. Year inferred from model line, not stated on page. total_est assumes free local pickup in Henderson (shipping $37 otherwise). | 2026-12-01 (nonbrowser curl/WebFetch): Product page loads, isInStock true, Henderson location; shipping $37 or local pickup. Price unchanged.",
+      "rank": 16,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
       "bucket": "ranked",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "fb-1135565519335445",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "FAIR",
       "model": "Adams Idea a12 OS",
@@ -1066,8 +1147,53 @@
           "shipping": "UNKNOWN (local pickup typical; not stated)"
         }
       ],
-      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Golf clubs and cart bag. Listed: 3 days ago.",
-      "rank": 14,
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Golf clubs and cart bag. Listed: 3 days ago. | 2026-12-01 (browser sweep): Opened; live. Golf clubs and cart bag.",
+      "rank": 17,
+      "ranked": true,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "ranked",
+      "changes": []
+    },
+    {
+      "id": "ou-7cc7e917-61d3-3a7b-942e-2ddb748b046d",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "status": "active",
+      "grade": "FAIR",
+      "model": "Adams Redline hybrid-iron set",
+      "year": "UNKNOWN",
+      "condition": "UNKNOWN",
+      "shafts": "Graphite, stiff",
+      "flex": "Stiff",
+      "included_clubs": "2H, 3H, 5H, 6-PW + stand bag",
+      "n_clubs": 8,
+      "hand": "Right",
+      "ask_price": 150,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 150,
+      "currency": "USD",
+      "url": "https://offerup.com/item/detail/7cc7e917-61d3-3a7b-942e-2ddb748b046d",
+      "link_verified": true,
+      "seller_type": "UNKNOWN (marketplace seller; private vs dealer not recorded)",
+      "location": "North Las Vegas, NV",
+      "distance_mi": null,
+      "source": "offerup",
+      "value_vs_sim2_max_650": "Adams Redline hybrid-iron set 2H/3H/5H + 6-PW (8 clubs), RH, graphite stiff, + stand bag, $150 (was $160), North Las Vegas. A very forgiving super-GI hybrid set, far under budget. Older model; stiff flex for a beginner.",
+      "flags": [
+        "older model",
+        "stiff graphite",
+        "listing shows was $160"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-01",
+          "price": 150,
+          "shipping": "UNKNOWN (local pickup typical; not stated)"
+        }
+      ],
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-12-01 (morning PT). Title: Adams Redline hybrid iron set + stand bag. Listed: UNKNOWN. Detail page opened.",
+      "rank": 18,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
@@ -1079,7 +1205,7 @@
     {
       "id": "ou-e5cfd504-6d03-387a-8dcc-abf0eb93f834",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "FAIR",
       "model": "King Cobra 3-PW + wedges + stand bag",
@@ -1113,8 +1239,8 @@
           "shipping": "UNKNOWN"
         }
       ],
-      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Title and price only; listing was not opened. | 2026-11-30 (browser sweep): still listed at same price OfferUp status taken from the search-results list (sweep did not open every OU detail page; sold/pending only checked by absence of sold text).",
-      "rank": 15,
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Title and price only; listing was not opened. | 2026-11-30 (browser sweep): still listed at same price OfferUp status taken from the search-results list (sweep did not open every OU detail page; sold/pending only checked by absence of sold text). | 2026-12-01 (browser sweep): Status from search list only (detail page not opened; OfferUp 429): still listed with this price.",
+      "rank": 19,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
@@ -1122,9 +1248,107 @@
       "changes": []
     },
     {
+      "id": "cl-lv-fullset-gZfFPC1WvY7NNtWM4NszK5",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-12-01",
+      "status": "active",
+      "grade": "FAIR",
+      "model": "Mixed complete bag: MacGregor VIP irons + Callaway X460 woods",
+      "year": "UNKNOWN (older; X460 / VIP era)",
+      "condition": "Seller: excellent / close to new",
+      "shafts": "Irons: graphite (flex UNKNOWN); woods: graphite; wedges: steel",
+      "flex": "UNKNOWN",
+      "included_clubs": "Complete bag: Callaway X460 driver/3/5; MacGregor VIP cavity-back 3-PW; 3 wedges (56 & 64 mentioned, third UNKNOWN); 3 putters; new Callaway bag; 2 boxes of balls; extra Precept 8.5 driver",
+      "n_clubs": null,
+      "hand": "UNKNOWN (not stated)",
+      "ask_price": 280.0,
+      "shipping": "Local; delivery available (details UNKNOWN)",
+      "total_est": 280.0,
+      "currency": "USD",
+      "url": "https://www.craigslist.org/view/d/las-vegas-golf-full-set-woods-irons/gZfFPC1WvY7NNtWM4NszK5",
+      "link_verified": true,
+      "seller_type": "private (leaving sport — injured knee and shoulder)",
+      "location": "Las Vegas, NV (SW Trop/Durango per title)",
+      "distance_mi": 9,
+      "source": "Craigslist",
+      "value_vs_sim2_max_650": "Good local complete-bag deal under $350 from someone leaving the game, but the irons are older MacGregor VIPs, not a modern SIM2 Max comparable. Treat as a beginner starter kit, not a like-for-like iron upgrade.",
+      "flags": [
+        "irons are not a modern GI comparable",
+        "flex/hand not stated",
+        "wedge makeup partially unclear"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 325,
+          "shipping": "Local; delivery available (details UNKNOWN)"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 280.0,
+          "shipping": "Local; delivery available (details UNKNOWN)"
+        }
+      ],
+      "notes": "Posted 2026-11-10 11:45 PM PT. Page loaded 200. | 2026-11-30 (nonbrowser curl): Posting live; no update timestamp shown. Price unchanged. | 2026-12-01 (nonbrowser curl/WebFetch): Posting live; title \"GOLF: full set: Woods Irons Wedges Putters Bag & Balls\"; updated 2026-12-01 4:31 AM PT. PRICE CHANGE 325 -> 280.0. Price cut $325->$280 keeps it FAIR: cheaper starter bag, but the irons are still older MacGregor VIPs.",
+      "rank": 20,
+      "ranked": true,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "ranked",
+      "changes": [
+        "price_changes"
+      ]
+    },
+    {
+      "id": "ou-a36e9ef6-e2b4-35ec-9852-0dc1354ee298",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "status": "active",
+      "grade": "FAIR",
+      "model": "Callaway RAZR X (+ driver, hybrid, bag)",
+      "year": "UNKNOWN",
+      "condition": "Normal wear",
+      "shafts": "UNKNOWN",
+      "flex": "UNKNOWN",
+      "included_clubs": "Irons 4-9, P, A; Cleveland Launcher HB driver; Adams Idea a12 hybrid; Maxfli stand bag",
+      "n_clubs": 10,
+      "hand": "UNKNOWN",
+      "ask_price": 300,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 300,
+      "currency": "USD",
+      "url": "https://offerup.com/item/detail/a36e9ef6-e2b4-35ec-9852-0dc1354ee298",
+      "link_verified": true,
+      "seller_type": "UNKNOWN (marketplace seller; private vs dealer not recorded)",
+      "location": "Las Vegas, NV",
+      "distance_mi": null,
+      "source": "offerup",
+      "value_vs_sim2_max_650": "Callaway RAZR X (2011-era GI) 4-PW+AW + Cleveland Launcher HB driver + Adams Idea a12 hybrid + Maxfli stand bag, $300, Las Vegas. A forgiving but older beginner starter bag under $350. Shafts and hand UNKNOWN.",
+      "flags": [
+        "older GI model (2011-era)",
+        "shafts and hand UNKNOWN"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-01",
+          "price": 300,
+          "shipping": "UNKNOWN (local pickup typical; not stated)"
+        }
+      ],
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-12-01 (morning PT). Title: Callaway RAZR X irons + Cleveland Launcher HB driver + Adams Idea a12 hybrid + Maxfli stand bag. Listed: updated 12 days ago. Detail page opened.",
+      "rank": 21,
+      "ranked": true,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "ranked",
+      "changes": [
+        "new"
+      ]
+    },
+    {
       "id": "ou-29248f55-6fbe-3020-9b40-4feb456ebf6f",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "FAIR",
       "model": "Callaway Big Bertha (generation UNKNOWN)",
@@ -1157,56 +1381,8 @@
           "shipping": "UNKNOWN (local pickup typical; not stated)"
         }
       ],
-      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Callaway Big Bertha Men's Iron Set 4-GW. Listed: 7 days ago.",
-      "rank": 16,
-      "ranked": true,
-      "top_rank": null,
-      "top_reason": null,
-      "bucket": "ranked",
-      "changes": [
-        "new"
-      ]
-    },
-    {
-      "id": "fb-1141353655473232",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
-      "status": "active",
-      "grade": "FAIR",
-      "model": "TaylorMade SIM 2 MAX",
-      "year": "UNKNOWN",
-      "condition": "Used, like new; new Golf Pride grips",
-      "shafts": "KBS Max MT 85g steel",
-      "flex": "Stiff",
-      "included_clubs": "UNKNOWN",
-      "n_clubs": null,
-      "hand": "UNKNOWN",
-      "ask_price": 500,
-      "shipping": "UNKNOWN (local pickup typical; not stated)",
-      "total_est": 500,
-      "currency": "USD",
-      "url": "https://www.facebook.com/marketplace/item/1141353655473232/",
-      "link_verified": true,
-      "seller_type": "private",
-      "location": "Las Vegas, NV",
-      "distance_mi": null,
-      "source": "facebook",
-      "value_vs_sim2_max_650": "Exact target model, local, like-new cosmetics, stock KBS Max MT 85 stiff, $500 (~23% under $650). Stretch price is reasonable IF this is a complete set, but included clubs are UNKNOWN, so it is not graded Strong until makeup is confirmed.",
-      "flags": [
-        "included clubs UNKNOWN",
-        "hand UNKNOWN",
-        "year UNKNOWN",
-        "stiff flex (unfitted)"
-      ],
-      "price_history": [
-        {
-          "date": "2026-11-29",
-          "price": 500,
-          "shipping": "UNKNOWN"
-        }
-      ],
-      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Not sold/pending at sweep time. | 2026-11-30 (browser sweep): still listed at same price",
-      "rank": 17,
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Callaway Big Bertha Men's Iron Set 4-GW. Listed: 7 days ago. | 2026-12-01 (browser sweep): Status from search list only (detail page not opened; OfferUp 429): still listed with this price.",
+      "rank": 22,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
@@ -1216,7 +1392,7 @@
     {
       "id": "2s-d-62648753237",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "FAIR",
       "model": "Cleveland Launcher HB Turbo",
@@ -1248,20 +1424,18 @@
           "shipping": "Ships in 1 business day (per page); shipping cost not itemized (2nd Swing usually offers free shipping on sets; not verified per item)"
         }
       ],
-      "notes": "Non-browser refresh 2026-11-30. Availability: InStock. Not in the watchlist and not among the 2026-11-29 parsed 2nd Swing tiles. Actual listing date UNKNOWN. 2nd Swing was-price $919.99.",
-      "rank": 18,
+      "notes": "Non-browser refresh 2026-11-30. Availability: InStock. Not in the watchlist and not among the 2026-11-29 parsed 2nd Swing tiles. Actual listing date UNKNOWN. 2nd Swing was-price $919.99. | 2026-12-01 (nonbrowser curl/WebFetch): Product page loads, schema InStock, Add to Cart present. Price unchanged.",
+      "rank": 23,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
       "bucket": "ranked",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "2s-a-92649585349",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "FAIR",
       "model": "Cleveland Launcher HB Turbo",
@@ -1294,8 +1468,60 @@
           "shipping": "Ships in 1 business day (per page); shipping cost not itemized (2nd Swing usually offers free shipping on sets; not verified per item)"
         }
       ],
-      "notes": "Non-browser refresh 2026-11-30. Availability: InStock. Not in the watchlist and not among the 2026-11-29 parsed 2nd Swing tiles. Actual listing date UNKNOWN. 2nd Swing was-price $919.99.",
-      "rank": 19,
+      "notes": "Non-browser refresh 2026-11-30. Availability: InStock. Not in the watchlist and not among the 2026-11-29 parsed 2nd Swing tiles. Actual listing date UNKNOWN. 2nd Swing was-price $919.99. | 2026-12-01 (nonbrowser curl/WebFetch): Product page loads, schema InStock, Add to Cart present. Price unchanged.",
+      "rank": 24,
+      "ranked": true,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "ranked",
+      "changes": []
+    },
+    {
+      "id": "2s-d-t2649878915",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "status": "active",
+      "grade": "FAIR",
+      "model": "Callaway Rogue X",
+      "year": 2018,
+      "condition": "Average 8.0",
+      "shafts": "FST KBS MAX 90 Steel",
+      "flex": "Regular",
+      "included_clubs": "6-PW GW",
+      "n_clubs": 6,
+      "hand": "Right",
+      "ask_price": 464.99,
+      "shipping": "Ships in 1 business day (per page); shipping cost not itemized (2nd Swing usually offers free shipping on sets; not verified per item)",
+      "total_est": 464.99,
+      "currency": "USD",
+      "url": "https://www.2ndswing.com/golf-clubs/iron-sets/callaway-rogue-x-iron-set/right-handed-regular-steel-37dot25in-d-t2649878915",
+      "link_verified": true,
+      "seller_type": "retailer (2nd Swing, Hub)",
+      "location": "Hub store (ships)",
+      "distance_mi": null,
+      "source": "2nd Swing",
+      "value_vs_sim2_max_650": "Callaway Rogue X (2018, distance GI) 6-PW+GW, RH, KBS Max 90 regular steel, Average 8.0, +1/4\", $464.99 at 2nd Swing (cut from $510.99 on 11-30). Just above the $350-450 band (~28% under $650 new). 6 clubs, 2018 model. Not tracked on 11-30; added today after the price drop.",
+      "flags": [
+        "6 clubs",
+        "older model (2018)",
+        "above the $350-450 target band (stretch)",
+        "length +1/4\" vs standard"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-30",
+          "price": 510.99,
+          "shipping": "Ships in 1 business day (per page); shipping cost not itemized (2nd Swing usually offers free shipping on sets; not verified per item)",
+          "note": "seen in 2nd Swing scan, not tracked"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 464.99,
+          "shipping": "Ships in 1 business day (per page); shipping cost not itemized (2nd Swing usually offers free shipping on sets; not verified per item)"
+        }
+      ],
+      "notes": "Non-browser refresh 2026-12-01. Availability: InStock. Seen in the 11-30 2nd Swing scan at $510.99 but not tracked. Price dropped to $464.99 by 12-01 (re-verified 200 InStock, Average 8.0); added today. 2nd Swing was-price $510.99.",
+      "rank": 25,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
@@ -1307,7 +1533,7 @@
     {
       "id": "2s-d-82649154584",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "FAIR",
       "model": "Cobra Aerojet",
@@ -1341,20 +1567,18 @@
           "shipping": "Ships in 1 business day (per page); shipping cost not itemized (2nd Swing usually offers free shipping on sets; not verified per item)"
         }
       ],
-      "notes": "Non-browser refresh 2026-11-30. Availability: InStock. Not in the watchlist and not among the 2026-11-29 parsed 2nd Swing tiles. Actual listing date UNKNOWN. 2nd Swing was-price $1144.99.",
-      "rank": 20,
+      "notes": "Non-browser refresh 2026-11-30. Availability: InStock. Not in the watchlist and not among the 2026-11-29 parsed 2nd Swing tiles. Actual listing date UNKNOWN. 2nd Swing was-price $1144.99. | 2026-12-01 (nonbrowser curl/WebFetch): Product page loads, schema InStock, Add to Cart present. Price unchanged.",
+      "rank": 26,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
       "bucket": "ranked",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "pias-hv-S000065837",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "FAIR",
       "model": "Callaway Paradym Ai Smoke HL",
@@ -1389,8 +1613,55 @@
           "shipping": "$37 ship, or free local pickup in Henderson"
         }
       ],
-      "notes": "Non-browser refresh 2026-11-30. Availability: InStock (schema) - \"Local Pickup Available / Available to Ship\". Not in the watchlist. Found today through the Henderson store filter (brand=301) on the PIAS iron-set catalog. Online listing date is older, so this was missed on 11-29, not newly listed. Listed online 2026-09-26 1:07 PM PT. Year inferred from model line, not stated on page. total_est assumes free local pickup in Henderson (shipping $37 otherwise).",
-      "rank": 21,
+      "notes": "Non-browser refresh 2026-11-30. Availability: InStock (schema) - \"Local Pickup Available / Available to Ship\". Not in the watchlist. Found today through the Henderson store filter (brand=301) on the PIAS iron-set catalog. Online listing date is older, so this was missed on 11-29, not newly listed. Listed online 2026-09-26 1:07 PM PT. Year inferred from model line, not stated on page. total_est assumes free local pickup in Henderson (shipping $37 otherwise). | 2026-12-01 (nonbrowser curl/WebFetch): Product page loads, isInStock true, Henderson location; shipping $37 or local pickup. Price unchanged.",
+      "rank": 27,
+      "ranked": true,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "ranked",
+      "changes": []
+    },
+    {
+      "id": "gg-1055892-default",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "status": "active",
+      "grade": "FAIR",
+      "model": "TaylorMade SIM2 Max OS",
+      "year": 2021,
+      "condition": "Value (Global Golf grade: played frequently, 100% playable)",
+      "shafts": "FST KBS Max 85 MT steel, Regular",
+      "flex": "UNKNOWN",
+      "included_clubs": "5-PW, AW",
+      "n_clubs": 7,
+      "hand": "Right",
+      "ask_price": 484.99,
+      "shipping": "UNKNOWN (not itemized on page)",
+      "total_est": 484.99,
+      "currency": "USD",
+      "url": "https://www.globalgolf.com/golf-clubs/1055892-taylormade-sim-2-max-os-iron-set/used/",
+      "link_verified": true,
+      "seller_type": "retailer (Global Golf)",
+      "location": "Global Golf (ships)",
+      "distance_mi": null,
+      "source": "Global Golf",
+      "value_vs_sim2_max_650": "TaylorMade SIM2 Max OS (2021, the oversize sibling of the target) 5-PW+AW, 7 clubs, RH, KBS Max 85 MT regular, $484.99 at Global Golf. A near-exact model in regular flex, but stretch-priced (~$47 over the used SIM2 Max avg) with Value cosmetics. Configurator default.",
+      "flags": [
+        "configurator default SKU on the model page, not a unique listing URL; confirm config at cart",
+        "above the $350-450 target band (stretch)",
+        "Value (lowest) cosmetic grade",
+        "OS = oversize sibling of SIM2 Max (more offset, bigger head)",
+        "DEAL15 (15% off order) banner on site; exclusions UNKNOWN, may not apply to pre-owned"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-01",
+          "price": 484.99,
+          "shipping": "UNKNOWN (not itemized on page)"
+        }
+      ],
+      "notes": "Non-browser refresh 2026-12-01. Availability: \"Only 1 In Stock! Ships Today!\". Not in the watchlist. This model page was not checked on 11-30 (only SIM2 Max / Qi / Stealth / Launcher MAX were). Listing date UNKNOWN. Year inferred from model line, not stated on page. total_est excludes shipping (not itemized).",
+      "rank": 28,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
@@ -1402,7 +1673,7 @@
     {
       "id": "2s-b-t2649895152",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "FAIR",
       "model": "TaylorMade SIM2 MAX",
@@ -1435,20 +1706,18 @@
           "shipping": "Ships in 1 business day (per page); shipping cost not itemized (2nd Swing usually offers free shipping on sets; not verified per item)"
         }
       ],
-      "notes": "Non-browser refresh 2026-11-30. Availability: InStock. Not in the watchlist and not among the 2026-11-29 parsed 2nd Swing tiles. Actual listing date UNKNOWN. 2nd Swing was-price $536.99.",
-      "rank": 22,
+      "notes": "Non-browser refresh 2026-11-30. Availability: InStock. Not in the watchlist and not among the 2026-11-29 parsed 2nd Swing tiles. Actual listing date UNKNOWN. 2nd Swing was-price $536.99. | 2026-12-01 (nonbrowser curl/WebFetch): Product page loads, schema InStock, Add to Cart present. Price unchanged.",
+      "rank": 29,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
       "bucket": "ranked",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "2s-w-t2649923406",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "FAIR",
       "model": "TaylorMade SIM2 MAX",
@@ -1482,20 +1751,18 @@
           "shipping": "Ships in 1 business day (per page); shipping cost not itemized (2nd Swing usually offers free shipping on sets; not verified per item)"
         }
       ],
-      "notes": "Non-browser refresh 2026-11-30. Availability: InStock. Not in the watchlist and not among the 2026-11-29 parsed 2nd Swing tiles. Actual listing date UNKNOWN. 2nd Swing was-price $536.99.",
-      "rank": 23,
+      "notes": "Non-browser refresh 2026-11-30. Availability: InStock. Not in the watchlist and not among the 2026-11-29 parsed 2nd Swing tiles. Actual listing date UNKNOWN. 2nd Swing was-price $536.99. | 2026-12-01 (nonbrowser curl/WebFetch): Product page loads, schema InStock, Add to Cart present. Price unchanged.",
+      "rank": 30,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
       "bucket": "ranked",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "2s-mavrik-d-92649510812",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "FAIR",
       "model": "Callaway Mavrik",
@@ -1528,8 +1795,8 @@
           "shipping": "Tiles show Ships in 1 Business Day with a free-shipping badge; shipping not separately itemized"
         }
       ],
-      "notes": "2026-11-30 (nonbrowser curl): Product page loads, schema InStock, Add to Cart present. Price unchanged.",
-      "rank": 24,
+      "notes": "2026-11-30 (nonbrowser curl): Product page loads, schema InStock, Add to Cart present. Price unchanged. | 2026-12-01 (nonbrowser curl/WebFetch): Product page loads, schema InStock, Add to Cart present. Price unchanged.",
+      "rank": 31,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
@@ -1539,7 +1806,7 @@
     {
       "id": "2s-sim2max-d-82649239005",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "FAIR",
       "model": "TaylorMade SIM2 Max",
@@ -1573,8 +1840,8 @@
           "shipping": "Tiles show Ships in 1 Business Day with a free-shipping badge; shipping not separately itemized"
         }
       ],
-      "notes": "2026-11-30 (nonbrowser curl): Product page loads, schema InStock, Add to Cart present. Price unchanged.",
-      "rank": 25,
+      "notes": "2026-11-30 (nonbrowser curl): Product page loads, schema InStock, Add to Cart present. Price unchanged. | 2026-12-01 (nonbrowser curl/WebFetch): Product page loads, schema InStock, Add to Cart present. Price unchanged.",
+      "rank": 32,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
@@ -1582,9 +1849,57 @@
       "changes": []
     },
     {
+      "id": "ebay-128205954070-unverified",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-12-01",
+      "status": "active",
+      "grade": "FAIR",
+      "model": "TaylorMade SIM2 Max",
+      "year": 2021,
+      "condition": "Used (UNKNOWN — page not opened)",
+      "shafts": "Ventus 6R regular graphite (from search title)",
+      "flex": "Regular",
+      "included_clubs": "6-PW, AW",
+      "n_clubs": 6,
+      "hand": "Right",
+      "ask_price": 364.29,
+      "shipping": "Search snippets cited C$55 shipping from Calgary, Canada; import/duty UNKNOWN",
+      "total_est": null,
+      "currency": "USD",
+      "url": "https://www.ebay.com/itm/128205954070",
+      "link_verified": true,
+      "seller_type": "eBay (page not opened)",
+      "location": "Canada (Calgary cited in search snippets)",
+      "distance_mi": null,
+      "source": "eBay (via web search / Golf Club Index; item page 403/timeout)",
+      "value_vs_sim2_max_650": "Exact model SIM2 Max 6-PW+AW (6 clubs), RH, Ventus 6R regular graphite, C$519 OBO (~US$364). Page now verified live. Price looks good but it ships from Calgary, Canada: US shipping cost UNKNOWN, customs possible, no returns. Stays FAIR.",
+      "flags": [
+        "eBay item page verified 2026-12-01 via WebFetch (curl still 403)",
+        "ships from Canada: shipping/customs UNKNOWN",
+        "no returns",
+        "price in CAD; USD varies with FX"
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29",
+          "price": 364.29,
+          "shipping": "Search snippets cited C$55 shipping from Calgary, Canada; import/duty UNKNOWN"
+        }
+      ],
+      "notes": "Golf Club Index 'best buy' as of 2026-11-29. Not ranked until the page can be opened. | 2026-11-30 (nonbrowser curl): eBay item page is 403 to curl. Not verified. | 2026-12-01 (nonbrowser curl/WebFetch): curl still 403, but WebFetch loaded the item page: \"TaylorMade Golf Club SIM 2 MAX 6-PW, AW Iron Set Ventus 6R Regular graphite\", seller tisigolfer (615, 100%), C $519.00 or Best Offer (~US $363.52; the $0.77 change vs $364.29 is FX only), located Calgary AB Canada, shipping \"Varies\"/contact seller (US shipping cost UNKNOWN; import/customs possible), no returns, last updated Nov 24, 2026 6:09 AM PT. RH, Regular graphite, 6-PW AW (6 clubs). Status changed unverifiable -> live. Price kept at US$364.29: the US$363.52 shown today is an FX-only change on an unchanged C$519 ask.",
+      "rank": 33,
+      "ranked": true,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "ranked",
+      "changes": [
+        "status_changes"
+      ]
+    },
+    {
       "id": "ou-d4e9e0bd-89e2-3377-9704-7058070d67f5",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "FAIR",
       "model": "Ping G10",
@@ -1619,8 +1934,8 @@
           "shipping": "UNKNOWN"
         }
       ],
-      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Title and price only; listing was not opened. | 2026-11-30 (browser sweep): still listed at same price OfferUp status taken from the search-results list (sweep did not open every OU detail page; sold/pending only checked by absence of sold text).",
-      "rank": 26,
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Title and price only; listing was not opened. | 2026-11-30 (browser sweep): still listed at same price OfferUp status taken from the search-results list (sweep did not open every OU detail page; sold/pending only checked by absence of sold text). | 2026-12-01 (browser sweep): Status from search list only (detail page not opened; OfferUp 429): still listed with this price.",
+      "rank": 34,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
@@ -1630,7 +1945,7 @@
     {
       "id": "ou-01f426c8-7ea3-394d-bf66-89a84a56786d",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "FAIR",
       "model": "Callaway Strata 6-PW",
@@ -1664,8 +1979,8 @@
           "shipping": "UNKNOWN"
         }
       ],
-      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). | 2026-11-30 (browser sweep): still listed at same price OfferUp status taken from the search-results list (sweep did not open every OU detail page; sold/pending only checked by absence of sold text).",
-      "rank": 27,
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). | 2026-11-30 (browser sweep): still listed at same price OfferUp status taken from the search-results list (sweep did not open every OU detail page; sold/pending only checked by absence of sold text). | 2026-12-01 (browser sweep): Status from search list only (detail page not opened; OfferUp 429): still listed with this price.",
+      "rank": 35,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
@@ -1675,7 +1990,7 @@
     {
       "id": "fb-1458370575815085",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "FAIR",
       "model": "Callaway Strata Plus 12-piece set",
@@ -1709,8 +2024,8 @@
           "shipping": "UNKNOWN"
         }
       ],
-      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Not sold/pending at sweep time. | 2026-11-30 (browser sweep): still listed at same price",
-      "rank": 28,
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Not sold/pending at sweep time. | 2026-11-30 (browser sweep): still listed at same price | 2026-12-01 (browser sweep): Opened; live. Callaway Strata Plus 12-pc, new.",
+      "rank": 36,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
@@ -1720,7 +2035,7 @@
     {
       "id": "cl-lv-ftibrid-rAiAkcT3N61PYxyPKTGyBj",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "FAIR",
       "model": "Callaway FT-i-Brid",
@@ -1755,8 +2070,8 @@
           "shipping": "Local pickup (not stated otherwise)"
         }
       ],
-      "notes": "Posted 2026-08-20 9:43 AM PT. Page loaded 200. | 2026-11-30 (nonbrowser curl): Posting live; updated 2026-11-29 8:24 AM PT. Price unchanged.",
-      "rank": 29,
+      "notes": "Posted 2026-08-20 9:43 AM PT. Page loaded 200. | 2026-11-30 (nonbrowser curl): Posting live; updated 2026-11-29 8:24 AM PT. Price unchanged. | 2026-12-01 (nonbrowser curl/WebFetch): Posting live; title \"Callaway Golf Iron Set 5-Pw + Sw Regular Graphite Balls Bag Full Set\"; updated 2026-11-29 8:24 AM PT. Price unchanged.",
+      "rank": 37,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
@@ -1766,7 +2081,7 @@
     {
       "id": "cl-lv-adams-complete-tauvLjYRZsDBRFgQLiiS2f",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "FAIR",
       "model": "Adams A70S hybrid-iron combo + mixed woods (complete bag)",
@@ -1800,53 +2115,8 @@
           "shipping": "Local pickup (not stated otherwise)"
         }
       ],
-      "notes": "Posted 2026-08-27 5:15 AM PT. Page loaded 200. | 2026-11-30 (nonbrowser curl): Posting live; updated 2026-11-29 5:11 AM PT. Price unchanged.",
-      "rank": 30,
-      "ranked": true,
-      "top_rank": null,
-      "top_reason": null,
-      "bucket": "ranked",
-      "changes": []
-    },
-    {
-      "id": "cl-lv-fullset-gZfFPC1WvY7NNtWM4NszK5",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
-      "status": "active",
-      "grade": "FAIR",
-      "model": "Mixed complete bag: MacGregor VIP irons + Callaway X460 woods",
-      "year": "UNKNOWN (older; X460 / VIP era)",
-      "condition": "Seller: excellent / close to new",
-      "shafts": "Irons: graphite (flex UNKNOWN); woods: graphite; wedges: steel",
-      "flex": "UNKNOWN",
-      "included_clubs": "Complete bag: Callaway X460 driver/3/5; MacGregor VIP cavity-back 3-PW; 3 wedges (56 & 64 mentioned, third UNKNOWN); 3 putters; new Callaway bag; 2 boxes of balls; extra Precept 8.5 driver",
-      "n_clubs": null,
-      "hand": "UNKNOWN (not stated)",
-      "ask_price": 325,
-      "shipping": "Local; delivery available (details UNKNOWN)",
-      "total_est": 325,
-      "currency": "USD",
-      "url": "https://www.craigslist.org/view/d/las-vegas-golf-full-set-woods-irons/gZfFPC1WvY7NNtWM4NszK5",
-      "link_verified": true,
-      "seller_type": "private (leaving sport — injured knee and shoulder)",
-      "location": "Las Vegas, NV (SW Trop/Durango per title)",
-      "distance_mi": 9,
-      "source": "Craigslist",
-      "value_vs_sim2_max_650": "Good local complete-bag deal under $350 from someone leaving the game, but the irons are older MacGregor VIPs, not a modern SIM2 Max comparable. Treat as a beginner starter kit, not a like-for-like iron upgrade.",
-      "flags": [
-        "irons are not a modern GI comparable",
-        "flex/hand not stated",
-        "wedge makeup partially unclear"
-      ],
-      "price_history": [
-        {
-          "date": "2026-11-29",
-          "price": 325,
-          "shipping": "Local; delivery available (details UNKNOWN)"
-        }
-      ],
-      "notes": "Posted 2026-11-10 11:45 PM PT. Page loaded 200. | 2026-11-30 (nonbrowser curl): Posting live; no update timestamp shown. Price unchanged.",
-      "rank": 31,
+      "notes": "Posted 2026-08-27 5:15 AM PT. Page loaded 200. | 2026-11-30 (nonbrowser curl): Posting live; updated 2026-11-29 5:11 AM PT. Price unchanged. | 2026-12-01 (nonbrowser curl/WebFetch): Posting live; title \"Complete Golf Set - Adams Callaway Cleveland Ping\"; updated 2026-11-29 5:11 AM PT. Price unchanged.",
+      "rank": 38,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
@@ -1856,7 +2126,7 @@
     {
       "id": "ou-bb83fb82-efee-3dae-8ec8-16ab157245d3",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "FAIR",
       "model": "TaylorMade RAC (2-PW + 54/60, Nike bag)",
@@ -1890,8 +2160,8 @@
           "shipping": "UNKNOWN"
         }
       ],
-      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). | 2026-11-30 (browser sweep): still listed at same price OfferUp status taken from the search-results list (sweep did not open every OU detail page; sold/pending only checked by absence of sold text).",
-      "rank": 32,
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). | 2026-11-30 (browser sweep): still listed at same price OfferUp status taken from the search-results list (sweep did not open every OU detail page; sold/pending only checked by absence of sold text). | 2026-12-01 (browser sweep): Status from search list only (detail page not opened; OfferUp 429): still listed with this price.",
+      "rank": 39,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
@@ -1901,7 +2171,7 @@
     {
       "id": "2s-m-92649457457",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "FAIR",
       "model": "Callaway Rogue",
@@ -1935,20 +2205,18 @@
           "shipping": "Ships in 1 business day (per page); shipping cost not itemized (2nd Swing usually offers free shipping on sets; not verified per item)"
         }
       ],
-      "notes": "Non-browser refresh 2026-11-30. Availability: InStock. Not in the watchlist and not among the 2026-11-29 parsed 2nd Swing tiles. Actual listing date UNKNOWN. 2nd Swing was-price $899.99.",
-      "rank": 33,
+      "notes": "Non-browser refresh 2026-11-30. Availability: InStock. Not in the watchlist and not among the 2026-11-29 parsed 2nd Swing tiles. Actual listing date UNKNOWN. 2nd Swing was-price $899.99. | 2026-12-01 (nonbrowser curl/WebFetch): Product page loads, schema InStock, Add to Cart present. Price unchanged.",
+      "rank": 40,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
       "bucket": "ranked",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "2s-d-52648502276",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "FAIR",
       "model": "Callaway Rogue",
@@ -1982,20 +2250,18 @@
           "shipping": "Ships in 1 business day (per page); shipping cost not itemized (2nd Swing usually offers free shipping on sets; not verified per item)"
         }
       ],
-      "notes": "Non-browser refresh 2026-11-30. Availability: InStock. Not in the watchlist and not among the 2026-11-29 parsed 2nd Swing tiles. Actual listing date UNKNOWN. 2nd Swing was-price $899.99.",
-      "rank": 34,
+      "notes": "Non-browser refresh 2026-11-30. Availability: InStock. Not in the watchlist and not among the 2026-11-29 parsed 2nd Swing tiles. Actual listing date UNKNOWN. 2nd Swing was-price $899.99. | 2026-12-01 (nonbrowser curl/WebFetch): Product page loads, schema InStock, Add to Cart present. Price unchanged.",
+      "rank": 41,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
       "bucket": "ranked",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "2s-b-72649092156",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "FAIR",
       "model": "Callaway Rogue",
@@ -2029,20 +2295,18 @@
           "shipping": "Ships in 1 business day (per page); shipping cost not itemized (2nd Swing usually offers free shipping on sets; not verified per item)"
         }
       ],
-      "notes": "Non-browser refresh 2026-11-30. Availability: InStock. Not in the watchlist and not among the 2026-11-29 parsed 2nd Swing tiles. Actual listing date UNKNOWN. 2nd Swing was-price $453.99.",
-      "rank": 35,
+      "notes": "Non-browser refresh 2026-11-30. Availability: InStock. Not in the watchlist and not among the 2026-11-29 parsed 2nd Swing tiles. Actual listing date UNKNOWN. 2nd Swing was-price $453.99. | 2026-12-01 (nonbrowser curl/WebFetch): Product page loads, schema InStock, Add to Cart present. Price unchanged.",
+      "rank": 42,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
       "bucket": "ranked",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "2s-d-82649187742",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "FAIR",
       "model": "Callaway Rogue",
@@ -2076,20 +2340,18 @@
           "shipping": "Ships in 1 business day (per page); shipping cost not itemized (2nd Swing usually offers free shipping on sets; not verified per item)"
         }
       ],
-      "notes": "Non-browser refresh 2026-11-30. Availability: InStock. Not in the watchlist and not among the 2026-11-29 parsed 2nd Swing tiles. Actual listing date UNKNOWN. 2nd Swing was-price $899.99.",
-      "rank": 36,
+      "notes": "Non-browser refresh 2026-11-30. Availability: InStock. Not in the watchlist and not among the 2026-11-29 parsed 2nd Swing tiles. Actual listing date UNKNOWN. 2nd Swing was-price $899.99. | 2026-12-01 (nonbrowser curl/WebFetch): Product page loads, schema InStock, Add to Cart present. Price unchanged.",
+      "rank": 43,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
       "bucket": "ranked",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "2s-w-72649044459",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "FAIR",
       "model": "Callaway Rogue",
@@ -2123,20 +2385,18 @@
           "shipping": "Ships in 1 business day (per page); shipping cost not itemized (2nd Swing usually offers free shipping on sets; not verified per item)"
         }
       ],
-      "notes": "Non-browser refresh 2026-11-30. Availability: InStock. Not in the watchlist and not among the 2026-11-29 parsed 2nd Swing tiles. Actual listing date UNKNOWN. 2nd Swing was-price $899.99.",
-      "rank": 37,
+      "notes": "Non-browser refresh 2026-11-30. Availability: InStock. Not in the watchlist and not among the 2026-11-29 parsed 2nd Swing tiles. Actual listing date UNKNOWN. 2nd Swing was-price $899.99. | 2026-12-01 (nonbrowser curl/WebFetch): Product page loads, schema InStock, Add to Cart present. Price unchanged.",
+      "rank": 44,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
       "bucket": "ranked",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "2s-d-72648857423",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "FAIR",
       "model": "Callaway Rogue",
@@ -2170,20 +2430,18 @@
           "shipping": "Ships in 1 business day (per page); shipping cost not itemized (2nd Swing usually offers free shipping on sets; not verified per item)"
         }
       ],
-      "notes": "Non-browser refresh 2026-11-30. Availability: InStock. Not in the watchlist and not among the 2026-11-29 parsed 2nd Swing tiles. Actual listing date UNKNOWN. 2nd Swing was-price $899.99.",
-      "rank": 38,
+      "notes": "Non-browser refresh 2026-11-30. Availability: InStock. Not in the watchlist and not among the 2026-11-29 parsed 2nd Swing tiles. Actual listing date UNKNOWN. 2nd Swing was-price $899.99. | 2026-12-01 (nonbrowser curl/WebFetch): Product page loads, schema InStock, Add to Cart present. Price unchanged.",
+      "rank": 45,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
       "bucket": "ranked",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "2s-d-92649440090",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "FAIR",
       "model": "Callaway Rogue",
@@ -2217,20 +2475,18 @@
           "shipping": "Ships in 1 business day (per page); shipping cost not itemized (2nd Swing usually offers free shipping on sets; not verified per item)"
         }
       ],
-      "notes": "Non-browser refresh 2026-11-30. Availability: InStock. Not in the watchlist and not among the 2026-11-29 parsed 2nd Swing tiles. Actual listing date UNKNOWN. 2nd Swing was-price $498.99.",
-      "rank": 39,
+      "notes": "Non-browser refresh 2026-11-30. Availability: InStock. Not in the watchlist and not among the 2026-11-29 parsed 2nd Swing tiles. Actual listing date UNKNOWN. 2nd Swing was-price $498.99. | 2026-12-01 (nonbrowser curl/WebFetch): Product page loads, schema InStock, Add to Cart present. Price unchanged.",
+      "rank": 46,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
       "bucket": "ranked",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "2s-d-t2649827250",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "FAIR",
       "model": "Cleveland Launcher HB Turbo",
@@ -2263,20 +2519,18 @@
           "shipping": "Ships in 1 business day (per page); shipping cost not itemized (2nd Swing usually offers free shipping on sets; not verified per item)"
         }
       ],
-      "notes": "Non-browser refresh 2026-11-30. Availability: InStock. Not in the watchlist and not among the 2026-11-29 parsed 2nd Swing tiles. Actual listing date UNKNOWN. 2nd Swing was-price $507.99.",
-      "rank": 40,
+      "notes": "Non-browser refresh 2026-11-30. Availability: InStock. Not in the watchlist and not among the 2026-11-29 parsed 2nd Swing tiles. Actual listing date UNKNOWN. 2nd Swing was-price $507.99. | 2026-12-01 (nonbrowser curl/WebFetch): Product page loads, schema InStock, Add to Cart present. Price unchanged.",
+      "rank": 47,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
       "bucket": "ranked",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "2s-g410-d-82649172792",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "FAIR",
       "model": "Ping G410",
@@ -2310,8 +2564,8 @@
           "shipping": "Tiles show Ships in 1 Business Day with a free-shipping badge; shipping not separately itemized"
         }
       ],
-      "notes": "2026-11-30 (nonbrowser curl): Product page loads, schema InStock, Add to Cart present. Price unchanged.",
-      "rank": 41,
+      "notes": "2026-11-30 (nonbrowser curl): Product page loads, schema InStock, Add to Cart present. Price unchanged. | 2026-12-01 (nonbrowser curl/WebFetch): Product page loads, schema InStock, Add to Cart present. Price unchanged.",
+      "rank": 48,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
@@ -2321,7 +2575,7 @@
     {
       "id": "cl-anaheim-rogue-st-max-5pirwmMqxLuWiRnYVaSPBE",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "FAIR",
       "model": "Callaway Rogue ST Max",
@@ -2356,8 +2610,8 @@
           "shipping": "UNKNOWN (local pickup likely)"
         }
       ],
-      "notes": "Golf Pride MCC +4 midsize grips. Casual golfer, bought new, played about a year. Page loaded 200. | 2026-11-30 (nonbrowser curl): Posting live; updated 2026-11-29 12:01 AM PT. Price unchanged.",
-      "rank": 42,
+      "notes": "Golf Pride MCC +4 midsize grips. Casual golfer, bought new, played about a year. Page loaded 200. | 2026-11-30 (nonbrowser curl): Posting live; updated 2026-11-29 12:01 AM PT. Price unchanged. | 2026-12-01 (nonbrowser curl/WebFetch): Posting live; title \"Callaway Rogue ST Max Iron Set 6-AW (six irons)\"; updated 2026-11-29 12:01 AM PT. Price unchanged.",
+      "rank": 49,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
@@ -2367,7 +2621,7 @@
     {
       "id": "2s-launcherxl-d-92649624453",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "FAIR",
       "model": "Cleveland Launcher XL",
@@ -2402,8 +2656,8 @@
           "shipping": "Tiles show Ships in 1 Business Day with a free-shipping badge; shipping not separately itemized"
         }
       ],
-      "notes": "2026-11-30 (nonbrowser curl): Product page loads, schema InStock, Add to Cart present. Price unchanged.",
-      "rank": 43,
+      "notes": "2026-11-30 (nonbrowser curl): Product page loads, schema InStock, Add to Cart present. Price unchanged. | 2026-12-01 (nonbrowser curl/WebFetch): Product page loads, schema InStock, Add to Cart present. Price unchanged.",
+      "rank": 50,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
@@ -2413,7 +2667,7 @@
     {
       "id": "2s-a-t2649802690",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "FAIR",
       "model": "Cobra F-MAX Airspeed",
@@ -2446,20 +2700,18 @@
           "shipping": "Ships in 1 business day (per page); shipping cost not itemized (2nd Swing usually offers free shipping on sets; not verified per item)"
         }
       ],
-      "notes": "Non-browser refresh 2026-11-30. Availability: InStock. Not in the watchlist and not among the 2026-11-29 parsed 2nd Swing tiles. Actual listing date UNKNOWN. 2nd Swing was-price $568.99.",
-      "rank": 44,
+      "notes": "Non-browser refresh 2026-11-30. Availability: InStock. Not in the watchlist and not among the 2026-11-29 parsed 2nd Swing tiles. Actual listing date UNKNOWN. 2nd Swing was-price $568.99. | 2026-12-01 (nonbrowser curl/WebFetch): Product page loads, schema InStock, Add to Cart present. Price unchanged.",
+      "rank": 51,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
       "bucket": "ranked",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "2s-sim2max-d-52648555609",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "FAIR",
       "model": "TaylorMade SIM2 Max",
@@ -2493,8 +2745,8 @@
           "shipping": "Tiles show Ships in 1 Business Day with a free-shipping badge; shipping not separately itemized"
         }
       ],
-      "notes": "2026-11-30 (nonbrowser curl): Product page loads, schema InStock, Add to Cart present. Price unchanged.",
-      "rank": 45,
+      "notes": "2026-11-30 (nonbrowser curl): Product page loads, schema InStock, Add to Cart present. Price unchanged. | 2026-12-01 (nonbrowser curl/WebFetch): Product page loads, schema InStock, Add to Cart present. Price unchanged.",
+      "rank": 52,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
@@ -2504,7 +2756,7 @@
     {
       "id": "fb-1221162170313153",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "FAIR",
       "model": "Complete Cobra bag (AMP Cell woods, S3 irons) + Scotty Cameron putter",
@@ -2540,8 +2792,8 @@
           "shipping": "UNKNOWN"
         }
       ],
-      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Not sold/pending at sweep time. | 2026-11-30 (browser sweep): still listed at same price",
-      "rank": 46,
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Not sold/pending at sweep time. | 2026-11-30 (browser sweep): still listed at same price | 2026-12-01 (browser sweep): Opened; live. Cobra complete set + Scotty Cameron putter.",
+      "rank": 53,
       "ranked": true,
       "top_rank": null,
       "top_reason": null,
@@ -2551,8 +2803,8 @@
     {
       "id": "cl-lv-g425-4qV8S7rhBTowu6BPG4pHP8",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
-      "status": "active",
+      "last_seen": "2026-12-01",
+      "status": "sold_or_removed",
       "grade": "WEAK",
       "model": "Ping G425",
       "year": 2021,
@@ -2585,18 +2837,20 @@
           "shipping": "Local; seller says do not email (phone only)"
         }
       ],
-      "notes": "Posted 2026-10-11 1:29 PM PT. Page loaded 200. Black dot. | 2026-11-30 (nonbrowser curl): Posting live; updated 2026-11-29 11:19 AM PT. Price unchanged.",
+      "notes": "Posted 2026-10-11 1:29 PM PT. Page loaded 200. Black dot. | 2026-11-30 (nonbrowser curl): Posting live; updated 2026-11-29 11:19 AM PT. Price unchanged. | 2026-12-01 (nonbrowser curl/WebFetch): HTTP 410: \"This posting has been deleted by its author.\" Status changed live -> removed.",
       "rank": null,
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
-      "bucket": "avoid",
-      "changes": []
+      "bucket": "removed",
+      "changes": [
+        "removed"
+      ]
     },
     {
       "id": "pias-hv-nike-sasquatch-S000069195",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "WEAK",
       "model": "Nike Sasquatch Machspeed",
@@ -2630,7 +2884,8 @@
           "shipping": "Local pickup available, or $37 shipping from the Henderson store"
         }
       ],
-      "notes": "Confirmed instock=$279.99 on 2026-11-29. Local pickup available. | 2026-11-30 (nonbrowser curl): Product page loads, schema InStock, Henderson location; shipping $37 or local pickup. Price unchanged.",
+      "notes": "Confirmed instock=$279.99 on 2026-11-29. Local pickup available. | 2026-11-30 (nonbrowser curl): Product page loads, schema InStock, Henderson location; shipping $37 or local pickup. Price unchanged. | 2026-12-01 (nonbrowser curl/WebFetch): Product page loads, isInStock true, Henderson location; shipping $37 or local pickup. Price unchanged.",
+      "avoid_reason": "grade WEAK",
       "rank": null,
       "ranked": false,
       "top_rank": null,
@@ -2641,7 +2896,7 @@
     {
       "id": "gg-sim2max-used-from-55499",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "WEAK",
       "model": "TaylorMade SIM2 Max",
@@ -2675,7 +2930,8 @@
           "shipping": "UNKNOWN (not itemized on the scraped model page)"
         }
       ],
-      "notes": "New on the same page $649.99. Used Value $554.99. Page loaded 200. | 2026-11-30 (nonbrowser curl): Model page loads. Value Condition still $554.99, New $649.99. Still no specific used SKU configured. Price unchanged.",
+      "notes": "New on the same page $649.99. Used Value $554.99. Page loaded 200. | 2026-11-30 (nonbrowser curl): Model page loads. Value Condition still $554.99, New $649.99. Still no specific used SKU configured. Price unchanged. | 2026-12-01 (nonbrowser curl/WebFetch): Model page loads. Value Condition $554.99 (now also labelled Very Good Condition $554.99), New $649.99; Only 2 In Stock! Ships Today!. Still no specific used SKU configured. Price unchanged.",
+      "avoid_reason": "grade WEAK",
       "rank": null,
       "ranked": false,
       "top_rank": null,
@@ -2686,7 +2942,7 @@
     {
       "id": "cl-winnetka-stealth-heads-2rUMresEEwgHtahhHpQAhA",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "AVOID",
       "model": "TaylorMade Stealth",
@@ -2719,21 +2975,20 @@
           "shipping": "UNKNOWN"
         }
       ],
-      "notes": "Posted 2026-11-14. Page loaded 200. | 2026-11-30 (nonbrowser curl): Posting live (still avoid: heads only); updated 2026-11-21 9:53 PM PT. Price unchanged.",
+      "notes": "Posted 2026-11-14. Page loaded 200. | 2026-11-30 (nonbrowser curl): Posting live (still avoid: heads only); updated 2026-11-21 9:53 PM PT. Price unchanged. | 2026-12-01 (nonbrowser curl/WebFetch): Posting live (still avoid: heads only); updated 2026-11-21 9:53 PM PT. Price unchanged.",
       "rank_exclude": true,
+      "avoid_reason": "grade AVOID",
       "rank": null,
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
       "bucket": "avoid",
-      "changes": [
-        "status_changes"
-      ]
+      "changes": []
     },
     {
       "id": "cl-lv-clone-ap3-4NDZ5r5yjZfZKg9UcNxDgE",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "AVOID",
       "model": "Clone Titleist AP3 718",
@@ -2765,22 +3020,21 @@
           "shipping": "UNKNOWN"
         }
       ],
-      "notes": "Title explicitly says New Clone Titleist AP3 718 Irons. Not fetched for body; title is sufficient to AVOID. Link may still be live. | 2026-11-30 (nonbrowser curl): Posting live (still avoid: seller-declared clone); updated 2026-11-29 8:59 AM PT. Price unchanged.",
+      "notes": "Title explicitly says New Clone Titleist AP3 718 Irons. Not fetched for body; title is sufficient to AVOID. Link may still be live. | 2026-11-30 (nonbrowser curl): Posting live (still avoid: seller-declared clone); updated 2026-11-29 8:59 AM PT. Price unchanged. | 2026-12-01 (nonbrowser curl/WebFetch): Posting live (still avoid: seller-declared clone); updated 2026-11-29 8:59 AM PT. Price unchanged.",
       "rank_exclude": true,
+      "avoid_reason": "grade AVOID",
       "rank": null,
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
       "bucket": "avoid",
-      "changes": [
-        "status_changes"
-      ]
+      "changes": []
     },
     {
       "id": "cl-lacanada-simmax-missing9-ba1XkYNZMTYX6RuxiXi4dU",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
-      "status": "active",
+      "last_seen": "2026-12-01",
+      "status": "sold_or_removed",
       "grade": "WEAK",
       "model": "TaylorMade SIM Max",
       "year": 2020,
@@ -2813,19 +3067,21 @@
           "shipping": "UNKNOWN"
         }
       ],
-      "notes": "Posted 2026-09-04. Page loaded 200. | 2026-11-30 (nonbrowser curl): Posting live; updated 2026-11-27 10:25 AM PT. Price unchanged.",
+      "notes": "Posted 2026-09-04. Page loaded 200. | 2026-11-30 (nonbrowser curl): Posting live; updated 2026-11-27 10:25 AM PT. Price unchanged. | 2026-12-01 (nonbrowser curl/WebFetch): HTTP 410: \"This posting has been deleted by its author.\" Status changed live -> removed.",
       "rank_exclude": true,
       "rank": null,
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
-      "bucket": "avoid",
-      "changes": []
+      "bucket": "removed",
+      "changes": [
+        "removed"
+      ]
     },
     {
       "id": "pias-hv-cobra-airx-S000053880-oos",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "out_of_stock",
       "grade": "WEAK",
       "model": "Cobra AIR-X",
@@ -2858,8 +3114,9 @@
           "shipping": "UNKNOWN"
         }
       ],
-      "notes": "Do not present as a live buy. Page still exists at $349.99. | 2026-11-30 (nonbrowser curl): Page loads but still shows \"This item is sold out\" / schema OutOfStock. Price unchanged.",
+      "notes": "Do not present as a live buy. Page still exists at $349.99. | 2026-11-30 (nonbrowser curl): Page loads but still shows \"This item is sold out\" / schema OutOfStock. Price unchanged. | 2026-12-01 (nonbrowser curl/WebFetch): Page loads but shows \"This item is sold out\" / isInStock false. Price unchanged.",
       "rank_exclude": true,
+      "avoid_reason": "out of stock",
       "rank": null,
       "ranked": false,
       "top_rank": null,
@@ -2870,7 +3127,7 @@
     {
       "id": "pias-hv-mavrik-lh-S000067234-oos",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "out_of_stock",
       "grade": "WEAK",
       "model": "Callaway Mavrik",
@@ -2903,8 +3160,9 @@
           "shipping": "UNKNOWN"
         }
       ],
-      "notes": "BCData instock:false. | 2026-11-30 (nonbrowser curl): Page loads but still shows sold out / schema OutOfStock. Price unchanged.",
+      "notes": "BCData instock:false. | 2026-11-30 (nonbrowser curl): Page loads but still shows sold out / schema OutOfStock. Price unchanged. | 2026-12-01 (nonbrowser curl/WebFetch): Page loads but shows \"This item is sold out\" / isInStock false. Price unchanged.",
       "rank_exclude": true,
+      "avoid_reason": "out of stock",
       "rank": null,
       "ranked": false,
       "top_rank": null,
@@ -2913,101 +3171,64 @@
       "changes": []
     },
     {
-      "id": "ebay-137956753621-unverified",
+      "id": "fb-1141353655473232",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
-      "status": "link_unverified",
-      "grade": "FAIR",
-      "model": "TaylorMade SIM2 Max",
-      "year": 2021,
-      "condition": "Used (condition grade UNKNOWN — item page not opened)",
-      "shafts": "KBS steel, stiff (search/Golf Club Index; exact KBS model UNKNOWN)",
+      "last_seen": "2026-12-01",
+      "status": "active",
+      "grade": "WEAK",
+      "model": "TaylorMade SIM 2 MAX",
+      "year": "UNKNOWN",
+      "condition": "Used, like new; new Golf Pride grips",
+      "shafts": "KBS Max MT 85g steel",
       "flex": "Stiff",
-      "included_clubs": "4-PW (7 clubs)",
-      "n_clubs": 7,
-      "hand": "UNKNOWN (not confirmed on a loaded page)",
-      "ask_price": 392.97,
-      "shipping": "$29.95 from Tampa, FL (from web search snippet; not confirmed on a loaded page)",
-      "total_est": 422.92,
+      "included_clubs": "UNKNOWN",
+      "n_clubs": null,
+      "hand": "Left",
+      "ask_price": 480,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 480,
       "currency": "USD",
-      "url": "https://www.ebay.com/itm/137956753621",
-      "link_verified": false,
-      "seller_type": "eBay (seller UNKNOWN — page not opened)",
-      "location": "Tampa, FL (from search snippet)",
+      "url": "https://www.facebook.com/marketplace/item/1141353655473232/",
+      "link_verified": true,
+      "seller_type": "private",
+      "location": "Las Vegas, NV",
       "distance_mi": null,
-      "source": "eBay (via web search / Golf Club Index; item page 403/timeout)",
-      "value_vs_sim2_max_650": "If accurate, a 7-club exact-model set around $423 landed, well in the target band vs $650 new. NOT independently verified this run (eBay pages returned 403).",
+      "source": "facebook",
+      "value_vs_sim2_max_650": "Exact target model (SIM2 Max), local, like new, KBS Max MT stiff, now $480 (cut from $500; ~26% under $650 new). But the browser sweep confirmed it is LEFT-HANDED. Downgraded FAIR -> WEAK because Michael's hand is UNKNOWN (assumed right-handed). If Michael is a lefty this is FAIR or better: included clubs still UNKNOWN, stiff flex, and above the $350-450 band.",
       "flags": [
-        "LINK NOT VERIFIED this run",
-        "eBay item page 403 from this machine",
-        "details from Golf Club Index/search only"
+        "LEFT-HANDED (confirmed 2026-12-01): only useful if Michael plays left-handed; Michael's hand is UNKNOWN",
+        "included clubs UNKNOWN",
+        "year UNKNOWN",
+        "stiff flex (unfitted)"
       ],
       "price_history": [
         {
           "date": "2026-11-29",
-          "price": 392.97,
-          "shipping": "$29.95 from Tampa, FL (from web search snippet; not confirmed on a loaded page)"
+          "price": 500,
+          "shipping": "UNKNOWN"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 480,
+          "shipping": "UNKNOWN (local pickup typical; not stated)"
         }
       ],
-      "notes": "Golf Club Index listed this as live on 2026-11-29 at $392.97. Do not treat as confirmed until the item page loads. | 2026-11-30 (nonbrowser curl): eBay item page is 403 to curl, and WebFetch timed out. Not verified.",
-      "rank_exclude": true,
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Not sold/pending at sweep time. | 2026-11-30 (browser sweep): still listed at same price | 2026-12-01 (browser sweep): Opened; live. Price drop $500 -> $480. SIM 2 MAX, LEFT-HANDED (newly confirmed), KBS Max MT stiff, like new. PRICE CHANGE 500 -> 480.",
+      "avoid_reason": "grade WEAK: LEFT-handed (Michael's hand UNKNOWN; reconsider if he is a lefty)",
       "rank": null,
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
       "bucket": "avoid",
-      "changes": []
-    },
-    {
-      "id": "ebay-128205954070-unverified",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
-      "status": "link_unverified",
-      "grade": "FAIR",
-      "model": "TaylorMade SIM2 Max",
-      "year": 2021,
-      "condition": "Used (UNKNOWN — page not opened)",
-      "shafts": "Ventus 6R regular graphite (from search title)",
-      "flex": "Regular",
-      "included_clubs": "6-PW, AW",
-      "n_clubs": 6,
-      "hand": "UNKNOWN",
-      "ask_price": 364.29,
-      "shipping": "Search snippets cited C$55 shipping from Calgary, Canada; import/duty UNKNOWN",
-      "total_est": null,
-      "currency": "USD",
-      "url": "https://www.ebay.com/itm/128205954070",
-      "link_verified": false,
-      "seller_type": "eBay (page not opened)",
-      "location": "Canada (Calgary cited in search snippets)",
-      "distance_mi": null,
-      "source": "eBay (via web search / Golf Club Index; item page 403/timeout)",
-      "value_vs_sim2_max_650": "Golf Club Index showed $364.29 as the lowest live SIM2 Max bin on Nov 29, but it appears to be a Canadian listing. Landed US cost may include shipping, FX, and import fees and was not verified.",
-      "flags": [
-        "LINK NOT VERIFIED",
-        "possible cross-border shipping/import fees",
-        "eBay 403"
-      ],
-      "price_history": [
-        {
-          "date": "2026-11-29",
-          "price": 364.29,
-          "shipping": "Search snippets cited C$55 shipping from Calgary, Canada; import/duty UNKNOWN"
-        }
-      ],
-      "notes": "Golf Club Index 'best buy' as of 2026-11-29. Not ranked until the page can be opened. | 2026-11-30 (nonbrowser curl): eBay item page is 403 to curl. Not verified.",
-      "rank_exclude": true,
-      "rank": null,
-      "ranked": false,
-      "top_rank": null,
-      "top_reason": null,
-      "bucket": "avoid",
-      "changes": []
+      "changes": [
+        "price_changes",
+        "grade_changes"
+      ]
     },
     {
       "id": "fb-1127990920037041",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "WEAK",
       "model": "Callaway Diablo Forged (14-club complete set)",
@@ -3041,7 +3262,8 @@
           "shipping": "UNKNOWN"
         }
       ],
-      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Not sold/pending at sweep time. | 2026-11-30 (browser sweep): still listed at same price",
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Not sold/pending at sweep time. | 2026-11-30 (browser sweep): still listed at same price | 2026-12-01 (browser sweep): Opened; live. Callaway Diablo 14-club set, Henderson.",
+      "avoid_reason": "grade WEAK",
       "rank": null,
       "ranked": false,
       "top_rank": null,
@@ -3052,7 +3274,7 @@
     {
       "id": "fb-2198060107868737",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "WEAK",
       "model": "Ping irons (model UNKNOWN) in a Titleist bag, with Ping putter, King Cobra driver, Big Bertha 3W",
@@ -3087,7 +3309,8 @@
           "shipping": "UNKNOWN"
         }
       ],
-      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Not sold/pending at sweep time. | 2026-11-30 (browser sweep): still listed at same price",
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Not sold/pending at sweep time. | 2026-11-30 (browser sweep): still listed at same price | 2026-12-01 (browser sweep): Opened; live. Ping irons in Titleist bag.",
+      "avoid_reason": "grade WEAK",
       "rank": null,
       "ranked": false,
       "top_rank": null,
@@ -3098,7 +3321,7 @@
     {
       "id": "fb-1419671220155963",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "WEAK",
       "model": "Ping i525",
@@ -3132,7 +3355,8 @@
           "shipping": "UNKNOWN"
         }
       ],
-      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Not sold/pending at sweep time. | 2026-11-30 (browser sweep): still listed at same price",
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Not sold/pending at sweep time. | 2026-11-30 (browser sweep): still listed at same price | 2026-12-01 (browser sweep): Opened; live. Ping i525, RH, like new.",
+      "avoid_reason": "grade WEAK",
       "rank": null,
       "ranked": false,
       "top_rank": null,
@@ -3143,7 +3367,7 @@
     {
       "id": "fb-1354676193349801",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "WEAK",
       "model": "Mizuno T-Zoid MX-15 irons + Mizuno MP-T 52/56 + Vokey 60",
@@ -3177,7 +3401,8 @@
           "shipping": "UNKNOWN"
         }
       ],
-      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Not sold/pending at sweep time. | 2026-11-30 (browser sweep): still listed at same price",
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Not sold/pending at sweep time. | 2026-11-30 (browser sweep): still listed at same price | 2026-12-01 (browser sweep): Opened; live. Mizuno T-Zoid MX-15.",
+      "avoid_reason": "grade WEAK",
       "rank": null,
       "ranked": false,
       "top_rank": null,
@@ -3188,7 +3413,7 @@
     {
       "id": "fb-1912326083472407",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "WEAK",
       "model": "TaylorMade P760",
@@ -3223,7 +3448,8 @@
           "shipping": "UNKNOWN"
         }
       ],
-      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Not sold/pending at sweep time. | 2026-11-30 (browser sweep): still listed at same price",
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Not sold/pending at sweep time. | 2026-11-30 (browser sweep): still listed at same price | 2026-12-01 (browser sweep): Opened; live. P760.",
+      "avoid_reason": "grade WEAK",
       "rank": null,
       "ranked": false,
       "top_rank": null,
@@ -3234,7 +3460,7 @@
     {
       "id": "ou-99adffa6-da24-3cb5-9ee7-d82b51fa3d09",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "WEAK",
       "model": "Wilson Staff Pi5",
@@ -3268,9 +3494,10 @@
           "shipping": "UNKNOWN"
         }
       ],
-      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Prior ask $220. | 2026-11-30 (browser sweep): still listed at same price OfferUp status taken from the search-results list (sweep did not open every OU detail page; sold/pending only checked by absence of sold text).",
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Prior ask $220. | 2026-11-30 (browser sweep): still listed at same price OfferUp status taken from the search-results list (sweep did not open every OU detail page; sold/pending only checked by absence of sold text). | 2026-12-01 (browser sweep): Status from search list only (detail page not opened; OfferUp 429): still listed with this price.",
       "rank_exclude": true,
       "prior_price": 220,
+      "avoid_reason": "grade WEAK",
       "rank": null,
       "ranked": false,
       "top_rank": null,
@@ -3281,7 +3508,7 @@
     {
       "id": "ou-db31d0a0-5c35-375e-b945-4865d41d7feb",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "WEAK",
       "model": "Unbranded 7 chrome irons",
@@ -3315,8 +3542,9 @@
           "shipping": "UNKNOWN"
         }
       ],
-      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). | 2026-11-30 (browser sweep): still listed at same price OfferUp status taken from the search-results list (sweep did not open every OU detail page; sold/pending only checked by absence of sold text).",
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). | 2026-11-30 (browser sweep): still listed at same price OfferUp status taken from the search-results list (sweep did not open every OU detail page; sold/pending only checked by absence of sold text). | 2026-12-01 (browser sweep): Status from search list only (detail page not opened; OfferUp 429): still listed with this price.",
       "rank_exclude": true,
+      "avoid_reason": "grade WEAK",
       "rank": null,
       "ranked": false,
       "top_rank": null,
@@ -3327,7 +3555,7 @@
     {
       "id": "ou-3e34f589-0d3d-3569-9929-0ed40009b188",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "WEAK",
       "model": "Complete set with bag (brand UNKNOWN)",
@@ -3338,9 +3566,9 @@
       "included_clubs": "Complete set with bag (exact clubs UNKNOWN)",
       "n_clubs": null,
       "hand": "UNKNOWN",
-      "ask_price": 60,
+      "ask_price": 50,
       "shipping": "UNKNOWN (local pickup typical; not stated)",
-      "total_est": 60,
+      "total_est": 50,
       "currency": "USD",
       "url": "https://offerup.com/item/detail/3e34f589-0d3d-3569-9929-0ed40009b188",
       "link_verified": false,
@@ -3363,10 +3591,16 @@
           "date": "2026-11-30",
           "price": 60,
           "shipping": "UNKNOWN (local pickup typical; not stated)"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 50,
+          "shipping": "UNKNOWN (local pickup typical; not stated)"
         }
       ],
-      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Title and price only; listing was not opened. | 2026-11-30 (browser sweep): price dropped from $80 to $60 (struck $80) OfferUp status taken from the search-results list (sweep did not open every OU detail page; sold/pending only checked by absence of sold text). Price drop $80->$60 does not change the grade: brand/makeup still UNKNOWN.",
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Title and price only; listing was not opened. | 2026-11-30 (browser sweep): price dropped from $80 to $60 (struck $80) OfferUp status taken from the search-results list (sweep did not open every OU detail page; sold/pending only checked by absence of sold text). Price drop $80->$60 does not change the grade: brand/makeup still UNKNOWN. | 2026-12-01 (browser sweep): Status from search list only (detail page not opened; OfferUp 429): still listed with this price. Was $60. PRICE CHANGE 60 -> 50. Price drop $60->$50 does not change the grade: brand/makeup still UNKNOWN.",
       "rank_exclude": true,
+      "avoid_reason": "grade WEAK",
       "rank": null,
       "ranked": false,
       "top_rank": null,
@@ -3379,7 +3613,7 @@
     {
       "id": "ou-07c688ae-5e04-32aa-a2e0-7b5cfe7e86d5",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "WEAK",
       "model": "Graphite irons (brand UNKNOWN)",
@@ -3412,8 +3646,9 @@
           "shipping": "UNKNOWN"
         }
       ],
-      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Title and price only; listing was not opened. | 2026-11-30 (browser sweep): still listed at same price OfferUp status taken from the search-results list (sweep did not open every OU detail page; sold/pending only checked by absence of sold text).",
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Title and price only; listing was not opened. | 2026-11-30 (browser sweep): still listed at same price OfferUp status taken from the search-results list (sweep did not open every OU detail page; sold/pending only checked by absence of sold text). | 2026-12-01 (browser sweep): Status from search list only (detail page not opened; OfferUp 429): still listed with this price.",
       "rank_exclude": true,
+      "avoid_reason": "grade WEAK",
       "rank": null,
       "ranked": false,
       "top_rank": null,
@@ -3424,7 +3659,7 @@
     {
       "id": "ou-1bafad3c-9c2d-3ffe-8f25-18acede391b4",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "WEAK",
       "model": "Ping Eye 2",
@@ -3458,8 +3693,9 @@
           "shipping": "UNKNOWN"
         }
       ],
-      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Title and price only; listing was not opened. | 2026-11-30 (browser sweep): still listed at same price OfferUp status taken from the search-results list (sweep did not open every OU detail page; sold/pending only checked by absence of sold text).",
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Title and price only; listing was not opened. | 2026-11-30 (browser sweep): still listed at same price OfferUp status taken from the search-results list (sweep did not open every OU detail page; sold/pending only checked by absence of sold text). | 2026-12-01 (browser sweep): Status from search list only (detail page not opened; OfferUp 429): still listed with this price.",
       "rank_exclude": true,
+      "avoid_reason": "grade WEAK",
       "rank": null,
       "ranked": false,
       "top_rank": null,
@@ -3470,7 +3706,7 @@
     {
       "id": "ou-873c01e1-7e1d-3bb2-9fb8-be8d068aa9c8",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "WEAK",
       "model": "Ping Eye 2",
@@ -3504,8 +3740,9 @@
           "shipping": "UNKNOWN"
         }
       ],
-      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Title and price only; listing was not opened. | 2026-11-30 (browser sweep): still listed at same price OfferUp status taken from the search-results list (sweep did not open every OU detail page; sold/pending only checked by absence of sold text).",
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Title and price only; listing was not opened. | 2026-11-30 (browser sweep): still listed at same price OfferUp status taken from the search-results list (sweep did not open every OU detail page; sold/pending only checked by absence of sold text). | 2026-12-01 (browser sweep): Status from search list only (detail page not opened; OfferUp 429): still listed with this price.",
       "rank_exclude": true,
+      "avoid_reason": "grade WEAK",
       "rank": null,
       "ranked": false,
       "top_rank": null,
@@ -3516,7 +3753,7 @@
     {
       "id": "ou-8bd90c42-162d-3066-969c-338868bf30fc",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "WEAK",
       "model": "Ping Eye 2",
@@ -3550,8 +3787,9 @@
           "shipping": "UNKNOWN"
         }
       ],
-      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Title and price only; listing was not opened. | 2026-11-30 (browser sweep): still listed at same price OfferUp status taken from the search-results list (sweep did not open every OU detail page; sold/pending only checked by absence of sold text).",
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Title and price only; listing was not opened. | 2026-11-30 (browser sweep): still listed at same price OfferUp status taken from the search-results list (sweep did not open every OU detail page; sold/pending only checked by absence of sold text). | 2026-12-01 (browser sweep): Status from search list only (detail page not opened; OfferUp 429): still listed with this price.",
       "rank_exclude": true,
+      "avoid_reason": "grade WEAK",
       "rank": null,
       "ranked": false,
       "top_rank": null,
@@ -3562,7 +3800,7 @@
     {
       "id": "ou-497c17db-6ca5-3e2f-a996-4bf7dffc3bd9",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "AVOID",
       "model": "Callaway Paradym AI Smoke",
@@ -3596,21 +3834,20 @@
           "shipping": "UNKNOWN"
         }
       ],
-      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Title and price only; listing was not opened. | 2026-11-30 (browser sweep): still listed at same price; listed over budget OfferUp status taken from the search-results list (sweep did not open every OU detail page; sold/pending only checked by absence of sold text).",
+      "notes": "Facebook Marketplace and OfferUp Las Vegas browser sweep, 2026-11-29 10:34 PM PT (America/Los_Angeles). Title and price only; listing was not opened. | 2026-11-30 (browser sweep): still listed at same price; listed over budget OfferUp status taken from the search-results list (sweep did not open every OU detail page; sold/pending only checked by absence of sold text). | 2026-12-01 (browser sweep): Status from search list only (detail page not opened; OfferUp 429): still listed with this price.",
       "rank_exclude": true,
+      "avoid_reason": "grade AVOID",
       "rank": null,
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
       "bucket": "avoid",
-      "changes": [
-        "status_changes"
-      ]
+      "changes": []
     },
     {
       "id": "pias-hv-S000066784",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "WEAK",
       "model": "TaylorMade SIM2 Max",
@@ -3644,21 +3881,20 @@
           "shipping": "$37 ship, or free local pickup in Henderson"
         }
       ],
-      "notes": "Non-browser refresh 2026-11-30. Availability: InStock (schema) - \"Local Pickup Available / Available to Ship\". Not in the watchlist. Found today through the Henderson store filter (brand=301) on the PIAS iron-set catalog. Online listing date is older, so this was missed on 11-29, not newly listed. Listed online 2026-10-14 9:21 AM PT. Year inferred from model line, not stated on page. total_est assumes free local pickup in Henderson (shipping $37 otherwise).",
+      "notes": "Non-browser refresh 2026-11-30. Availability: InStock (schema) - \"Local Pickup Available / Available to Ship\". Not in the watchlist. Found today through the Henderson store filter (brand=301) on the PIAS iron-set catalog. Online listing date is older, so this was missed on 11-29, not newly listed. Listed online 2026-10-14 9:21 AM PT. Year inferred from model line, not stated on page. total_est assumes free local pickup in Henderson (shipping $37 otherwise). | 2026-12-01 (nonbrowser curl/WebFetch): Product page loads, isInStock true, Henderson location; shipping $37 or local pickup. Price unchanged.",
+      "avoid_reason": "grade WEAK",
       "rank": null,
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
       "bucket": "avoid",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "pias-hv-S000067712",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
-      "status": "active",
+      "last_seen": "2026-12-01",
+      "status": "out_of_stock",
       "grade": "WEAK",
       "model": "Mizuno JPX 921 Hot Metal",
       "year": 2021,
@@ -3690,20 +3926,21 @@
           "shipping": "$37 ship, or free local pickup in Henderson"
         }
       ],
-      "notes": "Non-browser refresh 2026-11-30. Availability: InStock (schema) - \"Local Pickup Available / Available to Ship\". Not in the watchlist. Found today through the Henderson store filter (brand=301) on the PIAS iron-set catalog. Online listing date is older, so this was missed on 11-29, not newly listed. Listed online 2026-10-30 9:19 AM PT. Year inferred from model line, not stated on page. total_est assumes free local pickup in Henderson (shipping $37 otherwise).",
+      "notes": "Non-browser refresh 2026-11-30. Availability: InStock (schema) - \"Local Pickup Available / Available to Ship\". Not in the watchlist. Found today through the Henderson store filter (brand=301) on the PIAS iron-set catalog. Online listing date is older, so this was missed on 11-29, not newly listed. Listed online 2026-10-30 9:19 AM PT. Year inferred from model line, not stated on page. total_est assumes free local pickup in Henderson (shipping $37 otherwise). | 2026-12-01 (nonbrowser curl/WebFetch): Page loads but shows \"This item is sold out\" / isInStock false. Status changed active -> out_of_stock (sold or pulled from the Henderson store). Price unchanged.",
+      "avoid_reason": "out of stock",
       "rank": null,
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
       "bucket": "avoid",
       "changes": [
-        "new"
+        "status_changes"
       ]
     },
     {
       "id": "fb-1192937176519060",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "WEAK",
       "model": "Callaway Rogue X",
@@ -3736,20 +3973,19 @@
           "shipping": "UNKNOWN (local pickup typical; not stated)"
         }
       ],
-      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Callaway Rogue X Iron Set. Listed: 2 days ago.",
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Callaway Rogue X Iron Set. Listed: 2 days ago. | 2026-12-01 (browser sweep): Opened; live. Rogue X 4/5/7/8/9/PW/AW (no 6-iron), steel, used-fair.",
+      "avoid_reason": "grade WEAK",
       "rank": null,
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
       "bucket": "avoid",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "fb-1173824138514622",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "WEAK",
       "model": "Cobra S3 Max (old model)",
@@ -3782,20 +4018,19 @@
           "shipping": "UNKNOWN (local pickup typical; not stated)"
         }
       ],
-      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Cobra S3 Max Iron Set with TaylorMade Driver and Odyssey Putter. Listed: 5 days ago.",
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Cobra S3 Max Iron Set with TaylorMade Driver and Odyssey Putter. Listed: 5 days ago. | 2026-12-01 (browser sweep): Opened; live. Cobra S3 Max + TaylorMade driver + Odyssey putter.",
+      "avoid_reason": "grade WEAK",
       "rank": null,
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
       "bucket": "avoid",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "fb-1562623562603529",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "WEAK",
       "model": "Titleist AP1 712",
@@ -3827,20 +4062,19 @@
           "shipping": "UNKNOWN (local pickup typical; not stated)"
         }
       ],
-      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Titleist Irons API 712, Putter, and Golf Bag. Listed: 2 days ago.",
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Titleist Irons API 712, Putter, and Golf Bag. Listed: 2 days ago. | 2026-12-01 (browser sweep): Opened; live. Titleist AP1 712 irons, putter, bag.",
+      "avoid_reason": "grade WEAK",
       "rank": null,
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
       "bucket": "avoid",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "fb-1802664697623931",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "WEAK",
       "model": "TaylorMade Burner Plus",
@@ -3872,20 +4106,19 @@
           "shipping": "UNKNOWN (local pickup typical; not stated)"
         }
       ],
-      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Taylormade burner plus clubs set. Listed: 2 days ago.",
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Taylormade burner plus clubs set. Listed: 2 days ago. | 2026-12-01 (browser sweep): Opened; live. TaylorMade Burner Plus.",
+      "avoid_reason": "grade WEAK",
       "rank": null,
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
       "bucket": "avoid",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "fb-1484600706880406",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "WEAK",
       "model": "TaylorMade R7 + RAC mixed irons",
@@ -3917,20 +4150,19 @@
           "shipping": "UNKNOWN (local pickup typical; not stated)"
         }
       ],
-      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: ALL TAYLORMADE GOLF SET IRONS 3-PW-SW/GW BUBBLE 2 DRIVER.... Listed: 6 days ago (price cut from $425).",
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: ALL TAYLORMADE GOLF SET IRONS 3-PW-SW/GW BUBBLE 2 DRIVER.... Listed: 6 days ago (price cut from $425). | 2026-12-01 (browser sweep): Opened; live. Old $425 shown struck through (drop already recorded); price unchanged.",
+      "avoid_reason": "grade WEAK",
       "rank": null,
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
       "bucket": "avoid",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "fb-1695180392067611",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "WEAK",
       "model": "Callaway X20",
@@ -3964,20 +4196,19 @@
           "shipping": "UNKNOWN (local pickup typical; not stated)"
         }
       ],
-      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: RH CALLAWAY X20 IRONS 4-SW-AW ... Complete set. Listed: 3 hours ago.",
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: RH CALLAWAY X20 IRONS 4-SW-AW ... Complete set. Listed: 3 hours ago. | 2026-12-01 (browser sweep): Opened; live. Callaway X20.",
+      "avoid_reason": "grade WEAK",
       "rank": null,
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
       "bucket": "avoid",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "fb-1177261211491844",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "WEAK",
       "model": "Callaway (model UNKNOWN)",
@@ -4009,20 +4240,19 @@
           "shipping": "UNKNOWN (local pickup typical; not stated)"
         }
       ],
-      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Callaway Golf Club Set with Stand Bag. Listed: a day ago.",
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Callaway Golf Club Set with Stand Bag. Listed: a day ago. | 2026-12-01 (browser sweep): Opened; live. Callaway set with stand bag.",
+      "avoid_reason": "grade WEAK",
       "rank": null,
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
       "bucket": "avoid",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "fb-1472054398387895",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "AVOID",
       "model": "Daiwa",
@@ -4054,20 +4284,19 @@
           "shipping": "UNKNOWN (local pickup typical; not stated)"
         }
       ],
-      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Daiwa Iron Set with Prosimmon Golf Bag. Listed: 2 days ago.",
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Daiwa Iron Set with Prosimmon Golf Bag. Listed: 2 days ago. | 2026-12-01 (browser sweep): Opened; live. Daiwa irons with Prosimmon bag.",
+      "avoid_reason": "grade AVOID",
       "rank": null,
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
       "bucket": "avoid",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "fb-1130492793219526",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "WEAK",
       "model": "Spalding irons, Callaway X460 driver",
@@ -4099,20 +4328,19 @@
           "shipping": "UNKNOWN (local pickup typical; not stated)"
         }
       ],
-      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Complete Golf set with New Golf Bag (beginner). Listed: 5 days ago (was $300).",
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Complete Golf set with New Golf Bag (beginner). Listed: 5 days ago (was $300). | 2026-12-01 (browser sweep): Opened; live. $300 struck through (drop already recorded); price unchanged.",
+      "avoid_reason": "grade WEAK",
       "rank": null,
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
       "bucket": "avoid",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "fb-1182602617465331",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "AVOID",
       "model": "UNKNOWN",
@@ -4145,20 +4373,19 @@
           "shipping": "UNKNOWN (local pickup typical; not stated)"
         }
       ],
-      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Golf club set. Listed: 8 hours ago.",
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Golf club set. Listed: 8 hours ago. | 2026-12-01 (browser sweep): Opened; live. \"Golf club set\", Henderson, like new.",
+      "avoid_reason": "grade AVOID",
       "rank": null,
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
       "bucket": "avoid",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "fb-1918052049465435",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "WEAK",
       "model": "Nike VRS irons",
@@ -4191,20 +4418,19 @@
           "shipping": "UNKNOWN (local pickup typical; not stated)"
         }
       ],
-      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Nike golf set, irons, woods, hybrid, driver, putter, bag. Listed: 2 days ago.",
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Nike golf set, irons, woods, hybrid, driver, putter, bag. Listed: 2 days ago. | 2026-12-01 (browser sweep): Opened; live. Nike set.",
+      "avoid_reason": "grade WEAK",
       "rank": null,
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
       "bucket": "avoid",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "fb-974840188762513",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "AVOID",
       "model": "Dynacraft custom forged irons",
@@ -4236,20 +4462,19 @@
           "shipping": "UNKNOWN (local pickup typical; not stated)"
         }
       ],
-      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Golf set with custom made forged irons, woods, driver, putter, bag. Listed: 2 days ago.",
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Golf set with custom made forged irons, woods, driver, putter, bag. Listed: 2 days ago. | 2026-12-01 (browser sweep): Opened; live. Custom forged irons.",
+      "avoid_reason": "grade AVOID",
       "rank": null,
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
       "bucket": "avoid",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "fb-1160549859898107",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "AVOID",
       "model": "Helix 023LS",
@@ -4282,20 +4507,19 @@
           "shipping": "UNKNOWN (local pickup typical; not stated)"
         }
       ],
-      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Golf clubs Helix 023LS Black Chrome Irons and bag. Listed: 2 days ago.",
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Golf clubs Helix 023LS Black Chrome Irons and bag. Listed: 2 days ago. | 2026-12-01 (browser sweep): Opened; live. Helix 023LS.",
+      "avoid_reason": "grade AVOID",
       "rank": null,
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
       "bucket": "avoid",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "fb-2096544827724857",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "AVOID",
       "model": "UNKNOWN",
@@ -4327,20 +4551,19 @@
           "shipping": "UNKNOWN (local pickup typical; not stated)"
         }
       ],
-      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Golf set. Listed: 3 days ago (was $200).",
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Golf set. Listed: 3 days ago (was $200). | 2026-12-01 (browser sweep): Opened; live. $200 struck through (drop already recorded); price unchanged.",
+      "avoid_reason": "grade AVOID",
       "rank": null,
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
       "bucket": "avoid",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "ou-72895d53-577e-3d2d-85a1-84d95c66f2f4",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "WEAK",
       "model": "TaylorMade SIM2 (Max vs non-Max UNKNOWN)",
@@ -4373,20 +4596,19 @@
           "shipping": "UNKNOWN (local pickup typical; not stated)"
         }
       ],
-      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Irons Sims2 6 -P Dynamic Golf Stiff. Listed: Posted (time UNKNOWN).",
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Irons Sims2 6 -P Dynamic Golf Stiff. Listed: Posted (time UNKNOWN). | 2026-12-01 (browser sweep): Opened; live. Sims2 6-P, Dynamic Gold stiff. Shows \"was $420\" (drop already recorded); price unchanged.",
+      "avoid_reason": "grade WEAK",
       "rank": null,
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
       "bucket": "avoid",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "ou-e2bab060-ac92-3588-81fd-f16f14e35c4d",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "WEAK",
       "model": "TaylorMade SIM / SIM2 Max (mixed)",
@@ -4419,20 +4641,19 @@
           "shipping": "UNKNOWN (local pickup typical; not stated)"
         }
       ],
-      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Taylormade Sim Max Irons (RH) Golf Clubs. Listed: UNKNOWN.",
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Taylormade Sim Max Irons (RH) Golf Clubs. Listed: UNKNOWN. | 2026-12-01 (browser sweep): Opened; live. TaylorMade SIM Max irons, RH.",
+      "avoid_reason": "grade WEAK",
       "rank": null,
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
       "bucket": "avoid",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "ou-0abb1e31-1a02-3417-8b76-bacb6bb4d45f",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "WEAK",
       "model": "Titleist 718 AP3",
@@ -4464,20 +4685,19 @@
           "shipping": "UNKNOWN (local pickup typical; not stated)"
         }
       ],
-      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Titleist 718 AP3 Iron Set. Listed: updated 11 days ago.",
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Titleist 718 AP3 Iron Set. Listed: updated 11 days ago. | 2026-12-01 (browser sweep): Status from search list only (detail page not opened; OfferUp 429): still listed with this price.",
+      "avoid_reason": "grade WEAK",
       "rank": null,
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
       "bucket": "avoid",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "ou-e82e5822-d8fe-3963-831a-a98ad164b6dc",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "WEAK",
       "model": "TaylorMade Burner",
@@ -4509,20 +4729,19 @@
           "shipping": "UNKNOWN (local pickup typical; not stated)"
         }
       ],
-      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Taylormade Burner iron set. Listed: 13 days ago.",
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Taylormade Burner iron set. Listed: 13 days ago. | 2026-12-01 (browser sweep): Status from search list only (detail page not opened; OfferUp 429): still listed with this price.",
+      "avoid_reason": "grade WEAK",
       "rank": null,
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
       "bucket": "avoid",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "ou-6107cd97-1fd8-3a45-8cba-d11c58d293ed",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "WEAK",
       "model": "Callaway X24",
@@ -4555,20 +4774,19 @@
           "shipping": "UNKNOWN (local pickup typical; not stated)"
         }
       ],
-      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Callaway X24 Irons set Regular. Listed: updated 6 days ago.",
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Callaway X24 Irons set Regular. Listed: updated 6 days ago. | 2026-12-01 (browser sweep): Status from search list only (detail page not opened; OfferUp 429): still listed with this price.",
+      "avoid_reason": "grade WEAK",
       "rank": null,
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
       "bucket": "avoid",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "ou-9b469c74-68e6-3593-bbf8-17a4bda4bcb4",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "AVOID",
       "model": "UNKNOWN brand",
@@ -4601,20 +4819,19 @@
           "shipping": "UNKNOWN (local pickup typical; not stated)"
         }
       ],
-      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Golf Iron Set 5-PW. Listed: UNKNOWN.",
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Golf Iron Set 5-PW. Listed: UNKNOWN. | 2026-12-01 (browser sweep): Status from search list only (detail page not opened; OfferUp 429): still listed with this price.",
+      "avoid_reason": "grade AVOID",
       "rank": null,
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
       "bucket": "avoid",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "ou-47b8a3dc-4fb8-3ad2-ac42-6404161d3ed2",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "WEAK",
       "model": "Mizuno MX-25",
@@ -4646,15 +4863,14 @@
           "shipping": "UNKNOWN (local pickup typical; not stated)"
         }
       ],
-      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Mizuno MX25 Iron Set 4-PW with Cleveland 56 Wedge. Listed: 11 days ago.",
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Mizuno MX25 Iron Set 4-PW with Cleveland 56 Wedge. Listed: 11 days ago. | 2026-12-01 (browser sweep): Status from search list only (detail page not opened; OfferUp 429): still listed with this price.",
+      "avoid_reason": "grade WEAK",
       "rank": null,
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
       "bucket": "avoid",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "ou-660e8038-2d08-34e7-8880-134992957b97",
@@ -4693,20 +4909,19 @@
           "shipping": "UNKNOWN (local pickup typical; not stated)"
         }
       ],
-      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Callaway X-24 Men's Complete Golf Set. Listed: updated 3 days ago.",
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Callaway X-24 Men's Complete Golf Set. Listed: updated 3 days ago. | 2026-12-01 (browser sweep): Not in search results and detail page not opened (OfferUp 429 / time budget). Prior status kept; NOT marked sold.",
+      "avoid_reason": "grade WEAK",
       "rank": null,
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
       "bucket": "avoid",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "ou-49273d42-255d-32bf-ad22-0ec1d329bbb0",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "WEAK",
       "model": "Callaway X-20",
@@ -4739,20 +4954,19 @@
           "shipping": "UNKNOWN (local pickup typical; not stated)"
         }
       ],
-      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Callaway X-20 Men's Iron Set 4-PW. Listed: UNKNOWN.",
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Callaway X-20 Men's Iron Set 4-PW. Listed: UNKNOWN. | 2026-12-01 (browser sweep): Status from search list only (detail page not opened; OfferUp 429): still listed with this price.",
+      "avoid_reason": "grade WEAK",
       "rank": null,
       "ranked": false,
       "top_rank": null,
       "top_reason": null,
       "bucket": "avoid",
-      "changes": [
-        "new"
-      ]
+      "changes": []
     },
     {
       "id": "ou-6e6025d5-1854-3cb9-8369-7e90b8cd59c1",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "status": "active",
       "grade": "WEAK",
       "model": "Titleist AP2 + Scotty Cameron Phantom X7",
@@ -4784,7 +4998,775 @@
           "shipping": "UNKNOWN (local pickup typical; not stated)"
         }
       ],
-      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Golf set irons putter Titleist. Listed: UNKNOWN.",
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-11-30 (~08:40 AM PT). Title: Golf set irons putter Titleist. Listed: UNKNOWN. | 2026-12-01 (browser sweep): Status from search list only (detail page not opened; OfferUp 429): still listed with this price.",
+      "avoid_reason": "grade WEAK",
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "avoid",
+      "changes": []
+    },
+    {
+      "id": "cl-lv-strata-eBB7vS5xhP39BoAJXgBgUc",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "status": "active",
+      "grade": "WEAK",
+      "model": "Callaway Strata (complete set)",
+      "year": "UNKNOWN",
+      "condition": "Ad attribute says \"new\"; body says \"Overall condition as pictured\"",
+      "shafts": "UNKNOWN",
+      "flex": "UNKNOWN",
+      "included_clubs": "UNKNOWN (\"Club Quantity: To be confirmed\"; \"Model/Set Configuration: To be confirmed\"); original Strata bag with rain hood",
+      "n_clubs": "UNKNOWN",
+      "hand": "UNKNOWN",
+      "ask_price": 150,
+      "shipping": "UNKNOWN (local pickup)",
+      "total_est": 150,
+      "currency": "USD",
+      "url": "https://www.craigslist.org/view/d/las-vegas-callaway-strata-golf-club-set/eBB7vS5xhP39BoAJXgBgUc",
+      "link_verified": true,
+      "seller_type": "Craigslist (by-owner path; reseller-style template ad)",
+      "location": "Las Vegas, NV (~6 mi)",
+      "distance_mi": null,
+      "source": "Craigslist",
+      "value_vs_sim2_max_650": "Callaway Strata budget box set with bag, $150, Las Vegas. A cheap starter kit, but Strata is not a GI comparable, the club count is \"to be confirmed\", and the ad reads like a reseller template.",
+      "flags": [
+        "Strata is a budget beginner box set, not a target GI model",
+        "club count and makeup \"to be confirmed\": photos needed",
+        "templated, AI-style ad text with \"All sales are final\", reads like a reseller",
+        "condition contradictory (attribute \"new\" vs \"as pictured\")"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-01",
+          "price": 150,
+          "shipping": "UNKNOWN (local pickup)"
+        }
+      ],
+      "notes": "Non-browser refresh 2026-12-01. Availability: Posting live. New Craigslist pid since the 11-30 SAPI run. Only new LV item that is a full set. Posted 2026-11-30 6:20 PM PT.",
+      "avoid_reason": "grade WEAK",
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "avoid",
+      "changes": [
+        "new"
+      ]
+    },
+    {
+      "id": "2s-d-n2650136879",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "status": "active",
+      "grade": "WEAK",
+      "model": "Callaway Rogue X",
+      "year": 2018,
+      "condition": "Below Average 7.0",
+      "shafts": "UST Mamiya Recoil 760 ES Graphite",
+      "flex": "Senior",
+      "included_clubs": "6-PW GW",
+      "n_clubs": 6,
+      "hand": "Right",
+      "ask_price": 491.99,
+      "shipping": "Ships in 1 business day (per page); shipping cost not itemized (2nd Swing usually offers free shipping on sets; not verified per item)",
+      "total_est": 491.99,
+      "currency": "USD",
+      "url": "https://www.2ndswing.com/golf-clubs/iron-sets/callaway-rogue-x-iron-set/right-handed-senior-graphite-37dot75in-d-n2650136879",
+      "link_verified": true,
+      "seller_type": "retailer (2nd Swing, Hub)",
+      "location": "Hub store (ships)",
+      "distance_mi": null,
+      "source": "2nd Swing",
+      "value_vs_sim2_max_650": "Callaway Rogue X 6-PW+GW on senior-flex graphite, Below Average 7.0 cosmetics, $491.99 (stretch band). Senior flex and poor cosmetics at a stretch price.",
+      "flags": [
+        "Below Average cosmetic grade",
+        "Senior flex graphite (check fit)",
+        "6 clubs",
+        "above the $350-450 target band (stretch)",
+        "length +3/4\" vs standard"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-01",
+          "price": 491.99,
+          "shipping": "Ships in 1 business day (per page); shipping cost not itemized (2nd Swing usually offers free shipping on sets; not verified per item)"
+        }
+      ],
+      "notes": "Non-browser refresh 2026-12-01. Availability: InStock. Not in the watchlist and not among the 11-29 or 11-30 parsed 2nd Swing tiles. Actual listing date UNKNOWN. 2nd Swing was-price $899.99.",
+      "avoid_reason": "grade WEAK",
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "avoid",
+      "changes": [
+        "new"
+      ]
+    },
+    {
+      "id": "2s-d-n2650163737",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "status": "active",
+      "grade": "WEAK",
+      "model": "TaylorMade Qi",
+      "year": 2024,
+      "condition": "Below Average 7.0",
+      "shafts": "UST Mamiya Recoil ESX 460 F2 Graphite",
+      "flex": "Senior",
+      "included_clubs": "6-PW AW",
+      "n_clubs": 6,
+      "hand": "Right",
+      "ask_price": 541.99,
+      "shipping": "Ships in 1 business day (per page); shipping cost not itemized (2nd Swing usually offers free shipping on sets; not verified per item)",
+      "total_est": 541.99,
+      "currency": "USD",
+      "url": "https://www.2ndswing.com/golf-clubs/iron-sets/taylormade-qi-iron-set/right-handed-senior-graphite-37dot5in-d-n2650163737",
+      "link_verified": true,
+      "seller_type": "retailer (2nd Swing, Hub)",
+      "location": "Hub store (ships)",
+      "distance_mi": null,
+      "source": "2nd Swing",
+      "value_vs_sim2_max_650": "TaylorMade Qi (2024) 6-PW+AW on senior-flex graphite, Below Average 7.0 with \"Faces: Major scuffs\", $541.99. Near the $550 ceiling, with senior flex and scuffed faces.",
+      "flags": [
+        "Below Average cosmetic grade",
+        "Senior flex graphite (check fit)",
+        "6 clubs",
+        "above the $350-450 target band (stretch)",
+        "seller note: Faces: Major scuffs",
+        "length +1/4\" vs standard"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-01",
+          "price": 541.99,
+          "shipping": "Ships in 1 business day (per page); shipping cost not itemized (2nd Swing usually offers free shipping on sets; not verified per item)"
+        }
+      ],
+      "notes": "Non-browser refresh 2026-12-01. Availability: InStock. Not in the watchlist and not among the 11-29 or 11-30 parsed 2nd Swing tiles. Actual listing date UNKNOWN. 2nd Swing was-price $999.99.",
+      "avoid_reason": "grade WEAK",
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "avoid",
+      "changes": [
+        "new"
+      ]
+    },
+    {
+      "id": "fb-1687226572751492",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "status": "active",
+      "grade": "WEAK",
+      "model": "Mixed brands (\"power Plus\" irons 5-9, Golden Bear PW)",
+      "year": "UNKNOWN",
+      "condition": "Used - like new (seller: rarely used)",
+      "shafts": "Regular flex; material UNKNOWN",
+      "flex": "Regular",
+      "included_clubs": "CT 256 10.5 driver, Nicholas Air Max 3W + 5W, Adams Idea hybrid, \"power Plus\" irons 5-9, Golden Bear PW, 52 gap wedge, Tour HRX4 SW, Odyssey Versa 2 putter, Callaway cart bag",
+      "n_clubs": "UNKNOWN",
+      "hand": "UNKNOWN",
+      "ask_price": 225,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 225,
+      "currency": "USD",
+      "url": "https://www.facebook.com/marketplace/item/1687226572751492/",
+      "link_verified": true,
+      "seller_type": "UNKNOWN (marketplace seller; private vs dealer not recorded)",
+      "location": "Boulder City, NV",
+      "distance_mi": null,
+      "source": "facebook",
+      "value_vs_sim2_max_650": "Mixed-brand beginner bag, $225, Boulder City: off-brand \"power Plus\" 5-9 irons, Golden Bear PW, CT 256 driver, Nicholas woods, Adams Idea hybrid, wedges, Odyssey Versa putter, Callaway cart bag. Like new, regular flex. A cheap starter kit, but the irons are no-name, not a GI comparable. Hand UNKNOWN.",
+      "flags": [
+        "mixed off-brand beginner set",
+        "irons not a GI comparable",
+        "public meetup / door pickup"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-01",
+          "price": 225,
+          "shipping": "UNKNOWN (local pickup typical; not stated)"
+        }
+      ],
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-12-01 (morning PT). Title: Fantastic beginner golf club set. Listed: 22 hours ago. Detail page opened.",
+      "avoid_reason": "grade WEAK",
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "avoid",
+      "changes": [
+        "new"
+      ]
+    },
+    {
+      "id": "ou-6d0b75d1-50a0-362a-bdad-89c1ea98374c",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "status": "active",
+      "grade": "WEAK",
+      "model": "Kirkland Signature irons",
+      "year": "UNKNOWN",
+      "condition": "Brand new, factory sealed (Costco)",
+      "shafts": "Stiff; material UNKNOWN",
+      "flex": "Stiff",
+      "included_clubs": "4-9, PW",
+      "n_clubs": 7,
+      "hand": "Right",
+      "ask_price": 475,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 475,
+      "currency": "USD",
+      "url": "https://offerup.com/item/detail/6d0b75d1-50a0-362a-bdad-89c1ea98374c",
+      "link_verified": true,
+      "seller_type": "UNKNOWN (marketplace seller; private vs dealer not recorded)",
+      "location": "Las Vegas, NV",
+      "distance_mi": null,
+      "source": "offerup",
+      "value_vs_sim2_max_650": "Kirkland Signature 4-PW (7 clubs), RH stiff, brand new and sealed, $475 OBO, Las Vegas. New, but this is a players-distance cavity (less forgiving than SIM2 Max), on stiff shafts, and priced above the band.",
+      "flags": [
+        "price is OBO",
+        "Kirkland irons are a players-distance cavity, less forgiving than SIM2 Max",
+        "stiff flex"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-01",
+          "price": 475,
+          "shipping": "UNKNOWN (local pickup typical; not stated)"
+        }
+      ],
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-12-01 (morning PT). Title: Kirkland Signature irons. Listed: about 7 hours ago. Detail page opened.",
+      "avoid_reason": "grade WEAK",
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "avoid",
+      "changes": [
+        "new"
+      ]
+    },
+    {
+      "id": "ou-8fcbe335-95b1-3282-bdd8-cc0e89a1eca6",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "status": "active",
+      "grade": "WEAK",
+      "model": "Mizuno (model UNKNOWN)",
+      "year": "UNKNOWN",
+      "condition": "Used (normal wear); new Golf Pride Align grips",
+      "shafts": "Regular; material UNKNOWN",
+      "flex": "Regular",
+      "included_clubs": "UNKNOWN",
+      "n_clubs": "UNKNOWN",
+      "hand": "Right",
+      "ask_price": 300,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 300,
+      "currency": "USD",
+      "url": "https://offerup.com/item/detail/8fcbe335-95b1-3282-bdd8-cc0e89a1eca6",
+      "link_verified": true,
+      "seller_type": "UNKNOWN (marketplace seller; private vs dealer not recorded)",
+      "location": "Henderson, NV",
+      "distance_mi": null,
+      "source": "offerup",
+      "value_vs_sim2_max_650": "Mizuno irons (model and club makeup UNKNOWN), RH regular, new Golf Pride Align grips, $300, Henderson. Could be good value if it is a JPX Hot Metal-type GI set. Unverifiable as listed; ask for the model and the clubs.",
+      "flags": [
+        "model and clubs UNKNOWN",
+        "few details"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-01",
+          "price": 300,
+          "shipping": "UNKNOWN (local pickup typical; not stated)"
+        }
+      ],
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-12-01 (morning PT). Title: Mizuno Irons. Listed: UNKNOWN. Detail page opened.",
+      "avoid_reason": "grade WEAK",
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "avoid",
+      "changes": [
+        "new"
+      ]
+    },
+    {
+      "id": "ou-b1bb3fe1-8ecb-3e43-9468-4ab79fc18336",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "status": "active",
+      "grade": "WEAK",
+      "model": "PXG Gen5 Black Label Elite",
+      "year": "UNKNOWN",
+      "condition": "Contradictory: description \"new condition\", listing field used (normal wear)",
+      "shafts": "Black shafts labeled \"SX Forged/Milled\" (material UNKNOWN)",
+      "flex": "UNKNOWN",
+      "included_clubs": "7 pieces (makeup UNKNOWN)",
+      "n_clubs": 7,
+      "hand": "UNKNOWN",
+      "ask_price": 600,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 600,
+      "currency": "USD",
+      "url": "https://offerup.com/item/detail/b1bb3fe1-8ecb-3e43-9468-4ab79fc18336",
+      "link_verified": true,
+      "seller_type": "UNKNOWN (marketplace seller; private vs dealer not recorded)",
+      "location": "Las Vegas, NV",
+      "distance_mi": null,
+      "source": "offerup",
+      "value_vs_sim2_max_650": "PXG Gen5 \"Black Label Elite\" 7-pc, $600, Las Vegas. Over the $550 stretch ceiling, the condition is contradictory (new vs used), hand UNKNOWN, and the \"SX Forged/Milled\" shaft labels are unusual. Verify authenticity.",
+      "flags": [
+        "over $550 stretch",
+        "condition contradiction",
+        "unusual shaft labeling (verify authenticity)"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-01",
+          "price": 600,
+          "shipping": "UNKNOWN (local pickup typical; not stated)"
+        }
+      ],
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-12-01 (morning PT). Title: PXG Gen5 Black Label Elite 7-pc. Listed: 5 days ago. Detail page opened.",
+      "avoid_reason": "grade WEAK",
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "avoid",
+      "changes": [
+        "new"
+      ]
+    },
+    {
+      "id": "ou-5a28bfaf-c97f-3f38-b625-e10fb9f2774d",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "status": "active",
+      "grade": "WEAK",
+      "model": "Srixon Z765/Z565 combo",
+      "year": "UNKNOWN",
+      "condition": "Used (normal wear)",
+      "shafts": "KBS C-Taper stiff (steel presumably, not stated)",
+      "flex": "Stiff",
+      "included_clubs": "5-PW",
+      "n_clubs": 6,
+      "hand": "UNKNOWN",
+      "ask_price": 350,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 350,
+      "currency": "USD",
+      "url": "https://offerup.com/item/detail/5a28bfaf-c97f-3f38-b625-e10fb9f2774d",
+      "link_verified": true,
+      "seller_type": "UNKNOWN (marketplace seller; private vs dealer not recorded)",
+      "location": "Las Vegas, NV",
+      "distance_mi": null,
+      "source": "offerup",
+      "value_vs_sim2_max_650": "Srixon Z765/Z565 combo 5-PW, KBS C-Taper stiff, +3/4\" long, $350 OBO. These are players irons (not GI) at an off-standard length; hand UNKNOWN.",
+      "flags": [
+        "players irons (not GI)",
+        "+3/4\" over standard length",
+        "OBO"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-01",
+          "price": 350,
+          "shipping": "UNKNOWN (local pickup typical; not stated)"
+        }
+      ],
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-12-01 (morning PT). Title: Srixon Z765/Z565 combo. Listed: updated 7 days ago. Detail page opened.",
+      "avoid_reason": "grade WEAK",
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "avoid",
+      "changes": [
+        "new"
+      ]
+    },
+    {
+      "id": "ou-100981e1-35bf-3b19-a9f3-c9e46f60424f",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "status": "active",
+      "grade": "WEAK",
+      "model": "\"Pro Select\" (likely low-end brand)",
+      "year": "UNKNOWN",
+      "condition": "Seller says perfect condition",
+      "shafts": "UNKNOWN",
+      "flex": "UNKNOWN",
+      "included_clubs": "UNKNOWN",
+      "n_clubs": "UNKNOWN",
+      "hand": "UNKNOWN",
+      "ask_price": 110,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 110,
+      "currency": "USD",
+      "url": "https://offerup.com/item/detail/100981e1-35bf-3b19-a9f3-c9e46f60424f",
+      "link_verified": true,
+      "seller_type": "UNKNOWN (marketplace seller; private vs dealer not recorded)",
+      "location": "Henderson, NV",
+      "distance_mi": null,
+      "source": "offerup",
+      "value_vs_sim2_max_650": "\"Pro Select\" iron set + bag + balls, $110 (was $200), Henderson. Likely a low-end brand, and the clubs, flex and hand are UNKNOWN. Starter-only value.",
+      "flags": [
+        "low-end/unknown brand",
+        "contents UNKNOWN",
+        "listing shows was $200"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-01",
+          "price": 110,
+          "shipping": "UNKNOWN (local pickup typical; not stated)"
+        }
+      ],
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-12-01 (morning PT). Title: \"Pro Select\" iron set + bag + 12 balls. Listed: UNKNOWN. Detail page opened.",
+      "avoid_reason": "grade WEAK",
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "avoid",
+      "changes": [
+        "new"
+      ]
+    },
+    {
+      "id": "ou-aa833ee8-a6be-3890-85d1-bb6ed1e362be",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "status": "active",
+      "grade": "WEAK",
+      "model": "Yamaha Secret (carbon)",
+      "year": "UNKNOWN",
+      "condition": "Normal wear and scratches",
+      "shafts": "Graphite",
+      "flex": "UNKNOWN",
+      "included_clubs": "3-9, PW + Biotech SW",
+      "n_clubs": 9,
+      "hand": "UNKNOWN",
+      "ask_price": 180,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 180,
+      "currency": "USD",
+      "url": "https://offerup.com/item/detail/aa833ee8-a6be-3890-85d1-bb6ed1e362be",
+      "link_verified": true,
+      "seller_type": "UNKNOWN (marketplace seller; private vs dealer not recorded)",
+      "location": "North Las Vegas, NV",
+      "distance_mi": null,
+      "source": "offerup",
+      "value_vs_sim2_max_650": "Older Yamaha Secret carbon irons 3-PW + SW, graphite, $180, North Las Vegas. Old, off-target model; flex and hand UNKNOWN.",
+      "flags": [
+        "older off-target model"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-01",
+          "price": 180,
+          "shipping": "UNKNOWN (local pickup typical; not stated)"
+        }
+      ],
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-12-01 (morning PT). Title: Yamaha Secret carbon irons. Listed: UNKNOWN. Detail page opened.",
+      "avoid_reason": "grade WEAK",
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "avoid",
+      "changes": [
+        "new"
+      ]
+    },
+    {
+      "id": "ou-8db1fa7f-ec8d-328f-b9a3-1d3dcb578e2c",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "status": "active",
+      "grade": "AVOID",
+      "model": "Ping (black dot; model UNKNOWN)",
+      "year": "UNKNOWN",
+      "condition": "Listed as new; new shafts and grips",
+      "shafts": "New shafts; regular",
+      "flex": "Regular",
+      "included_clubs": "3-SW",
+      "n_clubs": "UNKNOWN",
+      "hand": "Right",
+      "ask_price": 350,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 350,
+      "currency": "USD",
+      "url": "https://offerup.com/item/detail/8db1fa7f-ec8d-328f-b9a3-1d3dcb578e2c",
+      "link_verified": true,
+      "seller_type": "UNKNOWN (marketplace seller; private vs dealer not recorded)",
+      "location": "Las Vegas, NV",
+      "distance_mi": null,
+      "source": "offerup",
+      "value_vs_sim2_max_650": "Ping black-dot 3-SW, RH regular, \"listed as new\", $350. The description says \"(SW only copy)\", which points to a mixed or copy club, and it is an older Ping model at a modern-set price.",
+      "flags": [
+        "description says \"(SW only copy)\": mixed or copy club",
+        "older Ping model"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-01",
+          "price": 350,
+          "shipping": "UNKNOWN (local pickup typical; not stated)"
+        }
+      ],
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-12-01 (morning PT). Title: Ping BK-Dot 3-SW. Listed: 10 days ago. Detail page opened.",
+      "avoid_reason": "grade AVOID",
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "avoid",
+      "changes": [
+        "new"
+      ]
+    },
+    {
+      "id": "ou-ec89b68e-b479-34d5-857d-5cfbc038cb2f",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "status": "active",
+      "grade": "WEAK",
+      "model": "TaylorMade Qi",
+      "year": 2024,
+      "condition": "Like new",
+      "shafts": "105-114g (material UNKNOWN), stiff",
+      "flex": "Stiff",
+      "included_clubs": "4-AW",
+      "n_clubs": 8,
+      "hand": "Right",
+      "ask_price": 700,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 700,
+      "currency": "USD",
+      "url": "https://offerup.com/item/detail/ec89b68e-b479-34d5-857d-5cfbc038cb2f",
+      "link_verified": true,
+      "seller_type": "UNKNOWN (marketplace seller; private vs dealer not recorded)",
+      "location": "Las Vegas, NV",
+      "distance_mi": null,
+      "source": "offerup",
+      "value_vs_sim2_max_650": "TaylorMade Qi (2024 GI) 4-AW (8 clubs), RH stiff, like new, +1/2\" long, $700. A good set, but $150 over the $550 stretch ceiling and $50 more than a new SIM2 Max ($650). Negotiate or skip.",
+      "flags": [
+        "over $550 stretch ceiling",
+        "+1/2\" over standard length",
+        "stiff"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-01",
+          "price": 700,
+          "shipping": "UNKNOWN (local pickup typical; not stated)"
+        }
+      ],
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-12-01 (morning PT). Title: TaylorMade Qi irons. Listed: updated 12 days ago. Detail page opened.",
+      "avoid_reason": "grade WEAK",
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "avoid",
+      "changes": [
+        "new"
+      ]
+    },
+    {
+      "id": "ou-25edfba1-63da-3bd8-9fc5-714e4b569606",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "status": "active",
+      "grade": "WEAK",
+      "model": "Titleist 710 CB",
+      "year": 2009,
+      "condition": "UNKNOWN",
+      "shafts": "S300 (steel presumably, not stated)",
+      "flex": "Stiff",
+      "included_clubs": "3-PW",
+      "n_clubs": 8,
+      "hand": "UNKNOWN",
+      "ask_price": 350,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 350,
+      "currency": "USD",
+      "url": "https://offerup.com/item/detail/25edfba1-63da-3bd8-9fc5-714e4b569606",
+      "link_verified": true,
+      "seller_type": "UNKNOWN (marketplace seller; private vs dealer not recorded)",
+      "location": "Las Vegas, NV",
+      "distance_mi": null,
+      "source": "offerup",
+      "value_vs_sim2_max_650": "Titleist 710 CB (2009 players cavity) 3-PW, S300 stiff, $350. Players iron, old, and hand UNKNOWN. Wrong category for a beginner.",
+      "flags": [
+        "players cavity-back (not GI)",
+        "old (2009)",
+        "midsize grips"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-01",
+          "price": 350,
+          "shipping": "UNKNOWN (local pickup typical; not stated)"
+        }
+      ],
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-12-01 (morning PT). Title: Titleist 710 CB. Listed: 10 days ago. Detail page opened.",
+      "avoid_reason": "grade WEAK",
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "avoid",
+      "changes": [
+        "new"
+      ]
+    },
+    {
+      "id": "ou-00bde8d5-dd67-3106-a543-d6eede71c36b",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "status": "active",
+      "grade": "WEAK",
+      "model": "Callaway Apex (generation UNKNOWN)",
+      "year": "UNKNOWN",
+      "condition": "Seller rates \"7-10\"",
+      "shafts": "UNKNOWN",
+      "flex": "UNKNOWN",
+      "included_clubs": "4-PW",
+      "n_clubs": 7,
+      "hand": "UNKNOWN",
+      "ask_price": 250,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 250,
+      "currency": "USD",
+      "url": "https://offerup.com/item/detail/00bde8d5-dd67-3106-a543-d6eede71c36b",
+      "link_verified": true,
+      "seller_type": "UNKNOWN (marketplace seller; private vs dealer not recorded)",
+      "location": "Las Vegas, NV",
+      "distance_mi": null,
+      "source": "offerup",
+      "value_vs_sim2_max_650": "Callaway Apex 4-PW (7 clubs), $250, \"7-10\" condition. Apex is players-distance, less forgiving than GI. Generation, shafts and hand are UNKNOWN. Upgrade to FAIR if it is an Apex 19/21 in RH regular.",
+      "flags": [
+        "Apex is players-distance (less forgiving than GI)",
+        "generation, shafts and hand UNKNOWN"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-01",
+          "price": 250,
+          "shipping": "UNKNOWN (local pickup typical; not stated)"
+        }
+      ],
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-12-01 (morning PT). Title: Callaway Apex. Listed: updated 10 days ago. Detail page opened.",
+      "avoid_reason": "grade WEAK",
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "avoid",
+      "changes": [
+        "new"
+      ]
+    },
+    {
+      "id": "ou-700d3391-11c8-3b42-a852-ea01950bd7f5",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "status": "active",
+      "grade": "WEAK",
+      "model": "Mixed Callaway/Ping complete set (iron model UNKNOWN)",
+      "year": "UNKNOWN",
+      "condition": "UNKNOWN",
+      "shafts": "Regular",
+      "flex": "Regular",
+      "included_clubs": "Ping driver, Callaway 3W, Ping 5W, Callaway 3-PW, wedges, bag",
+      "n_clubs": "UNKNOWN",
+      "hand": "UNKNOWN",
+      "ask_price": 600,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 600,
+      "currency": "USD",
+      "url": "https://offerup.com/item/detail/700d3391-11c8-3b42-a852-ea01950bd7f5",
+      "link_verified": true,
+      "seller_type": "UNKNOWN (marketplace seller; private vs dealer not recorded)",
+      "location": "Las Vegas, NV",
+      "distance_mi": null,
+      "source": "offerup",
+      "value_vs_sim2_max_650": "Mixed Callaway/Ping complete set (Callaway 3-PW, iron model UNKNOWN) + woods + wedges + bag, regular, $600 OBO. Over the stretch ceiling, and the keyword-stuffed description is a red flag.",
+      "flags": [
+        "description stuffed with brand keywords",
+        "iron model UNKNOWN",
+        "over stretch",
+        "OBO"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-01",
+          "price": 600,
+          "shipping": "UNKNOWN (local pickup typical; not stated)"
+        }
+      ],
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-12-01 (morning PT). Title: Men's Callaway set. Listed: 25 days ago. Detail page opened.",
+      "avoid_reason": "grade WEAK",
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "top_reason": null,
+      "bucket": "avoid",
+      "changes": [
+        "new"
+      ]
+    },
+    {
+      "id": "ou-eca2a764-6f5a-3531-a877-792ec6131002",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "status": "active",
+      "grade": "AVOID",
+      "model": "TaylorMade woods + \"multiple irons\" (iron model UNKNOWN)",
+      "year": "UNKNOWN",
+      "condition": "UNKNOWN",
+      "shafts": "UNKNOWN",
+      "flex": "UNKNOWN",
+      "included_clubs": "TaylorMade woods, \"multiple irons\" (UNKNOWN), Under Armour bag",
+      "n_clubs": "UNKNOWN",
+      "hand": "UNKNOWN",
+      "ask_price": 500,
+      "shipping": "UNKNOWN (local pickup typical; not stated)",
+      "total_est": 500,
+      "currency": "USD",
+      "url": "https://offerup.com/item/detail/eca2a764-6f5a-3531-a877-792ec6131002",
+      "link_verified": true,
+      "seller_type": "UNKNOWN (marketplace seller; private vs dealer not recorded)",
+      "location": "Las Vegas, NV",
+      "distance_mi": null,
+      "source": "offerup",
+      "value_vs_sim2_max_650": "\"Full set\" with an Under Armour bag, $500: TaylorMade woods plus unidentified \"multiple irons\". The iron model and flex are UNKNOWN at a near-stretch price.",
+      "flags": [
+        "vague description",
+        "iron model and flex UNKNOWN"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-01",
+          "price": 500,
+          "shipping": "UNKNOWN (local pickup typical; not stated)"
+        }
+      ],
+      "notes": "Facebook Marketplace / OfferUp Las Vegas browser sweep 2026-12-01 (morning PT). Title: Full set with Under Armour bag. Listed: 7 days ago. Detail page opened.",
+      "avoid_reason": "grade AVOID",
       "rank": null,
       "ranked": false,
       "top_rank": null,

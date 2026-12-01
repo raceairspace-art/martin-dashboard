@@ -17,6 +17,8 @@ diffs against the last run of the previous day.
   price_changes  ask_price or total_est changed
   status_changes status changed (e.g. active -> sold / removed / out_of_stock)
   grade_changes  grade changed (informational)
+  removed        status moved to sold / removed / sold_or_removed (kept in a collapsed "Sold / removed" group,
+                 excluded from the listing and grade counts)
   dropped        id was in the previous run but is gone from the watchlist (treated as removed)
 The first run has no baseline: everything counts as new and is flagged baseline=true.
 
@@ -42,6 +44,7 @@ SRC_DIR = Path(os.environ.get("GOLF_SRC", "/workspace/golf-irons"))
 OUT = ROOT / "data" / "marketplace" / "golf-irons.json"
 RUNS = ROOT / "data" / "marketplace" / "golf-irons-runs.json"
 KEEP_RUNS = 30
+REMOVED_STATUSES = {"sold", "removed", "sold_or_removed"}
 GRADES = ["EXCEPTIONAL", "STRONG", "FAIR", "WEAK", "AVOID"]
 
 FIELDS = [
@@ -49,7 +52,7 @@ FIELDS = [
     "flex", "included_clubs", "n_clubs", "hand", "ask_price", "shipping", "total_est", "currency",
     "url", "link_verified", "seller_type", "location", "distance_mi", "source",
     "value_vs_sim2_max_650", "flags", "price_history", "notes", "rank_exclude",
-    "prior_price", "also_listed_as", "duplicate_of",
+    "prior_price", "avoid_reason", "also_listed_as", "duplicate_of",
     "photos", "image", "image_url",  # only passed through if Maggie ever provides them
 ]
 
@@ -155,7 +158,10 @@ def main() -> int:
                                             "seller_type", "status", "grade")})
     listings = [x for x in listings if x["id"] not in linked_ids]
     for it in listings:
-        it["bucket"] = "ranked" if it["ranked"] else ("avoid" if it["id"] in avoid_ids else "other")
+        if str(it.get("status") or "") in REMOVED_STATUSES:
+            it["bucket"] = "removed"
+        else:
+            it["bucket"] = "ranked" if it["ranked"] else ("avoid" if it["id"] in avoid_ids else "other")
 
     # ---- diff vs previous run snapshot ----
     runs = migrate_runs(load(RUNS)) if RUNS.is_file() else {"runs": {}}
@@ -168,7 +174,7 @@ def main() -> int:
 
     diff = {"baseline": prev_date is None, "prev_run": prev_date, "run": run_at, "run_date": run_date,
             "linked_cross_listings": [[x["duplicate_of"], x["id"]] for x in linked],
-            "new": [], "price_changes": [], "status_changes": [], "grade_changes": [], "dropped": []}
+            "new": [], "price_changes": [], "status_changes": [], "grade_changes": [], "removed": [], "dropped": []}
     for i, s in curr.items():
         p = prev.get(i)
         if p is None:
@@ -178,14 +184,18 @@ def main() -> int:
             diff["price_changes"].append({"id": i, "model": s["model"], "from": p.get("ask_price"), "to": s["ask_price"],
                                           "total_from": p.get("total_est"), "total_to": s["total_est"]})
         if p.get("status") != s["status"]:
-            diff["status_changes"].append({"id": i, "model": s["model"], "from": p.get("status"), "to": s["status"]})
+            if s["status"] in REMOVED_STATUSES and p.get("status") not in REMOVED_STATUSES:
+                diff["removed"].append({"id": i, "model": s["model"], "from": p.get("status"), "to": s["status"],
+                                        "last_price": s["ask_price"]})
+            else:
+                diff["status_changes"].append({"id": i, "model": s["model"], "from": p.get("status"), "to": s["status"]})
         if p.get("grade") != s["grade"]:
             diff["grade_changes"].append({"id": i, "model": s["model"], "from": p.get("grade"), "to": s["grade"]})
     for i, p in prev.items():
         if i not in curr:
             diff["dropped"].append({"id": i, "model": p.get("model"), "last_price": p.get("ask_price"), "last_status": p.get("status")})
     change_by_id = {}
-    for key in ("new", "price_changes", "status_changes", "grade_changes"):
+    for key in ("new", "price_changes", "status_changes", "grade_changes", "removed"):
         for e in diff[key]:
             change_by_id.setdefault(e["id"], []).append(key)
     for it in listings:
@@ -202,24 +212,42 @@ def main() -> int:
     if not diff["baseline"] and any(k in daily for k in ("new_ids", "changed_ids", "removed_ids", "status_normalized")):
         folded = linked_ids
         m_new = {i for i in (daily.get("new_ids") or []) if isinstance(i, str)} - folded
-        m_changed = {e.get("id") for e in daily.get("changed_ids") or [] if isinstance(e, dict)}
+        ch = [e for e in daily.get("changed_ids") or [] if isinstance(e, dict)]
+        has_field = any("field" in e for e in ch)
         m_removed = {(e.get("id") if isinstance(e, dict) else e) for e in daily.get("removed_ids") or []}
-        m_status = {e.get("id") for e in daily.get("status_normalized") or [] if isinstance(e, dict)}
+        if has_field:
+            m_price = {e["id"] for e in ch if e.get("field") in ("ask_price", "total_est")}
+            m_status = {e["id"] for e in ch if e.get("field") == "status"} - m_removed
+            m_grade = {e["id"] for e in ch if e.get("field") == "grade"}
+            other = sorted({f"{e['id']}:{e.get('field')}" for e in ch
+                            if e.get("field") not in ("ask_price", "total_est", "status", "grade")})
+        else:
+            m_price = {e.get("id") for e in ch}
+            m_status, m_grade, other = set(), None, []
+        m_status |= {e.get("id") for e in daily.get("status_normalized") or [] if isinstance(e, dict)}
         o_new = {e["id"] for e in diff["new"]}
         o_price = {e["id"] for e in diff["price_changes"]}
-        o_removed = {e["id"] for e in diff["dropped"]}
+        o_removed = {e["id"] for e in diff["removed"]} | {e["id"] for e in diff["dropped"]}
         o_status = {e["id"] for e in diff["status_changes"]}
-        for name, a_, b_ in (("new", m_new, o_new), ("price_changed", m_changed, o_price),
-                             ("removed", m_removed, o_removed), ("status_changed", m_status, o_status)):
+        o_grade = {e["id"] for e in diff["grade_changes"]}
+        rows = [("new", m_new, o_new), ("price_changed", m_price, o_price),
+                ("status_changed", m_status, o_status), ("removed", m_removed, o_removed)]
+        if m_grade is not None:
+            rows.append(("grade_changed", m_grade, o_grade))
+        for name, a_, b_ in rows:
             check[name] = {"maggie": len(a_), "ours": len(b_), "match": a_ == b_,
                            "only_maggie": sorted(a_ - b_), "only_ours": sorted(b_ - a_)}
+        if other:
+            check["other_fields_not_diffed"] = {"maggie": len(other), "ours": None, "match": None,
+                                                "only_maggie": other, "only_ours": []}
     diff["maggie_check"] = check
 
     runs["runs"][run_at] = {"date": run_date, "listings": curr}
     for d in sorted(runs["runs"], key=run_key)[:-KEEP_RUNS]:
         del runs["runs"][d]
 
-    grade_counts = {g: sum(1 for x in listings if x.get("grade") == g) for g in GRADES}
+    shown = [x for x in listings if x["bucket"] != "removed"]
+    grade_counts = {g: sum(1 for x in shown if x.get("grade") == g) for g in GRADES}
     out = {
         "updated_at": daily.get("run_at") or wl.get("updated_at"),
         "watchlist_updated_at": wl.get("updated_at"),
@@ -233,7 +261,7 @@ def main() -> int:
         "sources_not_checked": daily.get("sources_not_checked") or wl.get("sources_not_checked_or_blocked"),
         "run_notes": daily.get("notes"),
         "top_3": [t["id"] for t in top3],
-        "counts": {"total": len(listings), "ranked": sum(1 for x in listings if x["bucket"] == "ranked"),
+        "counts": {"total": len(shown), "removed": sum(1 for x in listings if x["bucket"] == "removed"), "ranked": sum(1 for x in listings if x["bucket"] == "ranked"),
                    "other": sum(1 for x in listings if x["bucket"] == "other"),
                    "avoid": sum(1 for x in listings if x["bucket"] == "avoid"),
                    "linked_cross_listings": len(linked), "source_rows": len(by_id),
@@ -244,12 +272,12 @@ def main() -> int:
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n")
     RUNS.write_text(json.dumps(runs, indent=2, ensure_ascii=False) + "\n")
-    print(f"==> Golf irons: {len(listings)} listings ({len(ranked_ids)} ranked) from {out['daily_file']}; "
+    print(f"==> Golf irons: {len(shown)} listings shown (+{len(listings) - len(shown)} sold/removed) ({len(ranked_ids)} ranked) from {out['daily_file']}; "
           f"grades {grade_counts}; diff vs {prev_date or 'none (baseline)'}: new {len(diff['new'])}, "
-          f"price {len(diff['price_changes'])}, status {len(diff['status_changes'])}, dropped {len(diff['dropped'])}; "
+          f"price {len(diff['price_changes'])}, status {len(diff['status_changes'])}, grade {len(diff['grade_changes'])}, removed {len(diff['removed'])}, dropped {len(diff['dropped'])}; "
           f"cross-listings folded: {diff['linked_cross_listings']}")
     for k, v in (diff.get("maggie_check") or {}).items():
-        print(f"    check {k}: maggie {v['maggie']} / ours {v['ours']} -> {'MATCH' if v['match'] else 'MISMATCH ' + str(v['only_maggie']) + ' vs ' + str(v['only_ours'])}")
+        print(f"    check {k}: maggie {v['maggie']} / ours {v['ours']} -> {'info only (not diffed): ' + str(v['only_maggie']) if v['match'] is None else ('MATCH' if v['match'] else 'MISMATCH ' + str(v['only_maggie']) + ' vs ' + str(v['only_ours']))}")
     return 0
 
 
