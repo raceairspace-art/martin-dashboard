@@ -98,6 +98,7 @@
             <span class="badge ${GRADE_CHIP[c.grade] || "fair"}">${esc(c.grade || "—")}</span>
             ${c.rank ? `<span class="badge category-chip">Rank ${c.rank}</span>` : ""}
             ${siteLabel(c) ? `<span class="badge golf-site">${esc(siteLabel(c))}</span>` : ""}
+            ${/^left/i.test(String(c.hand || "")) ? '<span class="badge golf-lefty" title="Left-handed clubs">LEFT-HANDED</span>' : ""}
             ${/^private/i.test(c.seller_type || "") ? '<span class="badge private-badge">Private</span>' : ""}
             ${status ? `<span class="status-pill">${esc(status)}</span>` : ""}
             ${changeBadges(c)}
@@ -106,6 +107,7 @@
           <div class="golf-price">${money2(c.ask_price)}${totalNote} ${benchmarkLine(c, bench)}</div>
           <div class="golf-ship muted">${esc(ship)}</div>
           ${top && c.top_reason ? `<p class="golf-reason">${esc(c.top_reason)}</p>` : ""}
+          ${c.avoid_reason ? `<p class="golf-avoid-reason"><span class="label">Not ranked:</span> ${esc(c.avoid_reason)}</p>` : ""}
           <dl class="golf-specs">
             <dt>Seller</dt><dd>${esc(c.seller_type || "—")}</dd>
             <dt>Location</dt><dd>${esc((c.location || "—") + dist)}</dd>
@@ -132,8 +134,9 @@
     (d.price_changes || []).forEach((e) => li.push(`<li><span class="badge flag-warn">Price</span> ${esc(e.model)} · ${money2(e.from)} → ${money2(e.to)}</li>`));
     (d.status_changes || []).forEach((e) => li.push(`<li><span class="badge flag-warn">Status</span> ${esc(e.model)} · ${esc(e.from)} → ${esc(e.to)}${e.why ? ` <span class="muted">(${esc(e.why)})</span>` : ""}</li>`));
     (d.grade_changes || []).forEach((e) => li.push(`<li><span class="badge flag-muted">Grade</span> ${esc(e.model)} · ${esc(e.from)} → ${esc(e.to)}</li>`));
+    (d.removed || []).forEach((e) => li.push(`<li><span class="badge flag-muted">Sold/removed</span> ${esc(e.model)} · last ${money2(e.last_price)}</li>`));
     (d.dropped || []).forEach((e) => li.push(`<li><span class="badge flag-muted">Gone</span> ${esc(e.model)} · last ${money2(e.last_price)} (no longer on the watchlist)</li>`));
-    const parts = [["new", "new"], ["price_changes", "price changes"], ["status_changes", "status changes"], ["grade_changes", "grade changes"], ["dropped", "gone"]]
+    const parts = [["new", "new"], ["price_changes", "price changes"], ["status_changes", "status changes"], ["grade_changes", "grade changes"], ["removed", "sold/removed"], ["dropped", "gone"]]
       .filter(([k]) => (d[k] || []).length).map(([k, lab]) => `${d[k].length} ${lab}`).join(" · ");
     const head = `<strong>Changes since ${fmtRun(d.prev_run)}:</strong> `;
     if (!li.length) return `<div class="golf-diff">${head}no new listings, price changes or status changes.</div>`;
@@ -154,6 +157,8 @@
     const bucket = (c) => c.bucket || (c.ranked ? "ranked" : "avoid");
     const other = g.listings.filter((c) => bucket(c) === "avoid");
     const tracked = g.listings.filter((c) => bucket(c) === "other");
+    const removed = g.listings.filter((c) => bucket(c) === "removed");
+    const shownCount = g.counts && g.counts.total != null ? g.counts.total : g.listings.length - removed.length;
     const counts = (g.counts && g.counts.by_grade) || {};
     const gradeChips = GRADES.map((k) => `<span class="badge ${GRADE_CHIP[k]}">${k} ${counts[k] || 0}</span>`).join(" ");
     const mn = g.market_notes || {};
@@ -171,7 +176,7 @@
               <span>Latest run <strong>${esc(MartinData.formatTs(g.updated_at))}</strong></span>
               <span>Benchmark: <strong>$${bench || "—"}</strong> new SIM2 Max</span>
               ${market}
-              <span><strong>${g.listings.length}</strong> listings · ${(g.counts && g.counts.ranked) || 0} ranked${g.counts && g.counts.linked_cross_listings ? ` · ${g.counts.linked_cross_listings} cross-listing merged` : ""}</span>
+              <span><strong>${shownCount}</strong> listings · ${(g.counts && g.counts.ranked) || 0} ranked${g.counts && g.counts.linked_cross_listings ? ` · ${g.counts.linked_cross_listings} cross-listing merged` : ""}</span>
             </div>
             <div class="chip-row golf-grade-row">${gradeChips}</div>
           </div>
@@ -190,6 +195,11 @@
         <details class="golf-other">
           <summary>Not ranked: weak, avoid, out of stock or unverified <span class="muted">(${other.length})</span></summary>
           <div class="golf-grid">${other.map((c) => card(c, bench)).join("")}</div>
+        </details>` : ""}
+        ${removed.length ? `
+        <details class="golf-other">
+          <summary>Sold / removed <span class="muted">(${removed.length})</span></summary>
+          <div class="golf-grid">${removed.map((c) => card(c, bench)).join("")}</div>
         </details>` : ""}
         ${notes || notChecked ? `
         <details class="golf-other">
@@ -211,7 +221,7 @@
     const d = g.diff || {};
     const changes = d.baseline
       ? "first run (baseline)"
-      : `${(d.new || []).length} new · ${(d.price_changes || []).length} price changes · ${(d.status_changes || []).length + (d.dropped || []).length} sold/removed`;
+      : `${(d.new || []).length} new · ${(d.price_changes || []).length} price changes · ${(d.removed || []).length + (d.dropped || []).length} sold/removed`;
     const cards = top.map((c) => `
       <a class="listing-card golf-home-card" href="${esc(c.url || "#/marketplace")}" target="_blank" rel="noopener">
         <p class="title">#${c.top_rank} ${esc([isUnknown(c.year) ? null : c.year, c.model].filter(Boolean).join(" "))}</p>
@@ -223,7 +233,7 @@
     return `
       <div class="strip-meta">
         <span>Golf Irons · vs $${bench || "—"} new SIM2 Max</span>
-        <span><strong>${g.listings.length}</strong> listings · ${counts.EXCEPTIONAL ? `${counts.EXCEPTIONAL} Exceptional · ` : ""}${counts.STRONG || 0} Strong · ${counts.FAIR || 0} Fair</span>
+        <span><strong>${g.counts && g.counts.total != null ? g.counts.total : g.listings.length}</strong> listings · ${counts.EXCEPTIONAL ? `${counts.EXCEPTIONAL} Exceptional · ` : ""}${counts.STRONG || 0} Strong · ${counts.FAIR || 0} Fair</span>
         <span>${esc(MartinData.formatTs(g.updated_at))}</span>
       </div>
       <div class="stat-row"><span>Since last run: <strong>${esc(changes)}</strong></span></div>
