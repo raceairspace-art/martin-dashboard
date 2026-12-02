@@ -99,6 +99,7 @@
             ${c.rank ? `<span class="badge category-chip">Rank ${c.rank}</span>` : ""}
             ${siteLabel(c) ? `<span class="badge golf-site">${esc(siteLabel(c))}</span>` : ""}
             ${/^left/i.test(String(c.hand || "")) ? '<span class="badge golf-lefty" title="Left-handed clubs">LEFT-HANDED</span>' : ""}
+            ${/(^|[\s:-])scam/i.test([c.avoid_reason, ...(c.flags || [])].filter(Boolean).join(" ")) ? '<span class="badge golf-scam">SCAM-RISK</span>' : ""}
             ${/^private/i.test(c.seller_type || "") ? '<span class="badge private-badge">Private</span>' : ""}
             ${status ? `<span class="status-pill">${esc(status)}</span>` : ""}
             ${changeBadges(c)}
