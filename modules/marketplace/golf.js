@@ -86,11 +86,13 @@
       const where = siteLabel(l) || "another site";
       const bits = [money2(l.ask_price), l.location].filter((x) => x && x !== "—").join(" · ");
       const a = l.url ? `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(where)} ↗</a>` : esc(where);
-      return `<p class="golf-linked">🔗 Same set also listed on ${a}${bits ? ` (${esc(bits)})` : ""} — shown once.</p>`;
+      return l.unconfirmed
+        ? `<p class="golf-linked golf-linked-maybe">🔗 Possibly the same set, also listed on ${a}${bits ? ` (${esc(bits)})` : ""}. Seller names differ, so Maggie has not confirmed the cross-post. Shown once.</p>`
+        : `<p class="golf-linked">🔗 Same set also listed on ${a}${bits ? ` (${esc(bits)})` : ""} — shown once.</p>`;
     }).join("");
     const flags = (c.flags || []).slice(0, 4).map((f) => `<span class="golf-flag">${esc(f)}</span>`).join("");
     return `
-      <article class="golf-card${top ? " golf-top" : ""}${c.ranked ? "" : " golf-dim"}" data-id="${esc(c.id)}">
+      <article class="golf-card${top ? " golf-top" : ""}${c.ranked ? "" : " golf-dim"}${c.pending ? " golf-pending" : ""}" data-id="${esc(c.id)}">
         ${top ? `<div class="golf-ribbon">#${c.top_rank} Top pick</div>` : ""}
         ${thumb}
         <div class="golf-body">
@@ -99,6 +101,7 @@
             ${c.rank ? `<span class="badge category-chip">Rank ${c.rank}</span>` : ""}
             ${siteLabel(c) ? `<span class="badge golf-site">${esc(siteLabel(c))}</span>` : ""}
             ${/^left/i.test(String(c.hand || "")) ? '<span class="badge golf-lefty" title="Left-handed clubs">LEFT-HANDED</span>' : ""}
+            ${c.pending ? '<span class="badge golf-pending-badge">PENDING</span>' : ""}
             ${/(^|[\s:-])scam/i.test([c.avoid_reason, ...(c.flags || [])].filter(Boolean).join(" ")) ? '<span class="badge golf-scam">SCAM-RISK</span>' : ""}
             ${/^private/i.test(c.seller_type || "") ? '<span class="badge private-badge">Private</span>' : ""}
             ${status ? `<span class="status-pill">${esc(status)}</span>` : ""}
@@ -108,6 +111,7 @@
           <div class="golf-price">${money2(c.ask_price)}${totalNote} ${benchmarkLine(c, bench)}</div>
           <div class="golf-ship muted">${esc(ship)}</div>
           ${top && c.top_reason ? `<p class="golf-reason">${esc(c.top_reason)}</p>` : ""}
+          ${c.pending && c.pending_reason ? `<p class="golf-pending-reason"><span class="label">PENDING:</span> ${esc(c.pending_reason)}</p>` : (c.pending ? `<p class="golf-pending-reason"><span class="label">PENDING</span></p>` : "")}
           ${c.avoid_reason ? `<p class="golf-avoid-reason"><span class="label">Not ranked:</span> ${esc(c.avoid_reason)}</p>` : ""}
           <dl class="golf-specs">
             <dt>Seller</dt><dd>${esc(c.seller_type || "—")}</dd>
@@ -136,8 +140,9 @@
     (d.status_changes || []).forEach((e) => li.push(`<li><span class="badge flag-warn">Status</span> ${esc(e.model)} · ${esc(e.from)} → ${esc(e.to)}${e.why ? ` <span class="muted">(${esc(e.why)})</span>` : ""}</li>`));
     (d.grade_changes || []).forEach((e) => li.push(`<li><span class="badge flag-muted">Grade</span> ${esc(e.model)} · ${esc(e.from)} → ${esc(e.to)}</li>`));
     (d.removed || []).forEach((e) => li.push(`<li><span class="badge flag-muted">Sold/removed</span> ${esc(e.model)} · last ${money2(e.last_price)}</li>`));
+    (d.folded || []).forEach((e) => li.push(`<li><span class="badge flag-muted">Folded into duplicate</span> ${esc(e.model)} · ${money2(e.ask_price)} now shown on ${esc(e.into)}${e.unconfirmed ? " (unconfirmed)" : ""}</li>`));
     (d.dropped || []).forEach((e) => li.push(`<li><span class="badge flag-muted">Gone</span> ${esc(e.model)} · last ${money2(e.last_price)} (no longer on the watchlist)</li>`));
-    const parts = [["new", "new"], ["price_changes", "price changes"], ["status_changes", "status changes"], ["grade_changes", "grade changes"], ["removed", "sold/removed"], ["dropped", "gone"]]
+    const parts = [["new", "new"], ["price_changes", "price changes"], ["status_changes", "status changes"], ["grade_changes", "grade changes"], ["removed", "sold/removed"], ["folded", "folded into a duplicate"], ["dropped", "gone"]]
       .filter(([k]) => (d[k] || []).length).map(([k, lab]) => `${d[k].length} ${lab}`).join(" · ");
     const head = `<strong>Changes since ${fmtRun(d.prev_run)}:</strong> `;
     if (!li.length) return `<div class="golf-diff">${head}no new listings, price changes or status changes.</div>`;

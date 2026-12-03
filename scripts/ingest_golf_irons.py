@@ -52,7 +52,7 @@ FIELDS = [
     "flex", "included_clubs", "n_clubs", "hand", "ask_price", "shipping", "total_est", "currency",
     "url", "link_verified", "seller_type", "location", "distance_mi", "source",
     "value_vs_sim2_max_650", "flags", "price_history", "notes", "rank_exclude",
-    "prior_price", "avoid_reason", "also_listed_as", "duplicate_of",
+    "prior_price", "avoid_reason", "also_listed_as", "duplicate_of", "pending",
     "photos", "image", "image_url",  # only passed through if Maggie ever provides them
 ]
 
@@ -96,6 +96,24 @@ def migrate_runs(runs: dict) -> dict:
         at = prior_out.get("updated_at") if prior_out.get("run_date") == k and prior_out.get("updated_at") else f"{k}T00:00:00-08:00"
         fixed[at] = {"date": k, "listings": v}
     return {"runs": fixed}
+
+
+def is_unconfirmed_dup(c: dict) -> bool:
+    text = " ".join(
+        ([" ".join(c.get("flags") or [])] if isinstance(c.get("flags"), list) else [str(c.get("flags") or "")])
+        + [str(c.get("notes") or ""), str(c.get("avoid_reason") or "")]
+    ).lower()
+    return any(
+        t in text
+        for t in (
+            "not confirmed",
+            "unconfirmed",
+            "may be the same",
+            "seller names differ",
+            "seller display names differ",
+            "cross-post not confirmed",
+        )
+    )
 
 
 def snap(c: dict) -> dict:
@@ -153,10 +171,19 @@ def main() -> int:
     for it in listings:
         for dup in linked:
             if dup["duplicate_of"] == it["id"]:
-                it.setdefault("linked_listings", []).append({
-                    k: dup.get(k) for k in ("id", "source", "url", "link_verified", "ask_price", "location",
-                                            "seller_type", "status", "grade")})
+                rec = {k: dup.get(k) for k in ("id", "source", "url", "link_verified", "ask_price", "location",
+                                               "seller_type", "status", "grade")}
+                rec["unconfirmed"] = is_unconfirmed_dup(dup)
+                it.setdefault("linked_listings", []).append(rec)
+    # Keep folded rows in the run snapshot so they are not treated as removed, then hide them on the page.
+    all_for_snap = listings
     listings = [x for x in listings if x["id"] not in linked_ids]
+    for it in listings:
+        if it.get("pending") is True:
+            it["pending_reason"] = next(
+                (f for f in (it.get("flags") or []) if "pending" in str(f).lower()),
+                None,
+            )
     for it in listings:
         if str(it.get("status") or "") in REMOVED_STATUSES:
             it["bucket"] = "removed"
@@ -170,11 +197,12 @@ def main() -> int:
     earlier = sorted((k for k in runs["runs"] if run_key(k) < me), key=run_key)
     prev_date = earlier[-1] if earlier else None
     prev = runs["runs"][prev_date]["listings"] if prev_date else {}
-    curr = {c["id"]: snap(c) for c in listings}
+    curr = {c["id"]: snap(c) for c in all_for_snap}
 
     diff = {"baseline": prev_date is None, "prev_run": prev_date, "run": run_at, "run_date": run_date,
             "linked_cross_listings": [[x["duplicate_of"], x["id"]] for x in linked],
-            "new": [], "price_changes": [], "status_changes": [], "grade_changes": [], "removed": [], "dropped": []}
+            "new": [], "price_changes": [], "status_changes": [], "grade_changes": [], "removed": [], "dropped": [],
+            "folded": []}
     for i, s in curr.items():
         p = prev.get(i)
         if p is None:
@@ -194,6 +222,16 @@ def main() -> int:
     for i, p in prev.items():
         if i not in curr:
             diff["dropped"].append({"id": i, "model": p.get("model"), "last_price": p.get("ask_price"), "last_status": p.get("status")})
+    # Folded ids stay on the watchlist: never count them as new or removed. Previously shown
+    # listings that are now duplicate_of another id are recorded as folded-into-duplicate.
+    for x in linked:
+        rec = {"id": x["id"], "model": x.get("model"), "ask_price": x.get("ask_price"),
+               "into": x["duplicate_of"], "unconfirmed": is_unconfirmed_dup(x),
+               "was_shown": x["id"] in prev}
+        if rec["was_shown"]:
+            diff["folded"].append(rec)
+    diff["new"] = [e for e in diff["new"] if e["id"] not in linked_ids]
+    diff["dropped"] = [e for e in diff["dropped"] if e["id"] not in linked_ids]
     change_by_id = {}
     for key in ("new", "price_changes", "status_changes", "grade_changes", "removed"):
         for e in diff[key]:
@@ -274,7 +312,7 @@ def main() -> int:
     RUNS.write_text(json.dumps(runs, indent=2, ensure_ascii=False) + "\n")
     print(f"==> Golf irons: {len(shown)} listings shown (+{len(listings) - len(shown)} sold/removed) ({len(ranked_ids)} ranked) from {out['daily_file']}; "
           f"grades {grade_counts}; diff vs {prev_date or 'none (baseline)'}: new {len(diff['new'])}, "
-          f"price {len(diff['price_changes'])}, status {len(diff['status_changes'])}, grade {len(diff['grade_changes'])}, removed {len(diff['removed'])}, dropped {len(diff['dropped'])}; "
+          f"price {len(diff['price_changes'])}, status {len(diff['status_changes'])}, grade {len(diff['grade_changes'])}, removed {len(diff['removed'])}, dropped {len(diff['dropped'])}, folded {len(diff['folded'])}; "
           f"cross-listings folded: {diff['linked_cross_listings']}")
     for k, v in (diff.get("maggie_check") or {}).items():
         print(f"    check {k}: maggie {v['maggie']} / ours {v['ours']} -> {'info only (not diffed): ' + str(v['only_maggie']) if v['match'] is None else ('MATCH' if v['match'] else 'MISMATCH ' + str(v['only_maggie']) + ' vs ' + str(v['only_ours']))}")

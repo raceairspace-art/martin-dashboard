@@ -1644,3 +1644,8 @@ a.mp-row { color: inherit; text-decoration: none; }
 .golf-avoid-reason { margin: 0; font-size: 0.78rem; background: var(--warn-bg); color: var(--warn); border-radius: 6px; padding: 0.3rem 0.5rem; }
 .golf-avoid-reason .label { font-weight: 650; }
 .badge.golf-scam { background: #7f1d1d; color: #fff; font-weight: 750; letter-spacing: 0.03em; }
+.badge.golf-pending-badge { background: #b45309; color: #fff; font-weight: 750; letter-spacing: 0.04em; }
+.golf-pending { border-color: #b45309; }
+.golf-pending-reason { margin: 0; font-size: 0.84rem; background: #fff7ed; color: #9a3412; border-radius: 6px; padding: 0.4rem 0.55rem; font-weight: 600; }
+.golf-pending-reason .label { font-weight: 750; margin-right: 0.25rem; }
+.golf-linked-maybe { background: #fef9c3; color: #713f12; }
