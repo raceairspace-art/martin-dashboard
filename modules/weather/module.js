@@ -164,13 +164,21 @@
     return `<div class="wx-gacts" aria-label="Gordon's activity flags"><em>Gordon</em>${known.map(([k, n]) =>
       `<span class="wx-gact ${cls(a[k])}" title="Gordon: ${esc(n)} ${esc(a[k])}">${esc(n)} <b>${esc(a[k] == null ? dash : a[k])}</b></span>`).join("")}</div>`;
   }
+  // Gordon's precip is Open-Meteo's daily precipitation_probability_max
+  // (highest hourly chance over 24 hours). Label it in the UI; never change his numbers.
+  function labelGordonPrecip(text) {
+    return String(text).replace(
+      /(\d+(?:\.\d+)?(?:\s*[-–]\s*\d+(?:\.\d+)?)?\s*%)(\s*)(?:rain|precip(?:itation)?)\s*chance/gi,
+      "$1$2max chance today"
+    );
+  }
   function headline(day) {
     const h = day.headline;
     if (!h) return `<div class="wx-head-txt"><span class="wx-muted">No headline from Gordon for this day.</span></div>`;
     const bits = [["Wind", h.wind_mph, " mph"], ["Gusts", h.gust_mph, " mph"], ["Gust diff", h.gust_diff_mph, " mph"], ["Highs", h.highs_f, "°F"]]
       .map(([k, v, u]) => `<span><em>${k}</em> ${v == null ? dash : esc(v) + u}</span>`).join("");
     return `<div class="wx-head-txt"><div class="wx-head-line">${chip(h.rating, "wx-chip-lg")}<strong>${esc(h.label || "")}</strong></div>
-      <div class="wx-ranges">${bits}</div>${h.note ? `<p class="wx-note">${esc(h.note)}</p>` : ""}</div>`;
+      <div class="wx-ranges">${bits}</div>${h.note ? `<p class="wx-note">${esc(labelGordonPrecip(h.note))}</p>` : ""}</div>`;
   }
 
   function skiLegendRow(a) {
@@ -204,7 +212,8 @@
           <li><strong>Gust diff</strong>: max gust minus sustained wind.</li>
           <li><strong>Low wind qualifies</strong>: sustained ≤ ${rule.sustained_max ?? 8} mph <em>and</em> gust diff &lt; ${rule.gust_diff_lt ?? 10} mph.</li>
           <li><strong>Gauge</strong>: bar = sustained wind, dark tick = max gust, dashed line = ${rule.sustained_max ?? 8} mph low-wind limit. Arrow points where the wind is blowing.</li>
-          <li><strong>Rain</strong>: highest daytime precipitation probability.</li>
+          <li><strong>Rain</strong> (location cards): highest daytime (7am–5pm) precipitation probability.</li>
+          <li><strong>Gordon's precip</strong> (hero summary and day notes): Open-Meteo's daily <code>precipitation_probability_max</code> — the highest hourly chance over 24 hours, labeled “max chance today” (or “daily max” in tight spots). Values are shown as-is; they can differ from the location-card Rain figure.</li>
           <li><strong>Skiing</strong>: snow spots only (Brian Head). Gordon's rating first; otherwise from Open-Meteo snowfall (daily, in) and snow depth (max daytime, in). Unknown snow ⇒ “—”.</li></ul></div>
       </div>
       <div class="wx-table-wrap"><table class="wx-table"><thead><tr><th>Activity (mph)</th><th>${chip("BEST")}</th><th>${chip("GOOD")}</th><th>${chip("MARGINAL")}</th><th>${chip("NO-GO")}</th></tr></thead><tbody>${rows}</tbody></table></div>
@@ -269,7 +278,7 @@
         <div class="wx-hero-txt"><p class="wx-kicker">Las Vegas area · daytime 7am–5pm PT</p>
           <h3>Wind &amp; weather outlook${range ? ` · ${esc(range)}` : ""}</h3>
           <p class="wx-updated">Updated ${upd ? esc(upd) : dash}${g.issued ? ` · Gordon's ratings issued ${esc(issuedLabel(g.issued))}` : ""}</p>
-          ${g.all_days ? `<p class="wx-hero-note">${esc(g.all_days)}</p>` : ""}</div>
+          ${g.all_days ? `<p class="wx-hero-note"><span class="wx-precip-lab" title="Gordon\'s precip is Open-Meteo\'s daily precipitation_probability_max — the highest hourly chance over 24 hours">Max chance today</span> ${esc(g.all_days)}</p>` : ""}</div>
       </section>
       ${live ? "" : `<div class="wx-warn" role="status">Live forecast unavailable${doc.fetch_error ? ` (${esc(doc.fetch_error)})` : ""}. Showing GoodWeatherGordon's headline ratings only; per-location numbers are “—”.</div>`}
       ${picks.length ? `<section class="wx-picks" aria-label="Top picks"><div class="wx-picks-h">${svg(P.star, "wx-ic wx-star")}<strong>Top picks</strong>${g.top_picks && g.top_picks.activities ? `<span class="wx-muted">for ${esc(g.top_picks.activities)}</span>` : ""}</div>

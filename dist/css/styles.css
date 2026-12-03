@@ -1439,6 +1439,7 @@ a.mp-row { color: inherit; text-decoration: none; }
 .wx-hero h3 { margin: 2px 0 4px; font-size: 24px; line-height: 1.2; font-weight: 700; }
 .wx-updated { margin: 0; font-size: 14px; color: #eaf4fe; }
 .wx-hero-note { margin: 6px 0 0; font-size: 13.5px; color: #fff; background: rgba(8, 35, 64, .28); display: inline-block; padding: 3px 10px; border-radius: 8px; }
+.wx-precip-lab { display: inline-block; margin: 0 8px 0 0; padding: 1px 7px; border-radius: 6px; font-size: 10.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; background: rgba(255,255,255,.18); color: #eef6ff; vertical-align: 1px; }
 .wx-warn { margin: 14px 0 0; padding: 10px 14px; border-radius: 10px; background: #fff4e5; color: #6e3d00; border: 1px solid #f1c983; font-size: 14px; }
 
 .wx-picks { margin: 16px 0 4px; padding: 12px 16px; border-radius: 12px; background: #f3f9ff; border: 1px solid var(--wx-line); display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; }

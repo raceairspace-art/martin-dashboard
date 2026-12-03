@@ -86,6 +86,7 @@ always matches. **Gordon's headline rating is shown as-is** and is never recompu
 - **Best days by activity** (under Gordon's top picks): per activity, the days reaching that week's best computed
   rating if GOOD or better, else "no good days this week". **Gordon's top picks are never changed by this.**
 - Chips: N/A grey = activity doesn't apply here. BEST green, GOOD teal, MARGINAL amber (dark text), NO-GO red, "—" grey = unknown.
+- **Gordon's precip** (hero `all_days` and the chance in his day notes) is Open-Meteo's daily `precipitation_probability_max` — the highest hourly chance over 24 hours. It is labeled “max chance today” (or “daily max” in tight spots) so it is not read as a single-time probability. Values are shown as-is. Location-card **Rain** remains the max daytime (7am–5pm) precipitation probability and can differ.
 
 ## Failure behaviour
 If Open-Meteo fails, `forecast.json` has `source: "gordon-only"`, `updated_at: null`, `fetch_error`, and every
