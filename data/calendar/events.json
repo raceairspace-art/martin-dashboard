@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T06:02:21-08:00",
+  "generated_at": "2026-12-04T06:03:04-08:00",
   "timezone": "America/Los_Angeles",
   "end_is_inclusive": true,
   "months": [
@@ -442,6 +442,12 @@
       "all_day": false
     },
     {
+      "title": "Stuff A Plane Charity Toy Drive – Redlands Airport",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "all_day": false
+    },
+    {
       "title": "SWRA Warbird Race",
       "start": "2026-12-05",
       "end": "2026-12-05",
@@ -586,6 +592,12 @@
       "all_day": false
     },
     {
+      "title": "CANCELLED – Ride for Dads – Hoover Dam Toy Ride (Dad Tribes LV)",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "all_day": false
+    },
+    {
       "title": "Creed – Creedmas (BleauLive)",
       "start": "2026-12-12",
       "end": "2026-12-12",
@@ -602,12 +614,6 @@
       "start": "2026-12-12",
       "end": "2026-12-12",
       "all_day": true
-    },
-    {
-      "title": "Ride for Dads – Hoover Dam Toy Ride (Dad Tribes LV)",
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "all_day": false
     },
     {
       "title": "Toys for Tots Car Show – Mesquite (tentative)",
@@ -821,6 +827,12 @@
     },
     {
       "title": "Biker/Triker Breakfast – Retreat on Charleston Peak",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "all_day": false
+    },
+    {
+      "title": "Coachella Valley RC Club Auction",
       "start": "2027-01-09",
       "end": "2027-01-09",
       "all_day": false
@@ -1210,6 +1222,12 @@
       "all_day": true
     },
     {
+      "title": "SpeedWorld Q-40 RC Pylon Races",
+      "start": "2027-02-06",
+      "end": "2027-02-07",
+      "all_day": true
+    },
+    {
       "title": "Metallica at Sphere",
       "start": "2027-02-06",
       "end": "2027-02-06",
@@ -1416,6 +1434,12 @@
     {
       "title": "Doobie Brothers – BleauLive Theater (Fontainebleau)",
       "start": "2027-02-26",
+      "end": "2027-02-27",
+      "all_day": true
+    },
+    {
+      "title": "Eliminator Air Races – 2027 Season Opener (RC warbird racing)",
+      "start": "2027-02-27",
       "end": "2027-02-27",
       "all_day": true
     },
