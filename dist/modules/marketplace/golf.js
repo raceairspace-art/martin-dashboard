@@ -65,6 +65,15 @@
     return (c.changes || []).map((k) => map[k] ? `<span class="badge ${map[k][1]}">${map[k][0]}</span>` : "").join("");
   }
 
+  function notSeenBadge(c) {
+    const flags = (c.flags || []).map((f) => String(f));
+    const two = flags.find((f) => /2 consecutive|availability doubtful/i.test(f));
+    const today = flags.find((f) => /not seen in \d{4}-\d{2}-\d{2} search/i.test(f) && !/consecutive/i.test(f));
+    if (two) return `<span class="badge golf-unseen-2" title="${esc(two)}">Not seen 2 days</span>`;
+    if (today) return `<span class="badge golf-unseen" title="${esc(today)}">Not seen today</span>`;
+    return "";
+  }
+
   function card(c, bench, opts) {
     opts = opts || {};
     const top = opts.top && c.top_rank;
@@ -101,6 +110,7 @@
             ${c.rank ? `<span class="badge category-chip">Rank ${c.rank}</span>` : ""}
             ${siteLabel(c) ? `<span class="badge golf-site">${esc(siteLabel(c))}</span>` : ""}
             ${/^left/i.test(String(c.hand || "")) ? '<span class="badge golf-lefty" title="Left-handed clubs">LEFT-HANDED</span>' : ""}
+            ${notSeenBadge(c)}
             ${c.pending ? '<span class="badge golf-pending-badge">PENDING</span>' : ""}
             ${/(^|[\s:-])scam/i.test([c.avoid_reason, ...(c.flags || [])].filter(Boolean).join(" ")) ? '<span class="badge golf-scam">SCAM-RISK</span>' : ""}
             ${/^private/i.test(c.seller_type || "") ? '<span class="badge private-badge">Private</span>' : ""}

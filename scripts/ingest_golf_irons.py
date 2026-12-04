@@ -99,11 +99,10 @@ def migrate_runs(runs: dict) -> dict:
 
 
 def is_unconfirmed_dup(c: dict) -> bool:
-    text = " ".join(
-        ([" ".join(c.get("flags") or [])] if isinstance(c.get("flags"), list) else [str(c.get("flags") or "")])
-        + [str(c.get("notes") or ""), str(c.get("avoid_reason") or "")]
-    ).lower()
-    return any(
+    flags = c.get("flags") or []
+    flags_l = " ".join(flags).lower() if isinstance(flags, list) else str(flags).lower()
+    text = " ".join([flags_l, str(c.get("notes") or ""), str(c.get("avoid_reason") or "")]).lower()
+    if any(
         t in text
         for t in (
             "not confirmed",
@@ -113,11 +112,19 @@ def is_unconfirmed_dup(c: dict) -> bool:
             "seller display names differ",
             "cross-post not confirmed",
         )
-    )
+    ):
+        return True
+    # "likely" only counts on a duplicate/cross-list flag, not in general notes
+    dup_flags = [
+        str(f).lower()
+        for f in (flags if isinstance(flags, list) else [flags])
+        if any(k in str(f).lower() for k in ("duplicate", "cross-list", "cross-post"))
+    ]
+    return any("(likely" in f or "likely;" in f or "likely cross" in f or "likely dup" in f for f in dup_flags)
 
 
 def snap(c: dict) -> dict:
-    return {k: c.get(k) for k in ("ask_price", "total_est", "status", "grade", "model")}
+    return {k: c.get(k) for k in ("ask_price", "total_est", "status", "grade", "model", "duplicate_of")}
 
 
 def main() -> int:
@@ -196,7 +203,18 @@ def main() -> int:
     me = run_key(run_at)
     earlier = sorted((k for k in runs["runs"] if run_key(k) < me), key=run_key)
     prev_date = earlier[-1] if earlier else None
-    prev = runs["runs"][prev_date]["listings"] if prev_date else {}
+    prev_meta = runs["runs"][prev_date] if prev_date else {}
+    prev = prev_meta.get("listings") or {}
+    prev_shown = set(prev_meta.get("shown") or [])
+    if prev_date and not prev_shown and OUT.is_file():
+        prior_out = load(OUT)
+        if prior_out.get("updated_at") == prev_date or (prior_out.get("diff") or {}).get("run") == prev_date:
+            prev_shown = {
+                c["id"] for c in prior_out.get("listings") or []
+                if isinstance(c, dict) and c.get("id") and c.get("bucket") != "removed"
+            }
+    if prev_date and not prev_shown:
+        prev_shown = {i for i, row in prev.items() if not row.get("duplicate_of")}
     curr = {c["id"]: snap(c) for c in all_for_snap}
 
     diff = {"baseline": prev_date is None, "prev_run": prev_date, "run": run_at, "run_date": run_date,
@@ -227,7 +245,7 @@ def main() -> int:
     for x in linked:
         rec = {"id": x["id"], "model": x.get("model"), "ask_price": x.get("ask_price"),
                "into": x["duplicate_of"], "unconfirmed": is_unconfirmed_dup(x),
-               "was_shown": x["id"] in prev}
+               "was_shown": x["id"] in prev_shown}
         if rec["was_shown"]:
             diff["folded"].append(rec)
     diff["new"] = [e for e in diff["new"] if e["id"] not in linked_ids]
@@ -280,7 +298,7 @@ def main() -> int:
                                                 "only_maggie": other, "only_ours": []}
     diff["maggie_check"] = check
 
-    runs["runs"][run_at] = {"date": run_date, "listings": curr}
+    runs["runs"][run_at] = {"date": run_date, "listings": curr, "shown": [c["id"] for c in listings]}
     for d in sorted(runs["runs"], key=run_key)[:-KEEP_RUNS]:
         del runs["runs"][d]
 
