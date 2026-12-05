@@ -173,6 +173,9 @@ def main() -> int:
     for it in listings:
         primary = it.get("duplicate_of")
         if primary and primary in ids_present and primary != it["id"]:
+            # A sold/removed cross-listing is kept in the sold group, not live-linked on the primary.
+            if str(it.get("status") or "") in REMOVED_STATUSES:
+                continue
             linked.append(it)
     linked_ids = {x["id"] for x in linked}
     for it in listings:
