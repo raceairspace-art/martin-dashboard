@@ -15,6 +15,10 @@
     const v = Number(n);
     return "$" + v.toLocaleString("en-US", { minimumFractionDigits: v % 1 ? 2 : 0, maximumFractionDigits: 2 });
   }
+  function moneyOr(n) {
+    const m = money2(n);
+    return m !== "—" || n == null || n === "" ? m : esc(String(n));
+  }
   function isUnknown(s) { return !s || /^unknown\b/i.test(String(s).trim()); }
 
   /* Site label from Maggie's source field (falls back to the id prefix). */
@@ -68,7 +72,7 @@
   function notSeenBadge(c) {
     const flags = (c.flags || []).map((f) => String(f));
     const two = flags.find((f) => /2 consecutive|availability doubtful/i.test(f));
-    const today = flags.find((f) => /not seen in \d{4}-\d{2}-\d{2} search/i.test(f) && !/consecutive/i.test(f));
+    const today = flags.find((f) => /not seen in \d{4}-\d{2}-\d{2}/i.test(f) && !/consecutive/i.test(f));
     if (two) return `<span class="badge golf-unseen-2" title="${esc(two)}">Not seen 2 days</span>`;
     if (today) return `<span class="badge golf-unseen" title="${esc(today)}">Not seen today</span>`;
     return "";
@@ -117,7 +121,7 @@
             ${status ? `<span class="status-pill">${esc(status)}</span>` : ""}
             ${changeBadges(c)}
           </div>
-          <p class="golf-title">${esc([isUnknown(c.year) ? null : c.year, c.model].filter(Boolean).join(" "))}</p>
+          <p class="golf-title">${esc([/^\d{4}$/.test(String(c.year || "").trim()) ? String(c.year).trim() : null, c.model].filter(Boolean).join(" "))}</p>
           <div class="golf-price">${money2(c.ask_price)}${totalNote} ${benchmarkLine(c, bench)}</div>
           <div class="golf-ship muted">${esc(ship)}</div>
           ${top && c.top_reason ? `<p class="golf-reason">${esc(c.top_reason)}</p>` : ""}
@@ -146,7 +150,7 @@
     }
     const li = [];
     (d.new || []).forEach((e) => li.push(`<li><span class="badge flag-warn">NEW</span> ${esc(e.model)} · ${money2(e.ask_price)} · ${esc(e.grade || "")}</li>`));
-    (d.price_changes || []).forEach((e) => li.push(`<li><span class="badge flag-warn">Price</span> ${esc(e.model)} · ${money2(e.from)} → ${money2(e.to)}</li>`));
+    (d.price_changes || []).forEach((e) => li.push(`<li><span class="badge flag-warn">Price</span> ${esc(e.model)} · ${moneyOr(e.from)} → ${moneyOr(e.to)}</li>`));
     (d.status_changes || []).forEach((e) => li.push(`<li><span class="badge flag-warn">Status</span> ${esc(e.model)} · ${esc(e.from)} → ${esc(e.to)}${e.why ? ` <span class="muted">(${esc(e.why)})</span>` : ""}</li>`));
     (d.grade_changes || []).forEach((e) => li.push(`<li><span class="badge flag-muted">Grade</span> ${esc(e.model)} · ${esc(e.from)} → ${esc(e.to)}</li>`));
     (d.removed || []).forEach((e) => li.push(`<li><span class="badge flag-muted">Sold/removed</span> ${esc(e.model)} · last ${money2(e.last_price)}</li>`));
@@ -240,7 +244,7 @@
       : `${(d.new || []).length} new · ${(d.price_changes || []).length} price changes · ${(d.removed || []).length + (d.dropped || []).length} sold/removed`;
     const cards = top.map((c) => `
       <a class="listing-card golf-home-card" href="${esc(c.url || "#/marketplace")}" target="_blank" rel="noopener">
-        <p class="title">#${c.top_rank} ${esc([isUnknown(c.year) ? null : c.year, c.model].filter(Boolean).join(" "))}</p>
+        <p class="title">#${c.top_rank} ${esc([/^\d{4}$/.test(String(c.year || "").trim()) ? String(c.year).trim() : null, c.model].filter(Boolean).join(" "))}</p>
         <div class="price">${money2(c.ask_price)} ${benchmarkLine(c, bench)}</div>
         <div class="sub">${esc(c.included_clubs || "")}${c.n_clubs ? ` · ${c.n_clubs} clubs` : ""}</div>
         <div class="sub">${esc(c.seller_type || "—")} · ${esc(c.location || "—")}</div>
