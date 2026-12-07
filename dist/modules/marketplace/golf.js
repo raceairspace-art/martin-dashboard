@@ -32,6 +32,7 @@
     if (src.startsWith("global golf") || id.startsWith("gg-")) return "Global Golf";
     if (src.startsWith("craigslist") || id.startsWith("cl-")) return "Craigslist";
     if (src.startsWith("ebay") || id.startsWith("ebay-")) return "eBay";
+    if (src.startsWith("golf depot usa") || id.startsWith("gdusa-")) return "Golf Depot USA";
     return c.source || "";
   }
 
