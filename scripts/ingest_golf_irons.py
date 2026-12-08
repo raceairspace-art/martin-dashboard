@@ -53,6 +53,7 @@ FIELDS = [
     "url", "link_verified", "seller_type", "location", "distance_mi", "source",
     "value_vs_sim2_max_650", "flags", "price_history", "notes", "rank_exclude",
     "prior_price", "avoid_reason", "also_listed_as", "duplicate_of", "pending",
+    "complete_set", "complete_set_clubs", "complete_set_bag",  # Maggie's complete-set flag, shown as given (no scoring here)
     "photos", "image", "image_url",  # only passed through if Maggie ever provides them
 ]
 

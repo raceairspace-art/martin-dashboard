@@ -104,6 +104,9 @@
         ? `<p class="golf-linked golf-linked-maybe">🔗 Possibly the same set, also listed on ${a}${bits ? ` (${esc(bits)})` : ""}. Seller names differ, so Maggie has not confirmed the cross-post. Shown once.</p>`
         : `<p class="golf-linked">🔗 Same set also listed on ${a}${bits ? ` (${esc(bits)})` : ""} — shown once.</p>`;
     }).join("");
+    const completeHtml = c.complete_set === true && Array.isArray(c.complete_set_clubs) && c.complete_set_clubs.length
+      ? `<details class="golf-complete-list"><summary>Complete set contents (${c.complete_set_clubs.length} listed${c.complete_set_bag ? " + bag" : ""})</summary><ul>${c.complete_set_clubs.map((x) => `<li>${esc(x)}</li>`).join("")}${c.complete_set_bag ? `<li><strong>Bag:</strong> ${esc(c.complete_set_bag)}</li>` : ""}</ul></details>`
+      : "";
     const flags = (c.flags || []).slice(0, 4).map((f) => `<span class="golf-flag">${esc(f)}</span>`).join("");
     return `
       <article class="golf-card${top ? " golf-top" : ""}${c.ranked ? "" : " golf-dim"}${c.pending ? " golf-pending" : ""}" data-id="${esc(c.id)}">
@@ -116,6 +119,7 @@
             ${siteLabel(c) ? `<span class="badge golf-site">${esc(siteLabel(c))}</span>` : ""}
             ${/^left/i.test(String(c.hand || "")) ? '<span class="badge golf-lefty" title="Left-handed clubs">LEFT-HANDED</span>' : ""}
             ${notSeenBadge(c)}
+            ${c.complete_set === true ? '<span class="badge golf-complete" title="Maggie\'s complete_set flag: driver/woods + irons + putter + bag">COMPLETE SET</span>' : ""}
             ${c.pending ? '<span class="badge golf-pending-badge">PENDING</span>' : ""}
             ${/(^|[\s:-])scam/i.test([c.avoid_reason, ...(c.flags || [])].filter(Boolean).join(" ")) ? '<span class="badge golf-scam">SCAM-RISK</span>' : ""}
             ${/^private/i.test(c.seller_type || "") ? '<span class="badge private-badge">Private</span>' : ""}
@@ -136,6 +140,7 @@
             <dt>Clubs</dt><dd>${esc(clubs || "—")}</dd>
           </dl>
           ${c.value_vs_sim2_max_650 ? `<p class="golf-value"><span class="label">Value vs $650:</span> ${esc(c.value_vs_sim2_max_650)}</p>` : ""}
+          ${completeHtml}
           ${linkedHtml}
           ${flags ? `<div class="golf-flags">${flags}</div>` : ""}
           <div class="golf-foot"><span class="golf-hist">${historyHint(c)}</span>${link}</div>

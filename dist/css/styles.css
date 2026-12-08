@@ -1648,6 +1648,10 @@ a.mp-row { color: inherit; text-decoration: none; }
 .golf-pending { border-color: #b45309; }
 .golf-pending-reason { margin: 0; font-size: 0.84rem; background: #fff7ed; color: #9a3412; border-radius: 6px; padding: 0.4rem 0.55rem; font-weight: 600; }
 .golf-pending-reason .label { font-weight: 750; margin-right: 0.25rem; }
+.badge.golf-complete { background: #e0f2fe; color: #075985; font-weight: 750; letter-spacing: 0.03em; }
+.golf-complete-list { font-size: 0.78rem; background: #f0f9ff; color: #075985; border-radius: 6px; padding: 0.3rem 0.5rem; }
+.golf-complete-list summary { cursor: pointer; font-weight: 650; }
+.golf-complete-list ul { margin: 0.3rem 0 0 1rem; padding: 0; }
 .golf-linked-maybe { background: #fef9c3; color: #713f12; }
 .badge.golf-unseen { background: #fef3c7; color: #92400e; font-weight: 700; }
 .badge.golf-unseen-2 { background: #ffedd5; color: #9a3412; font-weight: 750; }
