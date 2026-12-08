@@ -907,8 +907,11 @@
       // falls back to the neutral paused state; no car data is loaded.
       state.selectedId = null;
       const lead = document.querySelector("#view-marketplace > .lead");
-      const golf = global.MarketplaceGolf && data && data.golfIrons;
-      if (lead) lead.textContent = golf ? "Golf iron sets from Maggie, ranked against a $650 new TaylorMade SIM2 Max. The car search is paused." : "";
+      const gear = global.MarketplaceGolfGear && data && data.golfCompanions;
+      const golf = gear || (global.MarketplaceGolf && data && data.golfIrons);
+      if (lead) lead.textContent = gear
+        ? "Golf gear from Maggie: drivers, woods/hybrids, putters and bags. The iron-set hunt is finished. The car search is paused."
+        : golf ? "Golf iron sets from Maggie, ranked against a $650 new TaylorMade SIM2 Max. The car search is paused." : "";
       const root = document.getElementById("marketplace-module-body");
       if (root) {
         const paused =
@@ -916,7 +919,7 @@
             ? MarketplaceHome.pausedHtml(data, !!golf)
             : `<p class="empty-state">Marketplace paused — no active searches</p>`;
         root.innerHTML = golf
-          ? MarketplaceGolf.renderSection(data) + `<section class="golf-cars-paused"><h3>Cars</h3>${paused}</section>`
+          ? (gear ? MarketplaceGolfGear.renderSection(data) : MarketplaceGolf.renderSection(data)) + `<section class="golf-cars-paused"><h3>Cars</h3>${paused}</section>`
           : paused;
       }
       return;
@@ -936,7 +939,9 @@
     }
     paint(data);
     const body = document.getElementById("marketplace-module-body");
-    if (body && global.MarketplaceGolf && data && data.golfIrons) {
+    if (body && global.MarketplaceGolfGear && data && data.golfCompanions) {
+      body.insertAdjacentHTML("afterbegin", MarketplaceGolfGear.renderSection(data));
+    } else if (body && global.MarketplaceGolf && data && data.golfIrons) {
       body.insertAdjacentHTML("afterbegin", MarketplaceGolf.renderSection(data));
     }
   }
