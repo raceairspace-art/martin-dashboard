@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:03:04-08:00",
+  "generated_at": "2026-12-08T05:57:40-08:00",
   "timezone": "America/Los_Angeles",
   "end_is_inclusive": true,
   "months": [
@@ -604,6 +604,12 @@
       "all_day": false
     },
     {
+      "title": "Downtown PARC – weekly Saturday car gathering (Arts District)",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "all_day": false
+    },
+    {
       "title": "EAA 81 Breakfast Fly-In",
       "start": "2026-12-12",
       "end": "2026-12-12",
@@ -652,6 +658,12 @@
       "all_day": false
     },
     {
+      "title": "Downtown PARC – weekly Saturday car gathering (Arts District)",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "all_day": false
+    },
+    {
       "title": "EAA 163 Young Eagles Rally – North Las Vegas Airport",
       "start": "2026-12-19",
       "end": "2026-12-19",
@@ -670,6 +682,12 @@
       "all_day": false
     },
     {
+      "title": "LVDOC Ducati Holiday Toy Drive ride (tentative)",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "all_day": false
+    },
+    {
       "title": "Plane Crazy Saturday – 40th Anniversary of the Voyager Flight",
       "start": "2026-12-19",
       "end": "2026-12-19",
@@ -683,6 +701,12 @@
     },
     {
       "title": "Tripoli Vegas rocket launch – Jean Dry Lake",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "all_day": false
+    },
+    {
+      "title": "Vintage motorcycle gathering – Wicked Donuts (3rd Sat, tentative)",
       "start": "2026-12-19",
       "end": "2026-12-19",
       "all_day": false
@@ -718,6 +742,12 @@
       "all_day": false
     },
     {
+      "title": "Downtown PARC – weekly Saturday car gathering (Arts District)",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "all_day": false
+    },
+    {
       "title": "LVRC Monday Morning Mayhem – indoor gym fun fly",
       "start": "2026-12-28",
       "end": "2026-12-28",
@@ -740,6 +770,12 @@
       "start": "2027-01-02",
       "end": "2027-01-03",
       "all_day": true
+    },
+    {
+      "title": "Downtown PARC – weekly Saturday car gathering (Arts District)",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "all_day": false
     },
     {
       "title": "EAA Ch 1 Young Eagles Pancake Breakfast",
@@ -814,6 +850,12 @@
       "all_day": false
     },
     {
+      "title": "Robotics & Embodied AI Mixer @CES (approval required)",
+      "start": "2027-01-07",
+      "end": "2027-01-07",
+      "all_day": false
+    },
+    {
       "title": "Eagles at Sphere",
       "start": "2027-01-08",
       "end": "2027-01-09",
@@ -833,6 +875,12 @@
     },
     {
       "title": "Coachella Valley RC Club Auction",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "all_day": false
+    },
+    {
+      "title": "Downtown PARC – weekly Saturday car gathering (Arts District)",
       "start": "2027-01-09",
       "end": "2027-01-09",
       "all_day": false
@@ -922,6 +970,12 @@
       "all_day": true
     },
     {
+      "title": "Downtown PARC – weekly Saturday car gathering (Arts District)",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "all_day": false
+    },
+    {
       "title": "EAA 163 Young Eagles Rally – North Las Vegas Airport",
       "start": "2027-01-16",
       "end": "2027-01-16",
@@ -965,6 +1019,12 @@
     },
     {
       "title": "Tripoli Vegas rocket launch – Jean Dry Lake (tentative)",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "all_day": false
+    },
+    {
+      "title": "Vintage motorcycle gathering – Wicked Donuts (3rd Sat, tentative)",
       "start": "2027-01-16",
       "end": "2027-01-16",
       "all_day": false
@@ -1054,6 +1114,12 @@
       "all_day": false
     },
     {
+      "title": "Downtown PARC – weekly Saturday car gathering (Arts District)",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "all_day": false
+    },
+    {
       "title": "MLDR Drone Race – Laveen",
       "start": "2027-01-23",
       "end": "2027-01-23",
@@ -1108,6 +1174,12 @@
       "all_day": true
     },
     {
+      "title": "Mesquite Hot Air Balloon Festival (+ Balloon & Craft Festival)",
+      "start": "2027-01-29",
+      "end": "2027-01-31",
+      "all_day": true
+    },
+    {
       "title": "Styx at The Venetian Theatre",
       "start": "2027-01-29",
       "end": "2027-01-29",
@@ -1126,10 +1198,10 @@
       "all_day": true
     },
     {
-      "title": "Mesquite Balloon & Craft Festival",
+      "title": "Downtown PARC – weekly Saturday car gathering (Arts District)",
       "start": "2027-01-30",
-      "end": "2027-01-31",
-      "all_day": true
+      "end": "2027-01-30",
+      "all_day": false
     },
     {
       "title": "Gary Allan – Edgewater Laughlin",
@@ -1222,9 +1294,33 @@
       "all_day": true
     },
     {
+      "title": "Lake Havasu Winterfest Street Festival (41st)",
+      "start": "2027-02-06",
+      "end": "2027-02-07",
+      "all_day": true
+    },
+    {
+      "title": "Mica Mountain IMAC Challenge (RC aerobatics)",
+      "start": "2027-02-06",
+      "end": "2027-02-07",
+      "all_day": true
+    },
+    {
       "title": "SpeedWorld Q-40 RC Pylon Races",
       "start": "2027-02-06",
       "end": "2027-02-07",
+      "all_day": true
+    },
+    {
+      "title": "Downtown PARC – weekly Saturday car gathering (Arts District)",
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "all_day": false
+    },
+    {
+      "title": "Hot Shoe Hall of Fame Motorcycle Industry Celebration (HSHoF 7.0)",
+      "start": "2027-02-06",
+      "end": "2027-02-06",
       "all_day": true
     },
     {
@@ -1318,6 +1414,12 @@
       "all_day": false
     },
     {
+      "title": "Downtown PARC – weekly Saturday car gathering (Arts District)",
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "all_day": false
+    },
+    {
       "title": "Foo Fighters – Super Bowl Studio 61 (Hollywood Palladium)",
       "start": "2027-02-13",
       "end": "2027-02-13",
@@ -1328,6 +1430,12 @@
       "start": "2027-02-13",
       "end": "2027-02-13",
       "all_day": false
+    },
+    {
+      "title": "Supercross Rd 6 – Glendale AZ",
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "all_day": true
     },
     {
       "title": "Las Vegas BiWeekly Drone Race Event",
@@ -1354,6 +1462,12 @@
       "all_day": false
     },
     {
+      "title": "Superstition Pattern Classic (RC precision aerobatics)",
+      "start": "2027-02-18",
+      "end": "2027-02-21",
+      "all_day": true
+    },
+    {
       "title": "Warbirds Over Florence (RC)",
       "start": "2027-02-18",
       "end": "2027-02-21",
@@ -1378,6 +1492,18 @@
       "all_day": true
     },
     {
+      "title": "Don't Be Greedy Poker Run – Lake Havasu",
+      "start": "2027-02-20",
+      "end": "2027-02-20",
+      "all_day": false
+    },
+    {
+      "title": "Downtown PARC – weekly Saturday car gathering (Arts District)",
+      "start": "2027-02-20",
+      "end": "2027-02-20",
+      "all_day": false
+    },
+    {
       "title": "Metallica at Sphere",
       "start": "2027-02-20",
       "end": "2027-02-20",
@@ -1391,6 +1517,12 @@
     },
     {
       "title": "Tripoli Vegas rocket launch – Jean Dry Lake (tentative)",
+      "start": "2027-02-20",
+      "end": "2027-02-20",
+      "all_day": false
+    },
+    {
+      "title": "Vintage motorcycle gathering – Wicked Donuts (3rd Sat, tentative)",
       "start": "2027-02-20",
       "end": "2027-02-20",
       "all_day": false
@@ -1414,6 +1546,12 @@
       "all_day": false
     },
     {
+      "title": "Havasu Hot Rodz Car Show (pre-'72, 400+ cars)",
+      "start": "2027-02-25",
+      "end": "2027-02-27",
+      "all_day": true
+    },
+    {
       "title": "Metallica at Sphere",
       "start": "2027-02-25",
       "end": "2027-02-25",
@@ -1432,10 +1570,28 @@
       "all_day": true
     },
     {
+      "title": "Pahrump Balloon & Renaissance Faire",
+      "start": "2027-02-26",
+      "end": "2027-02-28",
+      "all_day": true
+    },
+    {
       "title": "Doobie Brothers – BleauLive Theater (Fontainebleau)",
       "start": "2027-02-26",
       "end": "2027-02-27",
       "all_day": true
+    },
+    {
+      "title": "Showdown Super Show – car, truck, bike & audio show (Laughlin)",
+      "start": "2027-02-27",
+      "end": "2027-02-28",
+      "all_day": true
+    },
+    {
+      "title": "Downtown PARC – weekly Saturday car gathering (Arts District)",
+      "start": "2027-02-27",
+      "end": "2027-02-27",
+      "all_day": false
     },
     {
       "title": "Eliminator Air Races – 2027 Season Opener (RC warbird racing)",
