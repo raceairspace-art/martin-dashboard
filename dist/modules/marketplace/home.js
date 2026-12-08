@@ -269,8 +269,9 @@
 
     if (MartinData.isMarketplacePaused && MartinData.isMarketplacePaused(data)) {
       const h = document.querySelector("#strip-marketplace h2");
-      const golf = global.MarketplaceGolf && data && data.golfIrons ? MarketplaceGolf.homeHtml(data) : "";
-      if (h) h.textContent = golf ? "Marketplace — Golf Irons" : "Marketplace";
+      const gear = global.MarketplaceGolfGear && data && data.golfCompanions ? MarketplaceGolfGear.homeHtml(data) : "";
+      const golf = gear || (global.MarketplaceGolf && data && data.golfIrons ? MarketplaceGolf.homeHtml(data) : "");
+      if (h) h.textContent = gear ? "Marketplace — Golf Gear" : golf ? "Marketplace — Golf Irons" : "Marketplace";
       el.innerHTML = golf || pausedHtml(data, true);
       return { banner: null };
     }

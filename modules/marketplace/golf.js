@@ -170,7 +170,9 @@
     return `<div class="golf-diff">${head}${esc(parts)}<ul>${li.join("")}</ul></div>`;
   }
 
-  function renderSection(data) {
+  function renderSection(data, opts) {
+    opts = opts || {};
+    const hist = !!opts.history;
     const g = data && data.golfIrons;
     if (!g || !Array.isArray(g.listings)) {
       return `<section class="golf-section"><h3>Golf Irons</h3><p class="empty-state">No golf irons data yet.</p></section>`;
@@ -194,10 +196,12 @@
     const notes = (g.run_notes || []).map((n) => `<li>${esc(n)}</li>`).join("");
     const notChecked = (g.sources_not_checked || []).map((n) => `<li>${esc(n)}</li>`).join("");
     return `
-      <section class="golf-section" aria-label="Golf Irons">
+      <section class="golf-section${hist ? " golf-history" : ""}" aria-label="${hist ? "Finished iron-set hunt (history)" : "Golf Irons"}">
         <div class="golf-head">
           <div>
-            <h3>Golf Irons <span class="muted golf-sub">· forgiving game-improvement sets · ${esc(g.search_base || "Las Vegas")} first</span></h3>
+            ${hist
+              ? `<h3>Finished iron-set hunt <span class="muted golf-sub">· history only · final run ${esc(MartinData.formatTs(g.updated_at))} · ranks below are the old iron ranking</span></h3>`
+              : `<h3>Golf Irons <span class="muted golf-sub">· forgiving game-improvement sets · ${esc(g.search_base || "Las Vegas")} first</span></h3>`}
             <div class="strip-meta">
               <span>Latest run <strong>${esc(MartinData.formatTs(g.updated_at))}</strong></span>
               <span>Benchmark: <strong>$${bench || "—"}</strong> new SIM2 Max</span>
@@ -208,9 +212,9 @@
           </div>
         </div>
         ${diffPanel(g)}
-        <h4 class="golf-h4">Top 3</h4>
+        <h4 class="golf-h4">${hist ? "Final iron top 3 (history)" : "Top 3"}</h4>
         <div class="golf-grid golf-grid-top">${top.map((c) => card(c, bench, { top: true })).join("") || '<p class="empty-state">No top picks this run.</p>'}</div>
-        <h4 class="golf-h4">More ranked listings <span class="muted">(${ranked.length})</span></h4>
+        <h4 class="golf-h4">${hist ? "Final iron ranking" : "More ranked listings"} <span class="muted">(${ranked.length})</span></h4>
         <div class="golf-grid">${ranked.map((c) => card(c, bench)).join("")}</div>
         ${tracked.length ? `
         <details class="golf-other">

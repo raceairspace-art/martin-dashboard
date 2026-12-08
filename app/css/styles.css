@@ -1655,3 +1655,16 @@ a.mp-row { color: inherit; text-decoration: none; }
 .golf-linked-maybe { background: #fef9c3; color: #713f12; }
 .badge.golf-unseen { background: #fef3c7; color: #92400e; font-weight: 700; }
 .badge.golf-unseen-2 { background: #ffedd5; color: #9a3412; font-weight: 750; }
+
+/* Golf companion gear (2026-12-08) */
+.badge.golf-cat { background: #ecfdf5; color: #065f46; font-weight: 700; }
+.golf-filters { margin: 0.6rem 0 0.2rem; gap: 0.35rem; flex-wrap: wrap; }
+.golf-filter { border: 1px solid #cbd5e1; background: #fff; color: #334155; border-radius: 999px; padding: 0.2rem 0.65rem; font-size: 0.8rem; cursor: pointer; }
+.golf-filter.is-on { background: #0f172a; color: #fff; border-color: #0f172a; }
+.golf-filter.is-on .muted { color: #cbd5e1; }
+.golf-purchase { margin: 0.5rem 0; font-size: 0.85rem; background: #f0fdf4; color: #14532d; border: 1px solid #bbf7d0; border-radius: 8px; padding: 0.5rem 0.7rem; }
+.golf-best { margin: 0.5rem 0; font-size: 0.82rem; }
+.golf-best ul { margin: 0.25rem 0 0 0; padding: 0; list-style: none; display: grid; gap: 0.2rem; }
+.golf-iron-history > summary { font-weight: 650; }
+.golf-history { margin-top: 0.6rem; opacity: 0.92; }
+.golf-gear[hidden] { display: none; }

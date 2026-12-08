@@ -141,11 +141,25 @@ fi
 # Golf Irons (MarketPlaceMaggie): /workspace/golf-irons/watchlist.json + newest daily-YYYY-MM-DD.json
 # (read-only) -> data/marketplace/golf-irons.json. Independent of the car pause switch: no car data
 # is read or baked. Non-fatal: if the ingest fails, the last committed golf-irons.json is published.
-python3 "$ROOT/scripts/ingest_golf_irons.py" || echo "WARNING: golf irons ingest failed; using last data"
+# Iron-set hunt finished 2026-12-08 (SIM2 Max bought). The iron ingest is no longer run: the last committed
+# golf-irons.json is published unchanged as history. Re-enable with GOLF_IRONS_INGEST=1 if ever needed.
+if [[ "${GOLF_IRONS_INGEST:-0}" == "1" ]]; then
+  python3 "$ROOT/scripts/ingest_golf_irons.py" || echo "WARNING: golf irons ingest failed; using last data"
+fi
 if [[ -f "$ROOT/data/marketplace/golf-irons.json" ]]; then
   cp "$ROOT/data/marketplace/golf-irons.json" "$DIST/data/marketplace/golf-irons.json"
 else
   echo "==> No golf irons data (Golf Irons section shows an empty state)"
+fi
+
+# Golf companion gear (MarketPlaceMaggie, active golf hunt since 2026-12-08): /workspace/golf-companions/
+# watchlist.json + newest daily-YYYY-MM-DD.json (read-only) -> data/marketplace/golf-companions.json.
+# Independent of the car pause. Non-fatal: on failure the last committed file is published.
+python3 "$ROOT/scripts/ingest_golf_companions.py" || echo "WARNING: golf companions ingest failed; using last data"
+if [[ -f "$ROOT/data/marketplace/golf-companions.json" ]]; then
+  cp "$ROOT/data/marketplace/golf-companions.json" "$DIST/data/marketplace/golf-companions.json"
+else
+  echo "==> No golf companions data (Golf Gear section shows an empty state)"
 fi
 
 # Marketplace status (always written; the SPA reads it before any car data).

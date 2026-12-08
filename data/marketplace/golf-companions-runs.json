@@ -1,0 +1,936 @@
+{
+  "runs": {
+    "2026-12-08T15:47:58-08:00": {
+      "date": "2026-12-08",
+      "listings": {
+        "cl-gVgHUHJTy2pLQtW46fNRV3": {
+          "price": 80,
+          "status": "active",
+          "grade": "STRONG",
+          "rank": 1,
+          "category": "bag",
+          "title": "Callaway Fairway C Stand Bag +",
+          "duplicate_of": null
+        },
+        "fb-1188096124174040": {
+          "price": "$150 (was $170)",
+          "status": "active",
+          "grade": "STRONG",
+          "rank": 2,
+          "category": "woods/hybrids",
+          "title": "Titleist TSR2 4 wood w/ headcover",
+          "duplicate_of": null
+        },
+        "pias-hv-S000067486": {
+          "price": 129.99,
+          "status": "active",
+          "grade": "STRONG",
+          "rank": 3,
+          "category": "woods/hybrids",
+          "title": "Titleist TSR2 5-wood",
+          "duplicate_of": null
+        },
+        "cl-qdiMmk7sfrHA6fKNLvH2BW": {
+          "price": 99,
+          "status": "active",
+          "grade": "STRONG",
+          "rank": 4,
+          "category": "bag",
+          "title": "SUNMOUNTAIN 15 FULL DIVIDER GOLF BAG",
+          "duplicate_of": null
+        },
+        "2s-82545721241": {
+          "price": 40.99,
+          "status": "active",
+          "grade": "STRONG",
+          "rank": 5,
+          "category": "woods/hybrids",
+          "title": "Callaway Mavrik 4 hybrid 20 deg Senior Project X Catalyst 55 RH",
+          "duplicate_of": null
+        },
+        "cl-h41GZpGFtHERnTH9Tvda5b": {
+          "price": 150,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 6,
+          "category": "driver",
+          "title": "Cobra King F9 Driver RH, 9* S Flex",
+          "duplicate_of": null
+        },
+        "cl-sd7Edofwpr7B3XaMC5vqDP": {
+          "price": 49,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 7,
+          "category": "putter",
+          "title": "PING Golf Putter with luxurious head cover",
+          "duplicate_of": null
+        },
+        "cl-sf8diMKx2UkVxWm4CSjPy3": {
+          "price": 30,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 8,
+          "category": "putter",
+          "title": "Odyssey White Hot XG #9 Putter- RH Gold Club",
+          "duplicate_of": null
+        },
+        "fb-1673531281182547": {
+          "price": "$130",
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 9,
+          "category": "woods/hybrids",
+          "title": "TaylorMade Stealth 2 HD 4 hybrid",
+          "duplicate_of": null
+        },
+        "fb-2986305695078390": {
+          "price": "$85",
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 10,
+          "category": "putter",
+          "title": "Cleveland HB Soft 2 Putter Model 15",
+          "duplicate_of": null
+        },
+        "pias-hv-S000067673": {
+          "price": 159.99,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 11,
+          "category": "driver",
+          "title": "Callaway Mavrik 9 deg RH driver (shop title)",
+          "duplicate_of": null
+        },
+        "cl-5QRFJ8utxgAMnKGNninPKD": {
+          "price": 90,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 12,
+          "category": "driver",
+          "title": "Golf club Taylormade Driver",
+          "duplicate_of": null
+        },
+        "pias-hv-S000064862": {
+          "price": 89.99,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 13,
+          "category": "woods/hybrids",
+          "title": "Cobra Air-X Offset 3-wood",
+          "duplicate_of": null
+        },
+        "pias-hv-S000067220": {
+          "price": 119.99,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 14,
+          "category": "woods/hybrids",
+          "title": "Callaway Epic Max 5-wood",
+          "duplicate_of": null
+        },
+        "fb-1343313457883309": {
+          "price": "$100",
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 15,
+          "category": "bag",
+          "title": "Sun Mountain 4.5 LS 14-Way Stand Bag",
+          "duplicate_of": null
+        },
+        "cl-stkV5kbf3ixFwWi5AikNKp": {
+          "price": 150,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 16,
+          "category": "bag",
+          "title": "Bag Boy Chiller Golf Bag - BRAND NEW!",
+          "duplicate_of": null
+        },
+        "2s-42544136243": {
+          "price": 180.99,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 17,
+          "category": "driver",
+          "title": "Callaway Paradym X driver 10.5 deg Senior Aldila Ascent PL 40 RH",
+          "duplicate_of": null
+        },
+        "2s-82649155171": {
+          "price": 89.99,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 18,
+          "category": "driver",
+          "title": "Callaway Mavrik driver 10.5 deg Senior UST Helium Black 4 RH",
+          "duplicate_of": null
+        },
+        "2s-92649517106": {
+          "price": 239.99,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 19,
+          "category": "driver",
+          "title": "TaylorMade SIM2 Max driver 10.5 deg Stiff Ventus Blue 5 RH",
+          "duplicate_of": null
+        },
+        "2s-92649439165": {
+          "price": 139.99,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 20,
+          "category": "woods/hybrids",
+          "title": "TaylorMade SIM2 Max 3-wood 15 deg Stiff Tensei AV Blue 65 RH",
+          "duplicate_of": null
+        },
+        "2s-n2650040573": {
+          "price": 95.99,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 21,
+          "category": "woods/hybrids",
+          "title": "TaylorMade SIM Max HL 3-wood 14 deg Regular Ventus Red 5 RH",
+          "duplicate_of": null
+        },
+        "2s-62648689107": {
+          "price": 161.99,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 22,
+          "category": "driver",
+          "title": "TaylorMade Stealth driver 10.5 deg Regular Ventus Red 5 RH",
+          "duplicate_of": null
+        },
+        "cl-8dQPTrFWLCLzFr3exuiCfJ": {
+          "price": 375,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 23,
+          "category": "putter",
+          "title": "Scotty Cameron putter complete set",
+          "duplicate_of": null
+        },
+        "cl-3qyc87ixaLbsrpDSDa27Fq": {
+          "price": 81,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 24,
+          "category": "putter",
+          "title": "ODYSSEY WHITE HOT ROSSIE PUTTER",
+          "duplicate_of": null
+        },
+        "pias-hv-S000065310": {
+          "price": 49.99,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 25,
+          "category": "putter",
+          "title": "Odyssey White Hot Tour #5 RH putter",
+          "duplicate_of": null
+        },
+        "pias-hv-S000067488": {
+          "price": 149.99,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 26,
+          "category": "putter",
+          "title": "Evnroll ER5v putter",
+          "duplicate_of": null
+        },
+        "fb-1539332061593742": {
+          "price": "$180",
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 27,
+          "category": "putter",
+          "title": "Evnroll ER7 Putter",
+          "duplicate_of": null
+        },
+        "fb-1467197728270444": {
+          "price": "$127",
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 28,
+          "category": "bag",
+          "title": "Srixon Ultra Light Stand Bag",
+          "duplicate_of": null
+        },
+        "cl-6KmAsJtQuyBq7hzj5b1UDG": {
+          "price": 125,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 29,
+          "category": "bag",
+          "title": "GOLF PING HOOFER 2 MAROON YELLOW JACKETS DUAL STRAPS STAND BAG",
+          "duplicate_of": null
+        },
+        "cl-rdr6LQKBBEx8rBZMd5qPXx": {
+          "price": 45,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 30,
+          "category": "bag",
+          "title": "NEW MONTEREY GOLF STAND BAG",
+          "duplicate_of": null
+        },
+        "pias-hv-S000065393": {
+          "price": 119.99,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 31,
+          "category": "woods/hybrids",
+          "title": "PING G400 3-wood",
+          "duplicate_of": null
+        },
+        "pias-hv-S000067485": {
+          "price": 129.99,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 32,
+          "category": "woods/hybrids",
+          "title": "Titleist TSR3 13.5 deg fairway wood",
+          "duplicate_of": null
+        },
+        "cl-ja14KVemAjBb8UNjyhtbre": {
+          "price": 175,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 33,
+          "category": "woods/hybrids",
+          "title": "PING G410 3 Wood 14.5 Degree - ALTA CB 65 SR Shaft",
+          "duplicate_of": null
+        },
+        "fb-2341303579745969": {
+          "price": "$160",
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 34,
+          "category": "woods/hybrids",
+          "title": "Callaway Paradym Ai Smoke Max 5 wood",
+          "duplicate_of": null
+        },
+        "cl-uLcwcq8ubV7C3ezsHDCqL8": {
+          "price": 450,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 35,
+          "category": "driver",
+          "title": "Callaway Quantum Triple Diamond Max Driver 10.5°",
+          "duplicate_of": null
+        },
+        "cl-cdmtVdYVF11fKPWWHhKiNW": {
+          "price": 295,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 36,
+          "category": "putter",
+          "title": "Titleist Scotty Cameron California Series Sonoma Putter - 35\"",
+          "duplicate_of": null
+        },
+        "pias-hv-S000068394": {
+          "price": 299.99,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 37,
+          "category": "driver",
+          "title": "PING G425 Max 10.5 deg driver",
+          "duplicate_of": null
+        },
+        "fb-1512956070693583": {
+          "price": "$350",
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 38,
+          "category": "driver",
+          "title": "Titleist GT-2 Driver 10°",
+          "duplicate_of": null
+        },
+        "fb-1843649326952534": {
+          "price": "$450",
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 39,
+          "category": "driver",
+          "title": "Titleist GT-3 Driver 10°",
+          "duplicate_of": null
+        },
+        "fb-1122327163967698": {
+          "price": "$125",
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 40,
+          "category": "putter",
+          "title": "Odyssey Stroke Lab Triple Track 2-Ball Putter RH",
+          "duplicate_of": null
+        },
+        "pias-hv-S000068077": {
+          "price": 29.99,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 41,
+          "category": "woods/hybrids",
+          "title": "Callaway Big Bertha RH 3-wood (year unknown)",
+          "duplicate_of": null
+        },
+        "fb-1733445444937012": {
+          "price": "$30",
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 42,
+          "category": "driver",
+          "title": "Adams Ovation Offset Driver 10.5 RH",
+          "duplicate_of": null
+        },
+        "cl-t9xYCQnMgneNwi2T8j2CBp": {
+          "price": 30,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 43,
+          "category": "woods/hybrids",
+          "title": "Cleveland M3 3 Hybrid Mashie RH - Reg. Flex Golf Club",
+          "duplicate_of": null
+        },
+        "cl-jvxVEADrAtm7yeuWgD2nfF": {
+          "price": 35,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 44,
+          "category": "woods/hybrids",
+          "title": "GOLF RH TAYLORMADE RBZ 28* HYBRID SENIOR GRAPHITE",
+          "duplicate_of": null
+        },
+        "fb-1101449976262131": {
+          "price": "$40",
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 45,
+          "category": "driver",
+          "title": "Cleveland Launcher Ti 460 10.5 RH",
+          "duplicate_of": null
+        },
+        "fb-2244352996492713": {
+          "price": "$45",
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 46,
+          "category": "woods/hybrids",
+          "title": "TaylorMade r7 13° fairway wood RH",
+          "duplicate_of": null
+        },
+        "fb-1880217579656950": {
+          "price": "$45",
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 47,
+          "category": "bag",
+          "title": "Titleist Sunday golf bag",
+          "duplicate_of": null
+        },
+        "cl-5vWNxuhBQo6bGGBEzT8WKN": {
+          "price": 50,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 48,
+          "category": "driver",
+          "title": "TAYLORMADE 10.5 DEGREE  DRIVER",
+          "duplicate_of": null
+        },
+        "cl-rLTgDPm47xiRfno1NkQnbW": {
+          "price": 50,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 49,
+          "category": "driver",
+          "title": "GOLF RH RH CLEVELAND LAUNCHER DST 9.5* DRIVER STIFF GRAPHITE",
+          "duplicate_of": null
+        },
+        "fb-2233367677562788": {
+          "price": "$50",
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 50,
+          "category": "driver",
+          "title": "Callaway FT iQ 10° Driver RH",
+          "duplicate_of": null
+        },
+        "fb-1133169122824379": {
+          "price": "$50 / $180",
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 51,
+          "category": "driver",
+          "title": "Three King Cobra SS drivers",
+          "duplicate_of": null
+        },
+        "cl-ivynkXDyfqqFJrYBn6Q6at": {
+          "price": 50,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 52,
+          "category": "woods/hybrids",
+          "title": "GOLF RH TAYLORMADE BURNER RESCUE 21* 4H HYBRID REGULAR GRAPHITE",
+          "duplicate_of": null
+        },
+        "fb-1696346118832325": {
+          "price": "$50",
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 53,
+          "category": "woods/hybrids",
+          "title": "TaylorMade RBZ4 Hybrid RH 22°",
+          "duplicate_of": null
+        },
+        "fb-1863232781655618": {
+          "price": "$60",
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 54,
+          "category": "putter",
+          "title": "TaylorMade OS Monte Carlo 72 Putter",
+          "duplicate_of": null
+        },
+        "fb-3116183355389783": {
+          "price": "$70",
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 55,
+          "category": "putter",
+          "title": "Yes! Natalie Swash mallet putter RH 42in",
+          "duplicate_of": null
+        },
+        "fb-1631474775396161": {
+          "price": "$75",
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 56,
+          "category": "driver",
+          "title": "BombTech Golf 3.0 9° 450cc Driver",
+          "duplicate_of": null
+        },
+        "cl-gJppaUvvu6Y47fGuC4JMpu": {
+          "price": 90,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 57,
+          "category": "driver",
+          "title": "Golf club Cobra Driver",
+          "duplicate_of": null
+        },
+        "fb-4536245056625308": {
+          "price": "$100",
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 58,
+          "category": "bag",
+          "title": "Callaway golf stand bag",
+          "duplicate_of": null
+        },
+        "cl-1VAuRydNTwTLBwDp39S6sx": {
+          "price": 130,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 59,
+          "category": "driver",
+          "title": "Callaway Big Bertha 8.5 Driver With ALDILA Graphite Shaft Golf Club",
+          "duplicate_of": null
+        },
+        "fb-1172652098794580": {
+          "price": "$130",
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 60,
+          "category": "bag",
+          "title": "ASK ECHO SLC-130 Cart Golf Bag",
+          "duplicate_of": null
+        },
+        "cl-ayy71swhNbcFDv1UMqdWrE": {
+          "price": 135,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 61,
+          "category": "driver",
+          "title": "Callaway Big Bertha 2014 Golf Driver - Fubuki Z50 Regular Flex Shaft",
+          "duplicate_of": null
+        },
+        "cl-d4cH4kvweYesJgthUzW9ZF": {
+          "price": 135,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 62,
+          "category": "woods/hybrids",
+          "title": "PING G 3 Wood 14.5 Degree - ALTA 65 Graphite Shaft",
+          "duplicate_of": null
+        },
+        "cl-97HmBFTa2Lf1RstebBMiLL": {
+          "price": 135,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 63,
+          "category": "woods/hybrids",
+          "title": "PING G 5 Wood 17.5 Degree - ALTA 65 SR Flex Shaft",
+          "duplicate_of": null
+        },
+        "cl-3UHMQ7L3npky6SGCf5Lqki": {
+          "price": 145,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 64,
+          "category": "putter",
+          "title": "Odyssey O-Works Black Tank #1 Golf Putter - SuperStroke Grip",
+          "duplicate_of": null
+        },
+        "fb-1146948224793178": {
+          "price": "$150",
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 65,
+          "category": "driver",
+          "title": "Ping G-30 Drivers Golf clubs",
+          "duplicate_of": null
+        },
+        "fb-1617206336761884": {
+          "price": "$150",
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 66,
+          "category": "driver",
+          "title": "Nike Ignite Driver 10.5",
+          "duplicate_of": null
+        },
+        "fb-2388384778595753": {
+          "price": "$150 (5W only; 3W is head only $120; both $250)",
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 67,
+          "category": "woods/hybrids",
+          "title": "Callaway Ai Smoke Max 5 wood (full) + Ai Smoke Max D 3 wood (head only)",
+          "duplicate_of": null
+        },
+        "fb-933094763130883": {
+          "price": "$160",
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 68,
+          "category": "driver",
+          "title": "Golf drivers",
+          "duplicate_of": null
+        },
+        "fb-2412943279527476": {
+          "price": "$175",
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 69,
+          "category": "putter",
+          "title": "Ping Putter",
+          "duplicate_of": null
+        },
+        "pias-hv-S000066284": {
+          "price": 249.99,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 70,
+          "category": "driver",
+          "title": "Cobra Air-X 9.5 deg driver",
+          "duplicate_of": null
+        },
+        "fb-979635971672416": {
+          "price": "$300",
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 71,
+          "category": "bag",
+          "title": "Travis Mathew Empire Cat Golf Bag - NEW",
+          "duplicate_of": null
+        },
+        "cl-iiy6rQobNUrijqjRZo9scv": {
+          "price": 325,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 72,
+          "category": "putter",
+          "title": "Scotty Cameron Studio Design Putters",
+          "duplicate_of": null
+        },
+        "fb-1678284080340517": {
+          "price": "$359",
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 73,
+          "category": "putter",
+          "title": "PING Scottsdale TEC Ally Blue Onset Putter 37.5in",
+          "duplicate_of": null
+        },
+        "fb-1662924602234827": {
+          "price": "$135",
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "driver",
+          "title": "Callaway Big Bertha 2014 Driver",
+          "duplicate_of": "cl-ayy71swhNbcFDv1UMqdWrE"
+        },
+        "fb-1720400142994706": {
+          "price": "$145",
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "putter",
+          "title": "Odyssey O-Works Black Tank #1 Putter",
+          "duplicate_of": "cl-3UHMQ7L3npky6SGCf5Lqki"
+        },
+        "fb-2371535687033488": {
+          "price": "$120",
+          "status": "active",
+          "grade": "AVOID",
+          "rank": null,
+          "category": "driver",
+          "title": "TaylorMade Stealth Plus+ 9° Driver RH – Head Only",
+          "duplicate_of": null
+        },
+        "cl-kg36snPQUYVnmVQgKQd7TJ": {
+          "price": 400,
+          "status": "active",
+          "grade": "AVOID",
+          "rank": null,
+          "category": "driver",
+          "title": "Callaway Quantum Triple Diamond Max Driver Head 10.5°",
+          "duplicate_of": null
+        },
+        "fb-2230147764599835": {
+          "price": "$200",
+          "status": "active",
+          "grade": "AVOID",
+          "rank": null,
+          "category": "driver",
+          "title": "TaylorMade M1 Driver 10.5",
+          "duplicate_of": null
+        },
+        "fb-1198939789150580": {
+          "price": "$680",
+          "status": "sold",
+          "grade": "FAIR",
+          "rank": null,
+          "category": "bundle",
+          "title": "Golf clubs - TaylorMade and Callaway set (SIM2 Max driver, SIM Max woods, Scotty Cameron putter, Titleist bag, Mavrik irons)",
+          "duplicate_of": null
+        },
+        "fb-983310014573830": {
+          "price": "$600",
+          "status": "active",
+          "grade": "FAIR",
+          "rank": null,
+          "category": "bundle",
+          "title": "Callaway Mavrik Pro set w/ TaylorMade bag",
+          "duplicate_of": null
+        },
+        "cl-rUSdZSCVEBpJjj4KwiFZni": {
+          "price": 700,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": null,
+          "category": "bundle",
+          "title": "Callaway golf clubs",
+          "duplicate_of": null
+        },
+        "cl-qwhwr9LNPHXywPB8REMWFi": {
+          "price": 900,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "bundle",
+          "title": "Taylor made sim max golf clubs with odyssey white hot putter",
+          "duplicate_of": null
+        },
+        "fb-1459434525806177": {
+          "price": "$449",
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "bundle",
+          "title": "TaylorMade set irons 3-PW, R360 XD driver, 3W,5W,2H, putter, bag",
+          "duplicate_of": null
+        },
+        "fb-1208665452106244": {
+          "price": "$345",
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "bundle",
+          "title": "RH King Cobra Tour Model II set w/ driver,3W,4H,putter,bag",
+          "duplicate_of": null
+        },
+        "fb-1042258392242566": {
+          "price": "$339",
+          "status": "active",
+          "grade": "AVOID",
+          "rank": null,
+          "category": "bundle",
+          "title": "WOMEN'S RH Pro Select set",
+          "duplicate_of": null
+        },
+        "fb-1183160090831623": {
+          "price": "$1,100",
+          "status": "active",
+          "grade": "AVOID",
+          "rank": null,
+          "category": "bundle",
+          "title": "Mizuno MP-18 irons + ST180 driver/3W + wedges w/ bag & SKB case",
+          "duplicate_of": null
+        },
+        "fb-1469220294700951": {
+          "price": "$500",
+          "status": "active",
+          "grade": "AVOID",
+          "rank": null,
+          "category": "bundle",
+          "title": "Complete set of top of the line golf clubs",
+          "duplicate_of": null
+        },
+        "fb-1825524555397233": {
+          "price": "$450",
+          "status": "active",
+          "grade": "AVOID",
+          "rank": null,
+          "category": "iron set",
+          "title": "Taylormade SIM 2 MAX irons LEFT HANDED",
+          "duplicate_of": null
+        },
+        "cl-mbmF4P4mPM9GubuxiNFfSQ": {
+          "price": 189,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": null,
+          "category": "driver",
+          "title": "Golf club Ping g430 max 10k driver stiff ping tour 2.0 shaft \nHas head cover and",
+          "duplicate_of": null
+        },
+        "cl-jTSnzgt1wtgVVjx3pXcXbt": {
+          "price": 250,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": null,
+          "category": "driver",
+          "title": "TaylorMade SIM2 Max Driver, RH, 10.5 Deg, Reg Flex Ventus, H/C Incl, Very Good",
+          "duplicate_of": null
+        },
+        "cl-bdZChuiZaD1BGRD4XzTU9E": {
+          "price": 150,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": null,
+          "category": "driver",
+          "title": "PING G425 MAX 10.5-degree driver with PING 55X shaft and headcover included",
+          "duplicate_of": null
+        },
+        "cl-kKtsuviL5rPhKJaFcXWDBh": {
+          "price": 165,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": null,
+          "category": "driver",
+          "title": "TaylorMade Stealth 2 Driver",
+          "duplicate_of": null
+        },
+        "cl-wjPvvyYiuvK3P94ePZZbCA": {
+          "price": 139,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": null,
+          "category": "driver",
+          "title": "** Cobra Air-X 9.5° Offset Driver ** NEW **",
+          "duplicate_of": null
+        },
+        "cl-h9NUAReE3MCTRwGBQweTdU": {
+          "price": 140,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": null,
+          "category": "woods/hybrids",
+          "title": "PING Golf G425 3 Hybrid 19° - ALTA CB 65g / Senior Flex - Men's Right Hand",
+          "duplicate_of": null
+        },
+        "cl-nZxssNpYt5Z7QYoqn955L8": {
+          "price": 105,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": null,
+          "category": "woods/hybrids",
+          "title": "Callaway Ai Smoke 4 hybrid",
+          "duplicate_of": null
+        },
+        "cl-7Jc2MipBatm9mUTHh83Fok": {
+          "price": 139,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": null,
+          "category": "driver",
+          "title": "** Cobra Air-X 9.5° Offset Driver ** NEW **",
+          "duplicate_of": "cl-wjPvvyYiuvK3P94ePZZbCA"
+        },
+        "cl-cinkUFnHZ8Sr5ggtvmmmxM": {
+          "price": 139,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": null,
+          "category": "driver",
+          "title": "** Cobra Air-X 9.5° Offset Driver ** NEW **",
+          "duplicate_of": "cl-wjPvvyYiuvK3P94ePZZbCA"
+        },
+        "cl-wa12JJRBCFEWwP4zroAjnj": {
+          "price": 139,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": null,
+          "category": "driver",
+          "title": "** Cobra Air-X 9.5° Offset Driver ** NEW **",
+          "duplicate_of": "cl-wjPvvyYiuvK3P94ePZZbCA"
+        },
+        "cl-wxCpW9apFjrjexXU7XW89j": {
+          "price": 100,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": null,
+          "category": "driver",
+          "title": "Callaway Mavrik 440 driver",
+          "duplicate_of": null
+        },
+        "ebay-257869971439": {
+          "price": 180.0,
+          "status": "active",
+          "grade": "UNVERIFIED",
+          "rank": null,
+          "category": "woods/hybrids",
+          "title": "TaylorMade SIM2 Max 3-wood 15 deg Ventus Blue FW 5 Regular",
+          "duplicate_of": null
+        },
+        "ebay-198790370230": {
+          "price": 119.99,
+          "status": "active",
+          "grade": "UNVERIFIED",
+          "rank": null,
+          "category": "woods/hybrids",
+          "title": "TaylorMade SIM2 Max Rescue 3H 19 deg Regular Ventus Blue 60 RH",
+          "duplicate_of": null
+        },
+        "ebay-820437931553": {
+          "price": 209.99,
+          "status": "sold",
+          "grade": "N/A",
+          "rank": null,
+          "category": "driver",
+          "title": "TaylorMade SIM2 Max driver 10.5 Ventus Blue 5-R RH w/ HC",
+          "duplicate_of": null
+        },
+        "ebay-800952674774": {
+          "price": 210.0,
+          "status": "sold",
+          "grade": "N/A",
+          "rank": null,
+          "category": "driver",
+          "title": "TaylorMade SIM2 MAX driver 10.5 reg RH",
+          "duplicate_of": null
+        }
+      }
+    }
+  }
+}
