@@ -7,10 +7,10 @@
   <meta http-equiv="Pragma" content="no-cache" />
   <meta http-equiv="Expires" content="0" />
   <title>Martin Dashboard</title>
-  <meta name="martin-build" content="9c066b93486b" />
+  <meta name="martin-build" content="6bfc84486da5" />
   <link rel="stylesheet" href="css/styles.css?v=93faa9286c" />
   <link rel="stylesheet" href="css/bitcoin.css?v=f074154e0f" />
-  <link rel="stylesheet" href="css/photos.css?v=ec44008080" />
+  <link rel="stylesheet" href="css/photos.css?v=0b07302a9f" />
 </head>
 <body>
   <header class="app-header">
@@ -24,7 +24,7 @@
       <a href="#/black-friday" data-route="/black-friday" class="nav-bf">Black Friday</a>
       <a href="#/weather" data-route="/weather" class="nav-wx">Weather</a>
       <a href="#/bitcoin" data-route="/bitcoin" class="nav-btc">Bitcoin</a>
-      <a href="#/photos" data-route="/photos" class="nav-photos">Photos</a>
+      <a href="#/photos" data-route="/photos" class="nav-photos">Photos &amp; Topics</a>
       <a href="kiosk.html" class="nav-tv" title="Full-screen home display for the TV">TV Display</a>
     </nav>
     <div class="meta-updated" id="global-updated">Loading…</div>
@@ -142,15 +142,18 @@
     </section>
     <section id="view-photos" class="view-panel hidden">
       <div class="view-header">
-        <h2>Photos</h2>
+        <h2>Photos &amp; Topics</h2>
         <a class="back-home" href="#/">← Home</a>
       </div>
-      <p class="lead">Your photo library for the TV display. Photos are mixed in between the other slides.</p>
+      <p class="lead">What the TV display shows from you: your photo library (mixed in between the other slides) and the YouTube topics for the “New on YouTube” slide.</p>
+      <h3 class="pt-h3" id="topics">YouTube topics</h3>
+      <div id="topics-module-body">Loading…</div>
+      <h3 class="pt-h3" id="photos">Photos</h3>
       <div id="photos-module-body">Loading…</div>
     </section>
   </main>
 
-  <script>window.MARTIN_BUILD = "9c066b93486b";</script>
+  <script>window.MARTIN_BUILD = "6bfc84486da5";</script>
   <script src="js/data.js?v=ee2e950986"></script>
   <script src="modules/marketplace/golf.js?v=36cfa2eb93"></script>
   <script src="modules/marketplace/golf-companions.js?v=590050fa07"></script>
@@ -165,7 +168,8 @@
   <script src="modules/black-friday/module.js?v=b3ba62541b"></script>
   <script src="modules/weather/module.js?v=cbf6c5aa90"></script>
   <script src="modules/bitcoin/module.js?v=449f0fa479"></script>
-  <script src="modules/photos/module.js?v=a8d1c48d8b"></script>
-  <script src="js/app.js?v=133b811677"></script>
+  <script src="modules/topics/module.js?v=21c3d5e5aa"></script>
+  <script src="modules/photos/module.js?v=698c658b92"></script>
+  <script src="js/app.js?v=af127d8edb"></script>
 </body>
 </html>

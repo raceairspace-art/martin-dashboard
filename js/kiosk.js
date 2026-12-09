@@ -6,6 +6,8 @@
      data/calendar/events.json               (titles + dates only; already filtered at ingest)
      data/black-friday/deals.json            (live deals with a price + hosted image)
      data/photos/manifest.json               (personal photo library; enabled photos are mixed between the slides above)
+     data/youtube/videos.json                (recent YouTube uploads for the topics in data/youtube/topics.json; made by
+                                              scripts/fetch_youtube.py at publish time; see YOUTUBE.md for the twice-daily Action)
      Bitcoin: CoinGecko / Coinbase + Bitcoin.com News RSS, fetched live (same sources as the Bitcoin tab)
    Files are re-fetched every 15 min (applied between cycles) and the page reloads every 6 h, so a daily
    publish reaches the TV automatically. Training and the paused EV/SUV car search are never read. */
@@ -18,7 +20,7 @@
   // Defensive: titles held back from public pages (ingest already removes them).
   const HELD_BACK = [/CES 2027 AI MeetUp/i, /Personal Agents/i];
   const params = new URLSearchParams(location.search);
-  const HOLD = params.get("slide"); // e.g. ?slide=weather keeps one slide (setup/screenshots)
+  const HOLD = params.get("slide"); // e.g. ?slide=weather or ?slide=youtube keeps one slide (setup/screenshots)
 
   const esc = (s) => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   const $ = (id) => document.getElementById(id);
@@ -78,6 +80,7 @@
     calendar: "data/calendar/events.json",
     deals: "data/black-friday/deals.json",
     photos: "data/photos/manifest.json",
+    youtube: "data/youtube/videos.json",
   };
   let data = {};
   let loadedAt = 0;
@@ -412,6 +415,37 @@
   }
 
 
+  /* ---------- YouTube: recent uploads (data/youtube/videos.json; topics edited on the Photos & Topics tab) ---------- */
+  function ytAge(s) {
+    const m = (Date.now() - new Date(s).getTime()) / 60000;
+    if (!isFinite(m)) return "";
+    return m < 60 ? "Just posted" : m < 1440 ? Math.round(m / 60) + "h ago" : m < 2880 ? "Yesterday" : Math.round(m / 1440) + " days ago";
+  }
+  function preloadImgs(urls) {
+    return Promise.all(urls.map((u) => new Promise((res) => { const im = new Image(); const t = setTimeout(res, 5000); im.onload = im.onerror = () => { clearTimeout(t); res(); }; im.referrerPolicy = "no-referrer"; im.src = u; })));
+  }
+  function youtubeSlide() {
+    const y = data.youtube;
+    const vids = (y && Array.isArray(y.videos) ? y.videos : []).filter((v) => v && v.id && v.thumb).slice(0, 12);
+    if (!vids.length) return { key: "youtube", section: "YouTube", ms: 12000, html: () => empty("New on YouTube", "No recent uploads in the current list.") };
+    const tids = (y.topics || []).map((t) => t.id);
+    const names = (y.topics || []).filter((t) => t.count).map((t) => t.name);
+    return {
+      key: "youtube", section: "YouTube · New uploads", ms: 26000, cls: "k-ytslide", prep: () => preloadImgs(vids.map((v) => v.thumb)),
+      html: () => head("New on YouTube <em>· recent uploads</em>", esc(names.join(" · ")) + "<br>List updated " + esc(fmtStamp(y.generated_at)) +
+          (y.empty_topics && y.empty_topics.length ? " · nothing recent: " + esc(y.empty_topics.join(", ")) : "")) +
+        '<div class="k-body k-yt k-stagger">' + vids.map((v) => {
+          const ti = Math.max(0, tids.indexOf(v.topic)) % 6;
+          const d = new Date(v.published);
+          return '<div class="k-ytc"><img src="' + esc(v.thumb) + '" alt="" referrerpolicy="no-referrer" onerror="this.style.display=\'none\'" />' +
+            '<span class="k-yttopic t' + ti + '">' + esc(v.topic_name || v.topic) + "</span>" +
+            '<span class="k-ytage">' + esc(ytAge(v.published)) + "</span>" +
+            '<div class="k-ytinfo"><div class="k-yttitle clamp2">' + esc(v.title) + '</div><div class="k-ytmeta">' + esc(v.channel) +
+            (isNaN(d) ? "" : " · " + esc(d.toLocaleDateString("en-US", { timeZone: TZ, month: "short", day: "numeric" }))) + "</div></div></div>";
+        }).join("") + "</div>",
+    };
+  }
+
   /* ---------- personal photos (data/photos/manifest.json, managed from the dashboard Photos tab) ---------- */
   const PHOTO_MS = 14000;
   const PHOTO_OFFSET_KEY = "martin-kiosk-photo-offset";
@@ -471,7 +505,7 @@
   /* ---------- rotation ---------- */
   let slides = [], idx = -1, trans = 0, timer = null, cur = null;
   function buildSlides() {
-    slides = mixPhotos([overviewSlide()].concat(weatherSlide(), golfSlides(), calendarSlides(), vehicleSlides(), bitcoinSlide(), dealsSlide()));
+    slides = mixPhotos([overviewSlide()].concat(weatherSlide(), golfSlides(), calendarSlides(), vehicleSlides(), bitcoinSlide(), youtubeSlide(), dealsSlide()));
     if (HOLD) { const f = slides.filter((s) => s.key === HOLD); if (f.length) slides = f; }
     $("k-dots").innerHTML = slides.map(() => "<span></span>").join("");
     const stamps = [data.golf && data.golf.updated_at, data.vehicles && data.vehicles.updated_at, data.weather && data.weather.updated_at, data.calendar && data.calendar.generated_at].filter(Boolean).map((s) => new Date(s)).filter((d) => !isNaN(d));

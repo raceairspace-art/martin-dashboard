@@ -1,0 +1,197 @@
+{
+  "generated_at": "2026-12-08T20:35:56-08:00",
+  "max_age_days": 14,
+  "total": 12,
+  "topics": [
+    {
+      "id": "fpv-drones",
+      "name": "FPV drones",
+      "count": 2
+    },
+    {
+      "id": "bitcoin",
+      "name": "Bitcoin",
+      "count": 2
+    },
+    {
+      "id": "robotics",
+      "name": "Robotics",
+      "count": 2
+    },
+    {
+      "id": "maker-tech",
+      "name": "Maker & tech",
+      "count": 2
+    },
+    {
+      "id": "aviation",
+      "name": "Aviation & airshows",
+      "count": 2
+    },
+    {
+      "id": "motorcycles",
+      "name": "Motorcycles",
+      "count": 2
+    }
+  ],
+  "empty_topics": [],
+  "failed_channels": [],
+  "videos": [
+    {
+      "id": "gqSMNTKtZGg",
+      "topic": "fpv-drones",
+      "topic_name": "FPV drones",
+      "title": "Q&A Livestream - December 7, 2026",
+      "channel": "Joshua Bardwell",
+      "channel_id": "UCX3eufnI7A2I7IkKHZn8KSQ",
+      "published": "2026-12-08T03:05:00+00:00",
+      "views": 9595,
+      "url": "https://www.youtube.com/watch?v=gqSMNTKtZGg",
+      "thumb": "https://i.ytimg.com/vi/gqSMNTKtZGg/hqdefault.jpg",
+      "source": "channel"
+    },
+    {
+      "id": "vXAxJTpNADE",
+      "topic": "fpv-drones",
+      "topic_name": "FPV drones",
+      "title": "Upgrade Betaflight Safely! Any Version!",
+      "channel": "Joshua Bardwell",
+      "channel_id": "UCX3eufnI7A2I7IkKHZn8KSQ",
+      "published": "2026-12-07T14:00:17+00:00",
+      "views": 12019,
+      "url": "https://www.youtube.com/watch?v=vXAxJTpNADE",
+      "thumb": "https://i.ytimg.com/vi/vXAxJTpNADE/hqdefault.jpg",
+      "source": "channel"
+    },
+    {
+      "id": "7_ATIppKUjg",
+      "topic": "bitcoin",
+      "topic_name": "Bitcoin",
+      "title": "Bitcoin: The Whales Have Arrived",
+      "channel": "Bitcoin Magazine",
+      "channel_id": "UCtOV5M-T3GcsJAq8QKaf0lg",
+      "published": "2026-12-08T23:15:18+00:00",
+      "views": 24992,
+      "url": "https://www.youtube.com/watch?v=7_ATIppKUjg",
+      "thumb": "https://i.ytimg.com/vi/7_ATIppKUjg/hqdefault.jpg",
+      "source": "channel"
+    },
+    {
+      "id": "uYSCbw-mWVA",
+      "topic": "bitcoin",
+      "topic_name": "Bitcoin",
+      "title": "Bitcoin Gets NUKED To $41K And The AI Trade Is Imploding",
+      "channel": "BTC Sessions",
+      "channel_id": "UChzLnWVsl3puKQwc5PoO6Zg",
+      "published": "2026-12-04T23:13:30+00:00",
+      "views": 33389,
+      "url": "https://www.youtube.com/watch?v=uYSCbw-mWVA",
+      "thumb": "https://i.ytimg.com/vi/uYSCbw-mWVA/hqdefault.jpg",
+      "source": "channel"
+    },
+    {
+      "id": "N91GvDYCJqo",
+      "topic": "robotics",
+      "topic_name": "Robotics",
+      "title": "Stretch Celebrates 50 Million | Boston Dynamics",
+      "channel": "Boston Dynamics",
+      "channel_id": "UC7vVhkEfw4nOGp8TyDk7RcQ",
+      "published": "2026-12-02T15:00:20+00:00",
+      "views": 157101,
+      "url": "https://www.youtube.com/watch?v=N91GvDYCJqo",
+      "thumb": "https://i.ytimg.com/vi/N91GvDYCJqo/hqdefault.jpg",
+      "source": "channel"
+    },
+    {
+      "id": "QfGNLCojRvM",
+      "topic": "robotics",
+      "topic_name": "Robotics",
+      "title": "Unitree Embodied Avatar V3.0 Guardian",
+      "channel": "Unitree Robotics",
+      "channel_id": "UCsMbp4V8oxzHCMdOUP-3oWw",
+      "published": "2026-11-27T10:44:57+00:00",
+      "views": 4278823,
+      "url": "https://www.youtube.com/watch?v=QfGNLCojRvM",
+      "thumb": "https://i.ytimg.com/vi/QfGNLCojRvM/hqdefault.jpg",
+      "source": "channel"
+    },
+    {
+      "id": "Om5BiG1LgKI",
+      "topic": "maker-tech",
+      "topic_name": "Maker & tech",
+      "title": "I went back to my old job to tear down their new 3D printer",
+      "channel": "Stuff Made Here",
+      "channel_id": "UCj1VqrHhDte54oLgPG4xpuQ",
+      "published": "2026-12-08T22:10:59+00:00",
+      "views": 334948,
+      "url": "https://www.youtube.com/watch?v=Om5BiG1LgKI",
+      "thumb": "https://i.ytimg.com/vi/Om5BiG1LgKI/hqdefault.jpg",
+      "source": "channel"
+    },
+    {
+      "id": "4Y73OWDz3bc",
+      "topic": "maker-tech",
+      "topic_name": "Maker & tech",
+      "title": "Designing 140,000 3D-Printed Faces for Wildwood",
+      "channel": "Adam Savage’s Tested",
+      "channel_id": "UCiDJtJKMICpb9B1qf7qjEOA",
+      "published": "2026-12-08T16:00:07+00:00",
+      "views": 92113,
+      "url": "https://www.youtube.com/watch?v=4Y73OWDz3bc",
+      "thumb": "https://i.ytimg.com/vi/4Y73OWDz3bc/hqdefault.jpg",
+      "source": "channel"
+    },
+    {
+      "id": "OVp6jnRlhMU",
+      "topic": "aviation",
+      "topic_name": "Aviation & airshows",
+      "title": "NTSB Prelim PA-24 N7217P Grand Canyon AZ 15 Nov 2026",
+      "channel": "blancolirio",
+      "channel_id": "UCphqjYZxxzjNbONVmY-0J7Q",
+      "published": "2026-12-08T22:15:30+00:00",
+      "views": 98256,
+      "url": "https://www.youtube.com/watch?v=OVp6jnRlhMU",
+      "thumb": "https://i.ytimg.com/vi/OVp6jnRlhMU/hqdefault.jpg",
+      "source": "channel"
+    },
+    {
+      "id": "z-OFQ_Naiug",
+      "topic": "aviation",
+      "topic_name": "Aviation & airshows",
+      "title": "Time to end the Vmca Demo!",
+      "channel": "blancolirio",
+      "channel_id": "UCphqjYZxxzjNbONVmY-0J7Q",
+      "published": "2026-12-04T20:57:45+00:00",
+      "views": 534053,
+      "url": "https://www.youtube.com/watch?v=z-OFQ_Naiug",
+      "thumb": "https://i.ytimg.com/vi/z-OFQ_Naiug/hqdefault.jpg",
+      "source": "channel"
+    },
+    {
+      "id": "xQaYu9lBStU",
+      "topic": "motorcycles",
+      "topic_name": "Motorcycles",
+      "title": "The Samurai still exist... and I found them 🇯🇵 |S8, EP179",
+      "channel": "Itchy Boots",
+      "channel_id": "UCEIs9nkveW9WmYtsOcJBwTg",
+      "published": "2026-12-06T15:00:14+00:00",
+      "views": 1095310,
+      "url": "https://www.youtube.com/watch?v=xQaYu9lBStU",
+      "thumb": "https://i.ytimg.com/vi/xQaYu9lBStU/hqdefault.jpg",
+      "source": "channel"
+    },
+    {
+      "id": "e8pTFR1EL9o",
+      "topic": "motorcycles",
+      "topic_name": "Motorcycles",
+      "title": "How to Safely Remove a Helmet from an Unconscious Motorcyclist",
+      "channel": "FortNine",
+      "channel_id": "UCNSMdQtn1SuFzCZjfK2C7dQ",
+      "published": "2026-12-04T15:00:20+00:00",
+      "views": 321732,
+      "url": "https://www.youtube.com/watch?v=e8pTFR1EL9o",
+      "thumb": "https://i.ytimg.com/vi/e8pTFR1EL9o/hqdefault.jpg",
+      "source": "channel"
+    }
+  ]
+}
