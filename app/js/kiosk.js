@@ -8,6 +8,7 @@
      data/photos/manifest.json               (personal photo library; enabled photos are mixed between the slides above)
      data/youtube/videos.json                (recent YouTube uploads for the topics in data/youtube/topics.json; made by
                                               scripts/fetch_youtube.py at publish time; see YOUTUBE.md for the twice-daily Action)
+     News: ABC News (national) + NYT World RSS, fetched live by the browser each time the news slide opens (3-min cache)
      Bitcoin: CoinGecko / Coinbase + Bitcoin.com News RSS, fetched live (same sources as the Bitcoin tab)
    Files are re-fetched every 15 min (applied between cycles) and the page reloads every 6 h, so a daily
    publish reaches the TV automatically. Training and the paused EV/SUV car search are never read. */
@@ -20,7 +21,7 @@
   // Defensive: titles held back from public pages (ingest already removes them).
   const HELD_BACK = [/CES 2027 AI MeetUp/i, /Personal Agents/i];
   const params = new URLSearchParams(location.search);
-  const HOLD = params.get("slide"); // e.g. ?slide=weather or ?slide=youtube keeps one slide (setup/screenshots)
+  const HOLD = params.get("slide"); // e.g. ?slide=weather, ?slide=youtube or ?slide=news keeps one slide (setup/screenshots)
 
   const esc = (s) => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   const $ = (id) => document.getElementById(id);
@@ -446,6 +447,86 @@
     };
   }
 
+  /* ---------- general news headlines (public RSS fetched by THIS browser each time the slide opens; no bot, no server) ---------- */
+  // National: ABC News Top Stories (abcnews.com; the old abcnews.go.com address redirects without CORS headers). World: The New York Times World. Both send "access-control-allow-origin: *" and carry their
+  // own thumbnails in the feed (media:thumbnail / media:content), so nothing is looked up separately. Items without a feed image are skipped.
+  const NEWS_FEEDS = [
+    { id: "us", label: "National", source: "ABC News", url: "https://abcnews.com/abcnews/topstories" },
+    { id: "world", label: "World", source: "The New York Times", url: "https://rss.nytimes.com/services/xml/rss/nyt/World.xml" },
+  ];
+  const NEWS_CACHE_MS = 3 * 60 * 1000; // re-pull when the slide opens if the last pull is older than 3 minutes
+  const NEWS_MAX_AGE_MS = 3 * 864e5;
+  const news = { at: 0, items: {}, updated: 0, skipped: 0 };
+  function feedImage(it) {
+    const c = [];
+    ["media:thumbnail", "media:content"].forEach((tag) => Array.from(it.getElementsByTagName(tag)).forEach((n) => {
+      const u = n.getAttribute("url"), m = n.getAttribute("medium"), ty = n.getAttribute("type") || "";
+      if (u && /^https:\/\//.test(u) && (!m || m === "image") && (!ty || /^image\//.test(ty)) && !/\.(mp4|webm|m3u8)(\?|$)/i.test(u)) c.push({ u, w: Number(n.getAttribute("width")) || 0, h: Number(n.getAttribute("height")) || 0 });
+    }));
+    Array.from(it.getElementsByTagName("enclosure")).forEach((n) => { const u = n.getAttribute("url"); if (u && /^https:\/\//.test(u) && /^image\//.test(n.getAttribute("type") || "")) c.push({ u, w: 0, h: 0 }); });
+    if (!c.length) return null;
+    const fit = c.filter((x) => x.w >= 600 && x.w <= 1200); // big enough for a TV card, not an original
+    const pool = fit.length ? fit : c;
+    pool.sort((a, b) => Math.abs((a.w / (a.h || 1)) - 16 / 9) - Math.abs((b.w / (b.h || 1)) - 16 / 9) || b.w - a.w);
+    return pool[0].u;
+  }
+  async function pullNewsFeed(f) {
+    const xml = await getText(f.url, 9000);
+    const doc = new DOMParser().parseFromString(xml, "application/xml");
+    if (doc.getElementsByTagName("parsererror").length) throw new Error("bad feed");
+    const out = []; let skipped = 0; const seen = new Set();
+    Array.from(doc.getElementsByTagName("item")).forEach((it) => {
+      const t = ((it.getElementsByTagName("title")[0] || {}).textContent || "").replace(/\s+/g, " ").trim();
+      const link = ((it.getElementsByTagName("link")[0] || {}).textContent || "").trim();
+      const when = Date.parse(((it.getElementsByTagName("pubDate")[0] || {}).textContent || "").trim());
+      if (!t || !/^https:\/\//.test(link) || !isFinite(when) || Date.now() - when > NEWS_MAX_AGE_MS || seen.has(t)) return;
+      if (HELD_BACK.some((r) => r.test(t)) || /casino|gambl|sportsbook|betting|lottery|powerball/i.test(t)) return;
+      const img = feedImage(it);
+      if (!img) { skipped++; return; }
+      seen.add(t); out.push({ title: t, link, when, img, feed: f.id, source: f.source, label: f.label });
+    });
+    out.sort((a, b) => b.when - a.when);
+    return { items: out, skipped };
+  }
+  async function loadNews() {
+    if (Date.now() - news.at < NEWS_CACHE_MS) return;
+    news.at = Date.now();
+    const res = await Promise.allSettled(NEWS_FEEDS.map(pullNewsFeed));
+    let ok = false; news.skipped = 0;
+    res.forEach((r, i) => { if (r.status === "fulfilled") { news.items[NEWS_FEEDS[i].id] = r.value.items; news.skipped += r.value.skipped; ok = true; } }); // a failed pull keeps the last good items
+    if (ok) news.updated = Date.now();
+    else news.at = 0; // nothing loaded: try again next time the slide opens
+    const all = [].concat(news.items.us || [], news.items.world || []).slice(0, 14);
+    await preloadImgs(all.map((x) => x.img));
+  }
+  function newsAge(ms) {
+    const m = (Date.now() - ms) / 60000;
+    return m < 2 ? "Just now" : m < 60 ? Math.round(m) + " min ago" : m < 1440 ? Math.round(m / 60) + "h ago" : Math.round(m / 1440) + "d ago";
+  }
+  function newsSlide() {
+    return {
+      key: "news", section: "News · Headlines", ms: 26000, cls: "k-ytslide k-newsslide", prep: loadNews,
+      html: () => {
+        const us = (news.items.us || []).slice(), wd = (news.items.world || []).slice();
+        // 3 rows x 4 columns: two National then two World per row; if one feed is short, the other fills.
+        let n = Math.min(6, us.length), w = Math.min(6, wd.length);
+        if (n < 6 && wd.length > w) w = Math.min(wd.length, 12 - n);
+        if (w < 6 && us.length > n) n = Math.min(us.length, 12 - w);
+        const A = us.slice(0, n), B = wd.slice(0, w), cells = [];
+        if (A.length === 6 && B.length === 6) { for (let r = 0; r < 3; r++) [A[2 * r], A[2 * r + 1], B[2 * r], B[2 * r + 1]].forEach((x) => cells.push(x)); }
+        else cells.push.apply(cells, A.concat(B));
+        if (!cells.length) return empty("Headlines", "Couldn't reach the news feeds just now. They are tried again each time this slide opens.");
+        const srcs = NEWS_FEEDS.filter((f) => (news.items[f.id] || []).length).map((f) => f.source);
+        return head("Headlines <em>· national &amp; world</em>", esc(srcs.join(" · ")) + "<br>Pulled " + esc(new Date(news.updated).toLocaleTimeString("en-US", { timeZone: TZ, hour: "numeric", minute: "2-digit" })) + " PT as this slide opened") +
+          '<div class="k-body k-yt k-stagger">' + cells.map((x) =>
+            '<div class="k-ytc k-newsc"><img src="' + esc(x.img) + '" alt="" referrerpolicy="no-referrer" onerror="this.style.display=\'none\'" />' +
+            '<span class="k-yttopic ' + (x.feed === "us" ? "t5" : "t4") + '">' + esc(x.label) + "</span>" +
+            '<span class="k-ytage">' + esc(newsAge(x.when)) + "</span>" +
+            '<div class="k-ytinfo"><div class="k-yttitle clamp3">' + esc(x.title) + '</div><div class="k-ytmeta">' + esc(x.source) + "</div></div></div>").join("") + "</div>";
+      },
+    };
+  }
+
   /* ---------- personal photos (data/photos/manifest.json, managed from the dashboard Photos tab) ---------- */
   const PHOTO_MS = 14000;
   const PHOTO_OFFSET_KEY = "martin-kiosk-photo-offset";
@@ -505,7 +586,7 @@
   /* ---------- rotation ---------- */
   let slides = [], idx = -1, trans = 0, timer = null, cur = null;
   function buildSlides() {
-    slides = mixPhotos([overviewSlide()].concat(weatherSlide(), golfSlides(), calendarSlides(), vehicleSlides(), bitcoinSlide(), youtubeSlide(), dealsSlide()));
+    slides = mixPhotos([overviewSlide()].concat(weatherSlide(), golfSlides(), calendarSlides(), vehicleSlides(), bitcoinSlide(), youtubeSlide(), newsSlide(), dealsSlide()));
     if (HOLD) { const f = slides.filter((s) => s.key === HOLD); if (f.length) slides = f; }
     $("k-dots").innerHTML = slides.map(() => "<span></span>").join("");
     const stamps = [data.golf && data.golf.updated_at, data.vehicles && data.vehicles.updated_at, data.weather && data.weather.updated_at, data.calendar && data.calendar.generated_at].filter(Boolean).map((s) => new Date(s)).filter((d) => !isNaN(d));
