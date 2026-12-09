@@ -66,7 +66,7 @@
       '<form class="tp-add" autocomplete="off"><input name="tname" maxlength="40" placeholder="New topic, e.g. Paramotor" required /><input name="tsearch" maxlength="60" placeholder="Search words (optional)" /><button type="submit" class="ph-btn primary">+ Add topic</button></form>' +
       '<div class="ph-status' + (d ? " dirty" : "") + '">' + (d ? "Unpublished topic changes in this browser. They are also included in the Photos change set below." : "No local topic changes. This matches what the TV is set to show.") + (S.msg ? " " + esc(S.msg) : "") + "</div>" +
       (it.length ? '<div class="tp-list">' + list + "</div>" : '<p class="empty-state">No topics yet.</p>') +
-      '<p class="ph-foot">Published topics: <code>data/youtube/topics.json</code>. The slide shows about 12 of the newest uploads (last ' + esc((S.pub && S.pub.settings && S.pub.settings.max_age_days) || 21) + " days), split across the topics that are on. New topics use YouTube search for recent uploads; channels can be added when they are published.</p>";
+      '<p class="ph-foot">Published topics: <code>data/youtube/topics.json</code>. The slide shows about ' + esc((S.pub && S.pub.settings && S.pub.settings.total) || 9) + ' of the newest uploads (last ' + esc((S.pub && S.pub.settings && S.pub.settings.max_age_days) || 21) + " days), split across the topics that are on. New topics use YouTube search for recent uploads; channels can be added when they are published.</p>";
     S.msg = "";
   }
 
