@@ -37,3 +37,18 @@
 .tp-name .ph-badge { position: static; margin-left: 6px; vertical-align: middle; }
 .tp-src { font-size: 12px; color: #5b6573; margin-top: 3px; }
 .tp-actions { padding: 0; }
+
+/* Topic channels */
+.tp-add input.wide { min-width: 320px; flex: 1 1 320px; }
+.tp-help { font-size: 13px; color: #4a5361; line-height: 1.45; margin: 4px 0 10px; }
+.tp-chs { font-size: 13px; margin-top: 4px; line-height: 1.9; }
+.tp-lbl { color: #5b6573; font-weight: 600; }
+.tp-ch { display: inline-block; padding: 1px 9px; border-radius: 999px; background: #efe6d6; color: #2a2420; font-size: 12.5px; font-weight: 600; }
+.tp-ch.today { background: #a1262b; color: #fff; }
+.tp-ch.new { background: #fff7e0; border: 1px dashed #c88a1c; color: #4a3a12; }
+.tp-ch.bad { background: #f1d8d6; color: #7d1b20; }
+.tp-edit { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; max-width: 760px; }
+.tp-edit label { display: flex; flex-direction: column; font-size: 12px; color: #5b6573; gap: 2px; }
+.tp-edit input { font: inherit; font-size: 14px; padding: 7px 10px; border: 1px solid #b9bfc9; border-radius: 7px; }
+.tp-edit .ph-btn { align-self: flex-start; }
+.tp-main { flex: 1 1 420px; }

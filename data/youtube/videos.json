@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:44:33-08:00",
+  "generated_at": "2026-12-08T22:50:37-08:00",
   "max_age_days": 14,
   "total": 9,
   "topics": [
@@ -36,6 +36,318 @@
   ],
   "empty_topics": [],
   "failed_channels": [],
+  "unresolved_channels": [],
+  "today": "2026-12-08",
+  "channels": [
+    {
+      "topic": "fpv-drones",
+      "topic_name": "FPV drones",
+      "name": "Joshua Bardwell",
+      "id": "UCX3eufnI7A2I7IkKHZn8KSQ",
+      "resolved": true,
+      "feed_ok": true,
+      "latest_title": "Upgrade Betaflight Safely! Any Version!",
+      "latest_published": "2026-12-07T14:00:17+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=vXAxJTpNADE",
+      "new_today": false,
+      "today_count": 0
+    },
+    {
+      "topic": "fpv-drones",
+      "topic_name": "FPV drones",
+      "name": "Captain Drone",
+      "id": "UCKbNxgvT3mUtWWw6Sn4pHBQ",
+      "resolved": true,
+      "feed_ok": true,
+      "latest_title": "2017 Thailand",
+      "latest_published": "2023-09-17T20:36:56+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=08wrzujTCjk",
+      "new_today": false,
+      "today_count": 0
+    },
+    {
+      "topic": "fpv-drones",
+      "topic_name": "FPV drones",
+      "name": "Nurk FPV",
+      "id": "UCPCc4i_lIw-fW9oBXh6yTnw",
+      "resolved": true,
+      "feed_ok": true,
+      "latest_title": "never gets old chasing planes in dope spots.",
+      "latest_published": "2024-08-14T17:49:47+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=UpcXYAyWloA",
+      "new_today": false,
+      "today_count": 0
+    },
+    {
+      "topic": "fpv-drones",
+      "topic_name": "FPV drones",
+      "name": "Rotor Riot",
+      "id": "UCemG3VoNCmjP8ucHR2YY7hw",
+      "resolved": true,
+      "feed_ok": true,
+      "latest_title": "INSANE BLACK FRIDAY SALE!!!!",
+      "latest_published": "2026-11-27T04:00:10+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=Wbm-4sRK6aY",
+      "new_today": false,
+      "today_count": 0
+    },
+    {
+      "topic": "bitcoin",
+      "topic_name": "Bitcoin",
+      "name": "Bitcoin Magazine",
+      "id": "UCtOV5M-T3GcsJAq8QKaf0lg",
+      "resolved": true,
+      "feed_ok": true,
+      "latest_title": "Community Responds to Bitcoin Core Draft for Post-Quantum Upgrade | BMTV Dec. 8, 2026",
+      "latest_published": "2026-12-09T04:52:42+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=XtlKp0Bi8Z4",
+      "new_today": true,
+      "today_count": 8
+    },
+    {
+      "topic": "bitcoin",
+      "topic_name": "Bitcoin",
+      "name": "Natalie Brunell",
+      "id": "UCru3nlhzHrbgK21x0MdB_eg",
+      "resolved": true,
+      "feed_ok": true,
+      "latest_title": "Why Upgrading Bitcoin To Post-Quantum Could Take Years—Not Months",
+      "latest_published": "2026-12-08T13:44:39+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=S5VqGxoa-wo",
+      "new_today": true,
+      "today_count": 2
+    },
+    {
+      "topic": "bitcoin",
+      "topic_name": "Bitcoin",
+      "name": "BTC Sessions",
+      "id": "UChzLnWVsl3puKQwc5PoO6Zg",
+      "resolved": true,
+      "feed_ok": true,
+      "latest_title": "Britain Is Already In A Cold Civil War, And It's About To Turn Bloody | Peter McCormack",
+      "latest_published": "2026-12-08T16:00:28+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=-Z8pAqs7sVM",
+      "new_today": true,
+      "today_count": 1
+    },
+    {
+      "topic": "bitcoin",
+      "topic_name": "Bitcoin",
+      "name": "What Bitcoin Did",
+      "id": "UCzv873y61SOt_70zJStsPJg",
+      "resolved": true,
+      "feed_ok": true,
+      "latest_title": "at least with dog💩 I can fertilize my yard",
+      "latest_published": "2024-12-19T23:20:20+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=7V9errn_HFU",
+      "new_today": false,
+      "today_count": 0
+    },
+    {
+      "topic": "bitcoin",
+      "topic_name": "Bitcoin",
+      "name": "Simply Bitcoin",
+      "id": "UCB6Q0S1gUHXMe5-Jjx0_laQ",
+      "resolved": true,
+      "feed_ok": true,
+      "latest_title": "Bitcoin Exposes the Biggest Flaw in Finance",
+      "latest_published": "2026-12-09T00:30:30+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=fwMQc6J7j-U",
+      "new_today": true,
+      "today_count": 5
+    },
+    {
+      "topic": "robotics",
+      "topic_name": "Robotics",
+      "name": "Boston Dynamics",
+      "id": "UC7vVhkEfw4nOGp8TyDk7RcQ",
+      "resolved": true,
+      "feed_ok": true,
+      "latest_title": "Stretch Celebrates 50 Million | Boston Dynamics",
+      "latest_published": "2026-12-02T15:00:20+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=N91GvDYCJqo",
+      "new_today": false,
+      "today_count": 0
+    },
+    {
+      "topic": "robotics",
+      "topic_name": "Robotics",
+      "name": "James Bruton",
+      "id": "UCUbDcUPed50Y_7KmfCXKohA",
+      "resolved": true,
+      "feed_ok": true,
+      "latest_title": "AI learns to make Vacuum Cleaners battle",
+      "latest_published": "2026-11-23T16:32:38+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=e8ZC8TXbT-Y",
+      "new_today": false,
+      "today_count": 0
+    },
+    {
+      "topic": "robotics",
+      "topic_name": "Robotics",
+      "name": "Unitree Robotics",
+      "id": "UCsMbp4V8oxzHCMdOUP-3oWw",
+      "resolved": true,
+      "feed_ok": true,
+      "latest_title": "Unitree Embodied Avatar V3.0 Guardian",
+      "latest_published": "2026-11-27T10:44:57+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=QfGNLCojRvM",
+      "new_today": false,
+      "today_count": 0
+    },
+    {
+      "topic": "robotics",
+      "topic_name": "Robotics",
+      "name": "IEEE Spectrum",
+      "id": "UCFQDtftsHGzSh1-TReNT4lA",
+      "resolved": true,
+      "feed_ok": true,
+      "latest_title": "Autonomous Trucking is Here - Waabi",
+      "latest_published": "2026-12-04T20:54:56+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=2k-owo1MlME",
+      "new_today": false,
+      "today_count": 0
+    },
+    {
+      "topic": "maker-tech",
+      "topic_name": "Maker & tech",
+      "name": "Adam Savage's Tested",
+      "id": "UCiDJtJKMICpb9B1qf7qjEOA",
+      "resolved": true,
+      "feed_ok": true,
+      "latest_title": "Designing 140,000 3D-Printed Faces for Wildwood",
+      "latest_published": "2026-12-08T16:00:07+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=4Y73OWDz3bc",
+      "new_today": true,
+      "today_count": 1
+    },
+    {
+      "topic": "maker-tech",
+      "topic_name": "Maker & tech",
+      "name": "Mark Rober",
+      "id": "UCY1kMZp36IQSyNx_9h4mpCg",
+      "resolved": true,
+      "feed_ok": true,
+      "latest_title": "I Played Tug-of-War with a Shark... for Science",
+      "latest_published": "2026-12-04T17:07:10+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=JqVtNEQJQaY",
+      "new_today": false,
+      "today_count": 0
+    },
+    {
+      "topic": "maker-tech",
+      "topic_name": "Maker & tech",
+      "name": "Stuff Made Here",
+      "id": "UCj1VqrHhDte54oLgPG4xpuQ",
+      "resolved": true,
+      "feed_ok": true,
+      "latest_title": "I went back to my old job to tear down their new 3D printer",
+      "latest_published": "2026-12-08T22:10:59+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=Om5BiG1LgKI",
+      "new_today": true,
+      "today_count": 1
+    },
+    {
+      "topic": "aviation",
+      "topic_name": "Aviation & airshows",
+      "name": "blancolirio",
+      "id": "UCphqjYZxxzjNbONVmY-0J7Q",
+      "resolved": true,
+      "feed_ok": true,
+      "latest_title": "NTSB Prelim PA-24 N7217P Grand Canyon AZ 15 Nov 2026",
+      "latest_published": "2026-12-08T22:15:30+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=OVp6jnRlhMU",
+      "new_today": true,
+      "today_count": 1
+    },
+    {
+      "topic": "aviation",
+      "topic_name": "Aviation & airshows",
+      "name": "Mentour Pilot",
+      "id": "UCwpHKudUkP5tNgmMdexB3ow",
+      "resolved": true,
+      "feed_ok": true,
+      "latest_title": "The Search For MH370 is BACK ON!",
+      "latest_published": "2026-12-07T21:21:52+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=y1Wg-UhBo1s",
+      "new_today": false,
+      "today_count": 0
+    },
+    {
+      "topic": "aviation",
+      "topic_name": "Aviation & airshows",
+      "name": "AirshowStuff",
+      "id": "UCwVUG35D6FMcSravZys-WBQ",
+      "resolved": true,
+      "feed_ok": true,
+      "new_today": false
+    },
+    {
+      "topic": "aviation",
+      "topic_name": "Aviation & airshows",
+      "name": "DutchPilotGirl",
+      "id": "UCKUNiU0D2u3yxNZZxBqa6bQ",
+      "resolved": true,
+      "feed_ok": true,
+      "latest_title": "AIRBUS A321NEO STUNNING LANDING CAIRO EGYPT | Cockpit View | Airline Pilot Life",
+      "latest_published": "2026-11-22T14:00:08+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=5ZInqQm6Z-I",
+      "new_today": false,
+      "today_count": 0
+    },
+    {
+      "topic": "motorcycles",
+      "topic_name": "Motorcycles",
+      "name": "FortNine",
+      "id": "UCNSMdQtn1SuFzCZjfK2C7dQ",
+      "resolved": true,
+      "feed_ok": true,
+      "latest_title": "Restoring a Sunken Mini Boat: Episode 2",
+      "latest_published": "2026-12-06T15:00:37+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=3crounMMUEo",
+      "new_today": false,
+      "today_count": 0
+    },
+    {
+      "topic": "motorcycles",
+      "topic_name": "Motorcycles",
+      "name": "RevZilla",
+      "id": "UCLQZTXj_AnL7fDC8sLrTGMw",
+      "resolved": true,
+      "feed_ok": true,
+      "latest_title": "No complaints about this Ducati!",
+      "latest_published": "2026-12-07T23:00:18+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=cMMyFmqt1o4",
+      "new_today": false,
+      "today_count": 0
+    },
+    {
+      "topic": "motorcycles",
+      "topic_name": "Motorcycles",
+      "name": "Cycle World",
+      "id": "UCRYSnygAnAZApkVm-LwTOkg",
+      "resolved": true,
+      "feed_ok": true,
+      "latest_title": "The GREATEST RACES we ever saw!",
+      "latest_published": "2026-07-06T16:00:33+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=LsjvkWfJbFc",
+      "new_today": false,
+      "today_count": 0
+    },
+    {
+      "topic": "motorcycles",
+      "topic_name": "Motorcycles",
+      "name": "Itchy Boots",
+      "id": "UCEIs9nkveW9WmYtsOcJBwTg",
+      "resolved": true,
+      "feed_ok": true,
+      "latest_title": "The Samurai still exist... and I found them 🇯🇵 |S8, EP179",
+      "latest_published": "2026-12-06T15:00:14+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=xQaYu9lBStU",
+      "new_today": false,
+      "today_count": 0
+    }
+  ],
   "videos": [
     {
       "id": "vXAxJTpNADE",
@@ -48,7 +360,8 @@
       "views": 12178,
       "url": "https://www.youtube.com/watch?v=vXAxJTpNADE",
       "thumb": "https://i.ytimg.com/vi/vXAxJTpNADE/hqdefault.jpg",
-      "source": "channel"
+      "source": "channel",
+      "new_today": false
     },
     {
       "id": "wMtcOGlyc28",
@@ -61,7 +374,8 @@
       "views": 12502,
       "url": "https://www.youtube.com/watch?v=wMtcOGlyc28",
       "thumb": "https://i.ytimg.com/vi/wMtcOGlyc28/hqdefault.jpg",
-      "source": "channel"
+      "source": "channel",
+      "new_today": false
     },
     {
       "id": "XtlKp0Bi8Z4",
@@ -71,10 +385,11 @@
       "channel": "Bitcoin Magazine",
       "channel_id": "UCtOV5M-T3GcsJAq8QKaf0lg",
       "published": "2026-12-09T04:52:42+00:00",
-      "views": 5474,
+      "views": 5493,
       "url": "https://www.youtube.com/watch?v=XtlKp0Bi8Z4",
       "thumb": "https://i.ytimg.com/vi/XtlKp0Bi8Z4/hqdefault.jpg",
-      "source": "channel"
+      "source": "channel",
+      "new_today": true
     },
     {
       "id": "WiHtbHHN4KM",
@@ -87,7 +402,8 @@
       "views": 19692,
       "url": "https://www.youtube.com/watch?v=WiHtbHHN4KM",
       "thumb": "https://i.ytimg.com/vi/WiHtbHHN4KM/hqdefault.jpg",
-      "source": "channel"
+      "source": "channel",
+      "new_today": true
     },
     {
       "id": "uYSCbw-mWVA",
@@ -100,7 +416,8 @@
       "views": 33404,
       "url": "https://www.youtube.com/watch?v=uYSCbw-mWVA",
       "thumb": "https://i.ytimg.com/vi/uYSCbw-mWVA/hqdefault.jpg",
-      "source": "channel"
+      "source": "channel",
+      "new_today": false
     },
     {
       "id": "N91GvDYCJqo",
@@ -113,7 +430,8 @@
       "views": 157281,
       "url": "https://www.youtube.com/watch?v=N91GvDYCJqo",
       "thumb": "https://i.ytimg.com/vi/N91GvDYCJqo/hqdefault.jpg",
-      "source": "channel"
+      "source": "channel",
+      "new_today": false
     },
     {
       "id": "Om5BiG1LgKI",
@@ -123,10 +441,11 @@
       "channel": "Stuff Made Here",
       "channel_id": "UCj1VqrHhDte54oLgPG4xpuQ",
       "published": "2026-12-08T22:10:59+00:00",
-      "views": 431703,
+      "views": 438261,
       "url": "https://www.youtube.com/watch?v=Om5BiG1LgKI",
       "thumb": "https://i.ytimg.com/vi/Om5BiG1LgKI/hqdefault.jpg",
-      "source": "channel"
+      "source": "channel",
+      "new_today": true
     },
     {
       "id": "OVp6jnRlhMU",
@@ -136,10 +455,11 @@
       "channel": "blancolirio",
       "channel_id": "UCphqjYZxxzjNbONVmY-0J7Q",
       "published": "2026-12-08T22:15:30+00:00",
-      "views": 121157,
+      "views": 121755,
       "url": "https://www.youtube.com/watch?v=OVp6jnRlhMU",
       "thumb": "https://i.ytimg.com/vi/OVp6jnRlhMU/hqdefault.jpg",
-      "source": "channel"
+      "source": "channel",
+      "new_today": true
     },
     {
       "id": "xQaYu9lBStU",
@@ -149,10 +469,11 @@
       "channel": "Itchy Boots",
       "channel_id": "UCEIs9nkveW9WmYtsOcJBwTg",
       "published": "2026-12-06T15:00:14+00:00",
-      "views": 1100963,
+      "views": 1101318,
       "url": "https://www.youtube.com/watch?v=xQaYu9lBStU",
       "thumb": "https://i.ytimg.com/vi/xQaYu9lBStU/hqdefault.jpg",
-      "source": "channel"
+      "source": "channel",
+      "new_today": false
     }
   ]
 }

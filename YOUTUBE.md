@@ -30,3 +30,17 @@ On the dashboard, **Photos & Topics** (`#/photos`, also `#/photos-topics`): add 
     scripts/build_dist.sh                                  # fetches videos for the new list; then commit + publish
 
 Or just tell Grok Bot in chat which subjects to add or drop.
+
+## Channels per topic and "New today" (added 2026-12-08)
+- Each topic can name channels (a channel name, an @handle or a youtube.com channel link) next to its optional search words: on the
+  Photos & Topics tab use the "Channel names" box when adding a topic, or "Edit channels" on an existing topic.
+- A topic with channels is fetched from those channels' public RSS feeds **only** (no broad search). Search words are used only when
+  a topic has no channels.
+- Names/handles/links are resolved to YouTube channel ids by scripts/fetch_youtube.py when the list is built (a plain name must match a
+  channel title exactly; nothing is guessed). The resolved id is saved back into data/youtube/topics.json. Names that can't be found are
+  listed in videos.json "unresolved_channels" and shown on the tab as "not found on YouTube".
+- videos.json records for every channel its latest upload and whether it posted a new video today (America/Los_Angeles calendar day)
+  in "channels", plus new_today on each video. The TV slide marks today's videos with a red "New today" badge (worked out in the browser
+  so it stays right as the day changes) and says how many channels posted today.
+- Applying edits: the exported topic list/change set carries "channels" per topic; apply with  python3 scripts/photos.py apply FILE
+  (channels without an id are resolved at the next build), then build + publish.

@@ -98,6 +98,23 @@ def cmd_edit(a):
 
 TOPICS = ROOT / "data" / "youtube" / "topics.json"
 
+def clean_channels(new, old):
+    """Channels exported from the tab: [{name, id?, ref?, any?}]. Keep ids/flags of known channels; entries without an id are
+    looked up on YouTube by scripts/fetch_youtube.py at the next build (typed names, @handles or channel links)."""
+    byid = {c.get("id"): c for c in old if c.get("id")}
+    byname = {str(c.get("name", "")).lower(): c for c in old}
+    out = []
+    for c in new:
+        if isinstance(c, str): c = {"name": c}
+        name = str(c.get("name") or c.get("ref") or "").strip()
+        if not name: continue
+        k = byid.get(c.get("id")) or byname.get(name.lower())
+        if k: out.append(dict(k)); continue
+        e = {"name": name}
+        if c.get("id"): e["id"] = c["id"]
+        out.append(e)
+    return out
+
 def apply_topics(new):
     """Replace the topic list with the exported one; keep channels/search of known ids unless the export sets them."""
     doc = json.loads(TOPICS.read_text()) if TOPICS.is_file() else {"version": 1, "settings": {"total": 12, "max_age_days": 21}, "topics": []}
@@ -111,13 +128,14 @@ def apply_topics(new):
         base = dict(old.get(tid, {}))
         base.update({"id": tid, "name": name, "enabled": t.get("enabled", True) is not False,
                      "search": str(t.get("search") or base.get("search") or name).strip(),
-                     "channels": t.get("channels") if t.get("channels") else base.get("channels", [])})
+                     "channels": clean_channels(t["channels"], base.get("channels", [])) if isinstance(t.get("channels"), list) else base.get("channels", [])})
         out.append(base)
     doc["topics"] = out
     doc["updated_at"] = datetime.now(timezone.utc).astimezone().isoformat(timespec="seconds")
     TOPICS.parent.mkdir(parents=True, exist_ok=True)
     TOPICS.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n")
-    print("topics:", ", ".join(("" if t["enabled"] else "(off) ") + t["name"] for t in out))
+    print("topics:", ", ".join(("" if t["enabled"] else "(off) ") + t["name"] + (" [" + ", ".join(c["name"] for c in t["channels"]) + "]" if t["channels"] else "") for t in out))
+    print("channel names without an id are looked up on the next build (scripts/fetch_youtube.py)")
 
 def cmd_apply(a):
     ch = json.loads(Path(a.changes).read_text())
@@ -144,7 +162,7 @@ def cmd_apply(a):
 def cmd_topics(a):
     doc = json.loads(TOPICS.read_text()) if TOPICS.is_file() else {"topics": []}
     for t in doc.get("topics", []):
-        print("on " if t.get("enabled", True) else "off", t["id"], "|", t["name"], "| search:", t.get("search"), "|", len(t.get("channels") or []), "channels")
+        print("on " if t.get("enabled", True) else "off", t["id"], "|", t["name"], "| search:", t.get("search"), "|", ", ".join(c["name"] + ("" if c.get("id") else " (unresolved)") for c in t.get("channels") or []) or "no channels")
 
 def cmd_list(a):
     for p in load()["photos"]:

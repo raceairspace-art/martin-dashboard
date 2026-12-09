@@ -198,3 +198,9 @@ body{font-family:var(--sans);color:var(--ink);-webkit-font-smoothing:antialiased
 .clamp3{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .k-newsc .k-yttitle{font-size:30px;line-height:1.14}
 .k-newsc::after{background:linear-gradient(180deg,rgba(20,16,14,0) 15%,rgba(20,16,14,.65) 42%,rgba(20,16,14,.96) 100%)}
+
+/* YouTube: "New today" mark (red, same size as the age badge) + long topic names stay on one line */
+.k-ytage.today{background:var(--red);color:#fff;font-size:23px;box-shadow:0 0 0 2px #fff,0 2px 8px rgba(0,0,0,.45)}
+.k-yttopic{max-width:50%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.k-ytslide .k-yttopic{font-size:21px;letter-spacing:.4px;padding:6px 14px;max-width:58%}
+.k-ytage.today{font-size:22px;padding:6px 12px}
