@@ -1,6 +1,6 @@
-# Photo library (TV kiosk + Photos & Topics tab)
+# Photo library (TV kiosk + Photos & Channels tab)
 
-Personal photos shown between the TV slides (`kiosk.html`) and managed on the **Photos & Topics** tab (`#/photos`, alias `#/photos-topics`; renamed from Photos on 2026-12-08). The same tab manages the YouTube topics for the kiosk's "New on YouTube" slide; see `YOUTUBE.md`.
+Personal photos shown between the TV slides (`kiosk.html`) and managed on the **Photos & Channels** tab (`#/photos`, alias `#/photos-channels`; renamed from Photos on 2026-12-08). The same tab manages the YouTube channel list for the kiosk's "New on YouTube" slide; see `YOUTUBE.md`.
 The site is static and **public** (GitHub Pages): anything in `data/photos/` is world-readable.
 
 ## Paths
@@ -23,7 +23,7 @@ Manifest entry: `{id, file, thumb, w, h, bytes, enabled, caption, added}`. `enab
 
 ## Hide / remove / reorder
 - `python3 scripts/photos.py hide ID...` / `show ID...` (kept in library, toggles TV) / `remove ID...` (deletes files + entry).
-- Order = order of `photos` in the manifest. The Photos tab exports a change set (`changes.json` + any added photos in `added/`); apply it with `python3 scripts/photos.py add <unzipped>/added` then `python3 scripts/photos.py apply <unzipped>/changes.json`, then rebuild and publish as in step 4. If changes.json has a `topics` list, `apply` also replaces `data/youtube/topics.json` with it (channels of existing topics are kept).
+- Order = order of `photos` in the manifest. The Photos tab exports a change set (`changes.json` + any added photos in `added/`); apply it with `python3 scripts/photos.py add <unzipped>/added` then `python3 scripts/photos.py apply <unzipped>/changes.json`, then rebuild and publish as in step 4. If changes.json has a `channels` list, `apply` also replaces `data/youtube/channels.json` with it.
 
 ## What the Photos tab can and cannot do
 - It reads the published manifest. Hide / show / remove / reorder and "Add photos" from a device are stored **only in that browser** (localStorage + IndexedDB). Nothing is written to the repo and there is no token on the site.

@@ -1,6 +1,6 @@
 name: Refresh YouTube kiosk list
-# Twice a day: re-reads the PUBLISHED topic list (gh-pages data/youtube/topics.json), fetches recent uploads from public
-# YouTube channel RSS / search with scripts/fetch_youtube.py (no API key), and commits only data/youtube/videos.json to
+# Twice a day: re-reads the PUBLISHED channel list (gh-pages data/youtube/channels.json), fetches recent uploads from public
+# YouTube channel RSS feeds with scripts/fetch_youtube.py (no API key), and commits only data/youtube/videos.json to
 # gh-pages. Runs on GitHub's free Actions minutes for public repos; no Grok Bot usage. The TV re-reads the file every 15 min.
 on:
   schedule:
@@ -27,7 +27,7 @@ jobs:
           path: site
       - name: Fetch recent uploads
         env:
-          YOUTUBE_TOPICS: site/data/youtube/topics.json
+          YOUTUBE_CHANNELS: site/data/youtube/channels.json
           YOUTUBE_OUT: site/data/youtube/videos.json
         run: python3 src/scripts/fetch_youtube.py
       - name: Commit videos.json to gh-pages

@@ -25,7 +25,7 @@
 .ph-actions button.danger { color: #a1262b; border-color: #e0b3b5; }
 .ph-foot { font-size: 12px; color: #5b6573; margin-top: 18px; }
 
-/* Photos & Topics: YouTube topics section */
+/* Photos & Channels: YouTube channels section */
 .pt-h3 { font-size: 18px; margin: 22px 0 10px; padding-bottom: 6px; border-bottom: 2px solid #c58a3e; }
 .tp-add { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 10px; }
 .tp-add input { font: inherit; font-size: 14px; padding: 7px 10px; border: 1px solid #b9bfc9; border-radius: 7px; min-width: 220px; }
@@ -52,3 +52,5 @@
 .tp-edit input { font: inherit; font-size: 14px; padding: 7px 10px; border: 1px solid #b9bfc9; border-radius: 7px; }
 .tp-edit .ph-btn { align-self: flex-start; }
 .tp-main { flex: 1 1 420px; }
+.tp-lv { color: #1f4e8c; font-weight: 600; text-decoration: none; } .tp-lv:hover { text-decoration: underline; }
+.tp-sub { color: #5b6573; font-size: 12.5px; }

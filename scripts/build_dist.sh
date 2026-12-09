@@ -311,8 +311,8 @@ else
   echo "==> No data/photos/manifest.json (empty photo library)"
 fi
 
-# YouTube "New on YouTube" kiosk slide: data/youtube/topics.json (edited on the Photos & Topics tab) ->
-# data/youtube/videos.json via public channel RSS / search (no API key). Non-fatal: on failure the last file is kept.
+# YouTube "New on YouTube" kiosk slide: data/youtube/channels.json (edited on the Photos & Channels tab) ->
+# data/youtube/videos.json via the public channel RSS feeds (no API key, no topic search). Non-fatal: on failure the last file is kept.
 # YOUTUBE_NO_FETCH=1 skips the fetch. The GitHub Action staged in scripts/ci/youtube-refresh.yml (once installed as
 # .github/workflows/youtube-refresh.yml) refreshes the published videos.json on gh-pages twice a day.
 python3 "$ROOT/scripts/fetch_youtube.py" || echo "WARNING: YouTube step failed; using last data"

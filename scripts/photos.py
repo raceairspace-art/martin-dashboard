@@ -5,9 +5,9 @@ Library: data/photos/manifest.json + data/photos/img/ (display, long edge <= 192
 Originals are NEVER stored in the repo (keep them in /workspace/martin-photo-originals/).
 
   scripts/photos.py add  PATH [PATH...] [--caption TEXT]   optimize image files/folders and add to manifest
-  scripts/photos.py apply CHANGES.json                      apply a change set exported from the Photos & Topics tab
-                                                            (photo edits and/or "topics": the new YouTube topic list)
-  scripts/photos.py topics                                  print the YouTube topics (data/youtube/topics.json)
+  scripts/photos.py apply CHANGES.json                      apply a change set exported from the Photos & Channels tab
+                                                            (photo edits and/or "channels": the new YouTube channel list)
+  scripts/photos.py channels                                print the YouTube channel list (data/youtube/channels.json)
   scripts/photos.py hide|show|remove ID [ID...]             edit the library by id
   scripts/photos.py list                                    print the library
 
@@ -96,51 +96,34 @@ def cmd_edit(a):
             if p["id"] in ids: p["enabled"] = a.cmd == "show"
     save(m)
 
-TOPICS = ROOT / "data" / "youtube" / "topics.json"
+CHANNELS = ROOT / "data" / "youtube" / "channels.json"
 
-def clean_channels(new, old):
-    """Channels exported from the tab: [{name, id?, ref?, any?}]. Keep ids/flags of known channels; entries without an id are
-    looked up on YouTube by scripts/fetch_youtube.py at the next build (typed names, @handles or channel links)."""
-    byid = {c.get("id"): c for c in old if c.get("id")}
-    byname = {str(c.get("name", "")).lower(): c for c in old}
-    out = []
+def apply_channels(new):
+    """Replace the YouTube channel list with the exported one (full list). Known channels keep their ids; entries without an id
+    (a typed name, @handle or channel link) are looked up on YouTube by scripts/fetch_youtube.py at the next build."""
+    doc = json.loads(CHANNELS.read_text()) if CHANNELS.is_file() else {"version": 2, "settings": {"total": 9, "max_age_days": 14}, "channels": []}
+    byid = {c.get("id"): c for c in doc.get("channels", []) if c.get("id")}
+    byname = {str(c.get("name", "")).lower(): c for c in doc.get("channels", [])}
+    out, seen = [], set()
     for c in new:
         if isinstance(c, str): c = {"name": c}
         name = str(c.get("name") or c.get("ref") or "").strip()
         if not name: continue
         k = byid.get(c.get("id")) or byname.get(name.lower())
-        if k: out.append(dict(k)); continue
-        e = {"name": name}
-        if c.get("id"): e["id"] = c["id"]
-        out.append(e)
-    return out
-
-def apply_topics(new):
-    """Replace the topic list with the exported one; keep channels/search of known ids unless the export sets them."""
-    doc = json.loads(TOPICS.read_text()) if TOPICS.is_file() else {"version": 1, "settings": {"total": 12, "max_age_days": 21}, "topics": []}
-    old = {t["id"]: t for t in doc.get("topics", [])}
-    out = []
-    for t in new:
-        name = str(t.get("name") or "").strip()
-        if not name:
-            continue
-        tid = str(t.get("id") or name).strip()
-        base = dict(old.get(tid, {}))
-        base.update({"id": tid, "name": name, "enabled": t.get("enabled", True) is not False,
-                     "search": str(t.get("search") or base.get("search") or name).strip(),
-                     "channels": clean_channels(t["channels"], base.get("channels", [])) if isinstance(t.get("channels"), list) else base.get("channels", [])})
-        out.append(base)
-    doc["topics"] = out
+        e = {"name": k["name"], "id": k["id"]} if k and k.get("id") else ({"name": name, "id": c["id"]} if c.get("id") else {"name": name})
+        key = e.get("id") or e["name"].lower()
+        if key in seen: continue
+        seen.add(key); out.append(e)
+    doc["channels"] = out
     doc["updated_at"] = datetime.now(timezone.utc).astimezone().isoformat(timespec="seconds")
-    TOPICS.parent.mkdir(parents=True, exist_ok=True)
-    TOPICS.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n")
-    print("topics:", ", ".join(("" if t["enabled"] else "(off) ") + t["name"] + (" [" + ", ".join(c["name"] for c in t["channels"]) + "]" if t["channels"] else "") for t in out))
-    print("channel names without an id are looked up on the next build (scripts/fetch_youtube.py)")
+    CHANNELS.parent.mkdir(parents=True, exist_ok=True)
+    CHANNELS.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n")
+    print("channels (%d): %s" % (len(out), ", ".join(c["name"] + ("" if c.get("id") else " (to be looked up)") for c in out)))
 
 def cmd_apply(a):
     ch = json.loads(Path(a.changes).read_text())
-    if isinstance(ch.get("topics"), list):
-        apply_topics(ch["topics"])
+    if isinstance(ch.get("channels"), list):
+        apply_channels(ch["channels"])
     if not any(k in ch for k in ("hide", "show", "remove", "order", "add", "captions")):
         return
     m = load()
@@ -159,10 +142,10 @@ def cmd_apply(a):
     save(m)
     print("applied; added files (ch['add']) must be run through 'add':", ", ".join(x.get("file", "?") for x in ch.get("add", [])) or "none")
 
-def cmd_topics(a):
-    doc = json.loads(TOPICS.read_text()) if TOPICS.is_file() else {"topics": []}
-    for t in doc.get("topics", []):
-        print("on " if t.get("enabled", True) else "off", t["id"], "|", t["name"], "| search:", t.get("search"), "|", ", ".join(c["name"] + ("" if c.get("id") else " (unresolved)") for c in t.get("channels") or []) or "no channels")
+def cmd_channels(a):
+    doc = json.loads(CHANNELS.read_text()) if CHANNELS.is_file() else {"channels": []}
+    for c in doc.get("channels", []):
+        print(c.get("id") or "(to be looked up)", "|", c["name"])
 
 def cmd_list(a):
     for p in load()["photos"]:
@@ -175,5 +158,5 @@ s = sub.add_parser("apply"); s.add_argument("changes"); s.set_defaults(fn=cmd_ap
 for c in ("hide", "show", "remove"):
     s = sub.add_parser(c); s.add_argument("ids", nargs="+"); s.set_defaults(fn=cmd_edit)
 s = sub.add_parser("list"); s.set_defaults(fn=cmd_list)
-s = sub.add_parser("topics"); s.set_defaults(fn=cmd_topics)
+s = sub.add_parser("channels"); s.set_defaults(fn=cmd_channels)
 a = ap.parse_args(); a.fn(a)
