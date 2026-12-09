@@ -63,7 +63,7 @@
       '<div class="ph-bar"><div class="ph-count"><b>' + onTv + "</b> topic" + (onTv === 1 ? "" : "s") + " on the TV’s “New on YouTube” slide" +
       (S.vids && S.vids.generated_at ? " · list updated " + esc(new Date(S.vids.generated_at).toLocaleString("en-US", { timeZone: "America/Los_Angeles", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })) + " PT" : "") + "</div>" +
       '<div class="ph-bar-actions"><button type="button" class="ph-btn" data-tb="copy"' + (d ? "" : " disabled") + '>Copy topic list</button><button type="button" class="ph-btn" data-tb="json"' + (d ? "" : " disabled") + '>Download topics.json</button><button type="button" class="ph-btn quiet" data-tb="reset"' + (d ? "" : " disabled") + ">Discard topic changes</button></div></div>" +
-      '<form class="tp-add" autocomplete="off"><input name="name" maxlength="40" placeholder="New topic, e.g. Paramotor" required /><input name="search" maxlength="60" placeholder="Search words (optional)" /><button type="submit" class="ph-btn primary">+ Add topic</button></form>' +
+      '<form class="tp-add" autocomplete="off"><input name="tname" maxlength="40" placeholder="New topic, e.g. Paramotor" required /><input name="tsearch" maxlength="60" placeholder="Search words (optional)" /><button type="submit" class="ph-btn primary">+ Add topic</button></form>' +
       '<div class="ph-status' + (d ? " dirty" : "") + '">' + (d ? "Unpublished topic changes in this browser. They are also included in the Photos change set below." : "No local topic changes. This matches what the TV is set to show.") + (S.msg ? " " + esc(S.msg) : "") + "</div>" +
       (it.length ? '<div class="tp-list">' + list + "</div>" : '<p class="empty-state">No topics yet.</p>') +
       '<p class="ph-foot">Published topics: <code>data/youtube/topics.json</code>. The slide shows about 12 of the newest uploads (last ' + esc((S.pub && S.pub.settings && S.pub.settings.max_age_days) || 21) + " days), split across the topics that are on. New topics use YouTube search for recent uploads; channels can be added when they are published.</p>";
@@ -76,7 +76,7 @@
       root.dataset.bound = "1";
       root.addEventListener("submit", (e) => {
         e.preventDefault();
-        const f = e.target, name = f.name.value.trim().replace(/\s+/g, " "), search = f.search.value.trim();
+        const f = e.target, name = f.elements.tname.value.trim().replace(/\s+/g, " "), search = f.elements.tsearch.value.trim();
         if (!name) return;
         const ids = rows().map((x) => x.id); let id = slug(name), k = 2; while (ids.indexOf(id) >= 0) id = slug(name) + "-" + k++;
         S.local.added.push({ id, name, search: search || name }); saveLocal(); S.msg = "“" + name + "” added in this browser."; changed();
