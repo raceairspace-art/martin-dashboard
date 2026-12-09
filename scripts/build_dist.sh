@@ -30,6 +30,8 @@ mkdir -p "$DIST/data/marketplace" \
 
 echo "==> Copying app shell"
 cp "$ROOT/app/index.html" "$DIST/index.html"
+# TV home display (kiosk.html): reads the same data/*.json files as the tabs; no kiosk dataset.
+[[ -f "$ROOT/app/kiosk.html" ]] && cp "$ROOT/app/kiosk.html" "$DIST/kiosk.html"
 cp -R "$ROOT/app/css/." "$DIST/css/"
 cp -R "$ROOT/app/js/." "$DIST/js/"
 
@@ -323,6 +325,9 @@ s = re.sub(r'\b(href|src)="((?:css|js|modules)/[^"?#]+\.(?:css|js))"', ver, s)
 s = s.replace("</title>", f'</title>\n  <meta name="martin-build" content="{build}" />', 1)
 s = s.replace("  <script src=", f'  <script>window.MARTIN_BUILD = "{build}";</script>\n  <script src=', 1)
 idx.write_text(s)
+kio = dist / "kiosk.html"
+if kio.is_file():
+    kio.write_text(re.sub(r'\b(href|src)="((?:css|js|modules)/[^"?#]+\.(?:css|js))"', ver, kio.read_text()))
 print(f"==> Build {build}: versioned {n} asset tag(s); data fetches use ?v={build}")
 PY
 
