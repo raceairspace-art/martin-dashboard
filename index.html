@@ -7,8 +7,8 @@
   <meta http-equiv="Pragma" content="no-cache" />
   <meta http-equiv="Expires" content="0" />
   <title>Martin Dashboard</title>
-  <meta name="martin-build" content="b52d9d75818b" />
-  <link rel="stylesheet" href="css/styles.css?v=05b27ba81e" />
+  <meta name="martin-build" content="3c1d2e7931de" />
+  <link rel="stylesheet" href="css/styles.css?v=93faa9286c" />
 </head>
 <body>
   <header class="app-header">
@@ -16,6 +16,7 @@
     <nav aria-label="Primary">
       <a href="#/" data-route="/">Home</a>
       <a href="#/marketplace" data-route="/marketplace">Marketplace</a>
+      <a href="#/marketplace-vehicles" data-route="/marketplace-vehicles">Marketplace Vehicles</a>
       <a href="#/training" data-route="/training">Training</a>
       <a href="#/calendar" data-route="/calendar">Calendar</a>
       <a href="#/black-friday" data-route="/black-friday" class="nav-bf">Black Friday</a>
@@ -85,6 +86,15 @@
       <div id="marketplace-module-body">Loading…</div>
     </section>
 
+    <section id="view-marketplace-vehicles" class="view-panel hidden">
+      <div class="view-header">
+        <h2>Marketplace Vehicles</h2>
+        <a class="back-home" href="#/">← Home</a>
+      </div>
+      <p class="lead">Vehicle flips from Maggie: buy-to-resell hunt, all flip values are her estimates. Separate from the old EV/SUV car search, which stays paused (notice is on the Marketplace tab).</p>
+      <div id="marketplace-vehicles-body">Loading…</div>
+    </section>
+
     <section id="view-training" class="view-panel hidden">
       <div class="view-header">
         <h2>Systems Training</h2>
@@ -119,13 +129,13 @@
     </section>
   </main>
 
-  <script>window.MARTIN_BUILD = "b52d9d75818b";</script>
+  <script>window.MARTIN_BUILD = "3c1d2e7931de";</script>
   <script src="js/data.js?v=ee2e950986"></script>
   <script src="modules/marketplace/golf.js?v=36cfa2eb93"></script>
   <script src="modules/marketplace/golf-companions.js?v=590050fa07"></script>
   <script src="modules/marketplace/vehicle-flips.js?v=55a3c1e788"></script>
   <script src="modules/marketplace/home.js?v=e77bfdbf7c"></script>
-  <script src="modules/marketplace/module.js?v=181c6b36ff"></script>
+  <script src="modules/marketplace/module.js?v=77c357e4e2"></script>
   <script src="modules/marketplace/searches.js?v=0b86e8dff7"></script>
   <script src="modules/training/home.js?v=45a7557573"></script>
   <script src="modules/training/module.js?v=cf3b967ce2"></script>
@@ -133,6 +143,6 @@
   <script src="modules/calendar/module.js?v=b6aa0b13a3"></script>
   <script src="modules/black-friday/module.js?v=b3ba62541b"></script>
   <script src="modules/weather/module.js?v=cbf6c5aa90"></script>
-  <script src="js/app.js?v=29863f88d3"></script>
+  <script src="js/app.js?v=4cc0c668a8"></script>
 </body>
 </html>

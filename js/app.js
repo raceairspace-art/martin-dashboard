@@ -19,7 +19,7 @@
   }
 
   function showView(id) {
-    ["view-home", "view-marketplace", "view-training", "view-calendar", "view-black-friday", "view-weather"].forEach((vid) => {
+    ["view-home", "view-marketplace", "view-marketplace-vehicles", "view-training", "view-calendar", "view-black-friday", "view-weather"].forEach((vid) => {
       const el = document.getElementById(vid);
       if (el) el.classList.toggle("hidden", vid !== id);
     });
@@ -136,6 +136,17 @@
     if (root === "marketplace") {
       showView("view-marketplace");
       if (cache && globalThis.MarketplaceModule) MarketplaceModule.render(cache, route);
+      updateFreshness(cache || {});
+      return;
+    }
+    if (root === "marketplace-vehicles") {
+      showView("view-marketplace-vehicles");
+      const body = document.getElementById("marketplace-vehicles-body");
+      if (body && cache) {
+        body.innerHTML = globalThis.MarketplaceVehicles
+          ? MarketplaceVehicles.renderSection(cache) || `<p class="empty-state">Vehicle flip data not available.</p>`
+          : "";
+      }
       updateFreshness(cache || {});
       return;
     }
