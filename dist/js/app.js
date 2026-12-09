@@ -19,7 +19,7 @@
   }
 
   function showView(id) {
-    ["view-home", "view-marketplace", "view-marketplace-vehicles", "view-training", "view-calendar", "view-black-friday", "view-weather"].forEach((vid) => {
+    ["view-home", "view-marketplace", "view-marketplace-vehicles", "view-training", "view-calendar", "view-black-friday", "view-weather", "view-bitcoin"].forEach((vid) => {
       const el = document.getElementById(vid);
       if (el) el.classList.toggle("hidden", vid !== id);
     });
@@ -174,11 +174,22 @@
       updateFreshness(cache || {});
       return;
     }
+    if (root === "bitcoin") {
+      showView("view-bitcoin");
+      if (globalThis.BitcoinModule) BitcoinModule.render(document.getElementById("bitcoin-module-body"));
+      return;
+    }
     showView("view-home");
     renderHome();
   }
 
+  let bitcoinEarly = false;
   async function boot() {
+    // Bitcoin tab needs no baked data: render it right away instead of waiting for loadAll().
+    if ((parseRoute().parts[0] || "") === "bitcoin") {
+      bitcoinEarly = true;
+      renderRoute();
+    }
     try {
       cache = await MartinData.loadAll();
     } catch (err) {
@@ -191,6 +202,7 @@
       if (t) t.innerHTML = `<p class="empty-state">Data load failed.</p>`;
       return;
     }
+    if (bitcoinEarly && (parseRoute().parts[0] || "") === "bitcoin") { updateFreshness(cache); return; }
     renderRoute();
   }
 

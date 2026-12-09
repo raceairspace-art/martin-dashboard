@@ -8,6 +8,7 @@
   <meta http-equiv="Expires" content="0" />
   <title>Martin Dashboard</title>
   <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/bitcoin.css" />
 </head>
 <body>
   <header class="app-header">
@@ -20,6 +21,7 @@
       <a href="#/calendar" data-route="/calendar">Calendar</a>
       <a href="#/black-friday" data-route="/black-friday" class="nav-bf">Black Friday</a>
       <a href="#/weather" data-route="/weather" class="nav-wx">Weather</a>
+      <a href="#/bitcoin" data-route="/bitcoin" class="nav-btc">Bitcoin</a>
     </nav>
     <div class="meta-updated" id="global-updated">Loading…</div>
   </header>
@@ -126,6 +128,14 @@
       </div>
       <div id="weather-module-body">Loading…</div>
     </section>
+    <section id="view-bitcoin" class="view-panel btc-view hidden">
+      <div class="view-header">
+        <h2><span>&#x20BF;</span> Bitcoin</h2>
+        <a class="back-home" href="#/">← Home</a>
+      </div>
+      <p class="lead">Live price, charts, and news, fetched fresh in your browser every time you open this tab. Not financial advice.</p>
+      <div id="bitcoin-module-body">Loading…</div>
+    </section>
   </main>
 
   <script src="js/data.js"></script>
@@ -141,6 +151,7 @@
   <script src="modules/calendar/module.js"></script>
   <script src="modules/black-friday/module.js"></script>
   <script src="modules/weather/module.js"></script>
+  <script src="modules/bitcoin/module.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>
