@@ -167,3 +167,13 @@ body{font-family:var(--sans);color:var(--ink);-webkit-font-smoothing:antialiased
 .k-dots span{width:14px;height:14px;border-radius:50%;background:rgba(28,26,25,.35)}
 .k-dots span.on{background:var(--red);box-shadow:0 0 0 3px rgba(255,255,255,.6)}
 .k-upd{font:600 19px var(--sans);color:#3b2810;white-space:nowrap}
+
+/* personal photo slides: full photo (contain, never cropped) on a blurred copy of itself, framed like a print */
+.k-slide.k-photoslide{padding:0;align-items:center;justify-content:center;overflow:hidden;background:var(--wall)}
+.k-pbg{position:absolute;inset:-60px;background-size:cover;background-position:center;filter:blur(46px) saturate(1.05);transform:scale(1.08)}
+.k-pshade{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(220,200,166,.15),rgba(58,40,18,.5))}
+.k-pframe{position:relative;border:12px solid var(--trim);border-radius:6px;box-sizing:content-box;background:var(--char);
+  box-shadow:0 22px 60px rgba(30,18,6,.55),0 0 0 2px rgba(156,101,38,.9);animation:kPhotoDrift 16s ease-in-out both}
+.k-pframe img{display:block;width:100%;height:100%;object-fit:contain}
+.k-pcap{position:absolute;left:0;right:0;bottom:0;padding:18px 28px;font:500 30px var(--serif);color:var(--cream);background:linear-gradient(0deg,rgba(20,14,8,.75),transparent)}
+@keyframes kPhotoDrift{from{transform:scale(.985)}to{transform:scale(1.012)}}

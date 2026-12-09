@@ -5,6 +5,7 @@
      data/weather/forecast.json              (Gordon's published ratings, shown as given)
      data/calendar/events.json               (titles + dates only; already filtered at ingest)
      data/black-friday/deals.json            (live deals with a price + hosted image)
+     data/photos/manifest.json               (personal photo library; enabled photos are mixed between the slides above)
      Bitcoin: CoinGecko / Coinbase + Bitcoin.com News RSS, fetched live (same sources as the Bitcoin tab)
    Files are re-fetched every 15 min (applied between cycles) and the page reloads every 6 h, so a daily
    publish reaches the TV automatically. Training and the paused EV/SUV car search are never read. */
@@ -76,6 +77,7 @@
     weather: "data/weather/forecast.json",
     calendar: "data/calendar/events.json",
     deals: "data/black-friday/deals.json",
+    photos: "data/photos/manifest.json",
   };
   let data = {};
   let loadedAt = 0;
@@ -409,10 +411,67 @@
     };
   }
 
+
+  /* ---------- personal photos (data/photos/manifest.json, managed from the dashboard Photos tab) ---------- */
+  const PHOTO_MS = 14000;
+  const PHOTO_OFFSET_KEY = "martin-kiosk-photo-offset";
+  function enabledPhotos() {
+    const m = data.photos;
+    if (!m || !Array.isArray(m.photos)) return [];
+    return m.photos.filter((p) => p && p.file && p.enabled !== false);
+  }
+  const photoUrl = (p) => "data/photos/" + p.file;
+  function preloadPhoto(p) {
+    return new Promise((res) => { const im = new Image(); const t = setTimeout(res, 6000); im.onload = im.onerror = () => { clearTimeout(t); res(); }; im.src = photoUrl(p); });
+  }
+  function photoSlide(p) {
+    return {
+      key: "photo", section: "Photos", ms: PHOTO_MS, cls: "k-photoslide", prep: () => preloadPhoto(p),
+      html: () => {
+        // Contain-fit (never crop faces): scale to the room, centred on a blurred copy of the same photo.
+        const room = $("k-room");
+        const aw = 1920 - 120, ah = (room && room.clientHeight || 880) - 64;
+        const sc = Math.min(aw / (p.w || 1600), ah / (p.h || 1200));
+        const w = Math.round((p.w || 1600) * sc), h = Math.round((p.h || 1200) * sc);
+        const u = esc(photoUrl(p));
+        return '<div class="k-pbg" style="background-image:url(&quot;' + u + '&quot;)"></div><div class="k-pshade"></div>' +
+          '<div class="k-pframe" style="width:' + w + "px;height:" + h + 'px"><img src="' + u + '" alt="' + esc(p.alt || p.caption || "Photo") + '" width="' + w + '" height="' + h + '" />' +
+          (p.caption ? '<div class="k-pcap">' + esc(p.caption) + "</div>" : "") + "</div>";
+      },
+    };
+  }
+  // Photos for this pass of the rotation. Capped at one photo between content slides; with more photos than
+  // that, the window rotates each pass (offset kept in localStorage so reloads continue where they left off).
+  function photoSlides(maxN) {
+    const all = enabledPhotos();
+    if (!all.length) return [];
+    let pick = all;
+    if (all.length > maxN) {
+      let off = 0;
+      try { off = Number(localStorage.getItem(PHOTO_OFFSET_KEY)) || 0; } catch (e) {}
+      off = off % all.length;
+      pick = Array.from({ length: maxN }, (_, i) => all[(off + i) % all.length]);
+      try { localStorage.setItem(PHOTO_OFFSET_KEY, String((off + maxN) % all.length)); } catch (e) {}
+    }
+    return pick.map(photoSlide);
+  }
+  // Spread photos evenly between the content slides (never a block); none enabled -> unchanged rotation.
+  function mixPhotos(content) {
+    const ph = photoSlides(content.length);
+    if (!ph.length) return content;
+    const out = [], m = content.length;
+    let pi = 0;
+    for (let i = 0; i < m; i++) {
+      out.push(content[i]);
+      while (pi < Math.floor(((i + 1) * ph.length) / m)) out.push(ph[pi++]);
+    }
+    return out;
+  }
+
   /* ---------- rotation ---------- */
   let slides = [], idx = -1, trans = 0, timer = null, cur = null;
   function buildSlides() {
-    slides = [overviewSlide()].concat(weatherSlide(), golfSlides(), calendarSlides(), vehicleSlides(), bitcoinSlide(), dealsSlide());
+    slides = mixPhotos([overviewSlide()].concat(weatherSlide(), golfSlides(), calendarSlides(), vehicleSlides(), bitcoinSlide(), dealsSlide()));
     if (HOLD) { const f = slides.filter((s) => s.key === HOLD); if (f.length) slides = f; }
     $("k-dots").innerHTML = slides.map(() => "<span></span>").join("");
     const stamps = [data.golf && data.golf.updated_at, data.vehicles && data.vehicles.updated_at, data.weather && data.weather.updated_at, data.calendar && data.calendar.generated_at].filter(Boolean).map((s) => new Date(s)).filter((d) => !isNaN(d));
@@ -435,7 +494,7 @@
     try { html = s.html(); } catch (e) { console.error(e); html = empty(s.section, "This section couldn't be shown right now."); }
     const el = document.createElement("section");
     const tr = TRANSITIONS[trans++ % TRANSITIONS.length];
-    el.className = "k-slide k-in-" + tr;
+    el.className = "k-slide k-in-" + tr + (s.cls ? " " + s.cls : "");
     el.innerHTML = html;
     const host = $("k-slides");
     if (cur) { const old = cur; old.classList.add("k-out"); setTimeout(() => old.remove(), 950); }
