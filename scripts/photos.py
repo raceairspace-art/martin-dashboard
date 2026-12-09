@@ -5,7 +5,9 @@ Library: data/photos/manifest.json + data/photos/img/ (display, long edge <= 192
 Originals are NEVER stored in the repo (keep them in /workspace/martin-photo-originals/).
 
   scripts/photos.py add  PATH [PATH...] [--caption TEXT]   optimize image files/folders and add to manifest
-  scripts/photos.py apply CHANGES.json                      apply a change set exported from the Photos tab
+  scripts/photos.py apply CHANGES.json                      apply a change set exported from the Photos & Topics tab
+                                                            (photo edits and/or "topics": the new YouTube topic list)
+  scripts/photos.py topics                                  print the YouTube topics (data/youtube/topics.json)
   scripts/photos.py hide|show|remove ID [ID...]             edit the library by id
   scripts/photos.py list                                    print the library
 
@@ -94,8 +96,35 @@ def cmd_edit(a):
             if p["id"] in ids: p["enabled"] = a.cmd == "show"
     save(m)
 
+TOPICS = ROOT / "data" / "youtube" / "topics.json"
+
+def apply_topics(new):
+    """Replace the topic list with the exported one; keep channels/search of known ids unless the export sets them."""
+    doc = json.loads(TOPICS.read_text()) if TOPICS.is_file() else {"version": 1, "settings": {"total": 12, "max_age_days": 21}, "topics": []}
+    old = {t["id"]: t for t in doc.get("topics", [])}
+    out = []
+    for t in new:
+        name = str(t.get("name") or "").strip()
+        if not name:
+            continue
+        tid = str(t.get("id") or name).strip()
+        base = dict(old.get(tid, {}))
+        base.update({"id": tid, "name": name, "enabled": t.get("enabled", True) is not False,
+                     "search": str(t.get("search") or base.get("search") or name).strip(),
+                     "channels": t.get("channels") if t.get("channels") else base.get("channels", [])})
+        out.append(base)
+    doc["topics"] = out
+    doc["updated_at"] = datetime.now(timezone.utc).astimezone().isoformat(timespec="seconds")
+    TOPICS.parent.mkdir(parents=True, exist_ok=True)
+    TOPICS.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n")
+    print("topics:", ", ".join(("" if t["enabled"] else "(off) ") + t["name"] for t in out))
+
 def cmd_apply(a):
     ch = json.loads(Path(a.changes).read_text())
+    if isinstance(ch.get("topics"), list):
+        apply_topics(ch["topics"])
+    if not any(k in ch for k in ("hide", "show", "remove", "order", "add", "captions")):
+        return
     m = load()
     by = {p["id"]: p for p in m["photos"]}
     for pid in ch.get("hide", []):
@@ -112,6 +141,11 @@ def cmd_apply(a):
     save(m)
     print("applied; added files (ch['add']) must be run through 'add':", ", ".join(x.get("file", "?") for x in ch.get("add", [])) or "none")
 
+def cmd_topics(a):
+    doc = json.loads(TOPICS.read_text()) if TOPICS.is_file() else {"topics": []}
+    for t in doc.get("topics", []):
+        print("on " if t.get("enabled", True) else "off", t["id"], "|", t["name"], "| search:", t.get("search"), "|", len(t.get("channels") or []), "channels")
+
 def cmd_list(a):
     for p in load()["photos"]:
         print(("on " if p.get("enabled", True) else "off"), p["id"], f'{p["w"]}x{p["h"]}', f'{p["bytes"]//1000}KB', p.get("caption", ""))
@@ -123,4 +157,5 @@ s = sub.add_parser("apply"); s.add_argument("changes"); s.set_defaults(fn=cmd_ap
 for c in ("hide", "show", "remove"):
     s = sub.add_parser(c); s.add_argument("ids", nargs="+"); s.set_defaults(fn=cmd_edit)
 s = sub.add_parser("list"); s.set_defaults(fn=cmd_list)
+s = sub.add_parser("topics"); s.set_defaults(fn=cmd_topics)
 a = ap.parse_args(); a.fn(a)

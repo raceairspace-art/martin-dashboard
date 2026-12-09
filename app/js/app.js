@@ -179,8 +179,9 @@
       if (globalThis.BitcoinModule) BitcoinModule.render(document.getElementById("bitcoin-module-body"));
       return;
     }
-    if (root === "photos") {
+    if (root === "photos" || root === "photos-topics") {
       showView("view-photos");
+      if (globalThis.TopicsModule) TopicsModule.render(document.getElementById("topics-module-body"));
       if (globalThis.PhotosModule) PhotosModule.render(document.getElementById("photos-module-body"));
       return;
     }
@@ -191,7 +192,7 @@
   let bitcoinEarly = false;
   async function boot() {
     // Bitcoin tab needs no baked data: render it right away instead of waiting for loadAll().
-    if (["bitcoin", "photos"].indexOf(parseRoute().parts[0] || "") >= 0) {
+    if (["bitcoin", "photos", "photos-topics"].indexOf(parseRoute().parts[0] || "") >= 0) {
       bitcoinEarly = true;
       renderRoute();
     }
@@ -207,7 +208,7 @@
       if (t) t.innerHTML = `<p class="empty-state">Data load failed.</p>`;
       return;
     }
-    if (bitcoinEarly && ["bitcoin", "photos"].indexOf(parseRoute().parts[0] || "") >= 0) { updateFreshness(cache); return; }
+    if (bitcoinEarly && ["bitcoin", "photos", "photos-topics"].indexOf(parseRoute().parts[0] || "") >= 0) { updateFreshness(cache); return; }
     renderRoute();
   }
 

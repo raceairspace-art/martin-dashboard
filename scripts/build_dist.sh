@@ -311,6 +311,14 @@ else
   echo "==> No data/photos/manifest.json (empty photo library)"
 fi
 
+# YouTube "New on YouTube" kiosk slide: data/youtube/topics.json (edited on the Photos & Topics tab) ->
+# data/youtube/videos.json via public channel RSS / search (no API key). Non-fatal: on failure the last file is kept.
+# YOUTUBE_NO_FETCH=1 skips the fetch. The GitHub Action in .github/workflows/youtube-refresh.yml (when installed)
+# refreshes the published videos.json on gh-pages twice a day.
+python3 "$ROOT/scripts/fetch_youtube.py" || echo "WARNING: YouTube step failed; using last data"
+mkdir -p "$DIST/data/youtube"
+cp "$ROOT"/data/youtube/*.json "$DIST/data/youtube/" 2>/dev/null || echo "==> No YouTube data (slide shows an empty state)"
+
 echo "==> Cache-busting"
 # Versioned query strings: each css/js tag in index.html gets ?v=<md5 of that file>; the build id (hash of
 # every file in dist except index.html) goes into <meta name="martin-build"> and window.MARTIN_BUILD, which

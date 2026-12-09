@@ -24,3 +24,16 @@
 .ph-actions { display: flex; gap: 6px; padding: 8px 10px 10px; flex-wrap: wrap; }
 .ph-actions button.danger { color: #a1262b; border-color: #e0b3b5; }
 .ph-foot { font-size: 12px; color: #5b6573; margin-top: 18px; }
+
+/* Photos & Topics: YouTube topics section */
+.pt-h3 { font-size: 18px; margin: 22px 0 10px; padding-bottom: 6px; border-bottom: 2px solid #c58a3e; }
+.tp-add { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 10px; }
+.tp-add input { font: inherit; font-size: 14px; padding: 7px 10px; border: 1px solid #b9bfc9; border-radius: 7px; min-width: 220px; }
+.tp-list { display: flex; flex-direction: column; gap: 8px; }
+.tp-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; background: #fff; border: 1px solid #d8dde6; border-left: 5px solid #3f6a2a; border-radius: 9px; padding: 8px 12px; }
+.tp-row.is-off { border-left-color: #6e604f; opacity: .75; }
+.tp-row.is-removed { border-left-color: #a1262b; opacity: .5; }
+.tp-name { font-weight: 700; font-size: 15px; }
+.tp-name .ph-badge { position: static; margin-left: 6px; vertical-align: middle; }
+.tp-src { font-size: 12px; color: #5b6573; margin-top: 3px; }
+.tp-actions { padding: 0; }

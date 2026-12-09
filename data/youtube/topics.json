@@ -1,0 +1,195 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-08T20:45:00-08:00",
+  "settings": {
+    "total": 12,
+    "max_age_days": 14,
+    "note": "Edit on the dashboard's Photos & Topics page (export, then apply with scripts/photos.py apply) or edit this file directly. Order = order on the TV slide."
+  },
+  "topics": [
+    {
+      "id": "fpv-drones",
+      "name": "FPV drones",
+      "enabled": true,
+      "search": "FPV drone",
+      "channels": [
+        {
+          "name": "Joshua Bardwell",
+          "id": "UCX3eufnI7A2I7IkKHZn8KSQ"
+        },
+        {
+          "name": "Captain Drone",
+          "id": "UCKbNxgvT3mUtWWw6Sn4pHBQ"
+        },
+        {
+          "name": "Nurk FPV",
+          "id": "UCPCc4i_lIw-fW9oBXh6yTnw"
+        },
+        {
+          "name": "Rotor Riot",
+          "id": "UCemG3VoNCmjP8ucHR2YY7hw"
+        }
+      ]
+    },
+    {
+      "id": "bitcoin",
+      "name": "Bitcoin",
+      "enabled": true,
+      "search": "Bitcoin",
+      "channels": [
+        {
+          "name": "Bitcoin Magazine",
+          "id": "UCtOV5M-T3GcsJAq8QKaf0lg"
+        },
+        {
+          "name": "Natalie Brunell",
+          "id": "UCru3nlhzHrbgK21x0MdB_eg"
+        },
+        {
+          "name": "BTC Sessions",
+          "id": "UChzLnWVsl3puKQwc5PoO6Zg"
+        },
+        {
+          "name": "What Bitcoin Did",
+          "id": "UCzv873y61SOt_70zJStsPJg"
+        },
+        {
+          "name": "Simply Bitcoin",
+          "id": "UCB6Q0S1gUHXMe5-Jjx0_laQ"
+        }
+      ],
+      "match": [
+        "bitcoin",
+        "btc",
+        "sats",
+        "satoshi",
+        "crypto",
+        "saylor",
+        "halving",
+        "mining",
+        "miner",
+        "lightning",
+        "nostr",
+        "strategy",
+        "mstr"
+      ]
+    },
+    {
+      "id": "robotics",
+      "name": "Robotics",
+      "enabled": true,
+      "search": "robotics",
+      "channels": [
+        {
+          "name": "Boston Dynamics",
+          "id": "UC7vVhkEfw4nOGp8TyDk7RcQ"
+        },
+        {
+          "name": "James Bruton",
+          "id": "UCUbDcUPed50Y_7KmfCXKohA"
+        },
+        {
+          "name": "Unitree Robotics",
+          "id": "UCsMbp4V8oxzHCMdOUP-3oWw"
+        },
+        {
+          "name": "IEEE Spectrum",
+          "id": "UCFQDtftsHGzSh1-TReNT4lA"
+        }
+      ]
+    },
+    {
+      "id": "maker-tech",
+      "name": "Maker & tech",
+      "enabled": true,
+      "search": "maker build",
+      "channels": [
+        {
+          "name": "Adam Savage's Tested",
+          "id": "UCiDJtJKMICpb9B1qf7qjEOA"
+        },
+        {
+          "name": "Mark Rober",
+          "id": "UCY1kMZp36IQSyNx_9h4mpCg"
+        },
+        {
+          "name": "Stuff Made Here",
+          "id": "UCj1VqrHhDte54oLgPG4xpuQ"
+        }
+      ]
+    },
+    {
+      "id": "aviation",
+      "name": "Aviation & airshows",
+      "enabled": true,
+      "search": "airshow warbird",
+      "channels": [
+        {
+          "name": "blancolirio",
+          "id": "UCphqjYZxxzjNbONVmY-0J7Q"
+        },
+        {
+          "name": "Mentour Pilot",
+          "id": "UCwpHKudUkP5tNgmMdexB3ow"
+        },
+        {
+          "name": "AirshowStuff",
+          "id": "UCwVUG35D6FMcSravZys-WBQ"
+        },
+        {
+          "name": "DutchPilotGirl",
+          "id": "UCKUNiU0D2u3yxNZZxBqa6bQ"
+        }
+      ]
+    },
+    {
+      "id": "motorcycles",
+      "name": "Motorcycles",
+      "enabled": true,
+      "search": "motorcycle",
+      "channels": [
+        {
+          "name": "FortNine",
+          "id": "UCNSMdQtn1SuFzCZjfK2C7dQ"
+        },
+        {
+          "name": "RevZilla",
+          "id": "UCLQZTXj_AnL7fDC8sLrTGMw"
+        },
+        {
+          "name": "Cycle World",
+          "id": "UCRYSnygAnAZApkVm-LwTOkg"
+        },
+        {
+          "name": "Itchy Boots",
+          "id": "UCEIs9nkveW9WmYtsOcJBwTg",
+          "any": true
+        }
+      ],
+      "match": [
+        "motorcycle",
+        "moto",
+        "bike",
+        "rider",
+        "riding",
+        "ride",
+        "harley",
+        "ducati",
+        "honda",
+        "yamaha",
+        "kawasaki",
+        "suzuki",
+        "ktm",
+        "triumph",
+        "bmw",
+        "gold wing",
+        "goldwing",
+        "helmet",
+        "adv",
+        "dirt",
+        "supermoto",
+        "scooter"
+      ]
+    }
+  ]
+}
