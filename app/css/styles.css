@@ -1668,3 +1668,17 @@ a.mp-row { color: inherit; text-decoration: none; }
 .golf-iron-history > summary { font-weight: 650; }
 .golf-history { margin-top: 0.6rem; opacity: 0.92; }
 .golf-gear[hidden] { display: none; }
+
+/* Key photos + vehicle flips (2026-12-08) */
+.golf-thumb.has-photo { height: 190px; background: #e2e8f0; }
+.golf-top .golf-thumb.has-photo { height: 210px; }
+.veh-placeholder { height: 190px; background: linear-gradient(135deg, #334155, #475569); }
+.badge.veh-meets { background: #166534; color: #fff; font-weight: 750; }
+.veh-was { font-size: 0.8rem; text-decoration: line-through; }
+.veh-est { background: #f8fafc; border: 1px dashed #94a3b8; border-radius: 8px; padding: 0.45rem 0.55rem; font-size: 0.82rem; }
+.veh-est-head { margin-bottom: 0.25rem; }
+.veh-basis summary, .veh-notes summary { cursor: pointer; font-size: 0.78rem; }
+.veh-basis p, .veh-notes p { margin: 0.25rem 0; font-size: 0.78rem; }
+.veh-notes { font-size: 0.8rem; }
+.veh-cat > summary { font-weight: 650; }
+.veh-section { margin-top: 1.2rem; }

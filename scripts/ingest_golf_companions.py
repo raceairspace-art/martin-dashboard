@@ -30,6 +30,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SRC = Path(os.environ.get("GOLF_COMPANIONS_SRC", "/workspace/golf-companions"))
 OUT = ROOT / "data" / "marketplace" / "golf-companions.json"
+PHOTO_DIR = ROOT / "data" / "marketplace" / "photos" / "golf"
+PHOTO_URL = "data/marketplace/photos/golf/"
 RUNS = ROOT / "data" / "marketplace" / "golf-companions-runs.json"
 KEEP_RUNS = 30
 SOLD = {"sold", "removed", "sold_or_removed"}
@@ -68,6 +70,20 @@ def unconfirmed(c):
     return any(t in text for t in UNCONFIRMED)
 
 
+def host_photo(local):
+    """Copy Maggie's local key photo into the repo; return the site-relative URL (None if missing).
+    Remote photo URLs (Facebook CDN) expire, so only the hosted copy is used."""
+    if not local or not Path(local).is_file():
+        return None
+    import shutil
+    p = Path(local)
+    PHOTO_DIR.mkdir(parents=True, exist_ok=True)
+    dst = PHOTO_DIR / p.name
+    if not dst.is_file() or dst.read_bytes() != p.read_bytes():
+        shutil.copyfile(p, dst)
+    return PHOTO_URL + p.name
+
+
 def snap(c):
     return {k: c.get(k) for k in ("price", "status", "grade", "rank", "category", "title", "duplicate_of")}
 
@@ -92,8 +108,15 @@ def main() -> int:
     top_ids = [t["id"] for t in daily.get("top3") or [] if isinstance(t, dict) and t.get("id") in by_id]
 
     listings = []
+    used_photos = set()
     for i, c in by_id.items():
         item = dict(c)
+        local = c.get("photo_local_path") or next((x for x in (c.get("photos") or []) if isinstance(x, str) and x.startswith("/")), None)
+        hosted = host_photo(local)
+        if hosted:
+            used_photos.add(Path(local).name)
+        item["photos"] = [hosted] if hosted else []
+        item.pop("photo_local_path", None)
         item["rank"] = rank_of.get(i, c.get("rank"))
         item["ranked"] = i in rank_of
         item["top_rank"] = (top_ids.index(i) + 1) if i in top_ids else None
@@ -104,6 +127,10 @@ def main() -> int:
         else:
             item["bucket"] = "other"
         listings.append(item)
+    if PHOTO_DIR.is_dir():
+        for f in PHOTO_DIR.iterdir():
+            if f.is_file() and f.name not in used_photos:
+                f.unlink()
     listings.sort(key=lambda x: (0 if x["ranked"] else 1, x["rank"] if x["rank"] is not None else 10**6))
 
     # ---- fold duplicates into their primary ----
@@ -171,6 +198,8 @@ def main() -> int:
         "grades_ranked": count(ranked, "grade"),
         "grades_screened": count([x for x in listings if x["bucket"] == "screened"], "grade"),
         "category_shown": count(listings, "category"),
+        "with_photo_shown": sum(1 for x in listings if x.get("photos")),
+        "without_photo_shown": [x["id"] for x in listings if not x.get("photos")],
     }
     m = daily.get("counts") or {}
     check = {}

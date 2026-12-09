@@ -33,6 +33,17 @@
     const w = String(c.title || "").split(/[\s/]+/).filter((x) => /^[A-Za-z]/.test(x));
     return ((w[0] || "G")[0] + (w[1] || "G")[0]).toUpperCase();
   }
+  /* Same photo treatment as golf.js: photos[0], then image_url/image; else the monogram placeholder. */
+  function photo(c) {
+    if (Array.isArray(c.photos) && c.photos[0]) return c.photos[0];
+    return c.image_url || c.image || null;
+  }
+  function thumb(c) {
+    const src = photo(c);
+    return src
+      ? `<div class="golf-thumb has-photo"><img src="${esc(src)}" alt="${esc(c.title || "")}" loading="lazy" referrerpolicy="no-referrer" /></div>`
+      : `<div class="golf-thumb placeholder" aria-hidden="true"><span>${esc(mono(c))}</span></div>`;
+  }
   function notSeenBadge(c) {
     const flags = (c.flags || []).map(String);
     const two = flags.find((f) => /2 consecutive|availability doubtful/i.test(f));
@@ -77,7 +88,7 @@
     return `
       <article class="golf-card golf-gear${top ? " golf-top" : ""}${c.ranked ? "" : " golf-dim"}" data-id="${esc(c.id)}" data-category="${esc(c.category || "")}">
         ${top ? `<div class="golf-ribbon">#${c.top_rank} Top pick</div>` : ""}
-        <div class="golf-thumb placeholder" aria-hidden="true"><span>${esc(mono(c))}</span></div>
+        ${thumb(c)}
         <div class="golf-body">
           <div class="chip-row golf-chips">
             <span class="badge ${GRADE_CHIP[c.grade] || "flag-muted"}">${esc(c.grade || "—")}</span>

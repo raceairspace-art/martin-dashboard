@@ -146,7 +146,12 @@
       "putter": 16,
       "bundle": 9,
       "iron set": 1
-    }
+    },
+    "with_photo_shown": 96,
+    "without_photo_shown": [
+      "cl-rdr6LQKBBEx8rBZMd5qPXx",
+      "cl-5vWNxuhBQo6bGGBEzT8WKN"
+    ]
   },
   "maggie_check": {
     "total_tracked": {
@@ -247,6 +252,10 @@
           "price": 80
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/cl-gVgHUHJTy2pLQtW46fNRV3.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00r0r_gOnRIwAc4Jn_0t20CI_600x450.jpg",
       "ranked": true,
       "top_rank": 1,
       "bucket": "ranked"
@@ -285,6 +294,10 @@
           "price": "$150 (was $170)"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-1188096124174040.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/938007860_1490680099664523_2706073647019317262_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=5F3sosUhTDkQ7kNvwEZQL5H&_nc_oc=Adof3vcbcaou6ZK-s7_X-PT7YJqrREqKIeZ0HROo5JTEHKX1RX7WE6aHPfCfo2t4gOQC9c6x3lLzJjlISIvoyjiC&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=5g1pYvFUreqL7sn476WvIw&_nc_ss=7b3a8&oh=00_AQW2M0cAY-30_99QtqpWIZ7wT-lvGe0GnCGyOM2VDJ59lg&oe=6B1E9815",
       "ranked": true,
       "top_rank": 2,
       "bucket": "ranked"
@@ -323,6 +336,10 @@
           "price": 129.99
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/pias-hv-S000067486.jpg"
+      ],
+      "photo_source_url": "https://cdn11.bigcommerce.com/s-8yxoh6lp1a/products/8617804/images/8477088/b48efa66-9cb3-4fb9-9a6a-9fa3fb5283b4__28528.1793047483.386.513.jpg?c=1",
       "ranked": true,
       "top_rank": 3,
       "bucket": "ranked"
@@ -360,6 +377,10 @@
           "price": 99
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/cl-qdiMmk7sfrHA6fKNLvH2BW.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00J0J_epjw29FwsWv_0t20CI_600x450.jpg",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -399,6 +420,10 @@
           "price": 40.99
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/2s-82545721241.jpg"
+      ],
+      "photo_source_url": "https://www.2ndswing.com/images/standard/D-82545721241.jpg",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -436,6 +461,10 @@
           "price": 150
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/cl-h41GZpGFtHERnTH9Tvda5b.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00I0I_ipxB4TCIwdq_0lM0t2_600x450.jpg",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -475,6 +504,10 @@
           "price": 49
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/cl-sd7Edofwpr7B3XaMC5vqDP.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00I0I_9J1lb4jHnO8_0ew0cC_600x450.jpg",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -512,6 +545,10 @@
           "price": 30
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/cl-sf8diMKx2UkVxWm4CSjPy3.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00k0k_iog1XjTSiV4_0CF0t2_600x450.jpg",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -551,6 +588,10 @@
           "price": "$130"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-1673531281182547.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/933165780_3083143225396217_1421676434588489866_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=Vsv9klabzpkQ7kNvwE2owMj&_nc_oc=AdpY_V1urvxWYjSLNbG1_kVVfa1dRSyb5LVxh2iPRlgQnq-hiE5WjVU6Lg9qMb9Py8tzeDlBW4RnE0wave8vgiQQ&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=ZrJaJkQh2-bz96bpbAvx6A&_nc_ss=7b3a8&oh=00_AQXPAAGwcL_AT9RzdNVUsU4AdF9chsSSN8MAmVdxvsygHA&oe=6B1E8EB4",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -589,6 +630,10 @@
           "price": "$85"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-2986305695078390.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/935783139_1167243002422115_8601371101214150882_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=6qpuADjyBW0Q7kNvwECUhoY&_nc_oc=Adofx4PNEgMlNvdFLcEjmjNa4ehrubXuUWvTJ-CsBfwZ-jUQLibqUxRL_oa7NTiig-uhrqTCgZ2XRorHxiCBREVt&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=BNHnJyolHZXuaAM_PNEG2Q&_nc_ss=7b3a8&oh=00_AQWUt1HhV7juT6ImE5YFVUasjOBNlsNkAkW1nSwuIlcbvA&oe=6B1E91B0",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -627,6 +672,10 @@
           "price": 159.99
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/pias-hv-S000067673.jpg"
+      ],
+      "photo_source_url": "https://cdn11.bigcommerce.com/s-8yxoh6lp1a/products/8638358/images/8657298/58befdb3-11ae-4b42-9763-b9f2845310d8__89416.1794332060.386.513.jpg?c=1",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -664,6 +713,10 @@
           "price": 90
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/cl-5QRFJ8utxgAMnKGNninPKD.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00c0c_dEQ1iskFmIX_0t20CI_600x450.jpg",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -702,6 +755,10 @@
           "price": 89.99
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/pias-hv-S000064862.png"
+      ],
+      "photo_source_url": "https://cdn11.bigcommerce.com/s-8yxoh6lp1a/products/8132358/images/7997703/6d112e8c-3f87-4146-8e69-3bca2c9c6d33__86844.1789753904.386.513.png?c=1",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -740,6 +797,10 @@
           "price": 119.99
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/pias-hv-S000067220.jpg"
+      ],
+      "photo_source_url": "https://cdn11.bigcommerce.com/s-8yxoh6lp1a/products/8593427/images/8542744/fe47d604-85e3-4991-9d52-bc346858c1f6__64719.1793471361.386.513.jpg?c=1",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -776,6 +837,10 @@
           "price": "$100"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-1343313457883309.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/925272414_1165843302860333_8330620688534582061_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=ogvncBpsYB4Q7kNvwFIM0Xb&_nc_oc=Adof9GtHt31B8bx6hZyGITolXbGO1jCH26vbHQA-Qp0UKR8ceEgfQJcWRoI-miMOEaDZ6CWxwwer55tbQm36aDLd&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=inhyE5paVXr8X4BBGLSCdw&_nc_ss=7b3a8&oh=00_AQXPbU-8O0KN7DGoCnNPk7zvy6HTzLa9wM6ufaPRWo9Hwg&oe=6B1E900E",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -813,6 +878,10 @@
           "price": 150
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/cl-stkV5kbf3ixFwWi5AikNKp.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00I0I_2dbrbWTrscU_0lM0t2_600x450.jpg",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -851,6 +920,10 @@
           "price": 180.99
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/2s-42544136243.jpg"
+      ],
+      "photo_source_url": "https://www.2ndswing.com/images/standard/D-42544136243.jpg",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -890,6 +963,10 @@
           "price": 89.99
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/2s-82649155171.jpg"
+      ],
+      "photo_source_url": "https://www.2ndswing.com/images/standard/B-82649155171.jpg",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -929,6 +1006,10 @@
           "price": 239.99
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/2s-92649517106.jpg"
+      ],
+      "photo_source_url": "https://www.2ndswing.com/images/standard/D-92649517106.jpg",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -968,6 +1049,10 @@
           "price": 139.99
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/2s-92649439165.jpg"
+      ],
+      "photo_source_url": "https://www.2ndswing.com/images/standard/D-92649439165.jpg",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -1007,6 +1092,10 @@
           "price": 95.99
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/2s-n2650040573.jpg"
+      ],
+      "photo_source_url": "https://www.2ndswing.com/images/standard/A-N2650040573.jpg",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -1046,6 +1135,10 @@
           "price": 161.99
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/2s-62648689107.jpg"
+      ],
+      "photo_source_url": "https://www.2ndswing.com/images/standard/M-62648689107.jpg",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -1086,6 +1179,10 @@
           "price": 375
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/cl-8dQPTrFWLCLzFr3exuiCfJ.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00E0E_dQKXEuVxxHn_0t20CI_600x450.jpg",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -1123,6 +1220,10 @@
           "price": 81
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/cl-3qyc87ixaLbsrpDSDa27Fq.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00S0S_l7o2bmeaLRx_0x20oM_600x450.jpg",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -1161,6 +1262,10 @@
           "price": 49.99
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/pias-hv-S000065310.png"
+      ],
+      "photo_source_url": "https://cdn11.bigcommerce.com/s-8yxoh6lp1a/products/8224233/images/8929462/f448925d-e09b-49ab-8743-a6077c1996d2__53487.1796246147.386.513.png?c=1",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -1199,6 +1304,10 @@
           "price": 149.99
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/pias-hv-S000067488.jpg"
+      ],
+      "photo_source_url": "https://cdn11.bigcommerce.com/s-8yxoh6lp1a/products/8617810/images/8478002/7a7222c5-b395-47ee-95f5-e4ec3e3f7f95__14804.1793049486.386.513.jpg?c=1",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -1237,6 +1346,10 @@
           "price": "$180"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-1539332061593742.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/933079516_1184076017911419_7570501967263071440_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=Bz8U_Tk5cuQQ7kNvwEaLHrG&_nc_oc=Adq6yWvaEtEm1HyDMmR6c-CLaqNbtr3emZwu3NScP-qweQkIasSLPeHROvxHXMjSDJDmzb6iZxJkFCrqzL_SpOGl&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=9mLNqdqlHkM_JelT2FA7Lw&_nc_ss=7b3a8&oh=00_AQUd6_W4RkgSFHY6UHTEwwrhyOMrtcDiO6xYhUCAYJ07gg&oe=6B1E64E8",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -1273,6 +1386,10 @@
           "price": "$127"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-1467197728270444.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/936037744_1490688966497465_3515194337786328444_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=c1l1lTqT-gcQ7kNvwHa5TFT&_nc_oc=AdrnJS7ppToAaNt-8eQ-q3D-Pf72AaDovI9MH395A2eJzTZdDq5R-bQDc8nwojGE1cOoOF98mtUGXPSdD0PIgK0u&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=rtvObS7_yunlCdWqMnOo4Q&_nc_ss=7b3a8&oh=00_AQUSoN-KsbjkhftxrR5SQu3Kd2HwqRcuKXWSFhLi1q3UOA&oe=6B1E683A",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -1312,6 +1429,10 @@
           "price": 125
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/cl-6KmAsJtQuyBq7hzj5b1UDG.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00o0o_7IhRks19a4m_0vY0t2_600x450.jpg",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -1349,6 +1470,7 @@
           "price": 45
         }
       ],
+      "photos": [],
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -1387,6 +1509,10 @@
           "price": 119.99
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/pias-hv-S000065393.png"
+      ],
+      "photo_source_url": "https://cdn11.bigcommerce.com/s-8yxoh6lp1a/products/8240130/images/7996482/ac01467c-45e7-43d4-8c72-09925e9991a6__71132.1789749368.386.513.png?c=1",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -1426,6 +1552,10 @@
           "price": 129.99
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/pias-hv-S000067485.jpg"
+      ],
+      "photo_source_url": "https://cdn11.bigcommerce.com/s-8yxoh6lp1a/products/8617806/images/8477218/d74bb25f-4c1e-4196-8b26-4c95e274d6c9__33942.1793047862.386.513.jpg?c=1",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -1466,6 +1596,10 @@
           "price": 175
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/cl-ja14KVemAjBb8UNjyhtbre.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00404_jWxMlb6Pk3X_04c04c_600x450.jpg",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -1505,6 +1639,10 @@
           "price": "$160"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-2341303579745969.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/931892202_1194045039625562_5565888427930470111_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=-StRNg6K8CIQ7kNvwEeTmRE&_nc_oc=AdpsNd92UZY_6VCsKuEJw8rwwgMsTRScLiV7Vb5DDJgCMRB_AUojN1bKx_4-V2Q96adNknS4SjjxiJZt2qwFPOx9&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=H8gCt3ZnrILgrFAJYLQYPg&_nc_ss=7b3a8&oh=00_AQWaSPKIJzIyd_FlylhTM4JE6N19T4Qd3HVAqaA8aGQX9w&oe=6B1E87B3",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -1545,6 +1683,10 @@
           "price": 450
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/cl-uLcwcq8ubV7C3ezsHDCqL8.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00H0H_kbVcKR4Pe2M_0lM0t2_600x450.jpg",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -1585,6 +1727,10 @@
           "price": 295
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/cl-cdmtVdYVF11fKPWWHhKiNW.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00i0i_l8zejcYam14_0pI0t2_600x450.jpg",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -1624,6 +1770,10 @@
           "price": 299.99
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/pias-hv-S000068394.png"
+      ],
+      "photo_source_url": "https://cdn11.bigcommerce.com/s-8yxoh6lp1a/products/8772840/images/8706651/9170f32a-dc4c-43a5-b1a2-6f424af2e703__15677.1794609821.386.513.png?c=1",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -1663,6 +1813,10 @@
           "price": "$350"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-1512956070693583.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/933312291_1175550378667656_3790184766705190142_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=H3hIpS99rZ8Q7kNvwHoo0xS&_nc_oc=AdoW9LC2U72ql9FN3Z67-jqJnm_QWIMwdob4iQT94Zn3YvlWu7_UuuKUDjiiVuArj33u2niAZS1gAROns_pLAq11&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=kWWEdg58do_TV9511JP4QA&_nc_ss=7b3a8&oh=00_AQUVXRIp9Z2uStQe8itZAtwCV3_UbBxj17qdirjxi5DqAw&oe=6B1E8FCE",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -1703,6 +1857,10 @@
           "price": "$450"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-1843649326952534.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/933183314_1490497033257761_5272015117302679436_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=PlhUmRbILrcQ7kNvwH51QOK&_nc_oc=AdrXvztiPPLaNOiHtVeOC9xs97U72HXPgL1bLopwMmDAATqTvupUrxhEB_ifZUp8I9ZMotlKfyr15iNHLub8Xq-W&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=G-eFE5pukH0u4M4YTTMk-Q&_nc_ss=7b3a8&oh=00_AQWIVkqmfqjMdrHvmdRdqJaa3Tt1ZJ3YUvBX5Uw7qpsd7g&oe=6B1E83A2",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -1741,6 +1899,10 @@
           "price": "$125"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-1122327163967698.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/935417096_1167727455656819_5128383810412245695_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=ztJZG-8ZwAYQ7kNvwFztzvP&_nc_oc=AdrpeNqFsaTt0N_oYb9wOmKwxgQ6-_voauEenB16bnS5b5CDg48hNFhOhNeeE6AABftLWKpqq_lUN4nPYt-QHV-2&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=C4APfUlzwiOS3jcnK1Y6Rw&_nc_ss=7b3a8&oh=00_AQWXeLcRciQyjhHhWU-MhpN17c68s01HNJtroZf3A2QKww&oe=6B1E69AC",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -1779,6 +1941,10 @@
           "price": 29.99
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/pias-hv-S000068077.png"
+      ],
+      "photo_source_url": "https://cdn11.bigcommerce.com/s-8yxoh6lp1a/products/8721896/images/8810124/72d3c14c-56f6-4e70-a26f-da00ad3a207c__19002.1795313702.386.513.png?c=1",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -1815,6 +1981,10 @@
           "price": "$30"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-1733445444937012.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/935752579_1465577965137411_2247698881712987905_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=z8M8BkFv3JMQ7kNvwE8J5EC&_nc_oc=AdqDL1OowuEjHzzkUBQok2f72JtRG1l4hUCMcBVIRtZ4mAXdcVnyjlt4YAHgGcTMcihiQSBcqlWcP4t_4ppsnlSh&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=EgMn6rc5hHZiapO3IkWWwg&_nc_ss=7b3a8&oh=00_AQUGBcgzmDJ3JdlYndRfHPQmmlAR5_UuN0OQejAxwJqKKg&oe=6B1E62DB",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -1852,6 +2022,10 @@
           "price": 30
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/cl-t9xYCQnMgneNwi2T8j2CBp.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00x0x_edfMWfuhjpL_0CF0t2_600x450.jpg",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -1889,6 +2063,10 @@
           "price": 35
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/cl-jvxVEADrAtm7yeuWgD2nfF.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00o0o_gOi68owBL07_0wv0t2_600x450.jpg",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -1927,6 +2105,10 @@
           "price": "$40"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-1101449976262131.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/939636869_1560272282530854_7696691384213573917_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=oC5fZVbSFowQ7kNvwEjz7y0&_nc_oc=Adoh8zz3A0BzM7kBUbkis0GDIA3kKh2rszHLyRzP6zPg7irJZOWAAXCaIPRjiSg24CELq3w0m9H1k2gfA5iuCPl4&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=S4nbe-2XXZFlL97wBWcpVA&_nc_ss=7b3a8&oh=00_AQXeTUkzjvlDTurwNqlm18teod3kAQbzc7LXivQGjlzVAw&oe=6B1E7BAE",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -1963,6 +2145,10 @@
           "price": "$45"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-2244352996492713.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/939432841_1926593275375347_2149686892508453883_n.jpg?stp=c0.152.261.261a_dst-jpg_p261x260_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=RmuZFk4DNi8Q7kNvwHl9bSD&_nc_oc=AdpVtjKd3XlTARmIQaOEUvrTYmFh51Wd3xKqK4Co2Te-3Su9d63YPicrxRleLzAKcw2DLuo4wrzdKnJ_hOv-0--l&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=MZLmuHOB2vRXzWad-IjdcQ&_nc_ss=7b3a8&oh=00_AQVeudzmGP_6p_ochQKKlM0DRtOoYKPttAJXQM0t9RlU7w&oe=6B1E6027",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -2001,6 +2187,10 @@
           "price": "$45"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-1880217579656950.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/931826833_2044898412814042_4361054520234747192_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=yDN4ylKb23MQ7kNvwFy6uLV&_nc_oc=AdoRCtymLWHcGLPleokgCEpxWUJ9c86acni7YOhA4rVxZ5gEQHyMmWgSLqxlshUfQvfL__J5IlAv8kDvenr-XrHw&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=tzHFJI8r4M3pNAmd40NYjQ&_nc_ss=7b3a8&oh=00_AQV23PpmVmSPNtNw6zSBRVCMK7PeqAsCk1-zPd9D4oUhGQ&oe=6B1E899C",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -2038,6 +2228,7 @@
           "price": 50
         }
       ],
+      "photos": [],
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -2078,6 +2269,10 @@
           "price": 50
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/cl-rLTgDPm47xiRfno1NkQnbW.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/01212_cEkRoo6XEnx_0y10t2_600x450.jpg",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -2114,6 +2309,10 @@
           "price": "$50"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-2233367677562788.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/927398413_1477935150359151_5426830851059850316_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=Z2sPqsv1-X0Q7kNvwHgWELd&_nc_oc=AdqB9TpSduRyzJ9Vbo_9ot8irRjbaLivOERfWJ9sMErA00tVXS9foQnXACWkjeMO647Q03_1Tqq-jsWS6FGYg3xe&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=F5bdRYfDvtpbdIPM_SbUnw&_nc_ss=7b3a8&oh=00_AQWPoMbRABZeIWDTVublOiXdKFKW4ZOtmxThj3C4Jo30hA&oe=6B1E81B3",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -2150,6 +2349,10 @@
           "price": "$50 / $180"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-1133169122824379.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/929521487_1650541186846799_4702853721132505501_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=UrNfw0xndPEQ7kNvwHQ3Zvz&_nc_oc=AdpnwU4zZgTW0HpRzlg0tPLR3RXXfz9F6FXcodFrLdUsdbVIDIwtNDHq6YkuMJKazLznxqOX7GGqjDd5fJIW2zrB&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=BmTyIrcBsSTkksc-ZYTChQ&_nc_ss=7b3a8&oh=00_AQVBK_CMXkrTKlkdDEiUGDBYdTCLDBwdOUj_hHUg3UvWyQ&oe=6B1E7EB9",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -2189,6 +2392,10 @@
           "price": 50
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/cl-ivynkXDyfqqFJrYBn6Q6at.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/01515_6lOYY14zcXj_0uB0t2_600x450.jpg",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -2225,6 +2432,10 @@
           "price": "$50"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-1696346118832325.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/939721143_1382394384966403_7620699267502591899_n.jpg?stp=c0.152.261.261a_dst-jpg_p261x260_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=lNQe2lqqaHAQ7kNvwElIy4E&_nc_oc=AdrrnoMpr6lpdraMmqWLD94enmVgTlC59h5ZAUluaYj-Ffpdh3Bv5Tp047888iEqGVX2w-yJm-15r_8wWVC7Xkg1&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=ZrJaJkQh2-bz96bpbAvx6A&_nc_ss=7b3a8&oh=00_AQUhYDLZDBSTWmmhT2tboBA6LSHG9laLXbxdTP-U_h3hzQ&oe=6B1E7B03",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -2261,6 +2472,10 @@
           "price": "$60"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-1863232781655618.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/933424742_1129369239730639_1824080491400601292_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=u1cY_78OtbIQ7kNvwFT3s6J&_nc_oc=AdqKaFQJtca5bAndRZpO3ab-YGuuADMisHSTc30oeoVjTC887yxUycEhdZhAGlWZ3OClXWbPJQdk5id_xBRQuhVj&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=nV9z3nUKtIfg7EridJfb6A&_nc_ss=7b3a8&oh=00_AQUnQCt5u1j71m_kQivRM4ZlzWGbRs3o5CyoBbYQxuYJAg&oe=6B1E74D4",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -2299,6 +2514,10 @@
           "price": "$70"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-3116183355389783.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/925875113_2123025628328314_1722489031835387397_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=1VPVoYDq2Z8Q7kNvwFojda6&_nc_oc=Adph3PwWJZQWVe24yewdx8mNOt7pr0_nGlHR240N3vKN4XlkDD2dSwZeoqsPpZElyHyZrQcNXKQw5LzSLq_ArX0W&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=FHD4ugWiZkgMgMQ_RzSExw&_nc_ss=7b3a8&oh=00_AQUX184uDljBw4BJJOsL7alO8CK5ayV8sve9_n3aDoiUfQ&oe=6B1E7AF8",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -2337,6 +2556,10 @@
           "price": "$75"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-1631474775396161.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/935783537_1831528442307271_3422847142546356158_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=TLUxGBVKiOgQ7kNvwH4a4Sm&_nc_oc=AdqekDubgwd9P5Wf7ho9c1fZmi4MqIHnm4UwaI5q947ZhUshFHKQTVbGwFnsxyhieENxXHWNeSC8zgO1ggLA1NbY&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=k5fInnzDGOe3pJB_LeihOw&_nc_ss=7b3a8&oh=00_AQXpbE2kiesSLygv06JJJs15iAksaT-ZANMumgyBzzqUow&oe=6B1E9551",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -2374,6 +2597,10 @@
           "price": 90
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/cl-gJppaUvvu6Y47fGuC4JMpu.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00E0E_81HDKEe5eHl_0t20CI_600x450.jpg",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -2412,6 +2639,10 @@
           "price": "$100"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-4536245056625308.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/936509365_4873929456221688_1808934405901259379_n.jpg?stp=c0.159.261.261a_dst-jpg_p261x260_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=hW-WQia9ZM8Q7kNvwGKM8iT&_nc_oc=Adq4TuydJ4cva1u7HU4l4VN2qY-W-Ve64JQePOMHdYQNdPVNdUcWPfprAHL_4X1DxKmh61s5iRLuOCZDJux-kT4u&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=UPmTnxly7fJ30NpLnuNztg&_nc_ss=7b3a8&oh=00_AQWisVRJvF7IR-Db9FdEoiHrGgtCZu69QhkywHtLAEfLwg&oe=6B1E61A2",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -2451,6 +2682,10 @@
           "price": 130
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/cl-1VAuRydNTwTLBwDp39S6sx.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00d0d_4pkqDe2J2DL_0MM132_600x450.jpg",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -2487,6 +2722,10 @@
           "price": "$130"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-1172652098794580.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/939739251_1715908766573627_2444664913221451398_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=kxQ-TnY-PhQQ7kNvwFCM_lX&_nc_oc=Ado68t4BGbPAZ5pL4M1w4oUM6s81DmYmRM78HFVgndfL3WA5H3LOmWREh_xWQTSUUZLTzN9kwpb-mX1UHA1bGRUW&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=aAlxvJK6QC4abYGZqJXGvg&_nc_ss=7b3a8&oh=00_AQX4vLf3Hd6M2AcaCCaJYxofw1jOy12QVnCagV9rrtmYnw&oe=6B1E6FD8",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -2524,6 +2763,10 @@
           "price": 135
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/cl-ayy71swhNbcFDv1UMqdWrE.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00U0U_aScK97aydXy_04c04c_600x450.jpg",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked",
@@ -2575,6 +2818,10 @@
           "price": 135
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/cl-d4cH4kvweYesJgthUzW9ZF.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00000_jrC8py52hZR_04d04d_600x450.jpg",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -2612,6 +2859,10 @@
           "price": 135
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/cl-97HmBFTa2Lf1RstebBMiLL.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00V0V_9iY1OdCCHGa_04d04d_600x450.jpg",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -2649,6 +2900,10 @@
           "price": 145
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/cl-3UHMQ7L3npky6SGCf5Lqki.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00e0e_8rh3eE38pys_04c04c_600x450.jpg",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked",
@@ -2699,6 +2954,10 @@
           "price": "$150"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-1146948224793178.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/933123809_1691609362468828_1492905497488041899_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=Ouk8L8lR4uoQ7kNvwEcb8m2&_nc_oc=AdofjwsidngIfKxLr8mH_sGXm2bB7WZ5yl3P8ZYiRHqeHQP3vgH7TcKNnwTzkEEe0fuGqHEt7nOnmoVEk1YO_V0V&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=4n7ARn9hGBrRL4lAVtimkg&_nc_ss=7b3a8&oh=00_AQXAc08wauxeVEm-vtxZowjwzVO6yai1upfua_spg92t1A&oe=6B1E9068",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -2737,6 +2996,10 @@
           "price": "$150"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-1617206336761884.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/935412232_1783610749383006_1618665037415049310_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=FVMytEwk-dIQ7kNvwETwhV5&_nc_oc=AdrGulMAI02s84SDC8Xwl45kXQiQby7HqnidtfYDjIhsaweIY8Vl7fE-8TmN9J_2O3tgQ5O0G784hnvY9tChmNz8&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=nI2BEzGMN6IdLW0WXq1K3g&_nc_ss=7b3a8&oh=00_AQVwhY_fxLN_xqLN7FVEEDh4q7zqypQVtggd4BQ8bThJsw&oe=6B1E8FDA",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -2776,6 +3039,10 @@
           "price": "$150 (5W only; 3W is head only $120; both $250)"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-2388384778595753.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/939650556_1650650886837262_8076034080646527701_n.jpg?stp=dst-jpg_p960x960_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=9cAgD0stoL0Q7kNvwEma-AF&_nc_oc=Adr2G6LXI_dqEDexChhit_VHZ21J1ZNxZDSnfmGHxX-XfgqLzfa_PlRKJUC99TcJ9CzztzFIDIIQCxCTYtsDhO64&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=lE5zt1YCPo_CAgyJ9xf5Pg&_nc_ss=7b3a8&oh=00_AQXq4ESRN2qtaLYvXUaaKcZyedPgErL0BLgIrBF4YuRXjA&oe=6B1E66B9",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -2814,6 +3081,10 @@
           "price": "$160"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-933094763130883.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/933346810_1710959010622491_5068126401863626641_n.jpg?stp=c0.151.261.261a_dst-jpg_p261x260_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=_86EG71Xbk8Q7kNvwE62JZp&_nc_oc=AdoTK0rlCz5w8y3IDI9KL-QigM5ZE7fvBeCIi3BHQJ_2DJvLRbVokGYJNGJq3f090Ek_XCHdgsfiRbpx-XQz6jJb&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=BmTyIrcBsSTkksc-ZYTChQ&_nc_ss=7b3a8&oh=00_AQW0Tz7eLwoXywfgsxGRub4VLfJJoKbmTUUGWqb-NpkVIw&oe=6B1E6FA0",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -2852,6 +3123,10 @@
           "price": "$175"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-2412943279527476.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/933447627_1171849215421515_5144592129345183500_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=I4fBT2qFCEUQ7kNvwHz5wQB&_nc_oc=AdrpDVm0Dy35tlq1zM7XmcoTEL1pkyMDHoh98OLjdVHhIH2qEgXdYfkbhlGjF0IFHCc-hdploqZ4ptvzc9qvdKhB&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=SO3E946-guBCfQxE1bHxhw&_nc_ss=7b3a8&oh=00_AQUhep9IlmgqCygumG2dbNzQxALDRz_uJVAXzps_WFD6wg&oe=6B1E736B",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -2891,6 +3166,10 @@
           "price": 249.99
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/pias-hv-S000066284.jpg"
+      ],
+      "photo_source_url": "https://cdn11.bigcommerce.com/s-8yxoh6lp1a/products/8405656/images/8192769/c5012052-b29e-4586-9800-ecd58d7cb39e__73471.1791139274.386.513.jpg?c=1",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -2927,6 +3206,10 @@
           "price": "$300"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-979635971672416.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/934388888_1117418057979902_3197926456679252166_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=UIk7Olb1ml4Q7kNvwH0wkqv&_nc_oc=AdpIfiYpLYAwlSpDH493VRpUxdg_RvNyAgRmUlKBRBfVAep1ugP0v8-Gf9QuTPovrwjNqDnhRYUjck3Ib5CMKl1j&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=cY3ExkAnNdZHZCFHzS7lcA&_nc_ss=7b3a8&oh=00_AQUeNDcuqiL8GXZl7PABOtZccH5WC13WI1aBFmrlTbpbPw&oe=6B1E8D69",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -2966,6 +3249,10 @@
           "price": 325
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/cl-iiy6rQobNUrijqjRZo9scv.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00808_gmQbffYsEqF_0hT0CI_600x450.jpg",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -3005,6 +3292,10 @@
           "price": "$359"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-1678284080340517.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/936878642_1049666434845358_4179577980333347439_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=H3GEG_Y9i80Q7kNvwHT968L&_nc_oc=Ado4q_WUAYoqNSNHsDRay2R3EHiIDh_3ZYyN7n13ypo-MLc5GVt1QwdRZH_UL_oorPTwekPnetbC62JwnKB1h6qJ&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=b3GCtv6eLjwioklxA80BnQ&_nc_ss=7b3a8&oh=00_AQXO5R5pCRUDnPcewdKjnTy6ZdSmRzaFw2N1pn388bxbaA&oe=6B1E6366",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -3043,6 +3334,10 @@
           "price": "$120"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-2371535687033488.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/928941208_1859390301731135_3469062388685176673_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=f9_pDYUDPW4Q7kNvwFuqJI5&_nc_oc=AdqOYgluwXgbFXojwNkIUR9vCeOPPT0xGilHPH2xzrWa3jNtGRsEMHjXDPVp6SX1t7GbOedafO4tmkfOWZIqOq1_&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=BmTyIrcBsSTkksc-ZYTChQ&_nc_ss=7b3a8&oh=00_AQXhZTx2IzWBzEe1Z4ZAbsh44wyRV3rwEcFbIwAPBTZX7g&oe=6B1E80C5",
       "ranked": false,
       "top_rank": null,
       "bucket": "screened"
@@ -3082,6 +3377,10 @@
           "price": 400
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/cl-kg36snPQUYVnmVQgKQd7TJ.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00m0m_2xe13xIKZC4_0lM0t2_600x450.jpg",
       "ranked": false,
       "top_rank": null,
       "bucket": "screened"
@@ -3120,6 +3419,10 @@
           "price": "$200"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-2230147764599835.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/927288266_1845395289940405_231804692576815073_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=nwTvHZCc-GwQ7kNvwHtKRWG&_nc_oc=AdpEdOBVGNODHIfKBkik2aBhbh6KQvgc5c-GOkvmQSNFRzmI26iqMam29EwzBhRAS_Dotapit6lmO3d6Z1aXFOlp&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=7CssWBak1kSmGnLkXvG7Ew&_nc_ss=7b3a8&oh=00_AQVNg28u8kwrMYf_WKkEs8nMTaBmNXurcL7Jkh8ilhkwcg&oe=6B1E7AB5",
       "ranked": false,
       "top_rank": null,
       "bucket": "screened"
@@ -3158,6 +3461,10 @@
           "price": "$680"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-1198939789150580.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/930452599_1145897651769992_794857006351461356_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=gJkovbeCTIMQ7kNvwEfVn4E&_nc_oc=AdrcEX8LrzDuD3zBRrQG_PhPnEEr6XAkTm-8U8kJg11eNRnu4U5cSjT9uo4Yvh0JC_ncD2rASX1OLeJjU4bI3Gpc&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=jjhNG-ErpEOOWaHI-rd5XQ&_nc_ss=7b3a8&oh=00_AQU4aaJCfEEMNrtTMqt3JkaUsNmwm09I6b7Mo4aqMbxhOA&oe=6B1E7FC6",
       "ranked": false,
       "top_rank": null,
       "bucket": "screened"
@@ -3196,6 +3503,10 @@
           "price": "$600"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-983310014573830.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/936113715_2424683161608564_4529470182799921533_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=9dVyk9uJpQ4Q7kNvwGnEmG5&_nc_oc=Adr5d1-GpDottso_pMaTCCWfIJei1THb1YiczXlxpw8UZRa-OzamMp3w4-DhhA2rQmGc9WzMPbfW7l2Ar6RFCSSv&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=8IQQKMEVloRGGpO0mQEZDw&_nc_ss=7b3a8&oh=00_AQVo4Bv7DmSga4oDbx7aka4s6OWP_4iVUFaWH-SHO5E9Dg&oe=6B1E8EE2",
       "ranked": false,
       "top_rank": null,
       "bucket": "screened"
@@ -3235,6 +3546,10 @@
           "price": 700
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/cl-rUSdZSCVEBpJjj4KwiFZni.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00000_fazONspqC5i_0t20CI_600x450.jpg",
       "ranked": false,
       "top_rank": null,
       "bucket": "screened"
@@ -3274,6 +3589,10 @@
           "price": 900
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/cl-qwhwr9LNPHXywPB8REMWFi.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00v0v_1O8C5hX7Ixb_0t20CI_600x450.jpg",
       "ranked": false,
       "top_rank": null,
       "bucket": "screened"
@@ -3312,6 +3631,10 @@
           "price": "$449"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-1459434525806177.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/936919855_3026636651032545_5641588457329533595_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=9aUEV4uDii4Q7kNvwGL2RGA&_nc_oc=Adp_OCl7MCUjr2vy7OdZEJFvKjV1QowWSwb28N0da6oK6hcuUmx9gXIYa3qeCuU6DT4hK_UjzY6TccbxTu2nI4jq&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=w4GJOdeeVXEpDvMXzN2ciQ&_nc_ss=7b3a8&oh=00_AQVwPOZ8cChZ4rWPO6NQeEeh1SvJnkmt3A-kk1TrxpZdvg&oe=6B1E97AB",
       "ranked": false,
       "top_rank": null,
       "bucket": "screened"
@@ -3350,6 +3673,10 @@
           "price": "$345"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-1208665452106244.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/933422692_1164158769878044_6363929419664614536_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=Z1TpWhHzHqMQ7kNvwEbarvd&_nc_oc=Adq4At2odUcl3KnfYix04uW9VWrAPMLWtaQOORCERx7z_cQhsPoUkIxCUjxLujupilvAodHWqcv5eyblDNc03alp&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=608PejYPwTBZ83LukIOClg&_nc_ss=7b3a8&oh=00_AQU2aS27g4YYUyqMVBuvJBfm91IHjcg9t1vgU7gDKWbAOA&oe=6B1E953C",
       "ranked": false,
       "top_rank": null,
       "bucket": "screened"
@@ -3388,6 +3715,10 @@
           "price": "$339"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-1042258392242566.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/933703953_2298882564345381_5128247068793064311_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=1eeMkZaNR70Q7kNvwH90ooe&_nc_oc=AdpQYqJZGJl72NhQ7mLHk2Yn0nh85NMIxsYthoiKw0j2eQNM0jQNM3DVuuEfuWP42X9POSpnhqVNY2fWobg_n2uv&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=WpTlDvZo6fJY2amKVjPMrw&_nc_ss=7b3a8&oh=00_AQWFG7d4BqkdUwYki6iAEg54V5-K5Dxdrl_kBO0Y3zKngQ&oe=6B1E8E16",
       "ranked": false,
       "top_rank": null,
       "bucket": "screened"
@@ -3426,6 +3757,10 @@
           "price": "$1,100"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-1183160090831623.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/932873391_1034209708964549_4913009685615544771_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=XI-rTvyczRYQ7kNvwFAD-vY&_nc_oc=AdpDcpp5utupq7GuxN-LXkzWoZ1N7PBfagjqiEQ76YjfWEYJA9-6_DN07KCL496TmAu5ubETCuAdltwPe4PGy9IW&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=BpsWNwICLb7CZI6nP188Ag&_nc_ss=7b3a8&oh=00_AQVv4spNEApERQtEXdhUZLyM9OC6CO3n0WVhziGF60ys0A&oe=6B1E6993",
       "ranked": false,
       "top_rank": null,
       "bucket": "screened"
@@ -3464,6 +3799,10 @@
           "price": "$500"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-1469220294700951.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/927288260_1617544410127019_4419877677856901504_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=nlTSYzqpF1QQ7kNvwGg3TA_&_nc_oc=AdouNwRU8ZdoKQJeGcdXyiNgOQpCFbHCOOV2DiubECCmXCM27J9P4slOV8fhXbxEj6RIWxHHMy3sE-gcJsDk0hSZ&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=8IQQKMEVloRGGpO0mQEZDw&_nc_ss=7b3a8&oh=00_AQXsQocVGUhO1eg_j0gSy5kC1kCy_3OTPH3vuD20t4fOaA&oe=6B1E7AFF",
       "ranked": false,
       "top_rank": null,
       "bucket": "screened"
@@ -3502,6 +3841,10 @@
           "price": "$450"
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/fb-1825524555397233.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/934772293_1479167160987811_2888960935567531249_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=1j3ehePxZ-IQ7kNvwFewAWH&_nc_oc=Ado5NTiy6aRrBzsaiI6OPQUQXPcyV7wWlzO3AHKgypiAnEJisG2GUfK7ysmDhLBVJeO1BBEjXbyKPg1ESF4eN9OP&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=tVT_vfXDK2E1cnCDBZeP9w&_nc_ss=7b3a8&oh=00_AQXeamXLAcp3gOQye0akdpLxcJsLXQvSDiT_2R_x4gxRXw&oe=6B1E6BCA",
       "ranked": false,
       "top_rank": null,
       "bucket": "screened"
@@ -3543,6 +3886,10 @@
           "price": 189
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/cl-mbmF4P4mPM9GubuxiNFfSQ.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00202_dCB2If7cyMT_0CI0CF_600x450.jpg",
       "ranked": false,
       "top_rank": null,
       "bucket": "screened"
@@ -3582,6 +3929,10 @@
           "price": 250
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/cl-jTSnzgt1wtgVVjx3pXcXbt.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00303_dNXRpUuDgPO_0t20CI_600x450.jpg",
       "ranked": false,
       "top_rank": null,
       "bucket": "screened"
@@ -3623,6 +3974,10 @@
           "price": 150
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/cl-bdZChuiZaD1BGRD4XzTU9E.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00J0J_3zA6KimCyHI_0t30CI_600x450.jpg",
       "ranked": false,
       "top_rank": null,
       "bucket": "screened"
@@ -3662,6 +4017,10 @@
           "price": 165
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/cl-kKtsuviL5rPhKJaFcXWDBh.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00X0X_gA7TLrOdR4r_0t20CI_600x450.jpg",
       "ranked": false,
       "top_rank": null,
       "bucket": "screened"
@@ -3703,6 +4062,10 @@
           "price": 139
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/cl-wjPvvyYiuvK3P94ePZZbCA.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00a0a_F1h8oe7Ixh_0lM0t2_600x450.jpg",
       "ranked": false,
       "top_rank": null,
       "bucket": "screened",
@@ -3780,6 +4143,10 @@
           "price": 140
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/cl-h9NUAReE3MCTRwGBQweTdU.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00o0o_gD2oLwTQVxn_0t20CI_600x450.jpg",
       "ranked": false,
       "top_rank": null,
       "bucket": "screened"
@@ -3819,6 +4186,10 @@
           "price": 105
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/cl-nZxssNpYt5Z7QYoqn955L8.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00e0e_5ARWXYu3oT_0CI0t2_600x450.jpg",
       "ranked": false,
       "top_rank": null,
       "bucket": "screened"
@@ -3858,6 +4229,10 @@
           "price": 100
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/cl-wxCpW9apFjrjexXU7XW89j.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00T0T_bnuNe0EpUsW_0t20CI_600x450.jpg",
       "ranked": false,
       "top_rank": null,
       "bucket": "screened"
@@ -3898,6 +4273,10 @@
           "price": 180.0
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/ebay-257869971439.jpg"
+      ],
+      "photo_source_url": "https://i.ebayimg.com/images/g/G7AAAeSwB3RrBbu0/s-l1600.jpg",
       "ranked": false,
       "top_rank": null,
       "bucket": "screened"
@@ -3938,6 +4317,10 @@
           "price": 119.99
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/ebay-198790370230.jpg"
+      ],
+      "photo_source_url": "https://i.ebayimg.com/images/g/XBgAAeSwsMhrBGE9/s-l1600.jpg",
       "ranked": false,
       "top_rank": null,
       "bucket": "screened"
@@ -3976,6 +4359,10 @@
           "price": 209.99
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/ebay-820437931553.jpg"
+      ],
+      "photo_source_url": "https://i.ebayimg.com/images/g/Yr0AAeSwIChrE2M6/s-l1600.jpg",
       "ranked": false,
       "top_rank": null,
       "bucket": "screened"
@@ -4014,6 +4401,10 @@
           "price": 210.0
         }
       ],
+      "photos": [
+        "data/marketplace/photos/golf/ebay-800952674774.jpg"
+      ],
+      "photo_source_url": "https://i.ebayimg.com/images/g/MpMAAeSw3C1rAzpq/s-l1600.jpg",
       "ranked": false,
       "top_rank": null,
       "bucket": "screened"

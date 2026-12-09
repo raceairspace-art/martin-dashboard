@@ -162,6 +162,19 @@ else
   echo "==> No golf companions data (Golf Gear section shows an empty state)"
 fi
 
+# Vehicle acquisition / flip hunt (MarketPlaceMaggie, since 2026-12-08): /workspace/vehicle-acquisition/
+# (read-only) -> data/marketplace/vehicle-flips.json + hosted key photos. Separate from the paused car
+# search (no car watchlist is read). Non-fatal: on failure the last committed file is published.
+python3 "$ROOT/scripts/ingest_vehicle_flips.py" || echo "WARNING: vehicle flips ingest failed; using last data"
+if [[ -f "$ROOT/data/marketplace/vehicle-flips.json" ]]; then
+  cp "$ROOT/data/marketplace/vehicle-flips.json" "$DIST/data/marketplace/vehicle-flips.json"
+fi
+# Hosted key photos for golf gear and vehicle cards (copied from Maggie's local files by the ingests).
+if [[ -d "$ROOT/data/marketplace/photos" ]]; then
+  mkdir -p "$DIST/data/marketplace/photos"
+  cp -R "$ROOT/data/marketplace/photos/." "$DIST/data/marketplace/photos/"
+fi
+
 # Marketplace status (always written; the SPA reads it before any car data).
 python3 - "$DIST/data/marketplace/status.json" <<'PY'
 import json, os, sys
