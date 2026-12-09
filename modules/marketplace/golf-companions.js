@@ -9,6 +9,11 @@
   const SINGLE = new Set(["driver", "woods/hybrids", "putter", "bag"]);
   const esc = (s) => MartinData.escapeHtml(s);
 
+  /* Brand narrowing (2026-12-09): only listings with show_on_golf_cards true appear on any Golf Gear
+     surface. The ingest already publishes hidden ones separately (hidden_listings); this is a second guard. */
+  const visible = (c) => c && c.show_on_golf_cards !== false && c.bucket !== "hidden";
+  const shownListings = (g) => (g.listings || []).filter(visible);
+
   function isUnknown(s) { return s == null || s === "" || /^unknown\b/i.test(String(s).trim()); }
   /* Numbers get $ formatting; strings (e.g. "$150 (was $170)") are shown exactly as given. */
   function price(p) {
@@ -133,12 +138,16 @@
     if (!g || !Array.isArray(g.listings)) {
       return `<section class="golf-section"><h3>Golf Gear</h3><p class="empty-state">No golf companion-gear data yet.</p></section>`;
     }
-    const byId = new Map(g.listings.map((c) => [c.id, c]));
+    const shown = shownListings(g);
+    const byId = new Map(shown.map((c) => [c.id, c]));
     const top = (g.top_3 || []).map((id) => byId.get(id)).filter(Boolean);
     const topIds = new Set(top.map((c) => c.id));
-    const ranked = g.listings.filter((c) => c.ranked && !topIds.has(c.id));
-    const screened = g.listings.filter((c) => c.bucket === "screened");
-    const other = g.listings.filter((c) => c.bucket === "other");
+    const ranked = shown.filter((c) => c.ranked && !topIds.has(c.id));
+    const screened = shown.filter((c) => c.bucket === "screened");
+    const other = shown.filter((c) => c.bucket === "other");
+    const bn = g.brand_narrowing;
+    const noBag = !shown.some((c) => c.category === "bag");
+    const brandNote = bn ? `<div class="golf-diff golf-brand-note"><strong>Brand filter:</strong> drivers TaylorMade SIM2 or newer only · bags TaylorMade only · putters any brand · woods/hybrids TaylorMade only (Martin's reading of Michael's note; not confirmed by Michael). Showing ${shown.length} of ${(bn.counts && bn.counts.tracked) || shown.length + (bn.hidden || 0)} tracked listings; ${bn.hidden || 0} others stay tracked but hidden.${noBag ? " No TaylorMade bag found yet." : ""}</div>` : "";
     const k = g.counts || {};
     const grades = k.grades_ranked || {};
     const gradeChips = GRADES.filter((x) => grades[x] || x === "STRONG" || x === "FAIR" || x === "WEAK" || x === "EXCEPTIONAL")
@@ -171,6 +180,7 @@
           </div>
         </div>
         ${purchaseNote(g)}
+        ${brandNote}
         ${diff}
         ${best ? `<div class="golf-best"><strong>Best per category</strong><ul>${best}</ul></div>` : ""}
         <div class="chip-row golf-filters" role="group" aria-label="Filter by category">${filters}</div>
@@ -206,7 +216,7 @@
   function homeHtml(data) {
     const g = data && data.golfCompanions;
     if (!g || !Array.isArray(g.listings)) return "";
-    const byId = new Map(g.listings.map((c) => [c.id, c]));
+    const byId = new Map(shownListings(g).map((c) => [c.id, c]));
     const top = (g.top_3 || []).map((id) => byId.get(id)).filter(Boolean);
     const k = g.counts || {};
     const grades = k.grades_ranked || {};
