@@ -1,5 +1,72 @@
 {
   "version": 1,
-  "updated_at": null,
-  "photos": []
+  "updated_at": "2026-12-08T19:41:03-08:00",
+  "photos": [
+    {
+      "id": "paeefc6a4b9",
+      "file": "img/paeefc6a4b9.jpg",
+      "thumb": "thumb/paeefc6a4b9.jpg",
+      "w": 1440,
+      "h": 1920,
+      "bytes": 551959,
+      "enabled": true,
+      "caption": "",
+      "added": "2026-12-08"
+    },
+    {
+      "id": "p0c6326e1d9",
+      "file": "img/p0c6326e1d9.jpg",
+      "thumb": "thumb/p0c6326e1d9.jpg",
+      "w": 1920,
+      "h": 1440,
+      "bytes": 358378,
+      "enabled": true,
+      "caption": "",
+      "added": "2026-12-08"
+    },
+    {
+      "id": "p83a34202c9",
+      "file": "img/p83a34202c9.jpg",
+      "thumb": "thumb/p83a34202c9.jpg",
+      "w": 1920,
+      "h": 1440,
+      "bytes": 374248,
+      "enabled": true,
+      "caption": "",
+      "added": "2026-12-08"
+    },
+    {
+      "id": "p24adade78c",
+      "file": "img/p24adade78c.jpg",
+      "thumb": "thumb/p24adade78c.jpg",
+      "w": 1440,
+      "h": 1920,
+      "bytes": 486793,
+      "enabled": true,
+      "caption": "",
+      "added": "2026-12-08"
+    },
+    {
+      "id": "p028ba4741f",
+      "file": "img/p028ba4741f.jpg",
+      "thumb": "thumb/p028ba4741f.jpg",
+      "w": 1440,
+      "h": 1920,
+      "bytes": 550747,
+      "enabled": true,
+      "caption": "",
+      "added": "2026-12-08"
+    },
+    {
+      "id": "pfda5627280",
+      "file": "img/pfda5627280.jpg",
+      "thumb": "thumb/pfda5627280.jpg",
+      "w": 1920,
+      "h": 1440,
+      "bytes": 754541,
+      "enabled": true,
+      "caption": "",
+      "added": "2026-12-08"
+    }
+  ]
 }
