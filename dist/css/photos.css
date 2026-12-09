@@ -1,0 +1,26 @@
+/* Photos tab */
+.app-header nav a.nav-photos::before { content: "\1F5BC"; margin-right: 0.3em; }
+.ph-note { background: #fff7e0; border: 1px solid #e2c36b; border-left: 5px solid #c88a1c; border-radius: 8px; padding: 10px 14px; margin: 4px 0 14px; font-size: 14px; line-height: 1.45; color: #4a3a12; }
+.ph-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 8px; }
+.ph-count { font-size: 15px; }
+.ph-bar-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.ph-btn, .ph-actions button { font: inherit; font-size: 13px; padding: 7px 12px; border-radius: 7px; border: 1px solid #b9bfc9; background: #fff; color: #1f2933; cursor: pointer; }
+.ph-btn:hover:not([disabled]), .ph-actions button:hover:not([disabled]) { background: #eef1f6; }
+.ph-btn.primary { background: #a1262b; border-color: #a1262b; color: #fff; font-weight: 600; }
+.ph-btn.primary:hover { background: #861e22 !important; }
+.ph-btn.quiet { border-color: transparent; background: transparent; color: #5b6573; }
+.ph-btn[disabled], .ph-actions button[disabled] { opacity: .45; cursor: default; }
+.ph-status { font-size: 13px; color: #5b6573; margin-bottom: 14px; }
+.ph-status.dirty { color: #8a4b00; font-weight: 600; }
+.ph-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; }
+.ph-card { background: #fff; border: 1px solid #d8dde6; border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; }
+.ph-card.is-off .ph-thumb img { opacity: .4; filter: grayscale(.7); }
+.ph-card.is-removed .ph-thumb img { opacity: .25; filter: grayscale(1); }
+.ph-thumb { position: relative; aspect-ratio: 4 / 3; background: #1c1a19; display: grid; place-items: center; overflow: hidden; }
+.ph-thumb img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.ph-badge { position: absolute; left: 8px; top: 8px; font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 999px; background: #1c1a19; color: #f6eedf; letter-spacing: .3px; }
+.ph-badge.live { background: #3f6a2a; } .ph-badge.off { background: #6e604f; } .ph-badge.rm { background: #a1262b; } .ph-badge.local { background: #c88a1c; color: #1c1a19; }
+.ph-meta { font-size: 12px; color: #5b6573; padding: 8px 10px 0; }
+.ph-actions { display: flex; gap: 6px; padding: 8px 10px 10px; flex-wrap: wrap; }
+.ph-actions button.danger { color: #a1262b; border-color: #e0b3b5; }
+.ph-foot { font-size: 12px; color: #5b6573; margin-top: 18px; }

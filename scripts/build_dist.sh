@@ -299,6 +299,18 @@ print(f"==> Special searches baked: {len(entries)}")
 PY
 fi
 
+# Personal photo library (data/photos: manifest.json + img/ + thumb/): published as-is; the kiosk and the
+# Photos tab both read it. Originals are never in the repo. Manage with scripts/photos.py (see PHOTOS.md).
+mkdir -p "$DIST/data/photos"
+if [[ -f "$ROOT/data/photos/manifest.json" ]]; then
+  cp -R "$ROOT/data/photos/." "$DIST/data/photos/"
+  find "$DIST/data/photos" -name .gitkeep -delete
+  echo "==> Photos: $(python3 -c 'import json,sys;d=json.load(open(sys.argv[1]))["photos"];print(len(d),"in library,",sum(1 for p in d if p.get("enabled",True)),"enabled")' "$ROOT/data/photos/manifest.json")"
+else
+  printf '%s\n' '{"version":1,"updated_at":null,"photos":[]}' > "$DIST/data/photos/manifest.json"
+  echo "==> No data/photos/manifest.json (empty photo library)"
+fi
+
 echo "==> Cache-busting"
 # Versioned query strings: each css/js tag in index.html gets ?v=<md5 of that file>; the build id (hash of
 # every file in dist except index.html) goes into <meta name="martin-build"> and window.MARTIN_BUILD, which
