@@ -7,8 +7,9 @@
   <meta http-equiv="Pragma" content="no-cache" />
   <meta http-equiv="Expires" content="0" />
   <title>Martin Dashboard</title>
-  <meta name="martin-build" content="3c1d2e7931de" />
+  <meta name="martin-build" content="c943b91d20da" />
   <link rel="stylesheet" href="css/styles.css?v=93faa9286c" />
+  <link rel="stylesheet" href="css/bitcoin.css?v=f074154e0f" />
 </head>
 <body>
   <header class="app-header">
@@ -21,6 +22,7 @@
       <a href="#/calendar" data-route="/calendar">Calendar</a>
       <a href="#/black-friday" data-route="/black-friday" class="nav-bf">Black Friday</a>
       <a href="#/weather" data-route="/weather" class="nav-wx">Weather</a>
+      <a href="#/bitcoin" data-route="/bitcoin" class="nav-btc">Bitcoin</a>
     </nav>
     <div class="meta-updated" id="global-updated">Loading…</div>
   </header>
@@ -127,9 +129,17 @@
       </div>
       <div id="weather-module-body">Loading…</div>
     </section>
+    <section id="view-bitcoin" class="view-panel btc-view hidden">
+      <div class="view-header">
+        <h2><span>&#x20BF;</span> Bitcoin</h2>
+        <a class="back-home" href="#/">← Home</a>
+      </div>
+      <p class="lead">Live price, charts, and news, fetched fresh in your browser every time you open this tab. Not financial advice.</p>
+      <div id="bitcoin-module-body">Loading…</div>
+    </section>
   </main>
 
-  <script>window.MARTIN_BUILD = "3c1d2e7931de";</script>
+  <script>window.MARTIN_BUILD = "c943b91d20da";</script>
   <script src="js/data.js?v=ee2e950986"></script>
   <script src="modules/marketplace/golf.js?v=36cfa2eb93"></script>
   <script src="modules/marketplace/golf-companions.js?v=590050fa07"></script>
@@ -143,6 +153,7 @@
   <script src="modules/calendar/module.js?v=b6aa0b13a3"></script>
   <script src="modules/black-friday/module.js?v=b3ba62541b"></script>
   <script src="modules/weather/module.js?v=cbf6c5aa90"></script>
-  <script src="js/app.js?v=4cc0c668a8"></script>
+  <script src="modules/bitcoin/module.js?v=449f0fa479"></script>
+  <script src="js/app.js?v=52345943e9"></script>
 </body>
 </html>

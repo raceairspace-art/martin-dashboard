@@ -1,0 +1,67 @@
+/* —— Bitcoin view (#/bitcoin): themed locally, rest of site untouched —— */
+.app-header nav a.nav-btc { color: #c46f00; font-weight: 600; }
+.app-header nav a.nav-btc::before { content: "\20BF"; display: inline-block; margin-right: 0.3em; color: #f7931a; transform: rotate(14deg); font-weight: 800; }
+.app-header nav a.nav-btc:hover, .app-header nav a.nav-btc.active { color: #fff; background: #f7931a; }
+.app-header nav a.nav-btc.active::before, .app-header nav a.nav-btc:hover::before { color: #fff; }
+#view-bitcoin { max-width: none; }
+.view-panel.btc-view {
+  --btc: #f7931a; --btc-2: #ffb347; --btc-bg: #0b0d12; --btc-card: #13161e; --btc-line: #262b38; --btc-ink: #e9ecf2; --btc-muted: #8a93a6;
+  background:
+    radial-gradient(1200px 400px at 85% -10%, rgba(247,147,26,0.18), transparent 60%),
+    radial-gradient(800px 300px at -10% 110%, rgba(247,147,26,0.10), transparent 60%),
+    linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px) 0 0 / 28px 28px,
+    linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px) 0 0 / 28px 28px,
+    var(--btc-bg);
+  color: var(--btc-ink); border: 1px solid #1d2130; box-shadow: 0 10px 40px rgba(0,0,0,0.25);
+}
+.btc-view .view-header h2 { color: #fff; letter-spacing: 0.02em; }
+.btc-view .view-header h2 span { color: var(--btc); }
+.btc-view .back-home { color: var(--btc-2); }
+.btc-view a { color: var(--btc-2); }
+.btc-view p.lead { color: var(--btc-muted); }
+.btc-muted { color: var(--btc-muted); font-size: 0.85rem; }
+.btc-error { color: #ff8a8a; font-size: 0.9rem; }
+.btc-mark { width: 64px; height: 64px; flex: 0 0 auto; filter: drop-shadow(0 0 14px rgba(247,147,26,0.55)); }
+.btc-hero { display: flex; flex-wrap: wrap; gap: 1.25rem; align-items: center; justify-content: space-between; margin: 0.5rem 0 1rem; }
+.btc-hero-id { display: flex; gap: 1rem; align-items: center; }
+.btc-hero-name { font-weight: 700; font-size: 1rem; color: #fff; }
+.btc-hero-name span { color: var(--btc-muted); font-weight: 500; font-size: 0.85rem; margin-left: 0.35rem; }
+.btc-hero-price { font: 700 2.4rem/1.1 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: #fff; text-shadow: 0 0 22px rgba(247,147,26,0.35); }
+.btc-hero-change { font-weight: 700; font-size: 0.95rem; color: var(--btc-muted); }
+.btc-view .up { color: #3ddc97; } .btc-view .down { color: #ff6b6b; }
+.btc-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 0.5rem; flex: 1 1 420px; max-width: 640px; }
+.btc-stat { background: rgba(255,255,255,0.03); border: 1px solid var(--btc-line); border-radius: 10px; padding: 0.5rem 0.7rem; }
+.btc-stat span { display: block; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--btc-muted); }
+.btc-stat b { font: 600 0.95rem ui-monospace, Menlo, Consolas, monospace; color: #fff; }
+.btc-card { background: linear-gradient(180deg, rgba(255,255,255,0.035), rgba(255,255,255,0.01)), var(--btc-card); border: 1px solid var(--btc-line); border-radius: 14px; padding: 1rem; margin-bottom: 1rem; position: relative; }
+.btc-card-head { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 0.5rem; }
+.btc-card-head h3 { margin: 0; font-size: 1rem; color: #fff; border-left: 3px solid var(--btc); padding-left: 0.5rem; }
+.btc-ranges { display: inline-flex; background: #0b0d12; border: 1px solid var(--btc-line); border-radius: 999px; padding: 3px; }
+.btc-ranges button { background: none; border: 0; color: var(--btc-muted); font-weight: 700; font-size: 0.8rem; padding: 0.3rem 0.8rem; border-radius: 999px; cursor: pointer; }
+.btc-ranges button:hover { color: #fff; }
+.btc-ranges button.active { background: var(--btc); color: #111; box-shadow: 0 0 12px rgba(247,147,26,0.5); }
+.btc-range-stats { display: flex; flex-wrap: wrap; gap: 1rem; font-size: 0.83rem; color: var(--btc-muted); margin-bottom: 0.4rem; }
+.btc-range-stats b { color: #fff; font-family: ui-monospace, Menlo, Consolas, monospace; }
+.btc-chart { position: relative; min-height: 230px; }
+.btc-chart svg { display: block; }
+.btc-grid { stroke: rgba(255,255,255,0.07); stroke-dasharray: 3 4; }
+.btc-axis { fill: var(--btc-muted); font: 11px ui-monospace, Menlo, Consolas, monospace; }
+.btc-xh { stroke: rgba(247,147,26,0.6); stroke-dasharray: 3 3; }
+.btc-tip { position: absolute; pointer-events: none; background: #0b0d12; border: 1px solid var(--btc); border-radius: 8px; padding: 0.35rem 0.55rem; width: 140px; box-shadow: 0 4px 16px rgba(0,0,0,0.5); }
+.btc-tip b { display: block; color: #fff; font-family: ui-monospace, Menlo, Consolas, monospace; }
+.btc-tip span { font-size: 0.72rem; color: var(--btc-muted); }
+.btc-src { font-size: 0.75rem; color: var(--btc-muted); margin-top: 0.35rem; }
+.btc-news-grid { display: grid; grid-template-columns: 3fr 2fr; gap: 1rem; }
+@media (max-width: 860px) { .btc-news-grid { grid-template-columns: 1fr; } .btc-hero-price { font-size: 1.9rem; } }
+.btc-news { list-style: none; margin: 0; padding: 0; }
+.btc-news li { padding: 0.6rem 0; border-top: 1px solid var(--btc-line); }
+.btc-news li:first-child { border-top: 0; }
+.btc-view a.btc-headline { color: #fff; font-weight: 600; font-size: 0.95rem; line-height: 1.3; }
+.btc-view a.btc-headline:hover { color: var(--btc-2); }
+.btc-meta { font-size: 0.76rem; color: var(--btc-muted); margin-top: 0.2rem; }
+.btc-tags i { font-style: normal; display: inline-block; font-size: 0.68rem; color: var(--btc-2); border: 1px solid rgba(247,147,26,0.35); border-radius: 999px; padding: 0 0.45rem; margin: 0.3rem 0.3rem 0 0; }
+.btc-foot { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; font-size: 0.8rem; color: var(--btc-muted); }
+.btc-refresh { background: transparent; border: 1px solid var(--btc); color: var(--btc-2); border-radius: 8px; padding: 0.35rem 0.8rem; font-weight: 700; cursor: pointer; }
+.btc-refresh:hover { background: var(--btc); color: #111; }
+.btc-stat.wide { grid-column: span 2; }
+.btc-stat.wide b { font-family: inherit; font-size: 0.85rem; }
