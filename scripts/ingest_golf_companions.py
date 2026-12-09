@@ -13,6 +13,14 @@ Writes:
   data/marketplace/golf-companions.json        what the SPA renders
   data/marketplace/golf-companions-runs.json   per-run snapshots keyed by run_at (for later diffs)
 
+Brand narrowing (2026-12-09, Michael's 2026-12-08 11:00 PM PT note): when the watchlist carries
+show_on_golf_cards, ONLY candidates with show_on_golf_cards == true are published in "listings" (the
+array every card, homepage and kiosk surface reads), ordered by scope_rank (daily brand_narrowing.in_scope_ranked).
+Every other candidate stays tracked and is published, with its brand_scope / show_on_golf_cards flags, in
+"hidden_listings", which no UI path renders. Source files are never modified. The daily top3/best_per_category
+fields are the old overall ranking and are ignored in favor of brand_narrowing.top3_in_scope /
+best_per_category_in_scope. The watchlist flag wins over the daily brand_narrowing lists when they disagree.
+
 Nothing is recomputed: grades, ranks, categories, flags, prices (numbers or strings such as
 "$150 (was $170)") are copied exactly as Maggie gives them. Rows with duplicate_of are folded into
 their primary card (not shown separately). Car data is never read.
@@ -105,20 +113,39 @@ def main() -> int:
         by_id[r["id"]] = {**r, **by_id.get(r["id"], {})}
     rank_of = {r["id"]: r.get("rank") for r in ranked_rows}
     screened_ids = {r["id"] for r in screened_rows}
-    top_ids = [t["id"] for t in daily.get("top3") or [] if isinstance(t, dict) and t.get("id") in by_id]
+    bn = daily.get("brand_narrowing") if isinstance(daily.get("brand_narrowing"), dict) else {}
+    narrowing = any("show_on_golf_cards" in c for c in by_id.values())
+    scope_rank_of = {r["id"]: r.get("scope_rank") for r in bn.get("in_scope_ranked") or [] if isinstance(r, dict) and r.get("id")}
+    for i, c in by_id.items():
+        if c.get("scope_rank") is not None:
+            scope_rank_of[i] = c["scope_rank"]
+    if narrowing:
+        top_src = bn.get("top3_in_scope") or []
+        top_ids = [t["id"] for t in top_src if isinstance(t, dict) and t.get("id") in by_id and by_id[t["id"]].get("show_on_golf_cards")]
+    else:
+        top_ids = [t["id"] for t in daily.get("top3") or [] if isinstance(t, dict) and t.get("id") in by_id]
 
     listings = []
     used_photos = set()
     for i, c in by_id.items():
         item = dict(c)
         local = c.get("photo_local_path") or next((x for x in (c.get("photos") or []) if isinstance(x, str) and x.startswith("/")), None)
-        hosted = host_photo(local)
+        hosted = host_photo(local) if (not narrowing or c.get("show_on_golf_cards")) else None
         if hosted:
             used_photos.add(Path(local).name)
         item["photos"] = [hosted] if hosted else []
         item.pop("photo_local_path", None)
         item["rank"] = rank_of.get(i, c.get("rank"))
         item["ranked"] = i in rank_of
+        if narrowing:
+            item["show_on_golf_cards"] = bool(c.get("show_on_golf_cards"))
+            item["overall_rank"] = item["rank"]
+            if item["show_on_golf_cards"] and scope_rank_of.get(i) is not None:
+                item["scope_rank"] = scope_rank_of[i]
+                item["rank"] = scope_rank_of[i]
+                item["ranked"] = True
+            elif not item["show_on_golf_cards"]:
+                item["ranked"] = False
         item["top_rank"] = (top_ids.index(i) + 1) if i in top_ids else None
         if item["ranked"]:
             item["bucket"] = "ranked"
@@ -131,7 +158,8 @@ def main() -> int:
         for f in PHOTO_DIR.iterdir():
             if f.is_file() and f.name not in used_photos:
                 f.unlink()
-    listings.sort(key=lambda x: (0 if x["ranked"] else 1, x["rank"] if x["rank"] is not None else 10**6))
+    listings.sort(key=lambda x: (0 if x["ranked"] else 1, x["rank"] if x["rank"] is not None else 10**6,
+                                 x["overall_rank"] if x.get("overall_rank") is not None else 10**6))
 
     # ---- fold duplicates into their primary ----
     present = {x["id"] for x in listings}
@@ -147,6 +175,17 @@ def main() -> int:
                 it.setdefault("linked_listings", []).append(rec)
     snapshot_all = listings
     listings = [x for x in listings if x["id"] not in linked_ids]
+    hidden = []
+    if narrowing:
+        hidden = [dict(x) for x in listings if not x["show_on_golf_cards"]]
+        listings = [x for x in listings if x["show_on_golf_cards"]]
+        for x in hidden:
+            x["was_ranked_overall"] = x["id"] in rank_of
+            x["overall_bucket"] = x["bucket"]
+            x["ranked"] = False
+            x["rank"] = None
+            x["top_rank"] = None
+            x["bucket"] = "hidden"
 
     # ---- run snapshots + diff (first companion run is a baseline; never diffed against irons) ----
     runs = load(RUNS) if RUNS.is_file() else {"runs": {}}
@@ -184,6 +223,10 @@ def main() -> int:
         del runs["runs"][k]
 
     ranked = [x for x in listings if x["ranked"]]
+    # Maggie's overall (pre-narrowing) figures are checked against shown + hidden, never shown alone.
+    everyone = listings + hidden
+    overall_ranked = [x for x in everyone if x["ranked"] or x.get("was_ranked_overall")]
+    overall_screened = [x for x in everyone if (x.get("overall_bucket") or x["bucket"]) == "screened"]
     def count(xs, key):
         out = {}
         for x in xs:
@@ -194,6 +237,9 @@ def main() -> int:
         "screened_shown": sum(1 for x in listings if x["bucket"] == "screened"),
         "other": sum(1 for x in listings if x["bucket"] == "other"),
         "folded": len(linked_ids),
+        "hidden": len(hidden),
+        "show_on_golf_cards": len(listings),
+        "by_brand_scope": count(snapshot_all, "brand_scope") if narrowing else None,
         "by_category_ranked": count(ranked, "category"),
         "grades_ranked": count(ranked, "grade"),
         "grades_screened": count([x for x in listings if x["bucket"] == "screened"], "grade"),
@@ -203,20 +249,42 @@ def main() -> int:
     }
     m = daily.get("counts") or {}
     check = {}
+    ours_overall = {"total_tracked": len(snapshot_all), "ranked": len(overall_ranked),
+                    "by_category_ranked": count(overall_ranked, "category"), "grades_ranked": count(overall_ranked, "grade")}
+    ours["overall_pre_narrowing"] = ours_overall
     for k in ("total_tracked", "ranked"):
         if k in m:
-            check[k] = {"maggie": m[k], "ours": ours[k], "match": m[k] == ours[k]}
+            check[k] = {"maggie": m[k], "ours": ours_overall[k], "match": m[k] == ours_overall[k]}
     if "avoid_or_screened" in m:
-        check["avoid_or_screened"] = {"maggie": m["avoid_or_screened"], "ours": ours["screened_shown"] + ours["folded"],
-                                      "match": m["avoid_or_screened"] == ours["screened_shown"] + ours["folded"],
-                                      "note": f"{ours['screened_shown']} shown + {ours['folded']} folded duplicates"}
+        n_scr = len(overall_screened) + len(linked_ids)
+        check["avoid_or_screened"] = {"maggie": m["avoid_or_screened"], "ours": n_scr,
+                                      "match": m["avoid_or_screened"] == n_scr,
+                                      "note": f"{len(overall_screened)} screened + {len(linked_ids)} folded duplicates (shown + hidden)"}
     for k in ("by_category_ranked", "grades_ranked"):
         if k in m:
             mm = {a: b for a, b in m[k].items() if b}
-            check[k] = {"maggie": m[k], "ours": ours[k], "match": mm == ours[k]}
+            check[k] = {"maggie": m[k], "ours": ours_overall[k], "match": mm == ours_overall[k]}
+    if narrowing:
+        bc = bn.get("counts") or {}
+        if "tracked" in bc:
+            check["brand_tracked"] = {"maggie": bc["tracked"], "ours": len(snapshot_all), "match": bc["tracked"] == len(snapshot_all)}
+        if "show_on_golf_cards" in bc:
+            check["brand_show_on_golf_cards"] = {"maggie": bc["show_on_golf_cards"], "ours": len(listings) + sum(1 for x in linked if x.get("show_on_golf_cards")),
+                                                  "match": bc["show_on_golf_cards"] == len(listings) + sum(1 for x in linked if x.get("show_on_golf_cards"))}
+        if bc.get("by_brand_scope"):
+            check["brand_by_brand_scope"] = {"maggie": bc["by_brand_scope"], "ours": ours["by_brand_scope"], "match": bc["by_brand_scope"] == ours["by_brand_scope"]}
+        ir_ids = [r["id"] for r in sorted((r for r in bn.get("in_scope_ranked") or [] if isinstance(r, dict)), key=lambda r: r.get("scope_rank") or 10**6)]
+        check["in_scope_ranked_order"] = {"maggie": len(ir_ids), "ours": len(listings), "match": ir_ids == [x["id"] for x in listings]}
     if daily.get("new_ids") is not None and diff["baseline"]:
         check["new"] = {"maggie": len(daily["new_ids"]), "ours": len(curr), "match": len(daily["new_ids"]) == len(curr)}
 
+    shown_ids = {x["id"] for x in listings}
+    if narrowing:
+        bp = bn.get("best_per_category_in_scope") or {}
+        best_per_category = {k: (v.get("id") if isinstance(v, dict) else v) for k, v in bp.items()}
+        best_per_category = {k: v for k, v in best_per_category.items() if v in shown_ids}
+    else:
+        best_per_category = {k: (v.get("id") if isinstance(v, dict) else v) for k, v in (daily.get("best_per_category") or {}).items()}
     out = {
         "updated_at": run_at, "run_date": daily.get("date"), "daily_file": daily_path.name if daily_path else None,
         "source_file": str(wl_path), "search_base": wl.get("search_base"),
@@ -225,15 +293,20 @@ def main() -> int:
         "sources_checked": daily.get("sources_checked") or wl.get("sources_checked"),
         "sources_not_checked": daily.get("sources_not_checked") or wl.get("sources_not_checked_or_blocked"),
         "run_notes": daily.get("notes"), "carried_from_golf_irons": daily.get("carried_from_golf_irons"),
-        "best_per_category": {k: (v.get("id") if isinstance(v, dict) else v) for k, v in (daily.get("best_per_category") or {}).items()},
+        "best_per_category": best_per_category,
+        "brand_narrowing": ({"rule": bn.get("rule"), "applied_at": bn.get("applied_at"), "counts": bn.get("counts"),
+                             "no_taylormade_bag": bn.get("no_taylormade_bag"), "shown": len(listings), "hidden": len(hidden)}
+                            if narrowing else None),
         "top_3": top_ids, "maggie_counts": m, "counts": ours, "maggie_check": check, "diff": diff,
         "listings": listings,
+        # Tracked but NOT shown on any card, homepage pick or kiosk slide (brand narrowing). Kept with their flags.
+        "hidden_listings": hidden,
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n")
     RUNS.write_text(json.dumps(runs, indent=2, ensure_ascii=False) + "\n")
     print(f"==> Golf companions: {ours['shown']} shown ({ours['ranked']} ranked, {ours['screened_shown']} screened, "
-          f"{ours['folded']} folded dups) from {out['daily_file']}; ranked by category {ours['by_category_ranked']}; "
+          f"{ours['folded']} folded dups, {ours['hidden']} hidden by brand rule) from {out['daily_file']}; ranked by category {ours['by_category_ranked']}; "
           f"ranked grades {ours['grades_ranked']}; {'first run (baseline)' if diff['baseline'] else 'diff vs ' + str(prev_at)}")
     for k, v in check.items():
         print(f"    check {k}: maggie {v['maggie']} / ours {v['ours']} -> {'MATCH' if v['match'] else 'DIFF'}{' (' + v['note'] + ')' if v.get('note') else ''}")

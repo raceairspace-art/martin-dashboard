@@ -153,7 +153,8 @@
   function golfTop() {
     const g = data.golf;
     if (!g || !Array.isArray(g.listings)) return [];
-    return g.listings.filter((l) => l.rank != null && l.status !== "sold" && l.status !== "removed")
+    /* Brand narrowing: only show_on_golf_cards listings (rank = scope_rank), never hidden_listings. */
+    return g.listings.filter((l) => l.show_on_golf_cards !== false && l.bucket !== "hidden" && l.rank != null && l.status !== "sold" && l.status !== "removed")
       .sort((a, b) => a.rank - b.rank).slice(0, 10);
   }
   const golfDesc = (l) => String(l.notes || "").split(" | sweep:")[0].trim();
