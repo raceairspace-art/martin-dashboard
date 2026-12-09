@@ -77,12 +77,12 @@
     const add = it.filter((x) => x.kind === "local" && x.enabled).map((x) => ({ id: x.id, file: "added/" + x.id + ".jpg", name: x.a.name, w: x.w, h: x.h }));
     const order = it.filter((x) => x.kind === "pub" && !x.removed).map((x) => x.id);
     const orderChanged = JSON.stringify(order) !== JSON.stringify(((S.manifest && S.manifest.photos) || []).map((p) => p.id).filter((id) => remove.indexOf(id) < 0));
-    const tc = global.TopicsModule && TopicsModule.changeSet ? TopicsModule.changeSet() : null;
+    const tc = global.ChannelsModule && ChannelsModule.changeSet ? ChannelsModule.changeSet() : null;
     return { generated_at: new Date().toISOString(), base_manifest_updated_at: (S.manifest && S.manifest.updated_at) || null, hide, show, remove, add, order: orderChanged ? order : undefined,
-      topics: tc ? tc.topics : undefined,
-      note: "Made on the Photos & Topics tab. Nothing is live until Grok Bot publishes it (python3 scripts/photos.py apply changes.json). Added photos are in this zip under added/; topics (if present) is the full new YouTube topic list." };
+      channels: tc ? tc.channels : undefined,
+      note: "Made on the Photos & Channels tab. Nothing is live until Grok Bot publishes it (python3 scripts/photos.py apply changes.json). Added photos are in this zip under added/; channels (if present) is the full new YouTube channel list." };
   }
-  const hasChanges = () => { const c = changeSet(); return c.hide.length + c.show.length + c.remove.length + c.add.length > 0 || !!c.order || !!c.topics; };
+  const hasChanges = () => { const c = changeSet(); return c.hide.length + c.show.length + c.remove.length + c.add.length > 0 || !!c.order || !!c.channels; };
 
   /* ---------- zip (store only) ---------- */
   const T = (() => { const t = []; for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
@@ -147,10 +147,10 @@
         "</div></div>";
     }).join("");
     const summary = dirty
-      ? "Unpublished changes in this browser: " + [ch.add.length && ch.add.length + " added", ch.hide.length && ch.hide.length + " hidden", ch.show.length && ch.show.length + " shown", ch.remove.length && ch.remove.length + " to remove", ch.order && "new order", ch.topics && "YouTube topics changed"].filter(Boolean).join(", ") + "."
+      ? "Unpublished changes in this browser: " + [ch.add.length && ch.add.length + " added", ch.hide.length && ch.hide.length + " hidden", ch.show.length && ch.show.length + " shown", ch.remove.length && ch.remove.length + " to remove", ch.order && "new order", ch.channels && "YouTube channel list changed"].filter(Boolean).join(", ") + "."
       : "No local changes. This view matches what the TV is set to show.";
     root.innerHTML =
-      '<div class="ph-note"><b>Heads up:</b> this page is public and static, so photo and topic changes here are saved only in this browser and <b>do not reach the TV</b>. To update the TV, download the change set and send it to Grok Bot, or just send photos and removal requests in chat and they get published.</div>' +
+      '<div class="ph-note"><b>Heads up:</b> this page is public and static, so photo and channel changes here are saved only in this browser and <b>do not reach the TV</b>. To update the TV, download the change set and send it to Grok Bot, or just send photos and removal requests in chat and they get published.</div>' +
       '<div class="ph-bar"><div class="ph-count"><b>' + pubN + "</b> published · <b>" + onTv + "</b> on the TV rotation" + (S.added.length ? " · <b>" + S.added.length + "</b> added here" : "") + "</div>" +
       '<div class="ph-bar-actions"><label class="ph-btn primary">+ Add photos<input id="ph-file" type="file" accept="image/*" multiple hidden /></label>' +
       '<button type="button" class="ph-btn" data-bar="zip"' + (dirty ? "" : " disabled") + '>Download change set (.zip)</button>' +

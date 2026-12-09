@@ -6,7 +6,7 @@
      data/calendar/events.json               (titles + dates only; already filtered at ingest)
      data/black-friday/deals.json            (live deals with a price + hosted image)
      data/photos/manifest.json               (personal photo library; enabled photos are mixed between the slides above)
-     data/youtube/videos.json                (recent YouTube uploads for the topics in data/youtube/topics.json; made by
+     data/youtube/videos.json                (newest uploads from the channel list in data/youtube/channels.json; made by
                                               scripts/fetch_youtube.py at publish time; see YOUTUBE.md for the twice-daily Action)
      News: ABC News (national) + NYT World RSS, fetched live by the browser each time the news slide opens (3-min cache)
      Bitcoin: CoinGecko / Coinbase + Bitcoin.com News RSS, fetched live (same sources as the Bitcoin tab)
@@ -416,7 +416,7 @@
   }
 
 
-  /* ---------- YouTube: recent uploads (data/youtube/videos.json; topics edited on the Photos & Topics tab) ---------- */
+  /* ---------- YouTube: newest uploads from the watched channel list (data/youtube/videos.json; channels edited on the Photos & Channels tab) ---------- */
   function ytAge(s) {
     const m = (Date.now() - new Date(s).getTime()) / 60000;
     if (!isFinite(m)) return "";
@@ -428,9 +428,7 @@
   function youtubeSlide() {
     const y = data.youtube;
     const vids = (y && Array.isArray(y.videos) ? y.videos : []).filter((v) => v && v.id && v.thumb).slice(0, 9);
-    if (!vids.length) return { key: "youtube", section: "YouTube", ms: 12000, html: () => empty("New on YouTube", "No recent uploads in the current list.") };
-    const tids = (y.topics || []).map((t) => t.id);
-    const names = (y.topics || []).filter((t) => t.count).map((t) => t.name);
+    if (!vids.length) return { key: "youtube", section: "YouTube", ms: 12000, html: () => empty("New on YouTube", "No recent uploads from the channel list.") };
     // "New today" = posted on today's calendar day in Los Angeles (worked out here, so it stays right as the day changes).
     const dayOf = (s) => { const d = new Date(s); return isNaN(d) ? "" : d.toLocaleDateString("en-CA", { timeZone: TZ }); };
     const isToday = (s) => !!s && dayOf(s) === todayISO();
@@ -438,15 +436,14 @@
     const chToday = chs.filter((c) => isToday(c.latest_published)).length;
     return {
       key: "youtube", section: "YouTube · New uploads", ms: 26000, cls: "k-ytslide", prep: () => preloadImgs(vids.map((v) => v.thumb)),
-      html: () => head("New on YouTube <em>· recent uploads</em>", esc(names.join(" · ")) + "<br>List updated " + esc(fmtStamp(y.generated_at)) + (chs.length ? " · " + chToday + " of " + chs.length + " channels posted today" : "") +
-          (y.empty_topics && y.empty_topics.length ? " · nothing recent: " + esc(y.empty_topics.join(", ")) : "")) +
+      html: () => head("New on YouTube " + (chs.length ? "<em>· " + (chToday ? chToday + " of " + chs.length + " channels posted today" : "no new uploads today") + "</em>" : "<em>· recent uploads</em>"),
+          "Your " + (chs.length || "") + " watched channels<br>List updated " + esc(fmtStamp(y.generated_at))) +
         '<div class="k-body k-yt k-stagger">' + vids.map((v) => {
-          const ti = Math.max(0, tids.indexOf(v.topic)) % 6;
-          const d = new Date(v.published);
+          const d = new Date(v.published), td = isToday(v.published);
           return '<div class="k-ytc"><img src="' + esc(v.thumb) + '" alt="" referrerpolicy="no-referrer" onerror="this.style.display=\'none\'" />' +
-            '<span class="k-yttopic t' + ti + '">' + esc(v.topic_name || v.topic) + "</span>" +
-            (isToday(v.published) ? '<span class="k-ytage today">New today' + (ytAge(v.published) === "Just posted" ? "" : " · " + esc(ytAge(v.published))) + "</span>" : '<span class="k-ytage">' + esc(ytAge(v.published)) + "</span>") +
-            '<div class="k-ytinfo"><div class="k-yttitle clamp2">' + esc(v.title) + '</div><div class="k-ytmeta">' + esc(v.channel) +
+            (td ? '<span class="k-ytnew">New today</span>' : "") +
+            '<span class="k-ytage' + (td ? " today" : "") + '">' + esc(ytAge(v.published)) + "</span>" +
+            '<div class="k-ytinfo"><div class="k-yttitle clamp2">' + esc(v.title) + '</div><div class="k-ytmeta"><b>' + esc(v.channel) + "</b>" +
             (isNaN(d) ? "" : " · " + esc(d.toLocaleDateString("en-US", { timeZone: TZ, month: "short", day: "numeric" }))) + "</div></div></div>";
         }).join("") + "</div>",
     };
