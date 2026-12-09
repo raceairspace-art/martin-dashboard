@@ -448,10 +448,10 @@
   }
 
   /* ---------- general news headlines (public RSS fetched by THIS browser each time the slide opens; no bot, no server) ---------- */
-  // National: ABC News Top Stories (abcnews.com; the old abcnews.go.com address redirects without CORS headers). World: The New York Times World. Both send "access-control-allow-origin: *" and carry their
+  // National: ABC News US headlines (abcnews.com; the old abcnews.go.com address redirects without CORS headers). World: The New York Times World. Both send "access-control-allow-origin: *" and carry their
   // own thumbnails in the feed (media:thumbnail / media:content), so nothing is looked up separately. Items without a feed image are skipped.
   const NEWS_FEEDS = [
-    { id: "us", label: "National", source: "ABC News", url: "https://abcnews.com/abcnews/topstories" },
+    { id: "us", label: "National", source: "ABC News", url: "https://abcnews.com/abcnews/usheadlines" },
     { id: "world", label: "World", source: "The New York Times", url: "https://rss.nytimes.com/services/xml/rss/nyt/World.xml" },
   ];
   const NEWS_CACHE_MS = 3 * 60 * 1000; // re-pull when the slide opens if the last pull is older than 3 minutes
@@ -486,7 +486,10 @@
       seen.add(t); out.push({ title: t, link, when, img, feed: f.id, source: f.source, label: f.label });
     });
     out.sort((a, b) => b.when - a.when);
-    return { items: out, skipped };
+    // Prefer real headlines over video/live segments ("WATCH:", "LIVE:"); use the segments only if fewer than 6 headlines remain.
+    const seg = (x) => /^\s*(watch|live)\s*:/i.test(x.title);
+    const real = out.filter((x) => !seg(x));
+    return { items: real.length >= 6 ? real : real.concat(out.filter(seg)), skipped };
   }
   async function loadNews() {
     if (Date.now() - news.at < NEWS_CACHE_MS) return;
