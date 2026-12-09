@@ -313,8 +313,8 @@ fi
 
 # YouTube "New on YouTube" kiosk slide: data/youtube/topics.json (edited on the Photos & Topics tab) ->
 # data/youtube/videos.json via public channel RSS / search (no API key). Non-fatal: on failure the last file is kept.
-# YOUTUBE_NO_FETCH=1 skips the fetch. The GitHub Action in .github/workflows/youtube-refresh.yml (when installed)
-# refreshes the published videos.json on gh-pages twice a day.
+# YOUTUBE_NO_FETCH=1 skips the fetch. The GitHub Action staged in scripts/ci/youtube-refresh.yml (once installed as
+# .github/workflows/youtube-refresh.yml) refreshes the published videos.json on gh-pages twice a day.
 python3 "$ROOT/scripts/fetch_youtube.py" || echo "WARNING: YouTube step failed; using last data"
 mkdir -p "$DIST/data/youtube"
 cp "$ROOT"/data/youtube/*.json "$DIST/data/youtube/" 2>/dev/null || echo "==> No YouTube data (slide shows an empty state)"

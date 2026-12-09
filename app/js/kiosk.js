@@ -7,7 +7,7 @@
      data/black-friday/deals.json            (live deals with a price + hosted image)
      data/photos/manifest.json               (personal photo library; enabled photos are mixed between the slides above)
      data/youtube/videos.json                (recent YouTube uploads for the topics in data/youtube/topics.json; made by
-                                              scripts/fetch_youtube.py at publish time + a twice-daily GitHub Action)
+                                              scripts/fetch_youtube.py at publish time; see YOUTUBE.md for the twice-daily Action)
      Bitcoin: CoinGecko / Coinbase + Bitcoin.com News RSS, fetched live (same sources as the Bitcoin tab)
    Files are re-fetched every 15 min (applied between cycles) and the page reloads every 6 h, so a daily
    publish reaches the TV automatically. Training and the paused EV/SUV car search are never read. */

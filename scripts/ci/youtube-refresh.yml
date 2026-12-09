@@ -1,0 +1,41 @@
+name: Refresh YouTube kiosk list
+# Twice a day: re-reads the PUBLISHED topic list (gh-pages data/youtube/topics.json), fetches recent uploads from public
+# YouTube channel RSS / search with scripts/fetch_youtube.py (no API key), and commits only data/youtube/videos.json to
+# gh-pages. Runs on GitHub's free Actions minutes for public repos; no Grok Bot usage. The TV re-reads the file every 15 min.
+on:
+  schedule:
+    - cron: "15 14 * * *"   # 6:15 AM Pacific (PST)
+    - cron: "15 2 * * *"    # 6:15 PM Pacific (PST)
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: youtube-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: src
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: site
+      - name: Fetch recent uploads
+        env:
+          YOUTUBE_TOPICS: site/data/youtube/topics.json
+          YOUTUBE_OUT: site/data/youtube/videos.json
+        run: python3 src/scripts/fetch_youtube.py
+      - name: Commit videos.json to gh-pages
+        working-directory: site
+        run: |
+          git config user.name "MakeItRealMartin"
+          git config user.email "martin-dashboard@users.noreply.github.com"
+          if git diff --quiet -- data/youtube/videos.json; then echo "No change"; exit 0; fi
+          git add data/youtube/videos.json
+          git commit -m "Refresh YouTube kiosk list"
+          git push origin HEAD:gh-pages

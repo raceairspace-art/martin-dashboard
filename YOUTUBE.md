@@ -8,7 +8,7 @@ how long ago it was posted, title, channel and date. Preview: `kiosk.html?slide=
 | Topic list (edit this, or use the Photos & Topics tab) | `data/youtube/topics.json` |
 | Video list the TV reads | `data/youtube/videos.json` |
 | Fetcher (no API key) | `scripts/fetch_youtube.py` |
-| Twice-daily refresh (GitHub Action, no Grok Bot usage) | `.github/workflows/youtube-refresh.yml` |
+| Twice-daily refresh (GitHub Action, no Grok Bot usage) | `scripts/ci/youtube-refresh.yml` (staged; install as `.github/workflows/youtube-refresh.yml`, see below) |
 
 ## How videos are picked
 - Each topic lists trusted channels (public RSS feeds/videos.xml?channel_id=...) and search words. Channel uploads come first; if a topic has too few, YouTube search (uploaded this week, then this month) fills it, and each search pick's upload date is read from its watch page. Topics added on the tab have no channels, so they use search only.
@@ -17,7 +17,8 @@ how long ago it was posted, title, channel and date. Preview: `kiosk.html?slide=
 
 ## Refresh
 - Every publish (`scripts/build_dist.sh` runs the fetcher; YOUTUBE_NO_FETCH=1 skips it).
-- GitHub Action twice a day (6:15 AM / 6:15 PM Pacific): reads the published topics.json on gh-pages, writes and commits only data/youtube/videos.json to gh-pages. Uses free GitHub Actions minutes, not Grok Bot. Run it now from the repo's Actions tab ("Refresh YouTube kiosk list" -> Run workflow).
+- GitHub Action twice a day (6:15 AM / 6:15 PM Pacific), **once installed**: reads the published topics.json on gh-pages, writes and commits only data/youtube/videos.json to gh-pages. Uses free GitHub Actions minutes, not Grok Bot. Run it now from the repo's Actions tab ("Refresh YouTube kiosk list" -> Run workflow).
+- Installing it: the box's GitHub login has no `workflow` permission, so GitHub refused the push of .github/workflows/youtube-refresh.yml (2026-12-08). Either add the file on github.com (Add file -> Create new file, path `.github/workflows/youtube-refresh.yml`, paste `scripts/ci/youtube-refresh.yml`), or run `gh auth refresh -h github.com -s workflow` (browser sign-in) and push it. Until then the list refreshes on each publish.
 - Because the Action commits to gh-pages, **pull gh-pages before publishing** (`git -C /tmp/martin-gh-pages pull --ff-only`) so the normal push stays a fast-forward.
 - The TV re-reads data every 15 min, so a refresh shows up without touching the TV.
 
