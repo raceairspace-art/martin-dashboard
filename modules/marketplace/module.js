@@ -910,7 +910,7 @@
       const gear = global.MarketplaceGolfGear && data && data.golfCompanions;
       const golf = gear || (global.MarketplaceGolf && data && data.golfIrons);
       if (lead) lead.textContent = gear
-        ? "Golf gear and vehicle flips from Maggie. The iron-set hunt is finished. The old EV/SUV car search is paused."
+        ? "Golf gear from Maggie. The iron-set hunt is finished. The old EV/SUV car search is paused. Vehicle flips are on the Marketplace Vehicles tab."
         : golf ? "Golf iron sets from Maggie, ranked against a $650 new TaylorMade SIM2 Max. The car search is paused." : "";
       const root = document.getElementById("marketplace-module-body");
       if (root) {
@@ -920,7 +920,6 @@
             : `<p class="empty-state">Marketplace paused — no active searches</p>`;
         root.innerHTML = golf
           ? (gear ? MarketplaceGolfGear.renderSection(data) : MarketplaceGolf.renderSection(data)) +
-            (global.MarketplaceVehicles ? MarketplaceVehicles.renderSection(data) : "") +
             `<section class="golf-cars-paused"><h3>Cars (EV/SUV search)</h3>${paused}</section>`
           : paused;
       }
