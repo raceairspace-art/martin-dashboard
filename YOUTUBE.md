@@ -1,6 +1,6 @@
 # YouTube slide (TV kiosk "New on YouTube") + topics
 
-One kiosk slide with about 12 of the newest YouTube uploads for Michael's topics, 4 x 3 thumbnails, each with topic,
+One kiosk slide with about 9 of the newest YouTube uploads for Michael's topics, 3 x 3 thumbnails, each with topic,
 how long ago it was posted, title, channel and date. Preview: `kiosk.html?slide=youtube`.
 
 | What | Where |
@@ -12,7 +12,7 @@ how long ago it was posted, title, channel and date. Preview: `kiosk.html?slide=
 
 ## How videos are picked
 - Each topic lists trusted channels (public RSS feeds/videos.xml?channel_id=...) and search words. Channel uploads come first; if a topic has too few, YouTube search (uploaded this week, then this month) fills it, and each search pick's upload date is read from its watch page. Topics added on the tab have no channels, so they use search only.
-- Newest first, one per channel before repeating, no Shorts, no 0-view premieres, no gambling titles, nothing older than settings.max_age_days (14). settings.total (12) slots are split evenly across enabled topics; a topic with nothing recent is shown as "nothing recent" on the slide and its slots go to other topics. Thumbnails are checked (HTTP 200).
+- Newest first, one per channel before repeating, no Shorts, no 0-view premieres, no gambling titles, nothing older than settings.max_age_days (14). settings.total (9) slots are split evenly across enabled topics; a topic with nothing recent is shown as "nothing recent" on the slide and its slots go to other topics. Thumbnails are checked (HTTP 200).
 - Real data only: if every feed fails, the last videos.json is kept.
 
 ## Refresh

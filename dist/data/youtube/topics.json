@@ -2,9 +2,13 @@
   "version": 1,
   "updated_at": "2026-12-08T20:45:00-08:00",
   "settings": {
-    "total": 12,
+    "total": 9,
     "max_age_days": 14,
-    "note": "Edit on the dashboard's Photos & Topics page (export, then apply with scripts/photos.py apply) or edit this file directly. Order = order on the TV slide."
+    "note": "Edit on the dashboard's Photos & Topics page (export, then apply with scripts/photos.py apply) or edit this file directly. Order = order on the TV slide.",
+    "bonus_topics": [
+      "fpv-drones",
+      "bitcoin"
+    ]
   },
   "topics": [
     {

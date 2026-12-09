@@ -7,9 +7,10 @@ no channels, or not enough recent uploads, is filled from YouTube's public searc
 search pick's exact upload date is read from its watch page. Every video kept is real: id, title, channel and date
 come from YouTube this run, and its thumbnail URL is checked (HTTP 200) before it is written.
 
+Settings: total (slots), max_age_days, bonus_topics (topic ids that get the first extra slots; the rest go to the newest uploads).
 Optional per topic: "match" = words a channel upload's title must contain (channels with "any": true are exempt).
 Rules: newest first, at most one video per channel per topic before repeating, no Shorts, no premieres/upcoming
-streams with 0 views, no gambling titles, not older than settings.max_age_days. Slots (settings.total, default 12) are
+streams with 0 views, no gambling titles, not older than settings.max_age_days. Slots (settings.total, default 9) are
 split evenly across enabled topics; a topic with nothing recent is listed in "empty_topics" and its slots go to
 topics that have more recent uploads. On a network failure the last videos.json is kept (non-fatal).
 
@@ -110,7 +111,7 @@ def main():
         print("==> YouTube: YOUTUBE_NO_FETCH=1, keeping last videos.json"); return
     cfg = json.loads(TOPICS.read_text())
     st = cfg.get("settings") or {}
-    total, max_age = int(st.get("total", 12)), int(st.get("max_age_days", 21))
+    total, max_age = int(st.get("total", 9)), int(st.get("max_age_days", 21))
     now = datetime.now(timezone.utc); cutoff = now - timedelta(days=max_age)
     topics = [t for t in cfg.get("topics", []) if t.get("enabled", True) and t.get("name")]
     if not topics:
@@ -147,7 +148,15 @@ def main():
             for c in order:
                 if by[c]: out.append(by[c].pop(0))
         return out
-    n = len(topics); base = [total // n + (1 if i < total % n else 0) for i in range(n)]
+    n = len(topics)
+    # Every enabled topic gets one slot (or total // n if total >= 2n); extra slots go first to settings.bonus_topics (in order),
+    # and whatever is left goes to whichever topic has the newest unused upload.
+    base = [total // n if total >= 2 * n else min(1, total // n if total >= n else 1) for _ in topics]
+    if total < n: base = [1 if i < total else 0 for i in range(n)]
+    left = total - sum(base)
+    for tid in list(st.get("bonus_topics") or []):
+        for i, t in enumerate(topics):
+            if t["id"] == tid and left > 0: base[i] += 1; left -= 1
     picks = {t["id"]: [] for t in topics}; extra = {}
     def take(t, k):
         lst = extra.setdefault(t["id"], ranked(pools[t["id"]]))
@@ -176,13 +185,15 @@ def main():
         take(t, k)
         if len(picks[t["id"]]) < k: fill_search(t, k)
     short = total - sum(len(p) for p in picks.values())
-    while short > 0:  # give unused slots to topics with more recent uploads, in topic order
-        moved = False
+    while short > 0:  # leftover slots: the topic whose next unused upload is newest
+        best = None
         for t in topics:
-            if short <= 0: break
-            before = len(picks[t["id"]]); take(t, before + 1)
-            if len(picks[t["id"]]) > before: short -= 1; moved = True
-        if not moved: break
+            lst = extra.setdefault(t["id"], ranked(pools[t["id"]]))
+            while lst and lst[0]["id"] in seen: lst.pop(0)
+            if lst and (best is None or lst[0]["published"] > best[1]): best = (t, lst[0]["published"])
+        if not best: break
+        t = best[0]; before = len(picks[t["id"]]); take(t, before + 1)
+        if len(picks[t["id"]]) > before: short -= 1
     videos = []
     for t in topics:
         for v in sorted(picks[t["id"]], key=lambda v: v["published"], reverse=True):

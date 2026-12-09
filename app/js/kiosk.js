@@ -427,7 +427,7 @@
   }
   function youtubeSlide() {
     const y = data.youtube;
-    const vids = (y && Array.isArray(y.videos) ? y.videos : []).filter((v) => v && v.id && v.thumb).slice(0, 12);
+    const vids = (y && Array.isArray(y.videos) ? y.videos : []).filter((v) => v && v.id && v.thumb).slice(0, 9);
     if (!vids.length) return { key: "youtube", section: "YouTube", ms: 12000, html: () => empty("New on YouTube", "No recent uploads in the current list.") };
     const tids = (y.topics || []).map((t) => t.id);
     const names = (y.topics || []).filter((t) => t.count).map((t) => t.name);
@@ -499,7 +499,7 @@
     res.forEach((r, i) => { if (r.status === "fulfilled") { news.items[NEWS_FEEDS[i].id] = r.value.items; news.skipped += r.value.skipped; ok = true; } }); // a failed pull keeps the last good items
     if (ok) news.updated = Date.now();
     else news.at = 0; // nothing loaded: try again next time the slide opens
-    const all = [].concat(news.items.us || [], news.items.world || []).slice(0, 14);
+    const all = [].concat((news.items.us || []).slice(0, 9), (news.items.world || []).slice(0, 9));
     await preloadImgs(all.map((x) => x.img));
   }
   function newsAge(ms) {
@@ -511,13 +511,11 @@
       key: "news", section: "News · Headlines", ms: 26000, cls: "k-ytslide k-newsslide", prep: loadNews,
       html: () => {
         const us = (news.items.us || []).slice(), wd = (news.items.world || []).slice();
-        // 3 rows x 4 columns: two National then two World per row; if one feed is short, the other fills.
-        let n = Math.min(6, us.length), w = Math.min(6, wd.length);
-        if (n < 6 && wd.length > w) w = Math.min(wd.length, 12 - n);
-        if (w < 6 && us.length > n) n = Math.min(us.length, 12 - w);
-        const A = us.slice(0, n), B = wd.slice(0, w), cells = [];
-        if (A.length === 6 && B.length === 6) { for (let r = 0; r < 3; r++) [A[2 * r], A[2 * r + 1], B[2 * r], B[2 * r + 1]].forEach((x) => cells.push(x)); }
-        else cells.push.apply(cells, A.concat(B));
+        // 3 x 3 grid, 9 stories: 5 National then 4 World; if one feed is short, the other fills up to 9.
+        let n = Math.min(5, us.length), w = Math.min(4, wd.length);
+        if (n < 5 && wd.length > w) w = Math.min(wd.length, 9 - n);
+        if (w < 4 && us.length > n) n = Math.min(us.length, 9 - w);
+        const cells = us.slice(0, n).concat(wd.slice(0, w));
         if (!cells.length) return empty("Headlines", "Couldn't reach the news feeds just now. They are tried again each time this slide opens.");
         const srcs = NEWS_FEEDS.filter((f) => (news.items[f.id] || []).length).map((f) => f.source);
         return head("Headlines <em>· national &amp; world</em>", esc(srcs.join(" · ")) + "<br>Pulled " + esc(new Date(news.updated).toLocaleTimeString("en-US", { timeZone: TZ, hour: "numeric", minute: "2-digit" })) + " PT as this slide opened") +
