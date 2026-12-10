@@ -209,3 +209,7 @@ body{font-family:var(--sans);color:var(--ink);-webkit-font-smoothing:antialiased
 .k-ytnew{position:absolute;left:14px;top:14px;z-index:2;padding:6px 16px;border-radius:999px;font:800 23px var(--sans);letter-spacing:.6px;text-transform:uppercase;color:#fff;background:var(--red);box-shadow:0 0 0 2px #fff,0 2px 8px rgba(0,0,0,.45)}
 .k-ytage.today{background:var(--cream);color:var(--black);font-size:24px;padding:6px 14px;box-shadow:0 2px 8px rgba(0,0,0,.35)}
 .k-ytslide .k-ytmeta b{font-weight:700;color:#fff}
+
+/* NEW badge on the Golf Gear and Vehicle Flips slides: top-10 listing first seen today (PT), browser-evaluated. */
+.k-card .new-today-badge.kiosk { position: absolute; top: 18px; right: 18px; z-index: 3; padding: 8px 26px; border-radius: 999px; background: #e10600; color: #fff; font: 900 40px var(--sans); letter-spacing: 3px; text-transform: uppercase; box-shadow: 0 0 0 4px #fff, 0 4px 16px rgba(0,0,0,.5); }
+.k-mini .new-today-badge.kiosk { top: 12px; right: 12px; font-size: 30px; padding: 6px 18px; }

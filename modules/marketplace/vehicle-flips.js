@@ -79,7 +79,8 @@
       ? `<details class="veh-notes"><summary><span class="label">Seller notes:</span> ${esc(String(c.seller_notes).slice(0, 220))}…</summary><p>${esc(c.seller_notes)}</p></details>`
       : `<p class="golf-value"><span class="label">Seller notes:</span> ${esc(c.seller_notes)}</p>`) : "";
     return `
-      <article class="golf-card veh-card${opts.top ? " golf-top" : ""}${c.ranked ? "" : " golf-dim"}" data-id="${esc(c.id)}" data-category="${esc(c.category || "")}">
+      <article class="golf-card veh-card${opts.top ? " golf-top" : ""}${c.ranked ? "" : " golf-dim"}${opts.newBadge ? " has-new-today" : ""}" data-id="${esc(c.id)}" data-category="${esc(c.category || "")}">
+        ${opts.newBadge || ""}
         ${opts.top ? `<div class="golf-ribbon">#${esc(c.rank_overall)} Top 10</div>` : ""}
         ${thumb(c)}
         <div class="golf-body">
@@ -121,6 +122,8 @@
     const cr = v.criteria || {};
     const k = v.counts || {};
     const top = (v.top10 || []).map((id) => byId.get(id)).filter(Boolean);
+    /* NEW only on the Top 10 cards (Maggie's top10 list), never in the category/other sections below. */
+    const newBadge = (c) => (global.MartinNewBadge ? MartinNewBadge.badgeHtml(c, true) : "");
     const cats = (cr.categories || Object.keys(v.ranked_by_category || {}));
     const catBlocks = cats.map((cat) => {
       const ids = (v.ranked_by_category || {})[cat] || [];
@@ -155,7 +158,7 @@
         </div>
         <div class="golf-diff">${first ? `<strong>First vehicle-flip run.</strong> All ${k.tracked || 0} tracked ids are new; changes will show from the next run.` : ""} Separate from the paused EV/SUV car search. <strong>All flip values are Maggie's estimates</strong> (ROI = net profit ÷ purchase + recon + buy-side costs).</div>
         <h4 class="golf-h4">Top 10 <span class="muted">(ranked by Maggie's estimated ROI)</span></h4>
-        <div class="golf-grid golf-grid-top">${top.map((c) => card(c, { top: true })).join("")}</div>
+        <div class="golf-grid golf-grid-top">${top.map((c) => card(c, { top: true, newBadge: newBadge(c) })).join("")}</div>
         <h4 class="golf-h4">Category rankings</h4>
         ${catBlocks}
         ${groups.map(([st, xs]) => `
