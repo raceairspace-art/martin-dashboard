@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T08:20:44-08:00",
-  "run_date": "2026-12-09",
-  "daily_file": "daily-2026-12-09.json",
+  "updated_at": "2026-12-10T08:01:04-08:00",
+  "run_date": "2026-12-10",
+  "daily_file": "daily-2026-12-10.json",
   "source_file": "/workspace/golf-companions/watchlist.json",
   "search_base": "Las Vegas, NV 89101",
   "purchased_irons": {
@@ -72,10 +72,18 @@
     "OfferUp (browser sweep, no results)"
   ],
   "sources_not_checked": [
-    "Facebook Marketplace (browser needed)",
-    "OfferUp (browser needed)",
-    "eBay (403)",
-    "Global Golf/Golf Galaxy (403)"
+    "Run 2026-12-10: only Craigslist (sapi, 40mi + 250mi owner) re-checked; Facebook, OfferUp, PIAS Henderson, 2nd Swing, eBay, Global Golf, shops carried over from prior runs (not re-verified; last_seen unchanged)",
+    "OfferUp: all 5 browser searches rendered \"No results found\" (likely Cloudflare/empty render); unverified",
+    "eBay: search pages 403; item pages 403/timeouts via curl; only 2 items opened via webFetch (both sold/out of stock). eBay leads kept unranked as benchmarks",
+    "Global Golf: used category pages HTTP 403",
+    "Golf Galaxy: HTTP 403",
+    "Edwin Watts: hostname did not resolve",
+    "PGA TOUR Superstore: homepage loads but used/trade-in stock not searchable without browser; not checked",
+    "Golf Mart: not checked",
+    "2nd Swing: putter model pages mostly 404 (only PING 2021 Anser loaded); Cobra RADSPEED driver page 404; bags not checked; shipping costs not shown on tiles",
+    "Play It Again Sports Henderson: hybrids and golf-bags category URLs 404; product pages do not state hand/flex",
+    "Facebook: page showed \"within 25 mi\" though radius 40 requested; some cards not opened",
+    "Craigslist: sale-by-owner vs dealer not confirmed per listing; many low-value bags/odd clubs not individually reviewed"
   ],
   "run_notes": [
     "First companion-gear run after Michael bought the SIM2 Max irons (golf-irons files unchanged).",
@@ -83,7 +91,8 @@
     "Head-only clubs screened, not ranked.",
     "Stiff/X-stiff and unknown-hand items flagged, not excluded.",
     "Prices are list prices; shipping unknown for 2nd Swing.",
-    "2026-12-09: Craigslist re-swept (all 40 tracked still listed, prices unchanged, no new relevant listings); PIAS/2nd Swing links rechecked OK; Facebook/OfferUp/eBay not rechecked (no browser in this run)."
+    "2026-12-09: Craigslist re-swept (all 40 tracked still listed, prices unchanged, no new relevant listings); PIAS/2nd Swing links rechecked OK; Facebook/OfferUp/eBay not rechecked (no browser in this run).",
+    "2026-12-10: Craigslist re-check only: all 40 active CL listings still live; price changes: []; 1 new fresh CL driver (TaylorMade S-90 Plus, pre-SIM2, outside scope, not tracked). Non-CL sources carried over unverified (no browser this run)."
   ],
   "carried_from_golf_irons": [
     "fb-1198939789150580 (now SOLD)",
@@ -267,8 +276,8 @@
   "diff": {
     "baseline": false,
     "first_run": false,
-    "prev_run": "2026-12-08T15:47:58-08:00",
-    "run": "2026-12-09T08:20:44-08:00",
+    "prev_run": "2026-12-09T08:20:44-08:00",
+    "run": "2026-12-10T08:01:04-08:00",
     "new": [],
     "price_changes": [],
     "status_changes": [],
@@ -305,7 +314,7 @@
       "posted": "2026-11-10T21:10:06-0800",
       "rank": 1,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -313,6 +322,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 49
+        },
+        {
+          "date": "2026-12-10",
           "price": 49
         }
       ],
@@ -355,7 +368,7 @@
       "posted": "2026-10-20T10:23:02-0700",
       "rank": 2,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -363,6 +376,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 30
+        },
+        {
+          "date": "2026-12-10",
           "price": 30
         }
       ],
@@ -695,7 +712,7 @@
       "posted": "2026-11-24T19:40:44-0800",
       "rank": 9,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -703,6 +720,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 375
+        },
+        {
+          "date": "2026-12-10",
           "price": 375
         }
       ],
@@ -745,7 +766,7 @@
       "posted": "2026-08-14T11:05:12-0700",
       "rank": 10,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -753,6 +774,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 81
+        },
+        {
+          "date": "2026-12-10",
           "price": 81
         }
       ],
@@ -939,7 +964,7 @@
       "posted": "2026-11-05T08:45:58-0700",
       "rank": 14,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -947,6 +972,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 295
+        },
+        {
+          "date": "2026-12-10",
           "price": 295
         }
       ],
@@ -1036,7 +1065,7 @@
       "posted": "2026-09-10T15:57:42-0700",
       "rank": 16,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -1044,6 +1073,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 35
+        },
+        {
+          "date": "2026-12-10",
           "price": 35
         }
       ],
@@ -1133,7 +1166,7 @@
       "posted": "2026-07-09T11:11:44-0700",
       "rank": 18,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -1141,6 +1174,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 50
+        },
+        {
+          "date": "2026-12-10",
           "price": 50
         }
       ],
@@ -1320,7 +1357,7 @@
       "posted": "2026-12-06T19:40:40-0800",
       "rank": 22,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -1328,6 +1365,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 145
+        },
+        {
+          "date": "2026-12-10",
           "price": 145
         }
       ],
@@ -1433,7 +1474,7 @@
       "posted": "2026-12-02T16:15:44-0800",
       "rank": 24,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -1441,6 +1482,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 325
+        },
+        {
+          "date": "2026-12-10",
           "price": 325
         }
       ],
@@ -1533,7 +1578,7 @@
       "posted": "2026-10-29T12:24:20-0700",
       "rank": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -1541,6 +1586,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 80
+        },
+        {
+          "date": "2026-12-10",
           "price": 80
         }
       ],
@@ -1683,7 +1732,7 @@
       "posted": "2026-10-12T10:26:16-0700",
       "rank": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -1691,6 +1740,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 99
+        },
+        {
+          "date": "2026-12-10",
           "price": 99
         }
       ],
@@ -1785,7 +1838,7 @@
       "posted": "2026-11-28T12:35:37-0800",
       "rank": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -1793,6 +1846,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 150
+        },
+        {
+          "date": "2026-12-10",
           "price": 150
         }
       ],
@@ -1886,7 +1943,7 @@
       "posted": "2026-10-17T15:18:07-0700",
       "rank": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -1894,6 +1951,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 90
+        },
+        {
+          "date": "2026-12-10",
           "price": 90
         }
       ],
@@ -2083,7 +2144,7 @@
       "posted": "2026-06-22T19:48:57-0700",
       "rank": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -2091,6 +2152,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 150
+        },
+        {
+          "date": "2026-12-10",
           "price": 150
         }
       ],
@@ -2283,7 +2348,7 @@
       "posted": "2026-08-28T14:59:17-0700",
       "rank": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -2291,6 +2356,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 125
+        },
+        {
+          "date": "2026-12-10",
           "price": 125
         }
       ],
@@ -2335,7 +2404,7 @@
       "posted": "2026-11-16T09:46:30-0800",
       "rank": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -2343,6 +2412,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 45
+        },
+        {
+          "date": "2026-12-10",
           "price": 45
         }
       ],
@@ -2488,7 +2561,7 @@
       "posted": "2026-12-06T19:35:39-0800",
       "rank": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -2496,6 +2569,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 175
+        },
+        {
+          "date": "2026-12-10",
           "price": 175
         }
       ],
@@ -2593,7 +2670,7 @@
       "posted": "2026-11-07T07:06:04-0800",
       "rank": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -2601,6 +2678,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 450
+        },
+        {
+          "date": "2026-12-10",
           "price": 450
         }
       ],
@@ -2892,7 +2973,7 @@
       "posted": "2026-10-20T10:20:52-0700",
       "rank": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -2900,6 +2981,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 30
+        },
+        {
+          "date": "2026-12-10",
           "price": 30
         }
       ],
@@ -3042,7 +3127,7 @@
       "posted": "2026-11-07T12:50:07-0800",
       "rank": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -3050,6 +3135,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 50
+        },
+        {
+          "date": "2026-12-10",
           "price": 50
         }
       ],
@@ -3096,7 +3185,7 @@
       "posted": "2026-11-02T02:36:59-0800",
       "rank": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -3104,6 +3193,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 50
+        },
+        {
+          "date": "2026-12-10",
           "price": 50
         }
       ],
@@ -3291,7 +3384,7 @@
       "posted": "2026-10-17T15:12:52-0700",
       "rank": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -3299,6 +3392,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 90
+        },
+        {
+          "date": "2026-12-10",
           "price": 90
         }
       ],
@@ -3394,7 +3491,7 @@
       "posted": "2026-10-31T10:48:50-0700",
       "rank": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -3402,6 +3499,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 130
+        },
+        {
+          "date": "2026-12-10",
           "price": 130
         }
       ],
@@ -3493,7 +3594,7 @@
       "posted": "2026-12-06T19:47:58-0800",
       "rank": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -3501,6 +3602,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 135
+        },
+        {
+          "date": "2026-12-10",
           "price": 135
         }
       ],
@@ -3559,7 +3664,7 @@
       "posted": "2026-12-06T19:42:13-0800",
       "rank": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -3567,6 +3672,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 135
+        },
+        {
+          "date": "2026-12-10",
           "price": 135
         }
       ],
@@ -3611,7 +3720,7 @@
       "posted": "2026-12-06T19:46:15-0800",
       "rank": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -3619,6 +3728,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 135
+        },
+        {
+          "date": "2026-12-10",
           "price": 135
         }
       ],
@@ -4008,7 +4121,7 @@
       "rank_exclude": true,
       "rank": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -4016,6 +4129,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 400
+        },
+        {
+          "date": "2026-12-10",
           "price": 400
         }
       ],
@@ -4216,7 +4333,7 @@
       "rank_exclude": true,
       "rank": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -4224,6 +4341,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 700
+        },
+        {
+          "date": "2026-12-10",
           "price": 700
         }
       ],
@@ -4271,7 +4392,7 @@
       "rank_exclude": true,
       "rank": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -4279,6 +4400,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 900
+        },
+        {
+          "date": "2026-12-10",
           "price": 900
         }
       ],
@@ -4631,7 +4756,7 @@
       "rank_exclude": true,
       "rank": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -4639,6 +4764,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 189
+        },
+        {
+          "date": "2026-12-10",
           "price": 189
         }
       ],
@@ -4686,7 +4815,7 @@
       "rank_exclude": true,
       "rank": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -4694,6 +4823,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 250
+        },
+        {
+          "date": "2026-12-10",
           "price": 250
         }
       ],
@@ -4742,7 +4875,7 @@
       "rank_exclude": true,
       "rank": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -4750,6 +4883,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 150
+        },
+        {
+          "date": "2026-12-10",
           "price": 150
         }
       ],
@@ -4797,7 +4934,7 @@
       "rank_exclude": true,
       "rank": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -4805,6 +4942,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 165
+        },
+        {
+          "date": "2026-12-10",
           "price": 165
         }
       ],
@@ -4853,7 +4994,7 @@
       "rank_exclude": true,
       "rank": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -4861,6 +5002,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 139
+        },
+        {
+          "date": "2026-12-10",
           "price": 139
         }
       ],
@@ -4946,7 +5091,7 @@
       "rank_exclude": true,
       "rank": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -4954,6 +5099,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 140
+        },
+        {
+          "date": "2026-12-10",
           "price": 140
         }
       ],
@@ -5001,7 +5150,7 @@
       "rank_exclude": true,
       "rank": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -5009,6 +5158,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 105
+        },
+        {
+          "date": "2026-12-10",
           "price": 105
         }
       ],
@@ -5056,7 +5209,7 @@
       "rank_exclude": true,
       "rank": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "price_history": [
         {
           "date": "2026-12-08",
@@ -5064,6 +5217,10 @@
         },
         {
           "date": "2026-12-09",
+          "price": 100
+        },
+        {
+          "date": "2026-12-10",
           "price": 100
         }
       ],
