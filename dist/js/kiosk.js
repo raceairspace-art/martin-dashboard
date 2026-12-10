@@ -161,7 +161,8 @@
   function golfCard(l, hero) {
     const meta = [GOLF_CAT[l.category] || l.category, l.location].filter(Boolean).map(esc).join(" · ");
     const desc = golfDesc(l);
-    return '<div class="k-card ' + (hero ? "k-hero" : "k-mini") + '">' + photoHtml(firstPhoto(l), l.title, hero ? "kb" : "", monoOf(l.title)) +
+    const nb = window.MartinNewBadge ? MartinNewBadge.badgeHtml(l, true, "kiosk") : "";
+    return '<div class="k-card ' + (hero ? "k-hero" : "k-mini") + '">' + photoHtml(firstPhoto(l), l.title, hero ? "kb" : "", monoOf(l.title)) + nb +
       '<span class="k-rank">#' + esc(l.rank) + "</span>" +
       '<div class="k-info">' +
       '<div class="k-row"><span class="k-price">' + esc(usd(l.price)) + '</span><span class="k-chip g-' + esc(l.grade) + '">' + esc(l.grade) + "</span></div>" +
@@ -212,7 +213,8 @@
       body = '<div class="k-meta">Net ' + esc(usd(e.net_profit) || "—") + " est. · resale " + esc(usd(e.resale_price) || "—") + " est.</div>" +
         (l.photo_note ? '<div class="k-meta clamp1">Photo: ' + esc(l.photo_note) + "</div>" : "");
     }
-    return '<div class="k-card ' + (hero ? "k-hero" : "k-mini") + '">' + photoHtml(firstPhoto(l), l.title, hero ? "kb" : "", monoOf((l.make || "") + " " + (l.model || l.title))) +
+    const nb = window.MartinNewBadge ? MartinNewBadge.badgeHtml(l, true, "kiosk") : "";
+    return '<div class="k-card ' + (hero ? "k-hero" : "k-mini") + '">' + photoHtml(firstPhoto(l), l.title, hero ? "kb" : "", monoOf((l.make || "") + " " + (l.model || l.title))) + nb +
       '<span class="k-rank">#' + esc(l._rank) + "</span>" +
       '<div class="k-info">' +
       '<div class="k-row"><span class="k-price">' + esc(usd(l.price)) + "</span>" + chips + "</div>" +

@@ -88,10 +88,12 @@
     const link = c.url
       ? `<a class="golf-link" href="${esc(c.url)}" target="_blank" rel="noopener">View on ${esc(siteLabel(c) || "site")} ↗</a>${c.link_verified === false ? ' <span class="badge flag-muted">link unverified</span>' : ""}`
       : `<span class="muted">No link</span>`;
+    const newBadge = global.MartinNewBadge ? MartinNewBadge.badgeHtml(c, !!opts.inTop10) : "";
     const seen = [c.first_seen ? `First seen ${esc(MartinData.formatDate(c.first_seen))}` : null,
       c.posted ? `posted ${esc(String(c.posted).slice(0, 10))}` : null].filter(Boolean).join(" · ");
     return `
-      <article class="golf-card golf-gear${top ? " golf-top" : ""}${c.ranked ? "" : " golf-dim"}" data-id="${esc(c.id)}" data-category="${esc(c.category || "")}">
+      <article class="golf-card golf-gear${top ? " golf-top" : ""}${c.ranked ? "" : " golf-dim"}${newBadge ? " has-new-today" : ""}" data-id="${esc(c.id)}" data-category="${esc(c.category || "")}">
+        ${newBadge}
         ${top ? `<div class="golf-ribbon">#${c.top_rank} Top pick</div>` : ""}
         ${thumb(c)}
         <div class="golf-body">
@@ -143,6 +145,9 @@
     const top = (g.top_3 || []).map((id) => byId.get(id)).filter(Boolean);
     const topIds = new Set(top.map((c) => c.id));
     const ranked = shown.filter((c) => c.ranked && !topIds.has(c.id));
+    /* Top 10 = the first 10 shown cards in display order (Top 3, then More ranked). Only these can get NEW. */
+    const top10Ids = new Set(top.concat(ranked).slice(0, 10).map((c) => c.id));
+    const inTop10 = (c) => top10Ids.has(c.id);
     const screened = shown.filter((c) => c.bucket === "screened");
     const other = shown.filter((c) => c.bucket === "other");
     const bn = g.brand_narrowing;
@@ -185,9 +190,9 @@
         ${best ? `<div class="golf-best"><strong>Best per category</strong><ul>${best}</ul></div>` : ""}
         <div class="chip-row golf-filters" role="group" aria-label="Filter by category">${filters}</div>
         <h4 class="golf-h4">Top 3</h4>
-        <div class="golf-grid golf-grid-top">${top.map((c) => card(c, { top: true })).join("") || '<p class="empty-state">No top picks this run.</p>'}</div>
+        <div class="golf-grid golf-grid-top">${top.map((c) => card(c, { top: true, inTop10: inTop10(c) })).join("") || '<p class="empty-state">No top picks this run.</p>'}</div>
         <h4 class="golf-h4">More ranked listings <span class="muted">(${ranked.length})</span></h4>
-        <div class="golf-grid">${ranked.map((c) => card(c)).join("")}</div>
+        <div class="golf-grid">${ranked.map((c) => card(c, { inTop10: inTop10(c) })).join("")}</div>
         ${other.length ? `
         <details class="golf-other">
           <summary>Also tracked, not placed by Maggie <span class="muted">(${other.length})</span></summary>
