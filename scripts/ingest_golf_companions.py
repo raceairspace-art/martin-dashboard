@@ -116,7 +116,8 @@ def main() -> int:
     screened_ids = {r["id"] for r in screened_rows}
     bn = daily.get("brand_narrowing") if isinstance(daily.get("brand_narrowing"), dict) else {}
     narrowing = any("show_on_golf_cards" in c for c in by_id.values())
-    scope_rank_of = {r["id"]: r.get("scope_rank") for r in bn.get("in_scope_ranked") or [] if isinstance(r, dict) and r.get("id")}
+    # Dec 11 file: in_scope_ranked rows carry "rank" instead of "scope_rank"; use it when scope_rank is absent.
+    scope_rank_of = {r["id"]: (r.get("scope_rank") if r.get("scope_rank") is not None else r.get("rank")) for r in bn.get("in_scope_ranked") or [] if isinstance(r, dict) and r.get("id")}
     for i, c in by_id.items():
         if c.get("scope_rank") is not None:
             scope_rank_of[i] = c["scope_rank"]
@@ -147,7 +148,16 @@ def main() -> int:
         item["rank"] = rank_of.get(i, c.get("rank"))
         item["ranked"] = i in rank_of
         # Target-model run (2026-12-10): Maggie splits woods/hybrids into target_model 3-wood / 5-wood.
-        item["display_category"] = c.get("target_model") or c.get("category")
+        # target_model is a category (putter/3-wood/...) in the Dec 10 file but a model name (Spider EX, FlexTech Carry) in the Dec 11 file.
+        tm = c.get("target_model")
+        base_cat = "woods/hybrids" if c.get("category") == "3-wood" else c.get("category")
+        if tm in ("driver", "putter", "bag", "3-wood", "5-wood"):
+            item["display_category"] = tm
+        elif base_cat == "woods/hybrids":
+            item["display_category"] = "3-wood" if c.get("category") == "3-wood" or "3-wood" in str(tm or "").lower() or "3 wood" in str(c.get("title") or "").lower() else "woods/hybrids"
+        else:
+            item["display_category"] = base_cat
+        item["model_label"] = tm
         if narrowing:
             item["show_on_golf_cards"] = bool(c.get("show_on_golf_cards"))
             item["overall_rank"] = item["rank"]
@@ -326,7 +336,9 @@ def main() -> int:
         "brand_narrowing": ({"rule": bn.get("rule"), "applied_at": bn.get("applied_at"), "counts": bn.get("counts"),
                              "no_taylormade_bag": bn.get("no_taylormade_bag"), "shown": len(listings), "hidden": len(hidden),
                              "local_note": bn.get("local_note"),
-                             "target_models": bool(isinstance(bn.get("rule"), dict) and "Spider" in str(bn["rule"].get("putters") or ""))}
+                             "target_models": bool((isinstance(bn.get("rule"), dict) and "Spider" in str(bn["rule"].get("putters") or ""))
+                                                 or "Spider" in str(((wl.get("criteria") or {}).get("target_models_2026_12_10") or {}).get("putters") or "")),
+                             "tracked_total": len(snapshot_all)}
                             if narrowing else None),
         "top_3": top_ids, "maggie_counts": m, "counts": ours, "maggie_check": check, "diff": diff,
         "listings": listings,
