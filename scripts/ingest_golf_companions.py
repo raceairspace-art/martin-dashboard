@@ -120,6 +120,14 @@ def main() -> int:
     for i, c in by_id.items():
         if c.get("scope_rank") is not None:
             scope_rank_of[i] = c["scope_rank"]
+    # Shown listings that Maggie did not rank (e.g. Facebook sweep finds added after the ranking): no rank is
+    # invented. They are listed after the ranked ones, in the order her daily file gives them
+    # (any <key>.new_target_listings list, e.g. facebook_sweep_2026_12_10), then watchlist order.
+    sweep_order = []
+    for k, v in daily.items():
+        if isinstance(v, dict) and isinstance(v.get("new_target_listings"), list):
+            sweep_order += [x for x in v["new_target_listings"] if isinstance(x, str)]
+    wl_pos = {i: n for n, i in enumerate(by_id)}
     if narrowing:
         top_src = bn.get("top3_in_scope") or []
         top_ids = [t["id"] for t in top_src if isinstance(t, dict) and t.get("id") in by_id and by_id[t["id"]].get("show_on_golf_cards")]
@@ -149,9 +157,19 @@ def main() -> int:
                 item["ranked"] = True
             elif not item["show_on_golf_cards"]:
                 item["ranked"] = False
+            else:
+                # shown but not in Maggie's ranking: rank stays None
+                item["ranked"] = False
+                item["rank"] = None
+                item["unranked_order"] = sweep_order.index(i) if i in sweep_order else len(sweep_order) + wl_pos[i]
+                item["placement_note"] = ("Not ranked by Maggie. Shown after the ranked listings, in the order of her daily file's "
+                                          "new_target_listings" if i in sweep_order else
+                                          "Not ranked by Maggie. Shown after the ranked listings, in watchlist order")
         item["top_rank"] = (top_ids.index(i) + 1) if i in top_ids else None
         if item["ranked"]:
             item["bucket"] = "ranked"
+        elif narrowing and item.get("show_on_golf_cards"):
+            item["bucket"] = "unranked"
         elif i in screened_ids:
             item["bucket"] = "screened"
         else:
@@ -162,6 +180,7 @@ def main() -> int:
             if f.is_file() and f.name not in used_photos:
                 f.unlink()
     listings.sort(key=lambda x: (0 if x["ranked"] else 1, x["rank"] if x["rank"] is not None else 10**6,
+                                 x.get("unranked_order", 10**6),
                                  x["overall_rank"] if x.get("overall_rank") is not None else 10**6))
 
     # ---- fold duplicates into their primary ----
@@ -240,6 +259,8 @@ def main() -> int:
         "screened_shown": sum(1 for x in listings if x["bucket"] == "screened"),
         "other": sum(1 for x in listings if x["bucket"] == "other"),
         "folded": len(linked_ids),
+        "unranked_shown": sum(1 for x in listings if x["bucket"] == "unranked"),
+        "by_category_shown": count(listings, "display_category"),
         "hidden": len(hidden),
         "show_on_golf_cards": len(listings),
         "by_brand_scope": count(snapshot_all, "brand_scope") if narrowing else None,
@@ -276,12 +297,13 @@ def main() -> int:
         if "tracked" in bc:
             check["brand_tracked"] = {"maggie": bc["tracked"], "ours": len(snapshot_all), "match": bc["tracked"] == len(snapshot_all)}
         if "show_on_golf_cards" in bc:
-            check["brand_show_on_golf_cards"] = {"maggie": bc["show_on_golf_cards"], "ours": len(listings) + sum(1 for x in linked if x.get("show_on_golf_cards")),
-                                                  "match": bc["show_on_golf_cards"] == len(listings) + sum(1 for x in linked if x.get("show_on_golf_cards"))}
+            n_rk = sum(1 for x in listings if x["bucket"] == "ranked")
+            check["brand_show_on_golf_cards"] = {"maggie": bc["show_on_golf_cards"], "ours": n_rk, "match": bc["show_on_golf_cards"] == n_rk,
+                                                  "note": f"{n_rk} ranked shown; {len(listings) - n_rk} more shown but not in her ranking (listed after the ranked ones)"}
         if bc.get("by_brand_scope"):
             check["brand_by_brand_scope"] = {"maggie": bc["by_brand_scope"], "ours": ours["by_brand_scope"], "match": bc["by_brand_scope"] == ours["by_brand_scope"]}
         ir_ids = [r["id"] for r in sorted((r for r in bn.get("in_scope_ranked") or [] if isinstance(r, dict)), key=lambda r: r.get("scope_rank") or 10**6)]
-        check["in_scope_ranked_order"] = {"maggie": len(ir_ids), "ours": len(listings), "match": ir_ids == [x["id"] for x in listings]}
+        check["in_scope_ranked_order"] = {"maggie": len(ir_ids), "ours": len(listings), "match": ir_ids == [x["id"] for x in listings if x["bucket"] == "ranked"]}
     if daily.get("new_ids") is not None and diff["baseline"]:
         check["new"] = {"maggie": len(daily["new_ids"]), "ours": len(curr), "match": len(daily["new_ids"]) == len(curr)}
 

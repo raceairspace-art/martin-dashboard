@@ -164,6 +164,14 @@ else
   echo "==> No golf companions data (Golf Gear section shows an empty state)"
 fi
 
+# Electric guitars (MarketPlaceMaggie, since 2026-12-10): /workspace/guitars/ dashboard-feed.json + newest
+# daily-YYYY-MM-DD[-suffix].json (read-only) -> data/marketplace/guitars.json + hosted key photos.
+# Independent of the car pause. Non-fatal: on failure the last committed file is published.
+python3 "$ROOT/scripts/ingest_guitars.py" || echo "WARNING: guitars ingest failed; using last data"
+if [[ -f "$ROOT/data/marketplace/guitars.json" ]]; then
+  cp "$ROOT/data/marketplace/guitars.json" "$DIST/data/marketplace/guitars.json"
+fi
+
 # Vehicle acquisition / flip hunt (MarketPlaceMaggie, since 2026-12-08): /workspace/vehicle-acquisition/
 # (read-only) -> data/marketplace/vehicle-flips.json + hosted key photos. Separate from the paused car
 # search (no car watchlist is read). Non-fatal: on failure the last committed file is published.

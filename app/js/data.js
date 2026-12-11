@@ -121,7 +121,7 @@
     DATA.marketplaceStatus = marketplaceStatus;
     const paused = !!(marketplaceStatus && marketplaceStatus.paused === true);
     const skip = () => Promise.resolve(null);
-    const [watchlist, dailyHunt, favoritesSeed, lastDiff, progress, feed, sessionsIndex, calendar, blackFriday, weather, golfIrons, golfCompanions, vehicleFlips] =
+    const [watchlist, dailyHunt, favoritesSeed, lastDiff, progress, feed, sessionsIndex, calendar, blackFriday, weather, golfIrons, golfCompanions, vehicleFlips, guitars] =
       await Promise.all([
         paused ? skip() : fetchJson("data/marketplace/watchlist.json"),
         paused ? skip() : fetchJsonOptional("data/marketplace/daily_hunt.json"),
@@ -139,6 +139,8 @@
         fetchJsonOptional("data/marketplace/golf-companions.json"),
         // Vehicle flip hunt (since 2026-12-08); separate from the paused car search.
         fetchJsonOptional("data/marketplace/vehicle-flips.json"),
+        // Electric guitars hunt (since 2026-12-10); independent of the car pause.
+        fetchJsonOptional("data/marketplace/guitars.json"),
       ]);
     DATA.watchlist = watchlist;
     DATA.dailyHunt = dailyHunt;
@@ -152,6 +154,7 @@
     DATA.golfIrons = golfIrons;
     DATA.golfCompanions = golfCompanions;
     DATA.vehicleFlips = vehicleFlips;
+    DATA.guitars = guitars;
     DATA.sessionsIndex = sessionsIndex || { updated_at: null, session_ids: [] };
     DATA.sessions = await loadSessions(DATA.sessionsIndex);
     DATA.loadedAt = new Date().toISOString();

@@ -76,6 +76,7 @@
   }
   const FILES = {
     golf: "data/marketplace/golf-companions.json",
+    guitars: "data/marketplace/guitars.json",
     vehicles: "data/marketplace/vehicle-flips.json",
     weather: "data/weather/forecast.json",
     calendar: "data/calendar/events.json",
@@ -158,10 +159,10 @@
       .sort((a, b) => a.rank - b.rank).slice(0, 10);
   }
   const golfDesc = (l) => String(l.notes || "").split(" | sweep:")[0].trim();
-  function golfCard(l, hero) {
+  function golfCard(l, hero, descOf) {
     const cat = l.display_category || l.category;
     const meta = [GOLF_CAT[cat] || cat, l.location].filter(Boolean).map(esc).join(" · ");
-    const desc = golfDesc(l);
+    const desc = (descOf || golfDesc)(l);
     const nb = window.MartinNewBadge ? MartinNewBadge.badgeHtml(l, true, "kiosk") : "";
     return '<div class="k-card ' + (hero ? "k-hero" : "k-mini") + '">' + photoHtml(firstPhoto(l), l.title, hero ? "kb" : "", monoOf(l.title)) + nb +
       '<span class="k-rank">#' + esc(l.rank) + "</span>" +
@@ -182,6 +183,29 @@
       key: "golf", section: "Marketplace · Golf Gear", ms: 18000,
       html: () => head("Golf Gear <em>Top " + top.length + "</em>", "Maggie's ranked picks · " + a + "–" + (a + p.length - 1) + " of " + top.length + (g.updated_at ? "<br>Updated " + esc(fmtStamp(g.updated_at)) : "")) +
         '<div class="k-body k-feature">' + golfCard(p[0], true) + '<div class="k-stack k-stagger">' + p.slice(1).map((l) => golfCard(l, false)).join("") + "</div></div>",
+    }; });
+  }
+
+  /* ---------- electric guitars (top 10 ranked, Maggie's order) ---------- */
+  const GTR_SITE = { facebook: "Facebook", craigslist: "Craigslist", reverb: "Reverb", guitarcenter: "Guitar Center" };
+  function guitarTop() {
+    const g = data.guitars;
+    if (!g || !Array.isArray(g.listings)) return [];
+    return g.listings.filter((l) => l.ranked && l.rank != null && l.status !== "sold" && l.status !== "removed")
+      .sort((a, b) => a.rank - b.rank).slice(0, 10)
+      .map((l) => Object.assign({}, l, { location: [GTR_SITE[String(l.source || "").toLowerCase()] || l.source, l.location].filter(Boolean).join(" · ") }));
+  }
+  const guitarDesc = (l) => String(l.rationale || "").trim();
+  function guitarSlides() {
+    const top = guitarTop();
+    const g = data.guitars;
+    if (!top.length) return [];
+    const parts = chunkEven(top, 4);
+    let start = 0;
+    return parts.map((p) => { const a = start + 1; start += p.length; return {
+      key: "guitars", section: "Marketplace · Electric Guitars", ms: 18000,
+      html: () => head("Electric Guitars <em>Top " + top.length + "</em>", "Maggie's ranked picks · " + a + "–" + (a + p.length - 1) + " of " + top.length + (g.updated_at ? "<br>Updated " + esc(fmtStamp(g.updated_at)) : "")) +
+        '<div class="k-body k-feature">' + golfCard(p[0], true, guitarDesc) + '<div class="k-stack k-stagger">' + p.slice(1).map((l) => golfCard(l, false, guitarDesc)).join("") + "</div></div>",
     }; });
   }
 
@@ -593,7 +617,7 @@
   /* ---------- rotation ---------- */
   let slides = [], idx = -1, trans = 0, timer = null, cur = null;
   function buildSlides() {
-    slides = mixPhotos([overviewSlide()].concat(weatherSlide(), golfSlides(), calendarSlides(), vehicleSlides(), bitcoinSlide(), youtubeSlide(), newsSlide(), dealsSlide()));
+    slides = mixPhotos([overviewSlide()].concat(weatherSlide(), golfSlides(), guitarSlides(), calendarSlides(), vehicleSlides(), bitcoinSlide(), youtubeSlide(), newsSlide(), dealsSlide()));
     if (HOLD) { const f = slides.filter((s) => s.key === HOLD); if (f.length) slides = f; }
     $("k-dots").innerHTML = slides.map(() => "<span></span>").join("");
     const stamps = [data.golf && data.golf.updated_at, data.vehicles && data.vehicles.updated_at, data.weather && data.weather.updated_at, data.calendar && data.calendar.generated_at].filter(Boolean).map((s) => new Date(s)).filter((d) => !isNaN(d));

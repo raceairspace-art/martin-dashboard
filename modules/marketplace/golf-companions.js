@@ -71,7 +71,7 @@
     const top = opts.top && c.top_rank;
     const sold = /^(sold|removed|sold_or_removed)$/i.test(String(c.status || ""));
     const status = sold ? "Sold / no longer available" : (c.status && c.status !== "active" ? c.status : "");
-    const ship = shipText(c.shipping);
+    const ship = typeof c.shipping === "number" ? (c.shipping > 0 ? "Shipping: $" + c.shipping : "Shipping: $0 listed") : shipText(c.shipping);
     const dist = c.distance_mi != null ? ` · ${c.distance_mi} mi` : "";
     const hand = isUnknown(c.hand) ? "not stated" : c.hand;
     const shaft = [isUnknown(c.shaft) ? null : c.shaft, isUnknown(c.flex) ? null : `${c.flex} flex`].filter(Boolean).join(" · ");
@@ -153,6 +153,8 @@
     const top = (g.top_3 || []).map((id) => byId.get(id)).filter(Boolean);
     const topIds = new Set(top.map((c) => c.id));
     const ranked = shown.filter((c) => c.ranked && !topIds.has(c.id));
+    /* Shown but not in Maggie's ranking (e.g. new local Facebook finds): no rank is invented; listed after the ranked ones. */
+    const unranked = shown.filter((c) => !c.ranked && c.bucket === "unranked");
     /* Top 10 = the first 10 shown cards in display order (Top 3, then More ranked). Only these can get NEW. */
     const top10Ids = new Set(top.concat(ranked).slice(0, 10).map((c) => c.id));
     const inTop10 = (c) => top10Ids.has(c.id);
@@ -169,8 +171,8 @@
     const grades = k.grades_ranked || {};
     const gradeChips = GRADES.filter((x) => grades[x] || x === "STRONG" || x === "FAIR" || x === "WEAK" || x === "EXCEPTIONAL")
       .map((x) => `<span class="badge ${GRADE_CHIP[x]}">${x} ${grades[x] || 0}</span>`).join(" ");
-    const byCat = k.by_category_ranked || {};
-    const filters = [`<button type="button" class="golf-filter is-on" data-golf-cat="">All ranked <span class="muted">${k.ranked || 0}</span></button>`]
+    const byCat = k.by_category_shown || k.by_category_ranked || {};
+    const filters = [`<button type="button" class="golf-filter is-on" data-golf-cat="">All shown <span class="muted">${shown.length}</span></button>`]
       .concat(CATS.map((c) => `<button type="button" class="golf-filter" data-golf-cat="${esc(c)}">${esc(c)} <span class="muted">${byCat[c] || 0}</span></button>`)).join("");
     const best = Object.entries(g.best_per_category || {}).map(([cat, id]) => {
       const c = byId.get(id);
@@ -191,7 +193,7 @@
             <h3>Golf Gear <span class="muted golf-sub">· ${g.brand_narrowing && g.brand_narrowing.target_models ? "Spider putters, SIM2 Max drivers, SIM2 Max 3-woods and 5-woods, FlexTech bags" : "drivers, woods/hybrids, putters and bags"} · ${esc(g.search_base || "Las Vegas")} first</span></h3>
             <div class="strip-meta">
               <span>Latest run <strong>${esc(MartinData.formatTs(g.updated_at))}</strong></span>
-              <span><strong>${k.shown || 0}</strong> listings · ${k.ranked || 0} ranked · ${k.screened_shown || 0} screened${k.folded ? ` · ${k.folded} duplicate${k.folded === 1 ? "" : "s"} merged` : ""}</span>
+              <span><strong>${k.shown || 0}</strong> listings · ${k.ranked || 0} ranked${unranked.length ? ` · ${unranked.length} not yet ranked (local Facebook finds, listed after the ranked ones)` : ""} · ${k.screened_shown || 0} screened${k.folded ? ` · ${k.folded} duplicate${k.folded === 1 ? "" : "s"} merged` : ""}</span>
             </div>
             <div class="chip-row golf-grade-row"><span class="muted">Ranked grades:</span> ${gradeChips}</div>
           </div>
@@ -205,6 +207,9 @@
         <div class="golf-grid golf-grid-top">${top.map((c) => card(c, { top: true, inTop10: inTop10(c) })).join("") || '<p class="empty-state">No top picks this run.</p>'}</div>
         <h4 class="golf-h4">More ranked listings <span class="muted">(${ranked.length})</span></h4>
         <div class="golf-grid">${ranked.map((c) => card(c, { inTop10: inTop10(c) })).join("")}</div>
+        ${unranked.length ? `<h4 class="golf-h4" id="golf-unranked">Not yet ranked by Maggie <span class="muted">(${unranked.length})</span></h4>
+        <p class="muted golf-unranked-note">New local Facebook Spider putters from today's sweep. Maggie has not placed them in her ranked list, so no rank is shown; they follow the ranked listings in the order her daily file gives them. Grades are hers.</p>
+        <div class="golf-grid">${unranked.map((c) => card(c)).join("")}</div>` : ""}
         ${other.length ? `
         <details class="golf-other">
           <summary>Also tracked, not placed by Maggie <span class="muted">(${other.length})</span></summary>
