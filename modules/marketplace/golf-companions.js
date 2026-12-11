@@ -163,9 +163,10 @@
     const bn = g.brand_narrowing;
     const noBag = !shown.some((c) => c.category === "bag");
         const rule = bn && bn.rule && typeof bn.rule === "object" ? bn.rule : null;
-    const targetList = !!(rule && rule.putters && /Spider/i.test(String(rule.putters)));
+    const targetList = !!(bn && bn.target_models) || !!(rule && rule.putters && /Spider/i.test(String(rule.putters)));
+    const trackedN = (bn && bn.counts && bn.counts.tracked) || (bn && bn.tracked_total) || shown.length + (bn && bn.hidden || 0);
     const brandNote = !bn ? "" : targetList
-      ? `<div class="golf-diff golf-brand-note"><strong>Target list (as Maggie recorded it from Michael, ${esc(rule.applied_on || "")}):</strong> TaylorMade Spider putters · right-handed TaylorMade SIM2 Max drivers · right-handed TaylorMade SIM2 Max 3-woods and 5-woods (regular flex preferred; stiff/senior OK) · TaylorMade FlexTech bags. Showing ${shown.length} of ${(bn.counts && bn.counts.tracked) || shown.length + (bn.hidden || 0)} tracked listings; ${bn.hidden || 0} others stay tracked but hidden.${bn.local_note ? ` ${esc(bn.local_note)}` : ""}</div>`
+      ? `<div class="golf-diff golf-brand-note"><strong>Target list (as Maggie recorded it from Michael, ${esc((rule && rule.applied_on) || "2026-12-10")}):</strong> TaylorMade Spider putters · right-handed TaylorMade SIM2 Max drivers · right-handed TaylorMade SIM2 Max 3-woods and 5-woods (regular flex preferred; stiff/senior OK) · TaylorMade FlexTech bags. Showing ${shown.length} of ${trackedN} tracked listings; ${bn.hidden || 0} others stay tracked but hidden.${bn.local_note ? ` ${esc(bn.local_note)}` : ""}</div>`
       : `<div class="golf-diff golf-brand-note"><strong>Brand filter:</strong> drivers TaylorMade SIM2 or newer only · bags TaylorMade only · putters any brand · woods/hybrids TaylorMade only. Showing ${shown.length} of ${(bn.counts && bn.counts.tracked) || shown.length + (bn.hidden || 0)} tracked listings; ${bn.hidden || 0} others stay tracked but hidden.${noBag ? " No TaylorMade bag found yet." : ""}</div>`;
     const k = g.counts || {};
     const grades = k.grades_ranked || {};
