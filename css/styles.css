@@ -1689,3 +1689,7 @@ a.mp-row { color: inherit; text-decoration: none; }
 .golf-card.has-new-today { outline: 3px solid #e10600; outline-offset: -1px; }
 @keyframes newTodayPulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.08); } }
 @media (prefers-reduced-motion: reduce) { .new-today-badge { animation: none; } }
+
+/* Electric Guitars section (own section under Golf Gear) and unranked golf finds note */
+.guitars-section { margin-top: 2.25rem; padding-top: 1.25rem; border-top: 2px solid var(--line, #dfe3e8); }
+.golf-unranked-note { font-size: 0.86rem; margin: 0.1rem 0 0.7rem; }

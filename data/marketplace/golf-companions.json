@@ -160,7 +160,7 @@
       }
     },
     "no_taylormade_bag": false,
-    "shown": 47,
+    "shown": 50,
     "hidden": 111,
     "local_note": "No Las Vegas / Southern Nevada target listing found on Craigslist (searched 40 mi, all sellers). Facebook Marketplace and OfferUp could not be rechecked (no browser). Every ranked listing ships from an online seller.",
     "target_models": true
@@ -205,16 +205,24 @@
     "with_photos": 160
   },
   "counts": {
-    "total_tracked": 164,
-    "shown": 47,
+    "total_tracked": 167,
+    "shown": 50,
     "ranked": 47,
     "screened_shown": 0,
     "other": 0,
     "folded": 6,
+    "unranked_shown": 3,
+    "by_category_shown": {
+      "putter": 23,
+      "bag": 6,
+      "3-wood": 6,
+      "5-wood": 7,
+      "driver": 8
+    },
     "hidden": 111,
-    "show_on_golf_cards": 47,
+    "show_on_golf_cards": 50,
     "by_brand_scope": {
-      "match": 65,
+      "match": 68,
       "outside_target": 99
     },
     "by_category_ranked": {
@@ -239,17 +247,17 @@
     },
     "grades_screened": {},
     "category_shown": {
-      "putter": 20,
+      "putter": 23,
       "bag": 6,
       "woods/hybrids": 13,
       "driver": 8
     },
-    "with_photo_shown": 46,
+    "with_photo_shown": 49,
     "without_photo_shown": [
       "ebay-800830397417"
     ],
     "overall_pre_narrowing": {
-      "total_tracked": 164,
+      "total_tracked": 167,
       "ranked": 47,
       "by_category_ranked": {
         "putter": 20,
@@ -269,8 +277,8 @@
   "maggie_check": {
     "total_tracked": {
       "maggie": 164,
-      "ours": 164,
-      "match": true
+      "ours": 167,
+      "match": false
     },
     "ranked": {
       "maggie": 47,
@@ -319,13 +327,14 @@
     },
     "brand_tracked": {
       "maggie": 164,
-      "ours": 164,
-      "match": true
+      "ours": 167,
+      "match": false
     },
     "brand_show_on_golf_cards": {
       "maggie": 47,
       "ours": 47,
-      "match": true
+      "match": true,
+      "note": "47 ranked shown; 3 more shown but not in her ranking (listed after the ranked ones)"
     },
     "brand_by_brand_scope": {
       "maggie": {
@@ -333,14 +342,14 @@
         "match": 65
       },
       "ours": {
-        "match": 65,
+        "match": 68,
         "outside_target": 99
       },
-      "match": true
+      "match": false
     },
     "in_scope_ranked_order": {
       "maggie": 47,
-      "ours": 47,
+      "ours": 50,
       "match": true
     }
   },
@@ -671,6 +680,27 @@
         "price": 175,
         "grade": "AVOID",
         "category": "bag"
+      },
+      {
+        "id": "fb-1479056113637468",
+        "title": "TaylorMade Spider Tour X Double Bend putter",
+        "price": 200,
+        "grade": "FAIR",
+        "category": "putter"
+      },
+      {
+        "id": "fb-2592402167919137",
+        "title": "TaylorMade Spider X putter 35in RH",
+        "price": 140,
+        "grade": "FAIR",
+        "category": "putter"
+      },
+      {
+        "id": "fb-1781255946275309",
+        "title": "TaylorMade Spider Tour Torched putter 35in RH",
+        "price": 285,
+        "grade": "WEAK",
+        "category": "putter"
       },
       {
         "id": "cl-2MjjNPcuqpZigvVdH81uZe",
@@ -3573,6 +3603,141 @@
       "scope_rank": 47,
       "top_rank": null,
       "bucket": "ranked"
+    },
+    {
+      "id": "fb-1479056113637468",
+      "source": "facebook",
+      "category": "putter",
+      "title": "TaylorMade Spider Tour X Double Bend putter",
+      "price": 200,
+      "shipping": 0,
+      "location": "Las Vegas, NV",
+      "distance_mi": null,
+      "seller_type": "private",
+      "hand": "UNKNOWN",
+      "shaft": "steel",
+      "flex": null,
+      "loft": null,
+      "condition": "Used - like new",
+      "grade": "FAIR",
+      "status": "active",
+      "duplicate_of": null,
+      "flags": [],
+      "notes": "Local; hand and length not stated (description is copied marketing text). Confirm RH before buying. Seller: Michael Watson.",
+      "url": "https://www.facebook.com/marketplace/item/1479056113637468/",
+      "link_verified": "opened in box browser 2026-12-10",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "price_history": [
+        {
+          "date": "2026-12-10",
+          "price": 200
+        }
+      ],
+      "photo_source_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.84726-6/933166159_1525962769510217_1984960420289889841_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=Mm6x0RRJVqoQ7kNvwE3gvb9&_nc_oc=AdrXtR2X9IJY0XQp6wO44BTgBws3BR5RpnhJkdJm-a26CpuMOZ8T61EGt_uloOaAlwP78ZdS4IiINKZ0_K_9p18H&_nc_zt=14&_nc_ht=scontent-lax3-2.xx&_nc_gid=sgUsv9giJq_Ps7IBKxuzqw&_nc_ss=7b3a8&oh=00_AQW0boKizD_vFdFYsmetEIpSw1D9ZLYzRz06HJ9FH7yHpg&oe=6B2140E7",
+      "photos": [
+        "data/marketplace/photos/golf/fb-1479056113637468.jpg"
+      ],
+      "brand_scope": "match",
+      "show_on_golf_cards": true,
+      "rank": null,
+      "ranked": false,
+      "display_category": "putter",
+      "overall_rank": null,
+      "unranked_order": 0,
+      "placement_note": "Not ranked by Maggie. Shown after the ranked listings, in the order of her daily file's new_target_listings",
+      "top_rank": null,
+      "bucket": "unranked"
+    },
+    {
+      "id": "fb-2592402167919137",
+      "source": "facebook",
+      "category": "putter",
+      "title": "TaylorMade Spider X putter 35in RH",
+      "price": 140,
+      "shipping": 0,
+      "location": "Las Vegas, NV",
+      "distance_mi": null,
+      "seller_type": "private",
+      "hand": "right",
+      "shaft": "steel",
+      "flex": null,
+      "loft": null,
+      "condition": "Used - like new",
+      "grade": "FAIR",
+      "status": "active",
+      "duplicate_of": null,
+      "flags": [],
+      "notes": "Local RH Spider X, no headcover; in line with shipped eBay Spider X at $160 + shipping. Seller: Eddy Reyes (8 ratings).",
+      "url": "https://www.facebook.com/marketplace/item/2592402167919137/",
+      "link_verified": "opened in box browser 2026-12-10",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "price_history": [
+        {
+          "date": "2026-12-10",
+          "price": 140
+        }
+      ],
+      "photo_source_url": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.84726-6/932421737_2244459536503840_3894636761425346082_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=FNh7h-84N7YQ7kNvwG-BB4m&_nc_oc=AdooEfJjXhw8iiYMnxANgUmSUzPdbVJpOE-NKGPhJYXcbkSRwQ1AK-NbikPkMXM04hk9eiiyvvzgCb_CxhsR-7pc&_nc_zt=14&_nc_ht=scontent-lax7-1.xx&_nc_gid=9193NaWFGqyRPuH-1l48zQ&_nc_ss=7b3a8&oh=00_AQXyvU8YsDPyiBGSDekEbJRFCy1I19v49-_-XxawSir75A&oe=6B214824",
+      "photos": [
+        "data/marketplace/photos/golf/fb-2592402167919137.jpg"
+      ],
+      "brand_scope": "match",
+      "show_on_golf_cards": true,
+      "rank": null,
+      "ranked": false,
+      "display_category": "putter",
+      "overall_rank": null,
+      "unranked_order": 1,
+      "placement_note": "Not ranked by Maggie. Shown after the ranked listings, in the order of her daily file's new_target_listings",
+      "top_rank": null,
+      "bucket": "unranked"
+    },
+    {
+      "id": "fb-1781255946275309",
+      "source": "facebook",
+      "category": "putter",
+      "title": "TaylorMade Spider Tour Torched putter 35in RH",
+      "price": 285,
+      "shipping": 0,
+      "location": "Las Vegas, NV",
+      "distance_mi": null,
+      "seller_type": "private",
+      "hand": "right",
+      "shaft": "UNKNOWN",
+      "flex": null,
+      "loft": null,
+      "condition": "Used - like new (seller: used once on a mat)",
+      "grade": "WEAK",
+      "status": "active",
+      "duplicate_of": null,
+      "flags": [],
+      "notes": "Local, nearly new, price dropped $300 to $285; still a premium price for a used putter. Seller: Jacob Rodriguez (13 ratings).",
+      "url": "https://www.facebook.com/marketplace/item/1781255946275309/",
+      "link_verified": "opened in box browser 2026-12-10",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "price_history": [
+        {
+          "date": "2026-12-10",
+          "price": 285
+        }
+      ],
+      "photo_source_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.84726-6/937498052_1142600498400057_3497845196825477690_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=78V5C_Ukr20Q7kNvwEgMKuC&_nc_oc=AdpfmwaZuBqk9Db0oy5wl2Kx-_6QwSa1AmfY6gvaZHhTVuW714jVjL5Xufj891PZJG1CeTEtWLJYSk8WM_4FJ6oW&_nc_zt=14&_nc_ht=scontent-lax3-1.xx&_nc_gid=ut1WEyXfIVxCXZF7Gnr5qw&_nc_ss=7b3a8&oh=00_AQWXU8tx9vP3nSlTTsTAMgle_kRZjXaN6QUe5aoaZIWjbw&oe=6B2131D6",
+      "photos": [
+        "data/marketplace/photos/golf/fb-1781255946275309.jpg"
+      ],
+      "brand_scope": "match",
+      "show_on_golf_cards": true,
+      "rank": null,
+      "ranked": false,
+      "display_category": "putter",
+      "overall_rank": null,
+      "unranked_order": 2,
+      "placement_note": "Not ranked by Maggie. Shown after the ranked listings, in the order of her daily file's new_target_listings",
+      "top_rank": null,
+      "bucket": "unranked"
     }
   ],
   "hidden_listings": [
