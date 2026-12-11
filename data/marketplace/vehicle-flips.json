@@ -76,11 +76,11 @@
     }
   },
   "counts": {
-    "tracked": 324,
-    "shown": 318,
+    "tracked": 331,
+    "shown": 325,
     "ranked": 23,
     "meets_25pct": 1,
-    "screened_or_watch_shown": 295,
+    "screened_or_watch_shown": 302,
     "folded_duplicates": 6,
     "ranked_by_category": {
       "car_truck": 3,
@@ -92,12 +92,12 @@
     },
     "status_shown": {
       "ranked": 23,
-      "card_only": 129,
-      "removed_or_sold": 38,
-      "screened": 37,
-      "watch": 91
+      "card_only": 126,
+      "removed_or_sold": 42,
+      "screened": 38,
+      "watch": 96
     },
-    "with_photo_shown": 312,
+    "with_photo_shown": 319,
     "without_photo_shown": [
       "cl-bNgYprBncnAdAUq4mi4FGx",
       "cl-iyP2tYaTzutkyfDwRsgHJz",
@@ -106,13 +106,13 @@
       "cl-udZLo2rAgu58TAzzscotje",
       "cl-f9Kkb4b4C4ecyALKnaqASz"
     ],
-    "with_photo_all": 318
+    "with_photo_all": 325
   },
   "maggie_check": {
     "tracked": {
       "maggie": 324,
-      "ours": 324,
-      "match": true
+      "ours": 331,
+      "match": false
     },
     "ranked": {
       "maggie": 23,
@@ -126,9 +126,9 @@
     },
     "screened_or_watch": {
       "maggie": 301,
-      "ours": 301,
-      "match": true,
-      "note": "295 shown + 6 duplicates folded into their primary"
+      "ours": 308,
+      "match": false,
+      "note": "302 shown + 6 duplicates folded into their primary"
     },
     "ranked_by_category": {
       "maggie": {
@@ -1135,7 +1135,7 @@
       "photo_source_url": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.30808-6/906782181_122194141658627473_7952037295854995845_n.jpg?stp=c0.169.1537.1537a_dst-jpg_tt6&cstp=mx1537x1537&ctp=s261x260&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=454cf4&_nc_ohc=A6W0KpcLk3wQ7kNvwHtMr_s&_nc_oc=Ado4QgmwuRgld6VgzlmSHPAAiqYW52WEB5kLAm7kADgqERRk39T9fgx2dGBQS0vAdJedAHVgXIvguGU06lXfyz-F&_nc_zt=23&_nc_ht=scontent-lax7-1.xx&_nc_gid=Sn5bW7HGwTNVNtgOm_qW8w&_nc_ss=7b3a8&oh=00_AQWdgeey12UBs1K6Sj6g4BX8nlv8aH7tqiU0IuWGQDBdrg&oe=6B1E6AFC",
       "comps_auto": [],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "status": "ranked",
       "type": "garage_queen",
       "estimates": {
@@ -1249,7 +1249,7 @@
         }
       ],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "status": "ranked",
       "type": "unknown_condition",
       "estimates": {
@@ -1536,7 +1536,7 @@
         }
       ],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "status": "ranked",
       "type": "garage_queen",
       "estimates": {
@@ -1610,7 +1610,7 @@
       "photo_source_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.84726-6/932922396_1877068530380605_8028257358412860731_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=OeMIr1pZJggQ7kNvwFr-Xq1&_nc_oc=Adqqs-qg-2zipi8XojVvpDo_wvLuCNq2h9ie7STW27jSTGnaCdPrHVppuO1kF50tju0ccF7O3fC0Da_5af70ee_B&_nc_zt=14&_nc_ht=scontent-lax3-1.xx&_nc_gid=Sn5bW7HGwTNVNtgOm_qW8w&_nc_ss=7b3a8&oh=00_AQXcDOB2sVl9k9UZNGgEhr_RchzwTN5JPd1dEdxwv0EDkw&oe=6B1E8303",
       "comps_auto": [],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "status": "ranked",
       "type": "garage_queen",
       "estimates": {
@@ -1678,7 +1678,7 @@
       "photo_source_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.84726-6/748265464_1010972668595357_7073483034647848334_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=RbfyKH2qub4Q7kNvwGJaHlF&_nc_oc=AdpXekpva9s3qxlU9-Ks3v1ZlTP757cteaoHsZl-HwdYRIfzL_bKaJStnvC2d8YtCw7O_vPc5YhO2E-scYV5e3kj&_nc_zt=14&_nc_ht=scontent-lax3-1.xx&_nc_gid=7bwTv-BDKldFkIRG6oaOuA&_nc_ss=7b3a8&oh=00_AQVMgesD6f_DWnVCt2XKoBzaLcRAaHIaksm907aGGBAlHw&oe=6B1E7996",
       "comps_auto": [],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "status": "ranked",
       "type": "garage_queen",
       "estimates": {
@@ -1750,7 +1750,7 @@
       "photo_source_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.84726-6/813102625_953177127210628_4343305246297150314_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=JsxSBgxzU8IQ7kNvwF9Juuk&_nc_oc=AdqaLDQ96NLF9Th-jtPFRr0XGP9QU1nktGgEhF3FRNdmdykq3WoWBaKhaI6iG2o1Pv2Euor6iYnwbddTaYawQCqF&_nc_zt=14&_nc_ht=scontent-lax3-1.xx&_nc_gid=ZIrvzO6KEQgJOCWNA1UFsg&_nc_ss=7b3a8&oh=00_AQW7Q8zhnVG3Sp4_FzHniukoUqwssrYASrGoTAEf2P7oxw&oe=6B1E8503",
       "comps_auto": [],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "status": "ranked",
       "type": "garage_queen",
       "estimates": {
@@ -1995,7 +1995,7 @@
       "photo_source_url": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.84726-6/725560370_1056915483677927_3040039996623719348_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=wjtjreu3zLMQ7kNvwEPsux8&_nc_oc=AdrEAPm4QvBqfwYXBPKxusb5yUvchsPSMU5FMp9S-fQa3k-OLLRTl2YDCST0-tr_-H7v5LJJMCvrFbwfFXvaOimz&_nc_zt=14&_nc_ht=scontent-lax7-1.xx&_nc_gid=Sn5bW7HGwTNVNtgOm_qW8w&_nc_ss=7b3a8&oh=00_AQVyw2FE4GDuDSMN6jgHnym05tyK12MIDZplDIZspVDQyQ&oe=6B1E8B75",
       "comps_auto": [],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "status": "ranked",
       "type": "unknown_condition",
       "estimates": {
@@ -2137,7 +2137,7 @@
       "photo_source_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.84726-6/927966185_2266374027624420_7321363077468137931_n.jpg?stp=c0.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=x61n6fUQrokQ7kNvwEWKx0j&_nc_oc=AdpfZsGkHBOWuuHYX1Ph-T7t2MxN4HhjZRtum_6ToY5W8EZaj-tg1KOhcx9SuGJdCbh0HtI__xPnW4k6CiAe0zaP&_nc_zt=14&_nc_ht=scontent-lax3-2.xx&_nc_gid=Sn5bW7HGwTNVNtgOm_qW8w&_nc_ss=7b3a8&oh=00_AQXuPIsxICdtgTUamrn7OcR3kU3tnCzFjZnk4XTf1BPVxg&oe=6B1E7865",
       "comps_auto": [],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "status": "ranked",
       "type": "cosmetic_project",
       "estimates": {
@@ -2842,7 +2842,7 @@
         }
       ],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "status": "card_only",
       "screen_reason": "Facebook search card only; detail page not opened, title/condition UNKNOWN (not ranked)",
       "live_status": "not_rechecked",
@@ -3642,7 +3642,7 @@
       "photo_source_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.30808-6/925405505_1037969872651198_6210566462286012685_n.jpg?stp=c256.0.1537.1537a_dst-jpg_tt6&cstp=mx1537x1537&ctp=s261x260&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=454cf4&_nc_ohc=pDc47whhvrcQ7kNvwF2TdMY&_nc_oc=AdpYypnFgUnRTSEPKysQxOtqrErBUiVkPs8OmpuX1qNXE_zt7fGsF4cNcrtWvFgwSmU5MSbnB3BgGh1cox5Yf5-G&_nc_zt=23&_nc_ht=scontent-lax3-1.xx&_nc_gid=hhQI0pXZuGikkY9mtGKRhw&_nc_ss=7b3a8&oh=00_AQUf2g1QQReyDOahPuMlST4yLQs5UjSZ7tuPmkD2lhyHOA&oe=6B1E86DD",
       "comps_auto": [],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "status": "card_only",
       "screen_reason": "Facebook search card only; detail page not opened, title/condition UNKNOWN (not ranked)",
       "live_status": "not_rechecked",
@@ -3946,7 +3946,7 @@
       "photo_source_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.84726-6/930215562_1852097582693014_1556774705149475223_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=-q5kTPrGu1EQ7kNvwHaOmL8&_nc_oc=AdrfvJikYJ_2FZ_zpkeoRHjaTcOGxJFQjWVOiUrBIzEKv4SAwfyUu0bIu-lSIfh_XMU0CWPNhcD_I67Ze-yHPKNL&_nc_zt=14&_nc_ht=scontent-lax3-2.xx&_nc_gid=hhQI0pXZuGikkY9mtGKRhw&_nc_ss=7b3a8&oh=00_AQUZNkhk0V2OxO6Ng7WpgKZNgZ6uHUSVyc5Wc65zL5BAlA&oe=6B1E7618",
       "comps_auto": [],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "status": "card_only",
       "screen_reason": "Facebook search card only; detail page not opened, title/condition UNKNOWN (not ranked)",
       "live_status": "not_rechecked",
@@ -4071,7 +4071,7 @@
         }
       ],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "status": "card_only",
       "screen_reason": "Facebook search card only; detail page not opened, title/condition UNKNOWN (not ranked)",
       "live_status": "not_rechecked",
@@ -4130,7 +4130,7 @@
         }
       ],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "status": "card_only",
       "screen_reason": "Facebook search card only; detail page not opened, title/condition UNKNOWN (not ranked)",
       "live_status": "not_rechecked",
@@ -4212,7 +4212,7 @@
         }
       ],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "status": "card_only",
       "screen_reason": "Facebook search card only; detail page not opened, title/condition UNKNOWN (not ranked)",
       "live_status": "not_rechecked",
@@ -4402,7 +4402,7 @@
       "photo_source_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-6/921676426_122149359015375416_7730604557395631258_n.jpg?stp=c0.169.1536.1536a_dst-jpg_tt6&cstp=mx1536x1536&ctp=s261x260&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=454cf4&_nc_ohc=DQcX5pM8jJUQ7kNvwGN7Fgf&_nc_oc=Adp_Vw2r9BDw2u3T81pWfgeZBdM8FJVB4Wz9TJGsj4ZygUIaaPYAs1_1XsCGXfmawzG-7KYjif74W1YbNam4wBgq&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=hhQI0pXZuGikkY9mtGKRhw&_nc_ss=7b3a8&oh=00_AQXXw9jLb2hqZufP76DkXJWYX4GsyazncPKwx8lWazPdyw&oe=6B1E5C41",
       "comps_auto": [],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "status": "card_only",
       "screen_reason": "Facebook search card only; detail page not opened, title/condition UNKNOWN (not ranked)",
       "live_status": "not_rechecked",
@@ -4651,44 +4651,6 @@
       "top10": false
     },
     {
-      "id": "fb-1691432689087880",
-      "source": "facebook",
-      "category": "car_truck",
-      "title": "2000 Toyota Corolla · LE Sedan 4D",
-      "year": 2000,
-      "make": "toyota",
-      "model": "corolla",
-      "price": 1300,
-      "price_was": null,
-      "location": "Las Vegas, NV",
-      "miles_from_las_vegas": 8,
-      "miles_basis": "approx. city-center estimate from Facebook card city",
-      "seller_type": "UNKNOWN",
-      "title_status": "UNKNOWN",
-      "odometer_or_hours": "200K miles",
-      "condition_listed": "UNKNOWN",
-      "vin": "UNKNOWN",
-      "seller_notes": "UNKNOWN (card only)",
-      "posted": "UNKNOWN",
-      "url": "https://www.facebook.com/marketplace/item/1691432689087880/",
-      "photo_source_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-6/934687580_122475250592009264_8248368443072269020_n.jpg?stp=c256.0.1536.1536a_dst-jpg_tt6&cstp=mx1536x1536&ctp=s261x260&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=454cf4&_nc_ohc=eAmMAjy7eTUQ7kNvwHuKWom&_nc_oc=Adr4mBtk3-C5Rd1CmMxXKa6lU_Om8_RaLJzT1tfHnvi2PzaJ42yAo06bH1v4n-KfY8TVoHEq0Tn1XQs2hC8rw4wJ&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=hhQI0pXZuGikkY9mtGKRhw&_nc_ss=7b3a8&oh=00_AQXBUurLIBsAjQs0eIfe_MQhrre7mZa0q1rm0up8Vv6oxw&oe=6B1E7D37",
-      "comps_auto": [],
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
-      "status": "card_only",
-      "screen_reason": "Facebook search card only; detail page not opened, title/condition UNKNOWN (not ranked)",
-      "live_status": "not_rechecked",
-      "facebook_note": "Facebook: not rechecked today 2026-12-11 (no browser), last_seen 2026-12-08 (plain fetch returns login-wall shell without listing data)",
-      "rank_overall": null,
-      "rank_in_category": null,
-      "photos": [
-        "data/marketplace/photos/vehicles/fb-1691432689087880.jpg"
-      ],
-      "photo": "data/marketplace/photos/vehicles/fb-1691432689087880.jpg",
-      "ranked": false,
-      "top10": false
-    },
-    {
       "id": "fb-1697484751771512",
       "source": "facebook",
       "category": "trailer",
@@ -4918,7 +4880,7 @@
         }
       ],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "status": "card_only",
       "screen_reason": "Facebook search card only; detail page not opened, title/condition UNKNOWN (not ranked)",
       "live_status": "not_rechecked",
@@ -5005,50 +4967,6 @@
         "data/marketplace/photos/vehicles/fb-1774298586981168.jpg"
       ],
       "photo": "data/marketplace/photos/vehicles/fb-1774298586981168.jpg",
-      "ranked": false,
-      "top10": false
-    },
-    {
-      "id": "fb-1778273769915769",
-      "source": "facebook",
-      "category": "car_truck",
-      "title": "2018 GMC Sierra · Sierra 1500 Crew Cab 4x4",
-      "year": 2018,
-      "make": "gmc",
-      "model": "sierra",
-      "price": 23000,
-      "price_was": null,
-      "location": "Las Vegas, NV",
-      "miles_from_las_vegas": 8,
-      "miles_basis": "approx. city-center estimate from Facebook card city",
-      "seller_type": "UNKNOWN",
-      "title_status": "UNKNOWN",
-      "odometer_or_hours": "134K miles",
-      "condition_listed": "UNKNOWN",
-      "vin": "UNKNOWN",
-      "seller_notes": "UNKNOWN (card only)",
-      "posted": "UNKNOWN",
-      "url": "https://www.facebook.com/marketplace/item/1778273769915769/",
-      "photo_source_url": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.30808-6/921990677_2396491591123860_7531313071140260320_n.jpg?stp=c256.0.1536.1536a_dst-jpg_tt6&cstp=mx1536x1536&ctp=s261x260&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=454cf4&_nc_ohc=pE7WYfpOaHYQ7kNvwEeLfBc&_nc_oc=AdokQkouh4DE6I9YfAIXLsdSNokHTq5BUmfDxzZcTDRAlPd5XZzbyGBH06aaeuyHctuilCkMoJ04C2sTMCQSDSUl&_nc_zt=23&_nc_ht=scontent-lax7-1.xx&_nc_gid=XKEBcZcktkAkp-Iaxi1lzg&_nc_ss=7b3a8&oh=00_AQWLH-xgTTRSbAdr62XhkgLRIhbSaVGpWRadEj-VlN_jkA&oe=6B1E6B82",
-      "comps_auto": [
-        {
-          "price": 33500,
-          "title": "2018 GMC Sierra 2500HD Denali Duramax",
-          "year": 2018
-        }
-      ],
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
-      "status": "card_only",
-      "screen_reason": "Facebook search card only; detail page not opened, title/condition UNKNOWN (not ranked)",
-      "live_status": "not_rechecked",
-      "facebook_note": "Facebook: not rechecked today 2026-12-11 (no browser), last_seen 2026-12-08 (plain fetch returns login-wall shell without listing data)",
-      "rank_overall": null,
-      "rank_in_category": null,
-      "photos": [
-        "data/marketplace/photos/vehicles/fb-1778273769915769.jpg"
-      ],
-      "photo": "data/marketplace/photos/vehicles/fb-1778273769915769.jpg",
       "ranked": false,
       "top10": false
     },
@@ -5269,7 +5187,7 @@
       "photo_source_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.30808-6/936027535_1693014825766864_1763354316120736958_n.jpg?stp=c448.0.1152.1152a_dst-jpg_tt6&cstp=mx1152x1152&ctp=s261x260&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=454cf4&_nc_ohc=9EAuH2QALUMQ7kNvwFshvUF&_nc_oc=AdoE1YgMVnaYlwYh3SXHmnw4NT8Mmle2lCctl5vwRrfzUG3jIk5D3RLlVyDKtcUZ73bkizG1uYljU7YOtt_tYV78&_nc_zt=23&_nc_ht=scontent-lax3-1.xx&_nc_gid=hhQI0pXZuGikkY9mtGKRhw&_nc_ss=7b3a8&oh=00_AQV3_NTI74AoSacm7KvcEXnqMEAKtWvubVFq8EtIHTsA7g&oe=6B1E72A7",
       "comps_auto": [],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "status": "card_only",
       "screen_reason": "Facebook search card only; detail page not opened, title/condition UNKNOWN (not ranked)",
       "live_status": "not_rechecked",
@@ -5394,44 +5312,6 @@
         "data/marketplace/photos/vehicles/fb-1888987452459072.jpg"
       ],
       "photo": "data/marketplace/photos/vehicles/fb-1888987452459072.jpg",
-      "ranked": false,
-      "top10": false
-    },
-    {
-      "id": "fb-1889187749083349",
-      "source": "facebook",
-      "category": "car_truck",
-      "title": "2010 Chevrolet Silverado (Classic) 1500 Crew Cab · LT Pickup 4D 5 3/4 ft",
-      "year": 2010,
-      "make": "chevrolet",
-      "model": "silverado",
-      "price": 7000,
-      "price_was": null,
-      "location": "Las Vegas, NV",
-      "miles_from_las_vegas": 8,
-      "miles_basis": "approx. city-center estimate from Facebook card city",
-      "seller_type": "UNKNOWN",
-      "title_status": "UNKNOWN",
-      "odometer_or_hours": "180K miles",
-      "condition_listed": "UNKNOWN",
-      "vin": "UNKNOWN",
-      "seller_notes": "UNKNOWN (card only)",
-      "posted": "UNKNOWN",
-      "url": "https://www.facebook.com/marketplace/item/1889187749083349/",
-      "photo_source_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.30808-6/936089049_122154074097361140_2146542033521299606_n.jpg?stp=c0.169.1536.1536a_dst-jpg_tt6&cstp=mx1536x1536&ctp=s261x260&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=454cf4&_nc_ohc=0bFc-nG0EgIQ7kNvwHdZg9M&_nc_oc=Adp7w4RAYz9HkMzffu6fp3FNGGB5QDifR_x1XaLK8OxKKdmQiLIAItqF2hGs0jrDrEQ6CaK8dgC56u8rrt177gkb&_nc_zt=23&_nc_ht=scontent-lax3-1.xx&_nc_gid=XKEBcZcktkAkp-Iaxi1lzg&_nc_ss=7b3a8&oh=00_AQUWTIFaax8eWe1i-GMQSehLxu6viIoM24qguWopVsx29A&oe=6B1E58CA",
-      "comps_auto": [],
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
-      "status": "card_only",
-      "screen_reason": "Facebook search card only; detail page not opened, title/condition UNKNOWN (not ranked)",
-      "live_status": "not_rechecked",
-      "facebook_note": "Facebook: not rechecked today 2026-12-11 (no browser), last_seen 2026-12-08 (plain fetch returns login-wall shell without listing data)",
-      "rank_overall": null,
-      "rank_in_category": null,
-      "photos": [
-        "data/marketplace/photos/vehicles/fb-1889187749083349.jpg"
-      ],
-      "photo": "data/marketplace/photos/vehicles/fb-1889187749083349.jpg",
       "ranked": false,
       "top10": false
     },
@@ -6019,7 +5899,7 @@
         }
       ],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "status": "card_only",
       "screen_reason": "Facebook search card only; detail page not opened, title/condition UNKNOWN (not ranked)",
       "live_status": "not_rechecked",
@@ -6136,7 +6016,7 @@
       "photo_source_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.30808-6/904448784_1186675307365127_2560880806758069873_n.jpg?stp=c448.0.1152.1152a_dst-jpg_tt6&cstp=mx1152x1152&ctp=s261x260&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=454cf4&_nc_ohc=sWFSy5Bi0IwQ7kNvwHWGCg-&_nc_oc=AdoFcyrD8-xwBGbfs0RR8Go-oSXwpCqSlLxpcIOykA06kNp9zQpHIF_E2k_EFUn2U4coZ8AMNfvUjqsRufQrQgAQ&_nc_zt=23&_nc_ht=scontent-lax3-1.xx&_nc_gid=hhQI0pXZuGikkY9mtGKRhw&_nc_ss=7b3a8&oh=00_AQXjwEB1zIufiBigrGzdMJsp6dhA1btA01912MSYcUOnAQ&oe=6B1E7D42",
       "comps_auto": [],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "status": "card_only",
       "screen_reason": "Facebook search card only; detail page not opened, title/condition UNKNOWN (not ranked)",
       "live_status": "not_rechecked",
@@ -6388,7 +6268,7 @@
         }
       ],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "status": "card_only",
       "screen_reason": "Facebook search card only; detail page not opened, title/condition UNKNOWN (not ranked)",
       "live_status": "not_rechecked",
@@ -6561,7 +6441,7 @@
         }
       ],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "status": "card_only",
       "screen_reason": "Facebook search card only; detail page not opened, title/condition UNKNOWN (not ranked)",
       "live_status": "not_rechecked",
@@ -7072,7 +6952,7 @@
         }
       ],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "status": "card_only",
       "screen_reason": "Facebook search card only; detail page not opened, title/condition UNKNOWN (not ranked)",
       "live_status": "not_rechecked",
@@ -7343,7 +7223,7 @@
         }
       ],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "status": "card_only",
       "screen_reason": "Facebook search card only; detail page not opened, title/condition UNKNOWN (not ranked)",
       "live_status": "not_rechecked",
@@ -7533,7 +7413,7 @@
       "photo_source_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-6/869472080_122148688509049154_2566360188675594285_n.jpg?stp=c0.169.1537.1537a_dst-jpg_tt6&cstp=mx1537x1537&ctp=s261x260&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=454cf4&_nc_ohc=uPnbB5CYl6QQ7kNvwH1VNrL&_nc_oc=Adqu5fOAjqUQvBsSuKZx-z3U9tL21uQtZkHVgW5PB25-bieazr7yYIHy2rDNBC8X8KDZv8lRdmCmJOvXSW7w1-Xf&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=hhQI0pXZuGikkY9mtGKRhw&_nc_ss=7b3a8&oh=00_AQWZVsUQXvvwvkZEMFNs4ZlLCZ6VEGW3aCAXpKc4Ux2kUg&oe=6B1E6E8E",
       "comps_auto": [],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "status": "card_only",
       "screen_reason": "Facebook search card only; detail page not opened, title/condition UNKNOWN (not ranked)",
       "live_status": "not_rechecked",
@@ -10055,6 +9935,164 @@
       "top10": false
     },
     {
+      "id": "fb-1691432689087880",
+      "source": "facebook",
+      "category": "car_truck",
+      "title": "2000 Toyota Corolla · LE Sedan 4D",
+      "year": 2000,
+      "make": "toyota",
+      "model": "corolla",
+      "price": 1300,
+      "price_was": null,
+      "location": "Las Vegas, NV",
+      "miles_from_las_vegas": 8,
+      "miles_basis": "approx. city-center estimate from Facebook card city",
+      "seller_type": "UNKNOWN",
+      "title_status": "UNKNOWN",
+      "odometer_or_hours": "200K miles",
+      "condition_listed": "UNKNOWN",
+      "vin": "UNKNOWN",
+      "seller_notes": "UNKNOWN (card only)",
+      "posted": "UNKNOWN",
+      "url": "https://www.facebook.com/marketplace/item/1691432689087880/",
+      "photo_source_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-6/934687580_122475250592009264_8248368443072269020_n.jpg?stp=c256.0.1536.1536a_dst-jpg_tt6&cstp=mx1536x1536&ctp=s261x260&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=454cf4&_nc_ohc=eAmMAjy7eTUQ7kNvwHuKWom&_nc_oc=Adr4mBtk3-C5Rd1CmMxXKa6lU_Om8_RaLJzT1tfHnvi2PzaJ42yAo06bH1v4n-KfY8TVoHEq0Tn1XQs2hC8rw4wJ&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=hhQI0pXZuGikkY9mtGKRhw&_nc_ss=7b3a8&oh=00_AQXBUurLIBsAjQs0eIfe_MQhrre7mZa0q1rm0up8Vv6oxw&oe=6B1E7D37",
+      "comps_auto": [],
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
+      "status": "removed_or_sold",
+      "screen_reason": "Facebook search card only; detail page not opened, title/condition UNKNOWN (not ranked)",
+      "live_status": "not_rechecked",
+      "facebook_note": "Facebook: not rechecked today 2026-12-11 (no browser), last_seen 2026-12-08 (plain fetch returns login-wall shell without listing data)",
+      "rank_overall": null,
+      "rank_in_category": null,
+      "photos": [
+        "data/marketplace/photos/vehicles/fb-1691432689087880.jpg"
+      ],
+      "photo": "data/marketplace/photos/vehicles/fb-1691432689087880.jpg",
+      "ranked": false,
+      "top10": false
+    },
+    {
+      "id": "fb-1719664609579729",
+      "source": "facebook",
+      "category": "car_truck",
+      "title": "2017 Audi Cabriolet · Convertible 2D",
+      "year": 2017,
+      "make": "audi",
+      "model": "cabriolet",
+      "price": 9000,
+      "price_was": 12000,
+      "location": "Las Vegas, NV",
+      "miles_from_las_vegas": 8,
+      "miles_basis": "approx. city-center estimate from Facebook card city",
+      "seller_type": "Ryan Lourenco (private); 1 owner",
+      "title_status": "Clean title",
+      "odometer_or_hours": "50,000 mi",
+      "condition_listed": "USED",
+      "vin": "UNKNOWN",
+      "seller_notes": "Garage kept, oil changes current, new rims/tires, upgraded subs/brakes, E85/91+ octane. 'Might trade', 'shoot me your offer'.",
+      "posted": "epoch 1796169487",
+      "url": "https://www.facebook.com/marketplace/item/1719664609579729/",
+      "photo_source_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.30808-6/928264902_122299751684183805_9209593242921019415_n.jpg?stp=c0.119.1086.1086a_dst-jpg_tt6&cstp=mx1086x1086&ctp=s261x260&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=454cf4&_nc_ohc=hAW5YP8ijBoQ7kNvwHxaZDl&_nc_oc=Ado8qWki-cRD6CneqeXAFFzZVTabJiTduGmwC0cXEWdYUdcwGo0CiiwW9mHZMs8PgL5v55N3nlUO-_9NjH8T0MDr&_nc_zt=23&_nc_ht=scontent-lax3-1.xx&_nc_gid=Sn5bW7HGwTNVNtgOm_qW8w&_nc_ss=7b3a8&oh=00_AQU9AnzOxxmrrShQQzQNNpqbHYR3PxN-SV5UeyZUyDoXsQ&oe=6B1E7ED5",
+      "comps_auto": [],
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
+      "status": "removed_or_sold",
+      "screen_reason": "Facebook detail page reviewed; insufficient comps or no spread (not ranked)",
+      "live_status": "not_rechecked",
+      "facebook_note": "Facebook: not rechecked today 2026-12-11 (no browser), last_seen 2026-12-08 (plain fetch returns login-wall shell without listing data)",
+      "rank_overall": null,
+      "rank_in_category": null,
+      "photos": [
+        "data/marketplace/photos/vehicles/fb-1719664609579729.jpg"
+      ],
+      "photo": "data/marketplace/photos/vehicles/fb-1719664609579729.jpg",
+      "ranked": false,
+      "top10": false
+    },
+    {
+      "id": "fb-1778273769915769",
+      "source": "facebook",
+      "category": "car_truck",
+      "title": "2018 GMC Sierra · Sierra 1500 Crew Cab 4x4",
+      "year": 2018,
+      "make": "gmc",
+      "model": "sierra",
+      "price": 23000,
+      "price_was": null,
+      "location": "Las Vegas, NV",
+      "miles_from_las_vegas": 8,
+      "miles_basis": "approx. city-center estimate from Facebook card city",
+      "seller_type": "UNKNOWN",
+      "title_status": "UNKNOWN",
+      "odometer_or_hours": "134K miles",
+      "condition_listed": "UNKNOWN",
+      "vin": "UNKNOWN",
+      "seller_notes": "UNKNOWN (card only)",
+      "posted": "UNKNOWN",
+      "url": "https://www.facebook.com/marketplace/item/1778273769915769/",
+      "photo_source_url": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.30808-6/921990677_2396491591123860_7531313071140260320_n.jpg?stp=c256.0.1536.1536a_dst-jpg_tt6&cstp=mx1536x1536&ctp=s261x260&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=454cf4&_nc_ohc=pE7WYfpOaHYQ7kNvwEeLfBc&_nc_oc=AdokQkouh4DE6I9YfAIXLsdSNokHTq5BUmfDxzZcTDRAlPd5XZzbyGBH06aaeuyHctuilCkMoJ04C2sTMCQSDSUl&_nc_zt=23&_nc_ht=scontent-lax7-1.xx&_nc_gid=XKEBcZcktkAkp-Iaxi1lzg&_nc_ss=7b3a8&oh=00_AQWLH-xgTTRSbAdr62XhkgLRIhbSaVGpWRadEj-VlN_jkA&oe=6B1E6B82",
+      "comps_auto": [
+        {
+          "price": 33500,
+          "title": "2018 GMC Sierra 2500HD Denali Duramax",
+          "year": 2018
+        }
+      ],
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
+      "status": "removed_or_sold",
+      "screen_reason": "Facebook search card only; detail page not opened, title/condition UNKNOWN (not ranked)",
+      "live_status": "not_rechecked",
+      "facebook_note": "Facebook: not rechecked today 2026-12-11 (no browser), last_seen 2026-12-08 (plain fetch returns login-wall shell without listing data)",
+      "rank_overall": null,
+      "rank_in_category": null,
+      "photos": [
+        "data/marketplace/photos/vehicles/fb-1778273769915769.jpg"
+      ],
+      "photo": "data/marketplace/photos/vehicles/fb-1778273769915769.jpg",
+      "ranked": false,
+      "top10": false
+    },
+    {
+      "id": "fb-1889187749083349",
+      "source": "facebook",
+      "category": "car_truck",
+      "title": "2010 Chevrolet Silverado (Classic) 1500 Crew Cab · LT Pickup 4D 5 3/4 ft",
+      "year": 2010,
+      "make": "chevrolet",
+      "model": "silverado",
+      "price": 7000,
+      "price_was": null,
+      "location": "Las Vegas, NV",
+      "miles_from_las_vegas": 8,
+      "miles_basis": "approx. city-center estimate from Facebook card city",
+      "seller_type": "UNKNOWN",
+      "title_status": "UNKNOWN",
+      "odometer_or_hours": "180K miles",
+      "condition_listed": "UNKNOWN",
+      "vin": "UNKNOWN",
+      "seller_notes": "UNKNOWN (card only)",
+      "posted": "UNKNOWN",
+      "url": "https://www.facebook.com/marketplace/item/1889187749083349/",
+      "photo_source_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.30808-6/936089049_122154074097361140_2146542033521299606_n.jpg?stp=c0.169.1536.1536a_dst-jpg_tt6&cstp=mx1536x1536&ctp=s261x260&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=454cf4&_nc_ohc=0bFc-nG0EgIQ7kNvwHdZg9M&_nc_oc=Adp7w4RAYz9HkMzffu6fp3FNGGB5QDifR_x1XaLK8OxKKdmQiLIAItqF2hGs0jrDrEQ6CaK8dgC56u8rrt177gkb&_nc_zt=23&_nc_ht=scontent-lax3-1.xx&_nc_gid=XKEBcZcktkAkp-Iaxi1lzg&_nc_ss=7b3a8&oh=00_AQUWTIFaax8eWe1i-GMQSehLxu6viIoM24qguWopVsx29A&oe=6B1E58CA",
+      "comps_auto": [],
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
+      "status": "removed_or_sold",
+      "screen_reason": "Facebook search card only; detail page not opened, title/condition UNKNOWN (not ranked)",
+      "live_status": "not_rechecked",
+      "facebook_note": "Facebook: not rechecked today 2026-12-11 (no browser), last_seen 2026-12-08 (plain fetch returns login-wall shell without listing data)",
+      "rank_overall": null,
+      "rank_in_category": null,
+      "photos": [
+        "data/marketplace/photos/vehicles/fb-1889187749083349.jpg"
+      ],
+      "photo": "data/marketplace/photos/vehicles/fb-1889187749083349.jpg",
+      "ranked": false,
+      "top10": false
+    },
+    {
       "id": "cl-2vQiZMa2dhbc88X2u9xFfC",
       "source": "craigslist",
       "category": "car_truck",
@@ -11977,7 +12015,7 @@
         }
       ],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "status": "screened",
       "screen_reason": "Stolen-and-stripped 2001 Porsche 911: no engine, transmission or interior (Facebook detail page)",
       "live_status": "not_rechecked",
@@ -11988,6 +12026,38 @@
         "data/marketplace/photos/vehicles/fb-1985575419283936.jpg"
       ],
       "photo": "data/marketplace/photos/vehicles/fb-1985575419283936.jpg",
+      "ranked": false,
+      "top10": false
+    },
+    {
+      "id": "fb-42009518815313674",
+      "source": "facebook",
+      "category": "utv_sxs",
+      "title": "2022 Yamaha Wolverine RMAX 1000",
+      "price": 9500,
+      "ask_price": 9500,
+      "location": "Las Vegas, NV",
+      "seller_type": "private",
+      "title_status": "clean (title in seller's name)",
+      "status": "screened",
+      "notes": "Under 3,000 miles, Used - Good. Roof, windshield, winch, door speakers/stereo. Seller Mike Ellis (15 ratings, joined 2009). Listed Dec 11. FLAG: Photo shows lush green lawns, tropical palms, and Florida-style ranch homes, not Las Vegas — likely scam or out-of-state listing.",
+      "url": "https://www.facebook.com/marketplace/item/42009518815313674/",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 9500
+        }
+      ],
+      "photos": [
+        "data/marketplace/photos/vehicles/fb-42009518815313674.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/934666821_2631492627327870_4712225107704651359_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=gfaKS2duRrwQ7kNvwEyXj0v&_nc_oc=AdqRA9DJC3BVHIrj0f2KF26n45j_juDk7FiDSQ7NGjWYkJP3KzwsyOJp6wLKh6mMvgbUFzM41hpJyTDKYd0LqCR3&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=LOH39eVnUvSMe2cwk1loTA&_nc_ss=7b3a8&oh=00_AQWNztVUqKf0nYQbmI6LTfev1cwmgC0RMGxdmrFesXoOdw&oe=6B21E9EF",
+      "flags": [
+        "location_mismatch_scam_risk"
+      ],
+      "photo": "data/marketplace/photos/vehicles/fb-42009518815313674.jpg",
       "ranked": false,
       "top10": false
     },
@@ -16081,7 +16151,7 @@
       "year": null,
       "make": null,
       "model": null,
-      "price": 2650,
+      "price": 2150,
       "price_was": 3260,
       "location": "Las Vegas, NV",
       "miles_from_las_vegas": 8,
@@ -16097,7 +16167,7 @@
       "photo_source_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.84726-6/920340769_1163935889492357_8220091929885992383_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=zcUfMXc1ODEQ7kNvwFje1Ec&_nc_oc=Adr6fpvfB2U11BIbvRL1SxeD5-965bCEo8nQ0AeL8w2_TUdeWAW2M0XQI04ihMFHusDmqF_ltl9SHP5T6FUItEWg&_nc_zt=14&_nc_ht=scontent-lax3-2.xx&_nc_gid=2ioxne7H0Dwc8TzRLPiFGg&_nc_ss=7b3a8&oh=00_AQUbYx48eZAslYergtTQ7zgPoc41E-fLSoGz0KeJ5OdiyQ&oe=6B1E8F6E",
       "comps_auto": [],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "status": "watch",
       "screen_reason": "Facebook detail page reviewed; insufficient comps or no spread (not ranked)",
       "live_status": "not_rechecked",
@@ -16106,6 +16176,12 @@
       "rank_in_category": null,
       "photos": [
         "data/marketplace/photos/vehicles/fb-1113787264818563.jpg"
+      ],
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 2150
+        }
       ],
       "photo": "data/marketplace/photos/vehicles/fb-1113787264818563.jpg",
       "ranked": false,
@@ -16176,7 +16252,7 @@
         }
       ],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "status": "watch",
       "screen_reason": "Facebook detail page reviewed; insufficient comps or no spread (not ranked)",
       "live_status": "not_rechecked",
@@ -16214,7 +16290,7 @@
       "photo_source_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.84726-6/930528294_2034813433878819_394734458819016690_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=kSiMeqFsnMIQ7kNvwFDMQmv&_nc_oc=AdoDcOACyCCBKRv29V6gmexftce8LXCQtifW7UqLrX0dLrYCnhWjorrZH3L5uMzhz4mrJZVttNVqcYSXu05-BtaI&_nc_zt=14&_nc_ht=scontent-lax3-1.xx&_nc_gid=zMBJBGK1ff7fiNkpDsrvmg&_nc_ss=7b3a8&oh=00_AQXu3Tcje_lgLvywn1WlnAJGntdB5jOBQB9Sq3cokzV-Ow&oe=6B1E602A",
       "comps_auto": [],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "status": "watch",
       "screen_reason": "Facebook detail page reviewed; insufficient comps or no spread (not ranked)",
       "live_status": "not_rechecked",
@@ -16225,6 +16301,35 @@
         "data/marketplace/photos/vehicles/fb-1189074873981135.jpg"
       ],
       "photo": "data/marketplace/photos/vehicles/fb-1189074873981135.jpg",
+      "ranked": false,
+      "top10": false
+    },
+    {
+      "id": "fb-1457349763229628",
+      "source": "facebook",
+      "category": "motorcycle",
+      "title": "2008 Harley-Davidson Road King",
+      "price": 6300,
+      "ask_price": 6300,
+      "location": "Las Vegas, NV",
+      "seller_type": "private",
+      "title_status": "clean (in hand)",
+      "status": "watch",
+      "notes": "68,000 miles, 1 owner, all maintenance records, Tour-Pak, backrests. Seller Jesus Patty (117 ratings, highly rated).",
+      "url": "https://www.facebook.com/marketplace/item/1457349763229628/",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 6300
+        }
+      ],
+      "photos": [
+        "data/marketplace/photos/vehicles/fb-1457349763229628.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.99422-6/932265025_2417822892377782_7046568184829256480_n.png?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=454cf4&_nc_ohc=fG0Zw7dWWJsQ7kNvwGSmY2l&_nc_oc=Adr4HKP1oW-fj6klsHPCmGlDEr2aW9T7IUQfvRziRF9qUWKJgfpe8IU-mf_ExkU0mzPYUKh7w8PudJ1uSic9IR8F&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=kFwSXxdzQthTEyUj4Af8fQ&_nc_ss=7b3a8&oh=00_AQXSTR-ohrz9_sNisTeM1VAExPBQUqp2CJqKjOY2GDNmkA&oe=6B21F1C3",
+      "photo": "data/marketplace/photos/vehicles/fb-1457349763229628.jpg",
       "ranked": false,
       "top10": false
     },
@@ -16258,7 +16363,7 @@
         }
       ],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "status": "watch",
       "screen_reason": "Facebook detail page reviewed; insufficient comps or no spread (not ranked)",
       "live_status": "not_rechecked",
@@ -16307,7 +16412,7 @@
         }
       ],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "status": "watch",
       "screen_reason": "Facebook detail page reviewed; insufficient comps or no spread (not ranked)",
       "live_status": "not_rechecked",
@@ -16322,40 +16427,89 @@
       "top10": false
     },
     {
-      "id": "fb-1719664609579729",
+      "id": "fb-2132811274037727",
       "source": "facebook",
-      "category": "car_truck",
-      "title": "2017 Audi Cabriolet · Convertible 2D",
-      "year": 2017,
-      "make": "audi",
-      "model": "cabriolet",
-      "price": 9000,
-      "price_was": 12000,
-      "location": "Las Vegas, NV",
-      "miles_from_las_vegas": 8,
-      "miles_basis": "approx. city-center estimate from Facebook card city",
-      "seller_type": "Ryan Lourenco (private); 1 owner",
-      "title_status": "Clean title",
-      "odometer_or_hours": "50,000 mi",
-      "condition_listed": "USED",
-      "vin": "UNKNOWN",
-      "seller_notes": "Garage kept, oil changes current, new rims/tires, upgraded subs/brakes, E85/91+ octane. 'Might trade', 'shoot me your offer'.",
-      "posted": "epoch 1796169487",
-      "url": "https://www.facebook.com/marketplace/item/1719664609579729/",
-      "photo_source_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.30808-6/928264902_122299751684183805_9209593242921019415_n.jpg?stp=c0.119.1086.1086a_dst-jpg_tt6&cstp=mx1086x1086&ctp=s261x260&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=454cf4&_nc_ohc=hAW5YP8ijBoQ7kNvwHxaZDl&_nc_oc=Ado8qWki-cRD6CneqeXAFFzZVTabJiTduGmwC0cXEWdYUdcwGo0CiiwW9mHZMs8PgL5v55N3nlUO-_9NjH8T0MDr&_nc_zt=23&_nc_ht=scontent-lax3-1.xx&_nc_gid=Sn5bW7HGwTNVNtgOm_qW8w&_nc_ss=7b3a8&oh=00_AQU9AnzOxxmrrShQQzQNNpqbHYR3PxN-SV5UeyZUyDoXsQ&oe=6B1E7ED5",
-      "comps_auto": [],
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "category": "motorcycle",
+      "title": "2021 Yamaha XT1200Z Super Tenere",
+      "price": 10000,
+      "ask_price": 10000,
+      "location": "North Las Vegas, NV",
+      "seller_type": "private",
+      "title_status": "UNKNOWN",
       "status": "watch",
-      "screen_reason": "Facebook detail page reviewed; insufficient comps or no spread (not ranked)",
-      "live_status": "not_rechecked",
-      "facebook_note": "Facebook: not rechecked today 2026-12-11 (no browser), last_seen 2026-12-08 (plain fetch returns login-wall shell without listing data)",
-      "rank_overall": null,
-      "rank_in_category": null,
-      "photos": [
-        "data/marketplace/photos/vehicles/fb-1719664609579729.jpg"
+      "notes": "28,000 miles, scrapes on crash bars/hand guards/top box, crash bars, skid plate, lowering kit, aux lights, open exhaust. Seller Iron Will Taylor.",
+      "url": "https://www.facebook.com/marketplace/item/2132811274037727/",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 10000
+        }
       ],
-      "photo": "data/marketplace/photos/vehicles/fb-1719664609579729.jpg",
+      "photos": [
+        "data/marketplace/photos/vehicles/fb-2132811274037727.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.30808-6/927679680_122217871634369407_574976990087867016_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1152&ctp=s960x960&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=454cf4&_nc_ohc=xQsMpuC_UycQ7kNvwHyvqyb&_nc_oc=Adr9CHZafacP3yvhEFQeQsmru98OlyKaw4U1fyXs9RGOVR2GbF46Xv0Xg54cYIOhUROpDuihWmtYeM9_2FUv7hFT&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=9ju6kyK2Go1jQ29cNbP3fQ&_nc_ss=7b3a8&oh=00_AQX-LqQsaiAmJkT7ZOAInYMcJ9KG9bQjcf3y6sLveo_VTg&oe=6B21F555",
+      "photo": "data/marketplace/photos/vehicles/fb-2132811274037727.jpg",
+      "ranked": false,
+      "top10": false
+    },
+    {
+      "id": "fb-2143179756331178",
+      "source": "facebook",
+      "category": "car",
+      "title": "2003 Ford Thunderbird Convertible (under 15k mi)",
+      "price": 21600,
+      "ask_price": 21600,
+      "location": "Las Vegas, NV",
+      "seller_type": "private",
+      "title_status": "UNKNOWN",
+      "status": "watch",
+      "notes": "Under 15,000 miles, garage kept, immaculate, hardtop + soft top. Cash only, offers in person. Seller Wil Stutz (40 ratings, highly rated).",
+      "url": "https://www.facebook.com/marketplace/item/2143179756331178/",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 21600
+        }
+      ],
+      "photos": [
+        "data/marketplace/photos/vehicles/fb-2143179756331178.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/934810700_1709341830740258_4445974044066727426_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=AmMQVmzFBwsQ7kNvwEgJe8N&_nc_oc=AdogyB_GmNOEF9aFpVGrcx2UF4TYAI4sRELWzsdjY3eJ7CVGs6celhYMGUskEpsp-43JJ_kMtS9VcmAol_0V6BQb&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=9x5JDz5Zmlo_fsn04rH4Ww&_nc_ss=7b3a8&oh=00_AQUjyOFfEsGDj4RjAe_kVa4xl5tI753wJ__LGaZ5ZbiPcg&oe=6B221935",
+      "photo": "data/marketplace/photos/vehicles/fb-2143179756331178.jpg",
+      "ranked": false,
+      "top10": false
+    },
+    {
+      "id": "fb-2223062058565950",
+      "source": "facebook",
+      "category": "motorcycle",
+      "title": "2015 Harley-Davidson Road Glide",
+      "price": 12800,
+      "ask_price": 12800,
+      "location": "Henderson, NV",
+      "seller_type": "private",
+      "title_status": "UNKNOWN",
+      "status": "watch",
+      "notes": "42,403 miles, sparse description. Seller Kristy Roundy (husband Corky handles contact).",
+      "url": "https://www.facebook.com/marketplace/item/2223062058565950/",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 12800
+        }
+      ],
+      "photos": [
+        "data/marketplace/photos/vehicles/fb-2223062058565950.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/934073517_1673661650882295_8615970680805553789_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=Ucy2bMaU0AYQ7kNvwEUnAvK&_nc_oc=AdqdNfQ5QR3QtyPZRK7M_ZgSylPbF-I-A-4QWM0Koe785QfHXGcCCsxhWRlrOJz6u8drqg4lELGDR7qYVvHIAmA9&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=v6Ja6pPsTpwmD1xqESNuQA&_nc_ss=7b3a8&oh=00_AQWNKVmQ3ENbG_qFOAHegpDPiroVGQJAUdfQOAz4sjD4qw&oe=6B21F4B6",
+      "photo": "data/marketplace/photos/vehicles/fb-2223062058565950.jpg",
       "ranked": false,
       "top10": false
     },
@@ -16383,7 +16537,7 @@
       "photo_source_url": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.84726-6/797745181_1033061283062715_7147563931638784679_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=I6dEEvdhX5IQ7kNvwHz4E4s&_nc_oc=AdpHZEm82KLdcrnPN36rQNOs8IPmgUHnMIMzsQOfy3fKKMfQsjKP67kvyX8F9DiZLYZyxdV_S1ugjKk5nFPYiQ80&_nc_zt=14&_nc_ht=scontent-lax7-1.xx&_nc_gid=Sn5bW7HGwTNVNtgOm_qW8w&_nc_ss=7b3a8&oh=00_AQXEbGYY2LctUhb9MlRfrRnVm80D4Qjv7fkOlTZHlXatYA&oe=6B1E62DA",
       "comps_auto": [],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "status": "watch",
       "screen_reason": "Facebook detail page reviewed; insufficient comps or no spread (not ranked)",
       "live_status": "not_rechecked",
@@ -16394,6 +16548,64 @@
         "data/marketplace/photos/vehicles/fb-2506057083153311.jpg"
       ],
       "photo": "data/marketplace/photos/vehicles/fb-2506057083153311.jpg",
+      "ranked": false,
+      "top10": false
+    },
+    {
+      "id": "fb-28946614481684481",
+      "source": "facebook",
+      "category": "motorcycle",
+      "title": "2013 Kawasaki Vulcan 1700 Voyager",
+      "price": 8500,
+      "ask_price": 8500,
+      "location": "Henderson, NV",
+      "seller_type": "private",
+      "title_status": "clean",
+      "status": "watch",
+      "notes": "22,931 miles, 2 owners, maintained with Kawasaki oil, pipes & ECU flash, rear tire needs replacing soon. Seller Maxwell Bakken (for dad).",
+      "url": "https://www.facebook.com/marketplace/item/28946614481684481/",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 8500
+        }
+      ],
+      "photos": [
+        "data/marketplace/photos/vehicles/fb-28946614481684481.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/858071416_1849699436378991_8188558116741912002_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=zL6jyZ9I1ooQ7kNvwFwV06U&_nc_oc=Adrp_EloJam26TN7L-kgKAqjMfpOcTQTbGvYd66mWufyCUNQxGuQxWBZGQfaFd_CBz7kfz8ZGPttIFDJTxzD-tb3&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=fGlq9FuQm-9dRwuz39JS-g&_nc_ss=7b3a8&oh=00_AQUW1GZkyjGmrftX4grIbJxoIsdhGH6Qg-ttt_FSyQCSIw&oe=6B221A83",
+      "photo": "data/marketplace/photos/vehicles/fb-28946614481684481.jpg",
+      "ranked": false,
+      "top10": false
+    },
+    {
+      "id": "fb-3677520845749845",
+      "source": "facebook",
+      "category": "motorcycle",
+      "title": "2020 BMW R1250RT",
+      "price": 11000,
+      "ask_price": 11000,
+      "location": "Las Vegas, NV",
+      "seller_type": "private",
+      "title_status": "clean (in hand)",
+      "status": "watch",
+      "notes": "54,314 miles, very good condition, new battery, GPS, cruise control. Seller Phil Phil.",
+      "url": "https://www.facebook.com/marketplace/item/3677520845749845/",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 11000
+        }
+      ],
+      "photos": [
+        "data/marketplace/photos/vehicles/fb-3677520845749845.jpg"
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/937546951_2277711709845281_9057109342963003776_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=SaYwC2RTPGsQ7kNvwGdhK4P&_nc_oc=AdpUKBgtrz2yXCmvu4hITkrzqijQSQ6mdMZ5J4qKXFwCVkBs5pUyBJ150LYzl7qpFPsFVaoH3UJRow1o7yvcJ4Fj&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=22zfJkw9OALXWZPU-qoX3w&_nc_ss=7b3a8&oh=00_AQXRZmNp3CQihs-9btDgOaY4buUa1yZxa6ZgLFtVl5YNvA&oe=6B2216BF",
+      "photo": "data/marketplace/photos/vehicles/fb-3677520845749845.jpg",
       "ranked": false,
       "top10": false
     },
@@ -16421,7 +16633,7 @@
       "photo_source_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.30808-6/669614329_122113028799254785_8534122134525204346_n.jpg?stp=c256.0.1537.1537a_dst-jpg_tt6&cstp=mx1537x1537&ctp=s261x260&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=454cf4&_nc_ohc=_JQIt4D4KD0Q7kNvwHpZryK&_nc_oc=AdpsmhAZBsrOeswXIrBgOUWv4wuB8o2pSn_Jw6bCpIv7E4iY6LAzQVF_UIzDOQ9zYnrhbi24EJqLNIee5yRlTHyM&_nc_zt=23&_nc_ht=scontent-lax3-1.xx&_nc_gid=Sn5bW7HGwTNVNtgOm_qW8w&_nc_ss=7b3a8&oh=00_AQWpS2mipS2OJTC_cNIiBYw03EL8m2MbuVnJ-ajOCiVehw&oe=6B1E7F10",
       "comps_auto": [],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "status": "watch",
       "screen_reason": "Facebook detail page reviewed; insufficient comps or no spread (not ranked)",
       "live_status": "not_rechecked",
