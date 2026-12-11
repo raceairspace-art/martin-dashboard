@@ -254,7 +254,7 @@ def main() -> int:
         "criteria": feed.get("criteria"), "market_notes": feed.get("market_notes"),
         "sources_checked": daily.get("sources_checked") or feed.get("sources_checked"),
         "sources_not_checked": daily.get("sources_not_checked") or feed.get("sources_not_checked_or_blocked"),
-        "run_notes": daily.get("notes"),
+        "run_notes": ([daily["notes"]] if isinstance(daily.get("notes"), str) else (daily.get("notes") or [])),
         "best_per_category": best_per_category, "top_3_source": top_source,
         "top_3": top_ids, "maggie_counts": m, "counts": ours, "maggie_check": check, "diff": diff,
         "listings": listings,

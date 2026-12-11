@@ -62,7 +62,9 @@
     "Guitar Center Las Vegas store-by-store used inventory: only the national category page seen",
     "Reverb price guide: endpoint closed to the public (403); used sold-listing prices instead"
   ],
-  "run_notes": "CL rechecked via sapi (3619 items). Reverb and Guitar Center NOT rescanned this run; FB/OfferUp requested from parent. New ids ungraded vs comps (provisional FAIR).",
+  "run_notes": [
+    "CL rechecked via sapi (3619 items). Reverb and Guitar Center NOT rescanned this run; FB/OfferUp requested from parent. New ids ungraded vs comps (provisional FAIR)."
+  ],
   "best_per_category": {
     "guitar": "cl-ouLcGENGMEgrjjS7t4wgHM",
     "guitar+amp bundle": "cl-nmSXFAYUApGZjNoEAPexrE",
