@@ -1224,6 +1224,1301 @@
           "shipping": "UNKNOWN"
         }
       }
+    },
+    "2026-12-11T08:41:40-08:00": {
+      "date": "2026-12-11",
+      "listings": {
+        "cl-ouLcGENGMEgrjjS7t4wgHM": {
+          "price": 2200,
+          "status": "active",
+          "grade": "STRONG",
+          "rank": 1,
+          "category": "guitar",
+          "title": "PRS DGT \"David Grissom Tremolo\" Signature -2020-Black Gold Wrap Finish",
+          "duplicate_of": null,
+          "shipping": "local pickup (none); seller offers delivery"
+        },
+        "rv-100591248": {
+          "price": 1000.0,
+          "status": "active",
+          "grade": "STRONG",
+          "rank": 2,
+          "category": "guitar",
+          "title": "2021 Gibson SG Standard",
+          "duplicate_of": null,
+          "shipping": 65.0
+        },
+        "cl-awGy7DWpH4rCjT318gSQAt": {
+          "price": 950,
+          "status": "active",
+          "grade": "STRONG",
+          "rank": 3,
+          "category": "guitar",
+          "title": "Fender USA strat 2021 American professional model",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-jwk8GcjXD978Y7pM8CovLB": {
+          "price": 225,
+          "status": "active",
+          "grade": "STRONG",
+          "rank": 4,
+          "category": "guitar",
+          "title": "Schecter exotic c-1",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-oUq6MDCJsdEe4a3KAkJREu": {
+          "price": 300,
+          "status": "active",
+          "grade": "STRONG",
+          "rank": 5,
+          "category": "guitar",
+          "title": "PHENOMENAL DEAL Dean Cadillac 80's set neck",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "rv-105479026": {
+          "price": 299.0,
+          "status": "active",
+          "grade": "STRONG",
+          "rank": 6,
+          "category": "guitar",
+          "title": "Epiphone Les Paul Standard",
+          "duplicate_of": null,
+          "shipping": 70.0
+        },
+        "cl-doggTBNp4KwQ4MTeuDCuic": {
+          "price": 1750,
+          "status": "active",
+          "grade": "STRONG",
+          "rank": 7,
+          "category": "guitar",
+          "title": "Gibson Explorer Black with Tour Case",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "rv-102092265": {
+          "price": 825.0,
+          "status": "active",
+          "grade": "STRONG",
+          "rank": 8,
+          "category": "guitar",
+          "title": "PRS S2 Mira 2014 Tobacco Sunburst w/FREE SHIPPING & HSC",
+          "duplicate_of": null,
+          "shipping": 0.0
+        },
+        "cl-nmSXFAYUApGZjNoEAPexrE": {
+          "price": 175,
+          "status": "active",
+          "grade": "STRONG",
+          "rank": 9,
+          "category": "guitar+amp bundle",
+          "title": "S.G.Standard guitar",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-4DXd2xr4mvXW3RNCN2LVEH": {
+          "price": 700,
+          "status": "active",
+          "grade": "STRONG",
+          "rank": 10,
+          "category": "amp",
+          "title": "Marshall 4102 Combo Amp",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "rv-102844171": {
+          "price": 399.0,
+          "status": "active",
+          "grade": "STRONG",
+          "rank": 11,
+          "category": "guitar",
+          "title": "Epiphone Les Paul Custom PRO 2012 - 2019 - Wine Red",
+          "duplicate_of": null,
+          "shipping": 0.0
+        },
+        "cl-2PMe61VDPsEYSpiu2VPtUg": {
+          "price": 225,
+          "status": "active",
+          "grade": "STRONG",
+          "rank": 12,
+          "category": "guitar",
+          "title": "Jackson JS32 guitar. Like new condition",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-qzZmtrtBbR4YprdoqWmp39": {
+          "price": 400,
+          "status": "active",
+          "grade": "STRONG",
+          "rank": 13,
+          "category": "amp",
+          "title": "Amplifier fender hot rod deluxe tube",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-gi4wpysKURrdc5H18bw4wo": {
+          "price": 700,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 14,
+          "category": "guitar",
+          "title": "Epiphone Dave Grohl Signature DG-335 2024 - Present - Pelham Blue",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "rv-105424050": {
+          "price": 450.0,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 15,
+          "category": "guitar",
+          "title": "Epiphone \"Inspired by Gibson Collection\" SG Custom '23",
+          "duplicate_of": null,
+          "shipping": 50.0
+        },
+        "rv-104496099": {
+          "price": 719.0,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 16,
+          "category": "guitar",
+          "title": "Epiphone Dave Grohl DG-335 - Pelham Blue (Incl. Hard Case)",
+          "duplicate_of": null,
+          "shipping": 40.0
+        },
+        "cl-hzfxqoeA8rJwsafxQncnTg": {
+          "price": 765,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 17,
+          "category": "guitar",
+          "title": "Charvel Pro-Mod DK24 HH",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-wSTvahvC9JLiEFUvNngjQv": {
+          "price": 1200,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 18,
+          "category": "guitar",
+          "title": "Jackson Pro Plus Pure Metal Limited Edition Soloist SL1A Guitar (Satin Black)",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "fb-3394756140711722": {
+          "price": 750,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 19,
+          "category": "guitar",
+          "title": "Jackson Pro Series Soloist SL3R w/ hardshell case",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "rv-101458889": {
+          "price": 349.95,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 20,
+          "category": "guitar",
+          "title": "Schecter  C-1 Standard Plus Electric Guitar - Ember Burst",
+          "duplicate_of": null,
+          "shipping": 49.95
+        },
+        "rv-105035112": {
+          "price": 495.0,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 21,
+          "category": "guitar",
+          "title": "Epiphone \"Inspired by Gibson\" ES-335 '24",
+          "duplicate_of": null,
+          "shipping": 50.0
+        },
+        "rv-101840941": {
+          "price": 775.0,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 22,
+          "category": "guitar",
+          "title": "Gibson Les Paul Studio '50s Tribute with Humbuckers 2011 - 2015 - Satin Ebony",
+          "duplicate_of": null,
+          "shipping": "UNKNOWN (carrier-calculated on Reverb)"
+        },
+        "cl-k66Eu9XerntRqzqfjK4LLB": {
+          "price": 1650,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 23,
+          "category": "guitar",
+          "title": "Fender Eric Johnson Stratocaster Rosewood/Tropical Turquoise",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-9e7VubJSAFMciK56GAQvTx": {
+          "price": 501,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 24,
+          "category": "guitar",
+          "title": "Guitar - Les Paul Custom Ebony w/ Gold Hardware (Epiphone)",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-ucvzrtaFDEhG84SXHcbdDj": {
+          "price": 1650,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 25,
+          "category": "guitar",
+          "title": "Fender, American ultra",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-3KiM4WTgpkUkvp7C7uDH4g": {
+          "price": 2099,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 26,
+          "category": "guitar",
+          "title": "Heritage H-150 Les Paul electric guitar",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-funydeBhU39kCBET6K5As6": {
+          "price": 2399,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 27,
+          "category": "guitar",
+          "title": "2012 gibson les paul standard",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-6N9cxnHSa4ZwkPBHzyg7Ju": {
+          "price": 900,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 28,
+          "category": "guitar+amp bundle",
+          "title": "Fender Player Stratocaster Tobacco Sunburst + Boss Katana MkII & DigiTech Pedalb",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-i4QvSBUi2NiH8bq7HUYqSn": {
+          "price": 300,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 29,
+          "category": "guitar+amp bundle",
+          "title": "Ibanez Gio GRX70QA Electric Guitar + Fender Mustang V1 Amp",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "fb-2205552406986991": {
+          "price": 270,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 30,
+          "category": "guitar+amp bundle",
+          "title": "Ibanez RG (model UNKNOWN, HSH, locking trem) + Line 6 Spider III amp",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-7JgN6NnA4WtTLiHWZNdHQf": {
+          "price": 575,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 31,
+          "category": "amp",
+          "title": "Orange Dual Terror 30W Tube Amp Head w/ Gig Bag",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-3Jdvn19XAztEZ7BanxTe8T": {
+          "price": 300,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 32,
+          "category": "amp",
+          "title": "Orange 100W guitar amp",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-gHKE9JJBPxf6HUWEpGYCx4": {
+          "price": 600,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 33,
+          "category": "amp",
+          "title": "PEAVEY CLASSIC 50 TUBE Guitar Amplifier - 4x10",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "fb-964806253235193": {
+          "price": 450,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 34,
+          "category": "guitar",
+          "title": "Schecter Omen Elite 6",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "fb-1666682508566580": {
+          "price": 125,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 35,
+          "category": "guitar",
+          "title": "Epiphone Les Paul Special-II (with cables, multi-FX, strap, tuner)",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-uSR6nxC7kQfrWdEwz9VS26": {
+          "price": 365,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 36,
+          "category": "guitar",
+          "title": "Fender Squire classic vibe 50s Telecaster, mint condition",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-dKHN4JhouU1BunH4pJj18a": {
+          "price": 750,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 37,
+          "category": "guitar",
+          "title": "Edwards 92-SD (Les Paul Clone)",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-oGmXbeoKeQzPcA8otsxxFR": {
+          "price": 425,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 38,
+          "category": "guitar",
+          "title": "PRS standard guitar Firm Price",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-b3P8acHas4xDbZ2h2Z6RqF": {
+          "price": 450,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": 39,
+          "category": "guitar",
+          "title": "fender strat mexican",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-7LuhxP7XzwP4W4WuHeporg": {
+          "price": 400,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 40,
+          "category": "amp",
+          "title": "Fender USA Pro Junior Amp",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "fb-1010887238273628": {
+          "price": 600,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 41,
+          "category": "guitar",
+          "title": "Epiphone Les Paul Standard cherry \"limited edition\" (dealer Superpawn)",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "fb-1481187110748108": {
+          "price": 130,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 42,
+          "category": "guitar",
+          "title": "Ibanez Gio",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-ef8o2EfQWF1DfJkPCUNGSe": {
+          "price": 450,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 43,
+          "category": "amp",
+          "title": "Marshall DSL 20cr",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-8cSxzhwaFjJGgtG39sey2J": {
+          "price": 700,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 44,
+          "category": "amp",
+          "title": "MESA BOOGIE DC-3 Dual Caliber",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-aVxquE5bCZCH7mLutYHdJF": {
+          "price": 400,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": 45,
+          "category": "guitar",
+          "title": "2001 Epiphone Les Paul",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-4WCJhWwtzuke7JDZAAaMkf": {
+          "price": 900,
+          "status": "active",
+          "grade": "AVOID",
+          "rank": null,
+          "category": "guitar",
+          "title": "Gibson Les Paul w/Hardshell Case",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-7TxjVqYZ4oLd4FSMu5vf6Z": {
+          "price": 999,
+          "status": "active",
+          "grade": "AVOID",
+          "rank": null,
+          "category": "guitar",
+          "title": "Gibson Les Paul Tribute w/Hardshell Case",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-hrc82My3JK9ZcT7f9pzvBn": {
+          "price": 2100,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "Mint 2017 Gibson Les Paul and OHSC",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-aZJYMXY8zcfB8GwK3nfe8b": {
+          "price": 1400,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "New unplayed 1999 Fender American Telecaster, Case candy, OHSC",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-bf2a1QaH81pEachRbnJiXH": {
+          "price": 1600,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "New 2020 American Fender Stratocaster \"ShowCase Model\"",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-qKALKjfUMx3QfY4tDJhGBP": {
+          "price": 325,
+          "status": "active",
+          "grade": "AVOID",
+          "rank": null,
+          "category": "guitar",
+          "title": "Gibson Les Paul Custom, excellent replica guitar",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-8Bwh1vkopyr5D25uAo4g7v": {
+          "price": 350,
+          "status": "active",
+          "grade": "AVOID",
+          "rank": null,
+          "category": "guitar",
+          "title": "Gibson Les Paul Standard, excellent replica guitar",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-t6LVRVswYJk31TVgCcuyCD": {
+          "price": 300,
+          "status": "active",
+          "grade": "AVOID",
+          "rank": null,
+          "category": "guitar",
+          "title": "Les Paul- Gibson Chibson w grover locking tuners",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-jz75scucxyRow7V4uFvBK2": {
+          "price": 220,
+          "status": "active",
+          "grade": "AVOID",
+          "rank": null,
+          "category": "guitar",
+          "title": "Fender telecaster Jim Root",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-sGb4X3XWB43KCvpG17Y3ax": {
+          "price": 120,
+          "status": "active",
+          "grade": "AVOID",
+          "rank": null,
+          "category": "guitar",
+          "title": "Strat copy",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-kp1fWGVvHF1DMzc1qRKTxU": {
+          "price": 229,
+          "status": "active",
+          "grade": "AVOID",
+          "rank": null,
+          "category": "guitar",
+          "title": "Hondo Stratocaster - style electric guitar",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-2BoR329yhhAgNwReUSUxae": {
+          "price": 300,
+          "status": "active",
+          "grade": "AVOID",
+          "rank": null,
+          "category": "guitar+amp bundle",
+          "title": "Kit Guitar and Amp BC Rich Copy",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-pVAftXwC2qz9u6mAETDEkB": {
+          "price": 200,
+          "status": "active",
+          "grade": "AVOID",
+          "rank": null,
+          "category": "guitar+amp bundle",
+          "title": "Eleca Double-Cut Electric Guitar PRS Style Deep Blue Gloss + Gig Bag, Tuner, Tab",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-7GKvehuuGCteQRWzgcoHkt": {
+          "price": 200,
+          "status": "active",
+          "grade": "AVOID",
+          "rank": null,
+          "category": "guitar",
+          "title": "SILVERBURST STRATOCASTER COPY",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-frN3hXbhYxpadxunFeZXAm": {
+          "price": 100,
+          "status": "active",
+          "grade": "AVOID",
+          "rank": null,
+          "category": "guitar",
+          "title": "Fender Starcaster Strat",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-chZ4g3maefCqR2iad6wcnj": {
+          "price": 1200,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "Jackson guitar chris broderick",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-tRsrHrFBkM8vFDRDmxW6RA": {
+          "price": 1400,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "Schecter E-1",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-w6qkRgD4reR7Z3hFdhjYmT": {
+          "price": 1500,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "Schecter E-1 FRS",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-h9uMXn4KVGpYy8e14Ao6TX": {
+          "price": 1500,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "Gibson gold top studio",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-2SDhR8aLHvRNApCYMsJgdw": {
+          "price": 1500,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "Jackson SD1",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-j1zNNX3rsUcWgZ7Pdr3gRt": {
+          "price": 2500,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "Gibson SG custom",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-1k6wwsSSU82Qx2xz1a7vb8": {
+          "price": 3000,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "Gibson SG custom shop",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-nzWCbByv2XmKbiLWMG4MJU": {
+          "price": 2000,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "Fender trouble maker",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-pGLw2C4A7kN6ZX73EEMjum": {
+          "price": 1500,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "Hammer explorer",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-dPJKufPDQ8NdwW9ekroHN2": {
+          "price": 2500,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "Gibson kirt hammett greeny",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-somuVoNkMr97EpUnRFxjQ8": {
+          "price": 2500,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "Gibson SG",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-x6D4niXpmxz14HUGjYPfWs": {
+          "price": 2000,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "amp",
+          "title": "Guitar amp Friedman dirty shirley",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-weRKRtK1TYWbTWcGPbdzvS": {
+          "price": 1950,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "Nash T-52 Telecaster — Butterscotch Blonde, Maple Neck, with Hard Case",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-sLDBf2PB7LCyHqPVYr9r9F": {
+          "price": 1500,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "Gibson USA flying V electric guitar",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-rfTconsmuJa3vUgk3z4LkW": {
+          "price": 3700,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "2015 PRS Custom 24 Core 30th anniversary",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-uiARNnpjHMNUioScaphpu1": {
+          "price": 3000,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "Fender Custom Shop Showmaster USA",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-97QazR76qH5iiD8vLDjZKH": {
+          "price": 3998,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "Ernie ball music man luke III tumescent bfr 2017",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-bBkuweSjXqz1QR7LmeR4mJ": {
+          "price": 1300,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "Fender Special Edition Custom Telecaster FMT HH Electric Guitar - Amber & Blk HW",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-1rLb2guARxMN978oKz6PNi": {
+          "price": 1000,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "2022 Fender Jimi Hendrix Stratocaster",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-2MNG7ZohF9XD8oHbZQWqnw": {
+          "price": 899,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar+amp bundle",
+          "title": "PRS Singlecut electric guitar and Roland GR-55 guitar synthesizer",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-17fQgBC5hWdLZhG7vQCy6q": {
+          "price": 335,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "Fender Squier Telecaster, Seymour Duncan pickups, great",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-kuDDexotci6y6ARLhj44E7": {
+          "price": 599,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "Vox SSC-33 electric guitar with CoAxe pickups Les Paul sounds",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-4MBYuFf72HPZvBWNzMur3p": {
+          "price": 450,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "Schecter Diamond Series Electric Guitar & Case - Black",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-qtrxZiUdHMtwrJf3Rgzejc": {
+          "price": 650,
+          "status": "removed_or_sold (absent from CL search 2026-12-11)",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "Fender Jaguar Classic Player HS Sunburst",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-rxUMVrQw3SufQA47y7k5vt": {
+          "price": 750,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "Fender Player II Telecaster",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-rFj8Ce4rNUpfMjx9CCmYFN": {
+          "price": 550,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "2024 Fender 60's Classic Player W/Upgraded Pickups",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-dpaLsU4yHwauwyyoDgjFK4": {
+          "price": 450,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "PRICE DROP! Epiphone Wildkat semi-hollow electric guitar + Bag",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-5GLeDqHPxqCVDpswE6desU": {
+          "price": 490,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "PRICE DROP! Peavey semi-hollow electric guitar + Quality Bag",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-qahDS4DQoLKkgsEQZDNNVa": {
+          "price": 475,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "amp",
+          "title": "Fender Tone Master FR-12",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-dYun2PBPE5ukVWyCaATd2T": {
+          "price": 500,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "Fender duo sonic short scale guitar firm price",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-hxDxfXjkqNXRedi7aVhjtK": {
+          "price": 649,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "amp",
+          "title": "EVH 5150III LBX guitar amplifier",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-1qBeKE6V9jGACKwY5TrjYc": {
+          "price": 700,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "amp",
+          "title": "Orange Dual Terror amp head",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-sxXZVbUDoQddUJDjeLDXUz": {
+          "price": 975,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "amp",
+          "title": "Orange Dual Terror 30W Tube Amp + PPC212 2x12 Cab — with Gig Bag",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-tfEvZxoqd29m9qi52Un4FF": {
+          "price": 175,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar+amp bundle",
+          "title": "Guitar S.G.Standard",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-vvQuRDYj4oKEk3Y5bzoGu8": {
+          "price": 750,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "Gibson Les Paul Studio 2011 USA. Great condition",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-vtAcopgTZfEXpyhdQpJEix": {
+          "price": 675,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": null,
+          "category": "guitar",
+          "title": "2011 Gibson Les Paul Studio Worn Brown Maple Top",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-kJHv4uZXqSBVbnz2DwhUTK": {
+          "price": 1000,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "1999 GIBSON SG",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-djXnFPmM9RaLzrqdyJAy7h": {
+          "price": 550,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "GIBSON SG GUITAR - PLAYER, EARLY 2000'S",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-994gvpvpzH7Mw4GrH1xiUj": {
+          "price": 700,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "Gibson Les Paul Studio 1996",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-qk7o73kMV9yBTXEVFwXLDU": {
+          "price": 800,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "PRS STARLA S2      (LIKE NEW)",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-of34RyqArvFKTjDCSkivCD": {
+          "price": 600,
+          "status": "active",
+          "grade": "AVOID",
+          "rank": null,
+          "category": "guitar",
+          "title": "Fender American professional ii",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-cr9UTUcn1CkrHAUR4ToMjC": {
+          "price": 420,
+          "status": "active",
+          "grade": "AVOID",
+          "rank": null,
+          "category": "guitar",
+          "title": "Electric Guitar American Standard Fender Stratocaster 2010 Sienna Sunburst Maple",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-1bY25vJEQENQnxsNK9Szn2": {
+          "price": 255,
+          "status": "active",
+          "grade": "AVOID",
+          "rank": null,
+          "category": "guitar",
+          "title": "Ibanez electric guitar with hard case",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "cl-3QTfpSqdmkbNhue71mFa71": {
+          "price": 350,
+          "status": "active",
+          "grade": "AVOID",
+          "rank": null,
+          "category": "guitar",
+          "title": "2008 FERNANDES LE STRATOCASTER",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "rv-105269249": {
+          "price": 649.0,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "ESP LTD EC-1000 - Vintage Black",
+          "duplicate_of": null,
+          "shipping": "UNKNOWN (carrier-calculated on Reverb)"
+        },
+        "rv-105266596": {
+          "price": 950.0,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "Fender American Professional II Stratocaster HSS with Rosewood fingerboard",
+          "duplicate_of": null,
+          "shipping": "UNKNOWN (carrier-calculated on Reverb)"
+        },
+        "rv-103939745": {
+          "price": 1000.0,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "Fender American Professional II Telecaster with Rosewood Fretboard 2020 - 2026 - Dark Night",
+          "duplicate_of": null,
+          "shipping": "UNKNOWN (carrier-calculated on Reverb)"
+        },
+        "rv-105040670": {
+          "price": 600.0,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "Charvel Pro-Mod So-Cal Style 2 24 HH HT CM 2020 - Present - Satin Black",
+          "duplicate_of": null,
+          "shipping": "UNKNOWN (carrier-calculated on Reverb)"
+        },
+        "rv-104349367": {
+          "price": 850.0,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "Gibson Les Paul Studio 2006 - Ebony",
+          "duplicate_of": null,
+          "shipping": "UNKNOWN (carrier-calculated on Reverb)"
+        },
+        "rv-103977799": {
+          "price": 379.99,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "amp",
+          "title": "Marshall DSL40C 40-watt 1x12 All-tube Guitar Combo Amp",
+          "duplicate_of": null,
+          "shipping": "UNKNOWN (carrier-calculated on Reverb)"
+        },
+        "rv-104240820": {
+          "price": 225.0,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "amp",
+          "title": "2020s Boss Katana 50 MKII 50w 1x12\" SS Combo Amp",
+          "duplicate_of": null,
+          "shipping": "UNKNOWN (carrier-calculated on Reverb)"
+        },
+        "rv-103358101": {
+          "price": 349.0,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "amp",
+          "title": "Blues Junior II Combo Amp with USA-made Eminence \"Designed for Fender\" 12\" Speaker",
+          "duplicate_of": null,
+          "shipping": "UNKNOWN (carrier-calculated on Reverb)"
+        },
+        "rv-92111846": {
+          "price": 550.0,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "PRS 25th Anniversary SE Custom 24 2010 - Vintage Yellow",
+          "duplicate_of": null,
+          "shipping": "UNKNOWN (carrier-calculated on Reverb)"
+        },
+        "rv-103988921": {
+          "price": 430.0,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "Yamaha Revstar II RSE20 - Neon Yellow",
+          "duplicate_of": null,
+          "shipping": "UNKNOWN (carrier-calculated on Reverb)"
+        },
+        "fb-2294913701092386": {
+          "price": 3000,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "Fender Showmaster Custom Shop, Floyd added, case + COA",
+          "duplicate_of": "cl-8013644511",
+          "shipping": "local pickup (none)"
+        },
+        "fb-2042725467131980": {
+          "price": 3999,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "Music Man Luke 3 BFR Tumescent, case/COA/signed backplate",
+          "duplicate_of": "cl-8013645378",
+          "shipping": "local pickup (none)"
+        },
+        "fb-1146488224961552": {
+          "price": 1200,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": null,
+          "category": "guitar",
+          "title": "Jackson Pro Plus Pure Metal LE Soloist SL1A, new in box",
+          "duplicate_of": "cl-8002364646",
+          "shipping": "local pickup (none)"
+        },
+        "fb-2174287149876489": {
+          "price": 160,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "Yamaha guitar w/ Fender case",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "fb-1507600061527754": {
+          "price": 200,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "Michael Kelly Blue Jean Wash",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "fb-1161657413501668": {
+          "price": 250,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "B.C. Rich Warlock",
+          "duplicate_of": null,
+          "shipping": "local pickup (none)"
+        },
+        "gc-used-epiphone-lpc-summerlin": {
+          "price": 899.99,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "Used Epiphone Les Paul Custom Alpine White Solid Body Electric Guitar",
+          "duplicate_of": null,
+          "shipping": "UNKNOWN"
+        },
+        "gc-used-schecter-c1-elite": {
+          "price": 359.99,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": null,
+          "category": "guitar",
+          "title": "Used Schecter C-1 Elite Diamond Series Black",
+          "duplicate_of": null,
+          "shipping": "UNKNOWN"
+        },
+        "cl-pCUQN1AAbCLUwE1xmygEX3": {
+          "price": 1000,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": null,
+          "category": "amp",
+          "title": "Fender Tone Master Super Reverb amp- MINT!",
+          "duplicate_of": null,
+          "shipping": "local pickup (not stated)"
+        },
+        "cl-4iPhrfoxRKT9rd35yGTQTm": {
+          "price": 1300,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": null,
+          "category": "guitar",
+          "title": "Fender Eric Johnson Stratocaster",
+          "duplicate_of": null,
+          "shipping": "local pickup (not stated)"
+        },
+        "cl-iAjAFxbQAZw3ruQLfhztLU": {
+          "price": 700,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": null,
+          "category": "guitar",
+          "title": "Fender Stratocaster Tom Delonge signature guitar",
+          "duplicate_of": null,
+          "shipping": "local pickup (not stated)"
+        },
+        "fb-2235035854110482": {
+          "price": 400,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "guitar",
+          "title": "2002 Epiphone SG Special (Korean, gloss black)",
+          "duplicate_of": null,
+          "shipping": 0
+        },
+        "fb-1848071033171467": {
+          "price": 45,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": null,
+          "category": "amp",
+          "title": "Line 6 Spider IV 15W practice amp",
+          "duplicate_of": null,
+          "shipping": 0
+        },
+        "fb-1128080096867304": {
+          "price": 950,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": null,
+          "category": "amp",
+          "title": "Orange PPC412HP8 4x12 400W cabinet (black)",
+          "duplicate_of": null,
+          "shipping": 0
+        },
+        "fb-1183375240879944": {
+          "price": 700,
+          "status": "active",
+          "grade": "FAIR",
+          "rank": null,
+          "category": "amp",
+          "title": "1963 Fender Tremolux 2x10 cabinet",
+          "duplicate_of": null,
+          "shipping": 0
+        }
+      }
     }
   }
 }

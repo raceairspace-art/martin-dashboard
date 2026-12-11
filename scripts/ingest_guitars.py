@@ -26,6 +26,7 @@ import re
 import shutil
 import sys
 from datetime import datetime
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -36,6 +37,12 @@ PHOTO_DIR = ROOT / "data" / "marketplace" / "photos" / "guitars"
 PHOTO_URL = "data/marketplace/photos/guitars/"
 KEEP_RUNS = 30
 SOLD = {"sold", "removed", "sold_or_removed"}
+
+
+def is_sold(status) -> bool:
+    # Maggie also writes statuses like "removed_or_sold (absent from CL search 2026-12-11)".
+    s = str(status or "").strip().lower()
+    return s in SOLD or s.startswith("removed") or s.startswith("sold")
 
 
 def load(p: Path):
@@ -104,6 +111,13 @@ def main() -> int:
     else:
         rank_of = {i: c.get("rank") for i, c in by_id.items() if c.get("rank") is not None}
     top_ids = [t["id"] for t in daily.get("top3") or [] if isinstance(t, dict) and t.get("id") in by_id]
+    top_source = "daily top3"
+    if not daily.get("top3"):
+        # Summary-only daily file (e.g. daily-2026-12-11.json has no ranked/top3): keep Maggie's order from the
+        # feed's rank field, and take the Top 3 from the first three ranked listings in that order.
+        ranked_now = sorted((i for i in rank_of if rank_of[i] is not None and i in by_id), key=lambda i: rank_of[i])
+        top_ids = ranked_now[:3]
+        top_source = "first three ranked listings by the feed's rank (daily file has no top3)"
 
     # photos-for-dashboard.json only fills gaps (local path / status) when the feed row lacks them
     photo_rows = {}
@@ -157,6 +171,12 @@ def main() -> int:
     # ---- run snapshots + diff ----
     runs = load(RUNS) if RUNS.is_file() else {"runs": {}}
     run_at = daily.get("run_at") or feed.get("updated_at")
+    if isinstance(run_at, str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", run_at):
+        # Date-only stamp (daily-2026-12-11.json has no run_at): browsers read it as UTC midnight, which shows as
+        # the previous evening PT. Use the feed file's modification time instead when it falls on that date.
+        mt = datetime.fromtimestamp(feed_path.stat().st_mtime, ZoneInfo("America/Los_Angeles"))
+        if mt.date().isoformat() == run_at:
+            run_at = mt.isoformat(timespec="seconds")
     me = run_key(run_at)
     earlier = sorted((k for k in runs["runs"] if run_key(k) < me), key=run_key)
     prev_at = earlier[-1] if earlier else None
@@ -176,7 +196,7 @@ def main() -> int:
             if p.get("price") != s["price"]:
                 diff["price_changes"].append({"id": i, "title": s["title"], "from": p.get("price"), "to": s["price"]})
             if p.get("status") != s["status"]:
-                key = "removed" if s["status"] in SOLD and p.get("status") not in SOLD else "status_changes"
+                key = "removed" if is_sold(s["status"]) and not is_sold(p.get("status")) else "status_changes"
                 diff[key].append({"id": i, "title": s["title"], "from": p.get("status"), "to": s["status"], "last_price": s["price"]})
             if p.get("grade") != s["grade"]:
                 diff["grade_changes"].append({"id": i, "title": s["title"], "from": p.get("grade"), "to": s["grade"]})
@@ -221,6 +241,13 @@ def main() -> int:
             mm = {a: b for a, b in m[k].items() if b}
             check[k] = {"maggie": m[k], "ours": mine, "match": mm == mine}
 
+    if daily.get("best_per_category"):
+        best_per_category = {k: (v.get("id") if isinstance(v, dict) else v) for k, v in daily["best_per_category"].items()}
+    else:
+        # No best_per_category in this daily: best = lowest Maggie rank within each category.
+        best_per_category = {}
+        for i in sorted((i for i in rank_of if rank_of[i] is not None and i in by_id), key=lambda i: rank_of[i]):
+            best_per_category.setdefault(str(by_id[i].get("category")), i)
     out = {
         "updated_at": run_at, "run_date": daily.get("date"), "daily_file": daily_path.name if daily_path else None,
         "source_file": str(feed_path), "search_base": feed.get("search_base"),
@@ -228,7 +255,7 @@ def main() -> int:
         "sources_checked": daily.get("sources_checked") or feed.get("sources_checked"),
         "sources_not_checked": daily.get("sources_not_checked") or feed.get("sources_not_checked_or_blocked"),
         "run_notes": daily.get("notes"),
-        "best_per_category": {k: (v.get("id") if isinstance(v, dict) else v) for k, v in (daily.get("best_per_category") or {}).items()},
+        "best_per_category": best_per_category, "top_3_source": top_source,
         "top_3": top_ids, "maggie_counts": m, "counts": ours, "maggie_check": check, "diff": diff,
         "listings": listings,
     }

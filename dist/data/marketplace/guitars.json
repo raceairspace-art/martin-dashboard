@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-10T20:18:58-08:00",
-  "run_date": "2026-12-10",
-  "daily_file": "daily-2026-12-10.json",
+  "updated_at": "2026-12-11T08:41:40-08:00",
+  "run_date": "2026-12-11",
+  "daily_file": "daily-2026-12-11.json",
   "source_file": "/workspace/guitars/dashboard-feed.json",
   "search_base": "Las Vegas, NV 89101",
   "criteria": {
@@ -62,50 +62,28 @@
     "Guitar Center Las Vegas store-by-store used inventory: only the national category page seen",
     "Reverb price guide: endpoint closed to the public (403); used sold-listing prices instead"
   ],
-  "run_notes": [
-    "First run. No budget given, so every listing is graded by value vs used asks (Reverb live used), sold-list prices (Reverb, list price at sale, not necessarily the accepted offer) and new street price.",
-    "No EXCEPTIONAL deals found. 13 STRONG, the rest FAIR/WEAK.",
-    "Reverb listings flagged local-pickup-only (ESP EC-1000, AmPro II Strat/Tele, Charvel, LP Studio 2006, DSL40C, Katana, Blues Jr, SE Custom 24) were screened because they cannot ship to Las Vegas.",
-    "Hand is UNKNOWN on nearly all listings; assumed right-handed. Left-handed titles were screened out.",
-    "Facebook photo URLs from the sweep file are truncated and returned HTTP 403 via curl, so those photos are empty with photo_needs_refetch true."
-  ],
+  "run_notes": "CL rechecked via sapi (3619 items). Reverb and Guitar Center NOT rescanned this run; FB/OfferUp requested from parent. New ids ungraded vs comps (provisional FAIR).",
   "best_per_category": {
-    "guitar only": "cl-ouLcGENGMEgrjjS7t4wgHM",
-    "guitar + amp bundle": "cl-nmSXFAYUApGZjNoEAPexrE",
+    "guitar": "cl-ouLcGENGMEgrjjS7t4wgHM",
+    "guitar+amp bundle": "cl-nmSXFAYUApGZjNoEAPexrE",
     "amp": "cl-4DXd2xr4mvXW3RNCN2LVEH"
   },
+  "top_3_source": "first three ranked listings by the feed's rank (daily file has no top3)",
   "top_3": [
     "cl-ouLcGENGMEgrjjS7t4wgHM",
     "rv-100591248",
     "cl-awGy7DWpH4rCjT318gSQAt"
   ],
   "maggie_counts": {
-    "total_tracked": 122,
-    "ranked": 45,
-    "avoid_or_screened": 77,
-    "by_category_ranked": {
-      "guitar": 33,
-      "guitar+amp bundle": 4,
-      "amp": 8
-    },
-    "grades_ranked": {
-      "STRONG": 13,
-      "FAIR": 26,
-      "WEAK": 6
-    },
-    "by_source": {
-      "craigslist": 89,
-      "reverb": 19,
-      "facebook": 12,
-      "guitarcenter": 2
-    },
-    "with_photos": 104
+    "new": 3,
+    "removed": 1,
+    "price_changes": 0
   },
   "counts": {
-    "total_tracked": 122,
-    "shown": 122,
+    "total_tracked": 129,
+    "shown": 129,
     "ranked": 45,
-    "screened": 77,
+    "screened": 84,
     "folded": 0,
     "by_category_ranked": {
       "guitar": 33,
@@ -119,22 +97,17 @@
     },
     "grades_screened": {
       "AVOID": 16,
-      "WEAK": 58,
-      "FAIR": 3
+      "WEAK": 59,
+      "FAIR": 9
     },
     "by_source": {
-      "craigslist": 89,
+      "craigslist": 92,
       "reverb": 19,
-      "facebook": 12,
+      "facebook": 16,
       "guitarcenter": 2
     },
-    "with_photo_shown": 104,
+    "with_photo_shown": 116,
     "without_photo_shown": [
-      "fb-3394756140711722",
-      "fb-2205552406986991",
-      "fb-964806253235193",
-      "fb-1666682508566580",
-      "fb-1010887238273628",
       "fb-1481187110748108",
       "cl-2BoR329yhhAgNwReUSUxae",
       "cl-tfEvZxoqd29m9qi52Un4FF",
@@ -149,92 +122,82 @@
       "gc-used-epiphone-lpc-summerlin",
       "gc-used-schecter-c1-elite"
     ],
-    "with_photo_ranked": 39,
+    "with_photo_ranked": 44,
     "without_photo_ranked": [
-      "fb-3394756140711722",
-      "fb-2205552406986991",
-      "fb-964806253235193",
-      "fb-1666682508566580",
-      "fb-1010887238273628",
       "fb-1481187110748108"
     ],
-    "with_photo_all": 104
+    "with_photo_all": 116
   },
-  "maggie_check": {
-    "total_tracked": {
-      "maggie": 122,
-      "ours": 122,
-      "match": true
-    },
-    "ranked": {
-      "maggie": 45,
-      "ours": 45,
-      "match": true
-    },
-    "avoid_or_screened": {
-      "maggie": 77,
-      "ours": 77,
-      "match": true
-    },
-    "with_photos": {
-      "maggie": 104,
-      "ours": 104,
-      "match": true
-    },
-    "by_category_ranked": {
-      "maggie": {
-        "guitar": 33,
-        "guitar+amp bundle": 4,
-        "amp": 8
-      },
-      "ours": {
-        "guitar": 33,
-        "guitar+amp bundle": 4,
-        "amp": 8
-      },
-      "match": true
-    },
-    "grades_ranked": {
-      "maggie": {
-        "STRONG": 13,
-        "FAIR": 26,
-        "WEAK": 6
-      },
-      "ours": {
-        "STRONG": 13,
-        "FAIR": 26,
-        "WEAK": 6
-      },
-      "match": true
-    },
-    "by_source": {
-      "maggie": {
-        "craigslist": 89,
-        "reverb": 19,
-        "facebook": 12,
-        "guitarcenter": 2
-      },
-      "ours": {
-        "craigslist": 89,
-        "reverb": 19,
-        "facebook": 12,
-        "guitarcenter": 2
-      },
-      "match": true
-    }
-  },
+  "maggie_check": {},
   "diff": {
-    "baseline": true,
-    "first_run": true,
-    "prev_run": null,
-    "run": "2026-12-10T20:18:58-08:00",
-    "new": [],
+    "baseline": false,
+    "first_run": false,
+    "prev_run": "2026-12-10T20:18:58-08:00",
+    "run": "2026-12-11T08:41:40-08:00",
+    "new": [
+      {
+        "id": "cl-pCUQN1AAbCLUwE1xmygEX3",
+        "title": "Fender Tone Master Super Reverb amp- MINT!",
+        "price": 1000,
+        "grade": "FAIR",
+        "category": "amp"
+      },
+      {
+        "id": "cl-4iPhrfoxRKT9rd35yGTQTm",
+        "title": "Fender Eric Johnson Stratocaster",
+        "price": 1300,
+        "grade": "FAIR",
+        "category": "guitar"
+      },
+      {
+        "id": "cl-iAjAFxbQAZw3ruQLfhztLU",
+        "title": "Fender Stratocaster Tom Delonge signature guitar",
+        "price": 700,
+        "grade": "FAIR",
+        "category": "guitar"
+      },
+      {
+        "id": "fb-2235035854110482",
+        "title": "2002 Epiphone SG Special (Korean, gloss black)",
+        "price": 400,
+        "grade": "WEAK",
+        "category": "guitar"
+      },
+      {
+        "id": "fb-1848071033171467",
+        "title": "Line 6 Spider IV 15W practice amp",
+        "price": 45,
+        "grade": "FAIR",
+        "category": "amp"
+      },
+      {
+        "id": "fb-1128080096867304",
+        "title": "Orange PPC412HP8 4x12 400W cabinet (black)",
+        "price": 950,
+        "grade": "FAIR",
+        "category": "amp"
+      },
+      {
+        "id": "fb-1183375240879944",
+        "title": "1963 Fender Tremolux 2x10 cabinet",
+        "price": 700,
+        "grade": "FAIR",
+        "category": "amp"
+      }
+    ],
     "price_changes": [],
     "status_changes": [],
     "grade_changes": [],
-    "removed": [],
-    "dropped": [],
-    "new_count": 122
+    "removed": [
+      {
+        "id": "cl-qtrxZiUdHMtwrJf3Rgzejc",
+        "title": "Fender Jaguar Classic Player HS Sunburst",
+        "from": "active",
+        "to": "removed_or_sold (absent from CL search 2026-12-11)",
+        "last_price": 650
+      }
+    ],
+    "dropped": []
   },
   "listings": [
     {
@@ -1221,11 +1184,14 @@
       "posted": null,
       "duplicate_of": null,
       "screen_reason": null,
-      "photo_needs_refetch": true,
+      "photo_needs_refetch": false,
       "photo_note": "Facebook photo URL in sweep file was cut off after .jpg; curl returned HTTP 403 (12-byte text body), so no photo saved",
       "rank": 19,
-      "photos": [],
+      "photos": [
+        "data/marketplace/photos/guitars/fb-3394756140711722.jpg"
+      ],
       "photo_status": "facebook photo 403",
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/934330471_2622384864937554_2897744969987957148_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=X3QfqqHaVKYQ7kNvwGw8eoc&_nc_oc=Adqu9xRt-5rUwXXeLTV-3ba1AJM9hi81atgH74Yz6Ik1ieKyNoByCnwRPNWVdYV093kOr5mJABfkrc-9smBJ4asV&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=x0sDh42a6rCQA3DztA_FYw&_nc_ss=7b3a8&oh=00_AQWWcAK5Y-Os9P3E4j36kqF35H3JwEue_2uRukP1qVsVbw&oe=6B21DDC1",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -1776,11 +1742,14 @@
       "posted": null,
       "duplicate_of": null,
       "screen_reason": null,
-      "photo_needs_refetch": true,
+      "photo_needs_refetch": false,
       "photo_note": "Facebook photo URL in sweep file was cut off after .jpg; curl returned HTTP 403 (12-byte text body), so no photo saved",
       "rank": 30,
-      "photos": [],
+      "photos": [
+        "data/marketplace/photos/guitars/fb-2205552406986991.jpg"
+      ],
       "photo_status": "facebook photo 403",
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/939138568_2470186826723399_7032429825119270378_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=-C_8OjYKGsYQ7kNvwHxn5n4&_nc_oc=Adq62hip4aLuaOvG8H8FrD-jGMobpPYYt7AbJR17EkOzoXM-3U_X4Tq8MXnU7N-O2R3OzdNATNxezV5NkXWm3cFk&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=K2mjxREfn-8MpSOv9RJ5_w&_nc_ss=7b3a8&oh=00_AQWHZqVNvs6jNbZOyN83U9BLMdqDtwtys7LrmjDqmGoDEg&oe=6B22031F",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -1972,11 +1941,14 @@
       "posted": null,
       "duplicate_of": null,
       "screen_reason": null,
-      "photo_needs_refetch": true,
+      "photo_needs_refetch": false,
       "photo_note": "Facebook photo URL in sweep file was cut off after .jpg; curl returned HTTP 403 (12-byte text body), so no photo saved",
       "rank": 34,
-      "photos": [],
+      "photos": [
+        "data/marketplace/photos/guitars/fb-964806253235193.jpg"
+      ],
       "photo_status": "facebook photo 403",
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t45.5328-4/950533270_1775137896916368_4475219096819983342_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_ohc=C-adw9k3dd4Q7kNvwFKczBV&_nc_oc=Adre9jNWtBIcUdxqccSE-QrI0p1Ik-fmzA2gsK0YVq49k39fOC5u09tzNwnd8QT3yPwthMt2OHIGBFfJFJQVFXRN&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=yq2JVjUJEulgdcZwh2tXmQ&_nc_ss=7b3a8&oh=00_AQUrfUT5pj7SJmeZ2hb3HN08my7tmTvbfv49DBWppM1Hww&oe=6B21E6FC",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -2021,11 +1993,14 @@
       "posted": null,
       "duplicate_of": null,
       "screen_reason": null,
-      "photo_needs_refetch": true,
+      "photo_needs_refetch": false,
       "photo_note": "Facebook photo URL in sweep file was cut off after .jpg; curl returned HTTP 403 (12-byte text body), so no photo saved",
       "rank": 35,
-      "photos": [],
+      "photos": [
+        "data/marketplace/photos/guitars/fb-1666682508566580.jpg"
+      ],
       "photo_status": "facebook photo 403",
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/936197285_1708678160618733_507623726337261186_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=j_OH8-wjhHwQ7kNvwEkheKA&_nc_oc=AdpDNF5w3r9aJHO1BuWQLp8USUuYCN2_MkYxe6ugIoGb8w7yGkuQ5xwwBCWTJnNIRjUaCXum58bEbfSK9dgnT-pk&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=bzfeS6UeIRviehu3_WXZhw&_nc_ss=7b3a8&oh=00_AQXHniOYPBuRb4Ary6MrYXr-h1KDEUtIFq3vZhodbp2zwA&oe=6B21F9C1",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -2319,11 +2294,14 @@
       "posted": null,
       "duplicate_of": null,
       "screen_reason": null,
-      "photo_needs_refetch": true,
+      "photo_needs_refetch": false,
       "photo_note": "Facebook photo URL in sweep file was cut off after .jpg; curl returned HTTP 403 (12-byte text body), so no photo saved",
       "rank": 41,
-      "photos": [],
+      "photos": [
+        "data/marketplace/photos/guitars/fb-1010887238273628.jpg"
+      ],
       "photo_status": "facebook photo 403",
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/939720929_1629413255868767_5776344505760821000_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=yv9nZoa0ipUQ7kNvwGiE8Or&_nc_oc=Ado57Pj_mcsgl-h2gaqlZkP8Tx9O3oeP0bk4dIqEQKznFwHv3dv4i8z0Qbui3bjqGLinM-qAemtFSKR3xJI9S_OT&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=rs2EUCullfjeYaJ071GeRQ&_nc_ss=7b3a8&oh=00_AQVWQahpGinM-mQh45T92m0QLHd0O9QdgWfuiN2m78EFUw&oe=6B21EA66",
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
@@ -4442,7 +4420,7 @@
           "price": 650
         }
       ],
-      "status": "active",
+      "status": "removed_or_sold (absent from CL search 2026-12-11)",
       "link_verified": "HTTP 200 curl 2026-12-10 (page loaded, not deleted)",
       "posted": "2026-11-01T20:18:00-0800",
       "duplicate_of": null,
@@ -6340,6 +6318,286 @@
       "photos": [],
       "photo_status": "no photo",
       "photo_needs_refetch": false,
+      "ranked": false,
+      "top_rank": null,
+      "bucket": "screened"
+    },
+    {
+      "id": "cl-pCUQN1AAbCLUwE1xmygEX3",
+      "source": "craigslist",
+      "cl_pid": 8014481112,
+      "url": "https://www.craigslist.org/view/d/las-vegas-fender-tone-master-super/pCUQN1AAbCLUwE1xmygEX3",
+      "title": "Fender Tone Master Super Reverb amp- MINT!",
+      "brand": "Fender",
+      "model": "Tone Master Super Reverb (amp)",
+      "year": "UNKNOWN",
+      "condition": "UNKNOWN",
+      "hand": "UNKNOWN (assumed right-handed)",
+      "amp_included": "n/a",
+      "price": 1000,
+      "shipping": "local pickup (not stated)",
+      "location": "Centennial Hills",
+      "distance_mi": 10,
+      "seller_type": "private (Craigslist by-owner)",
+      "comps_basis": "UNKNOWN - comps not verified this run (automated Reverb query returned unusable mixed results)",
+      "grade": "FAIR",
+      "rationale": "Newly listed; ungraded against comps, provisional FAIR. Review manually.",
+      "category": "amp",
+      "flags": [
+        "comps UNKNOWN"
+      ],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 1000
+        }
+      ],
+      "status": "active",
+      "link_verified": "from CL search result 2026-12-11",
+      "photo_source_url": "https://images.craigslist.org/01414_QxzA1kbpNu_0d40hq_600x450.jpg",
+      "photo_status": "ok",
+      "photos": [
+        "data/marketplace/photos/guitars/cl-pCUQN1AAbCLUwE1xmygEX3.jpg"
+      ],
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "bucket": "screened"
+    },
+    {
+      "id": "cl-4iPhrfoxRKT9rd35yGTQTm",
+      "source": "craigslist",
+      "cl_pid": 8014454145,
+      "url": "https://www.craigslist.org/view/d/dana-point-fender-eric-johnson/4iPhrfoxRKT9rd35yGTQTm",
+      "title": "Fender Eric Johnson Stratocaster",
+      "brand": "Fender",
+      "model": "Eric Johnson Stratocaster",
+      "year": "UNKNOWN",
+      "condition": "UNKNOWN",
+      "hand": "UNKNOWN (assumed right-handed)",
+      "amp_included": "no",
+      "price": 1300,
+      "shipping": "local pickup (not stated)",
+      "location": "Dana Point",
+      "distance_mi": 236,
+      "seller_type": "private (Craigslist by-owner)",
+      "comps_basis": "UNKNOWN - comps not verified this run (automated Reverb query returned unusable mixed results)",
+      "grade": "FAIR",
+      "rationale": "Newly listed; ungraded against comps, provisional FAIR. Review manually. 236 mi away - beyond local range.",
+      "category": "guitar",
+      "flags": [
+        "comps UNKNOWN"
+      ],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 1300
+        }
+      ],
+      "status": "active",
+      "link_verified": "from CL search result 2026-12-11",
+      "photo_source_url": "https://images.craigslist.org/00J0J_cJ3L5lgfiZk_0CI0t2_600x450.jpg",
+      "photo_status": "ok",
+      "photos": [
+        "data/marketplace/photos/guitars/cl-4iPhrfoxRKT9rd35yGTQTm.jpg"
+      ],
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "bucket": "screened"
+    },
+    {
+      "id": "cl-iAjAFxbQAZw3ruQLfhztLU",
+      "source": "craigslist",
+      "cl_pid": 7999140063,
+      "url": "https://www.craigslist.org/view/d/prescott-valley-fender-stratocaster-tom/iAjAFxbQAZw3ruQLfhztLU",
+      "title": "Fender Stratocaster Tom Delonge signature guitar",
+      "brand": "Fender",
+      "model": "Tom DeLonge Stratocaster",
+      "year": "UNKNOWN",
+      "condition": "UNKNOWN",
+      "hand": "UNKNOWN (assumed right-handed)",
+      "amp_included": "no",
+      "price": 700,
+      "shipping": "local pickup (not stated)",
+      "location": "Prescott Valley",
+      "distance_mi": 192,
+      "seller_type": "private (Craigslist by-owner)",
+      "comps_basis": "UNKNOWN - comps not verified this run (automated Reverb query returned unusable mixed results)",
+      "grade": "FAIR",
+      "rationale": "Newly listed; ungraded against comps, provisional FAIR. Review manually. 236 mi away - beyond local range.",
+      "category": "guitar",
+      "flags": [
+        "comps UNKNOWN"
+      ],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 700
+        }
+      ],
+      "status": "active",
+      "link_verified": "from CL search result 2026-12-11",
+      "photo_source_url": "https://images.craigslist.org/01111_6wN1OMDGNH6_0t20CI_600x450.jpg",
+      "photo_status": "ok",
+      "photos": [
+        "data/marketplace/photos/guitars/cl-iAjAFxbQAZw3ruQLfhztLU.jpg"
+      ],
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "bucket": "screened"
+    },
+    {
+      "id": "fb-2235035854110482",
+      "source": "facebook",
+      "category": "guitar",
+      "title": "2002 Epiphone SG Special (Korean, gloss black)",
+      "price": 400,
+      "shipping": 0,
+      "location": "Sunrise Manor, NV",
+      "distance_mi": null,
+      "seller_type": "private",
+      "hand": "UNKNOWN",
+      "condition": "Used - like new",
+      "grade": "WEAK",
+      "status": "active",
+      "duplicate_of": null,
+      "flags": [],
+      "notes": "2002 Korean-made (serial WF02090392), bolt-on neck, dual humbuckers, seller calls it upgraded. Seller Lee Mayo (new 2026 account, no ratings). Priced high for an SG Special.",
+      "url": "https://www.facebook.com/marketplace/item/2235035854110482/",
+      "link_verified": "opened in box browser 2026-12-11",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 400
+        }
+      ],
+      "photo_source_url": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.84726-6/938056922_1919369006086051_1513619202092939840_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=qlvm_6kvIVQQ7kNvwFoHK5U&_nc_oc=AdpMHrEBktVms1v0ps-wifVMW8C0vAPbT4JT8fkogSFe_1Qsu231IgwvIjE_DFmJCKZyGfB_FMwhmCvQki3wFrFe&_nc_zt=14&_nc_ht=scontent-lax7-1.xx&_nc_gid=7gxJcYe-SSUN5YqjbucKQg&_nc_ss=7b3a8&oh=00_AQXW8vnnfdhXbI0KPDkw3oSoWbpoCnYXv2HRdsHhrOiD4A&oe=6B22063E",
+      "photos": [
+        "data/marketplace/photos/guitars/fb-2235035854110482.jpg"
+      ],
+      "photo_needs_refetch": false,
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "bucket": "screened"
+    },
+    {
+      "id": "fb-1848071033171467",
+      "source": "facebook",
+      "category": "amp",
+      "title": "Line 6 Spider IV 15W practice amp",
+      "price": 45,
+      "shipping": 0,
+      "location": "Las Vegas, NV",
+      "distance_mi": null,
+      "seller_type": "private",
+      "hand": "UNKNOWN",
+      "condition": "Used - like new",
+      "grade": "FAIR",
+      "status": "active",
+      "duplicate_of": null,
+      "flags": [],
+      "notes": "15W with built-in effects and cable; sticker peeled off bottom left. Seller Kelvin Mallari (new 2026 account, no ratings).",
+      "url": "https://www.facebook.com/marketplace/item/1848071033171467/",
+      "link_verified": "opened in box browser 2026-12-11",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 45
+        }
+      ],
+      "photo_source_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.84726-6/932906337_1159255933622261_8234374114188849568_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=m6e5cTei3woQ7kNvwH0Dl9p&_nc_oc=AdoCziXpmzCWcXx59bYUL2viY_tj7PVB0jOV-bNRXih7bzQ91YtdTzoM_aEmsWdH0SKcObuesFvhSRConB-romBc&_nc_zt=14&_nc_ht=scontent-lax3-2.xx&_nc_gid=1BA30DIYKdqnxIkqtN4YHQ&_nc_ss=7b3a8&oh=00_AQWI_8cW5OfapvQkDZtThltBwPNXrTv2F35xoo2uBjrGGA&oe=6B221206",
+      "photos": [
+        "data/marketplace/photos/guitars/fb-1848071033171467.jpg"
+      ],
+      "photo_needs_refetch": false,
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "bucket": "screened"
+    },
+    {
+      "id": "fb-1128080096867304",
+      "source": "facebook",
+      "category": "amp",
+      "title": "Orange PPC412HP8 4x12 400W cabinet (black)",
+      "price": 950,
+      "shipping": 0,
+      "location": "Las Vegas, NV",
+      "distance_mi": null,
+      "seller_type": "private",
+      "hand": "UNKNOWN",
+      "condition": "Used - excellent (bought 2014)",
+      "grade": "FAIR",
+      "status": "active",
+      "duplicate_of": null,
+      "flags": [],
+      "notes": "Four Celestion G12K-100 speakers, 8 ohm, protective cover included. Seller Robbie Pina (12 ratings, highly rated).",
+      "url": "https://www.facebook.com/marketplace/item/1128080096867304/",
+      "link_verified": "opened in box browser 2026-12-11",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 950
+        }
+      ],
+      "photo_source_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.84726-6/933665698_1474776250858305_794229851792843818_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=WxwGDhjmtVoQ7kNvwFhXB9i&_nc_oc=AdrsZS1urIISOdeCAWNHXTyGc0pEHkW6PfrxqInCIQ9J4wc3dVuuddW4bwm4tNYe8uyVamZ8i6TouMMckfDEoNll&_nc_zt=14&_nc_ht=scontent-lax3-2.xx&_nc_gid=MrT1wDRB0EjwGWmuCkuvzA&_nc_ss=7b3a8&oh=00_AQVTJdDScigDjq37yPHktZtDATzWdqss8Q4KWzsVr-HjTg&oe=6B21E4F9",
+      "photos": [
+        "data/marketplace/photos/guitars/fb-1128080096867304.jpg"
+      ],
+      "photo_needs_refetch": false,
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "bucket": "screened"
+    },
+    {
+      "id": "fb-1183375240879944",
+      "source": "facebook",
+      "category": "amp",
+      "title": "1963 Fender Tremolux 2x10 cabinet",
+      "price": 700,
+      "shipping": 0,
+      "location": "Las Vegas, NV",
+      "distance_mi": null,
+      "seller_type": "private",
+      "hand": "UNKNOWN",
+      "condition": "Used - Good",
+      "grade": "FAIR",
+      "status": "active",
+      "duplicate_of": null,
+      "flags": [],
+      "notes": "Loaded with two 1974 Eminence Alnico speakers; seller also has a 1963 Bassman head separately. Seller David Bernson (95 ratings, highly rated).",
+      "url": "https://www.facebook.com/marketplace/item/1183375240879944/",
+      "link_verified": "opened in box browser 2026-12-11",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 700
+        }
+      ],
+      "photo_source_url": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.84726-6/944781205_2954589481577547_3315743113185947975_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=Li6BhwKeCNMQ7kNvwE6M1N0&_nc_oc=Adoce1rjAepqcCLJtT--tb2dy5GdMOkDc9SqE1JgL-PNwUTZIOZ5lTOWkrNjAKHIkUQ-p-Y62LPWG6C7YR9LRDp4&_nc_zt=14&_nc_ht=scontent-lax7-1.xx&_nc_gid=T7vIV7ycu6At4Xy5_VIxnw&_nc_ss=7b3a8&oh=00_AQVfmPFg2rJIj37r6NMGF9cA_rbTrrxrFmPyWrfxspG1pQ&oe=6B21DF6B",
+      "photos": [
+        "data/marketplace/photos/guitars/fb-1183375240879944.jpg"
+      ],
+      "photo_needs_refetch": false,
+      "rank": null,
       "ranked": false,
       "top_rank": null,
       "bucket": "screened"
