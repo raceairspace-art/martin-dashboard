@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T05:57:40-08:00",
+  "generated_at": "2026-12-11T06:00:52-08:00",
   "timezone": "America/Los_Angeles",
   "end_is_inclusive": true,
   "months": [
@@ -766,6 +766,12 @@
       "all_day": true
     },
     {
+      "title": "21st Annual First Ride of the Year (in honor of Al Bone)",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "all_day": false
+    },
+    {
       "title": "Tusk #MOTO86 Series Rd 4 – New Year's MX race (Mesquite MX)",
       "start": "2027-01-02",
       "end": "2027-01-03",
@@ -901,6 +907,12 @@
       "title": "The Gathering Car Show & Swap Meet – Havasu 95 Speedway",
       "start": "2027-01-09",
       "end": "2027-01-09",
+      "all_day": false
+    },
+    {
+      "title": "Espresso & Exotics – The Bend (2nd Sunday car meet)",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
       "all_day": false
     },
     {
@@ -1403,6 +1415,12 @@
     },
     {
       "title": "Biker/Triker Breakfast – Retreat on Charleston Peak",
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "all_day": false
+    },
+    {
+      "title": "Catalina Aero Club Historic Aircraft Fly-In (tentative)",
       "start": "2027-02-13",
       "end": "2027-02-13",
       "all_day": false
