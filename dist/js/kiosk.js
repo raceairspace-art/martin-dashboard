@@ -149,7 +149,7 @@
   const empty = (title, msg) => head(title, "") + '<div class="k-empty">' + esc(msg) + "</div>";
 
   /* ---------- golf ---------- */
-  const GOLF_CAT = { bag: "Bag", driver: "Driver", putter: "Putter", "woods/hybrids": "Wood / hybrid" };
+  const GOLF_CAT = { bag: "Bag", driver: "Driver", putter: "Putter", "woods/hybrids": "Wood / hybrid", "3-wood": "3-wood", "5-wood": "5-wood" };
   function golfTop() {
     const g = data.golf;
     if (!g || !Array.isArray(g.listings)) return [];
@@ -159,7 +159,8 @@
   }
   const golfDesc = (l) => String(l.notes || "").split(" | sweep:")[0].trim();
   function golfCard(l, hero) {
-    const meta = [GOLF_CAT[l.category] || l.category, l.location].filter(Boolean).map(esc).join(" · ");
+    const cat = l.display_category || l.category;
+    const meta = [GOLF_CAT[cat] || cat, l.location].filter(Boolean).map(esc).join(" · ");
     const desc = golfDesc(l);
     const nb = window.MartinNewBadge ? MartinNewBadge.badgeHtml(l, true, "kiosk") : "";
     return '<div class="k-card ' + (hero ? "k-hero" : "k-mini") + '">' + photoHtml(firstPhoto(l), l.title, hero ? "kb" : "", monoOf(l.title)) + nb +

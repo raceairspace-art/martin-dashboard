@@ -53,7 +53,8 @@ def load(p: Path):
 
 
 def newest_daily(src: Path):
-    rx = re.compile(r"^daily-(\d{4}-\d{2}-\d{2})\.json$")
+    # Also accept same-day follow-up runs such as daily-2026-12-10-target-models.json (newest mtime wins within a date).
+    rx = re.compile(r"^daily-(\d{4}-\d{2}-\d{2})(?:-[a-z0-9-]+)?\.json$")
     best = None
     for f in glob.glob(str(src / "daily-*.json")):
         m = rx.match(os.path.basename(f))
@@ -137,6 +138,8 @@ def main() -> int:
         item.pop("photo_local_path", None)
         item["rank"] = rank_of.get(i, c.get("rank"))
         item["ranked"] = i in rank_of
+        # Target-model run (2026-12-10): Maggie splits woods/hybrids into target_model 3-wood / 5-wood.
+        item["display_category"] = c.get("target_model") or c.get("category")
         if narrowing:
             item["show_on_golf_cards"] = bool(c.get("show_on_golf_cards"))
             item["overall_rank"] = item["rank"]
@@ -240,7 +243,8 @@ def main() -> int:
         "hidden": len(hidden),
         "show_on_golf_cards": len(listings),
         "by_brand_scope": count(snapshot_all, "brand_scope") if narrowing else None,
-        "by_category_ranked": count(ranked, "category"),
+        "by_category_ranked": count(ranked, "display_category"),
+        "by_category_ranked_source_category": count(ranked, "category"),
         "grades_ranked": count(ranked, "grade"),
         "grades_screened": count([x for x in listings if x["bucket"] == "screened"], "grade"),
         "category_shown": count(listings, "category"),
@@ -263,7 +267,10 @@ def main() -> int:
     for k in ("by_category_ranked", "grades_ranked"):
         if k in m:
             mm = {a: b for a, b in m[k].items() if b}
-            check[k] = {"maggie": m[k], "ours": ours_overall[k], "match": mm == ours_overall[k]}
+            ours_k = ours_overall[k]
+            if k == "by_category_ranked" and mm != ours_k and mm == {a: b for a, b in count([x for x in overall_ranked], "display_category").items() if b}:
+                ours_k = count(overall_ranked, "display_category")
+            check[k] = {"maggie": m[k], "ours": ours_k, "match": mm == ours_k}
     if narrowing:
         bc = bn.get("counts") or {}
         if "tracked" in bc:
@@ -295,7 +302,9 @@ def main() -> int:
         "run_notes": daily.get("notes"), "carried_from_golf_irons": daily.get("carried_from_golf_irons"),
         "best_per_category": best_per_category,
         "brand_narrowing": ({"rule": bn.get("rule"), "applied_at": bn.get("applied_at"), "counts": bn.get("counts"),
-                             "no_taylormade_bag": bn.get("no_taylormade_bag"), "shown": len(listings), "hidden": len(hidden)}
+                             "no_taylormade_bag": bn.get("no_taylormade_bag"), "shown": len(listings), "hidden": len(hidden),
+                             "local_note": bn.get("local_note"),
+                             "target_models": bool(isinstance(bn.get("rule"), dict) and "Spider" in str(bn["rule"].get("putters") or ""))}
                             if narrowing else None),
         "top_3": top_ids, "maggie_counts": m, "counts": ours, "maggie_check": check, "diff": diff,
         "listings": listings,

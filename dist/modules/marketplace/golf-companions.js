@@ -5,8 +5,10 @@
 (function (global) {
   const GRADES = ["EXCEPTIONAL", "STRONG", "FAIR", "WEAK", "AVOID"];
   const GRADE_CHIP = { EXCEPTIONAL: "exceptional", STRONG: "strong", FAIR: "fair", WEAK: "weak", AVOID: "weak golf-avoid" };
-  const CATS = ["driver", "woods/hybrids", "putter", "bag"];
-  const SINGLE = new Set(["driver", "woods/hybrids", "putter", "bag"]);
+  /* Target-model run (2026-12-10): display_category splits woods/hybrids into 3-wood / 5-wood. */
+  const CATS = ["putter", "driver", "3-wood", "5-wood", "bag"];
+  const SINGLE = new Set(["driver", "woods/hybrids", "putter", "bag", "3-wood", "5-wood"]);
+  const catOf = (c) => c.display_category || c.category || "";
   const esc = (s) => MartinData.escapeHtml(s);
 
   /* Brand narrowing (2026-12-09): only listings with show_on_golf_cards true appear on any Golf Gear
@@ -15,6 +17,12 @@
   const shownListings = (g) => (g.listings || []).filter(visible);
 
   function isUnknown(s) { return s == null || s === "" || /^unknown\b/i.test(String(s).trim()); }
+  /* Unknown shipping is shown as "Shipping unknown" (never free, never a guessed cost); known shipping as Maggie wrote it. */
+  function shipText(s) {
+    if (isUnknown(s)) return "Shipping unknown";
+    const t = String(s).trim();
+    return /^unknown\b/i.test(t) ? "Shipping unknown" + t.slice(7) : "Shipping: " + t;
+  }
   /* Numbers get $ formatting; strings (e.g. "$150 (was $170)") are shown exactly as given. */
   function price(p) {
     if (p == null || p === "") return "Price not stated";
@@ -63,7 +71,7 @@
     const top = opts.top && c.top_rank;
     const sold = /^(sold|removed|sold_or_removed)$/i.test(String(c.status || ""));
     const status = sold ? "Sold / no longer available" : (c.status && c.status !== "active" ? c.status : "");
-    const ship = isUnknown(c.shipping) ? "Shipping: not stated" : `Shipping: ${c.shipping}`;
+    const ship = shipText(c.shipping);
     const dist = c.distance_mi != null ? ` · ${c.distance_mi} mi` : "";
     const hand = isUnknown(c.hand) ? "not stated" : c.hand;
     const shaft = [isUnknown(c.shaft) ? null : c.shaft, isUnknown(c.flex) ? null : `${c.flex} flex`].filter(Boolean).join(" · ");
@@ -92,7 +100,7 @@
     const seen = [c.first_seen ? `First seen ${esc(MartinData.formatDate(c.first_seen))}` : null,
       c.posted ? `posted ${esc(String(c.posted).slice(0, 10))}` : null].filter(Boolean).join(" · ");
     return `
-      <article class="golf-card golf-gear${top ? " golf-top" : ""}${c.ranked ? "" : " golf-dim"}${newBadge ? " has-new-today" : ""}" data-id="${esc(c.id)}" data-category="${esc(c.category || "")}">
+      <article class="golf-card golf-gear${top ? " golf-top" : ""}${c.ranked ? "" : " golf-dim"}${newBadge ? " has-new-today" : ""}" data-id="${esc(c.id)}" data-category="${esc(catOf(c))}">
         ${newBadge}
         ${top ? `<div class="golf-ribbon">#${c.top_rank} Top pick</div>` : ""}
         ${thumb(c)}
@@ -100,7 +108,7 @@
           <div class="chip-row golf-chips">
             <span class="badge ${GRADE_CHIP[c.grade] || "flag-muted"}">${esc(c.grade || "—")}</span>
             ${c.rank ? `<span class="badge category-chip">Rank ${esc(c.rank)}</span>` : ""}
-            ${c.category ? `<span class="badge golf-cat">${esc(c.category)}</span>` : ""}
+            ${catOf(c) ? `<span class="badge golf-cat">${esc(catOf(c))}</span>` : ""}
             ${siteLabel(c) ? `<span class="badge golf-site">${esc(siteLabel(c))}</span>` : ""}
             ${/^left/i.test(String(c.hand || "")) ? '<span class="badge golf-lefty">LEFT-HANDED</span>' : ""}
             ${notSeenBadge(c)}
@@ -152,7 +160,11 @@
     const other = shown.filter((c) => c.bucket === "other");
     const bn = g.brand_narrowing;
     const noBag = !shown.some((c) => c.category === "bag");
-    const brandNote = bn ? `<div class="golf-diff golf-brand-note"><strong>Brand filter:</strong> drivers TaylorMade SIM2 or newer only · bags TaylorMade only · putters any brand · woods/hybrids TaylorMade only (Martin's reading of Michael's note; not confirmed by Michael). Showing ${shown.length} of ${(bn.counts && bn.counts.tracked) || shown.length + (bn.hidden || 0)} tracked listings; ${bn.hidden || 0} others stay tracked but hidden.${noBag ? " No TaylorMade bag found yet." : ""}</div>` : "";
+        const rule = bn && bn.rule && typeof bn.rule === "object" ? bn.rule : null;
+    const targetList = !!(rule && rule.putters && /Spider/i.test(String(rule.putters)));
+    const brandNote = !bn ? "" : targetList
+      ? `<div class="golf-diff golf-brand-note"><strong>Target list (as Maggie recorded it from Michael, ${esc(rule.applied_on || "")}):</strong> TaylorMade Spider putters · right-handed TaylorMade SIM2 Max drivers · right-handed TaylorMade SIM2 Max 3-woods and 5-woods (regular flex preferred; stiff/senior OK) · TaylorMade FlexTech bags. Showing ${shown.length} of ${(bn.counts && bn.counts.tracked) || shown.length + (bn.hidden || 0)} tracked listings; ${bn.hidden || 0} others stay tracked but hidden.${bn.local_note ? ` ${esc(bn.local_note)}` : ""}</div>`
+      : `<div class="golf-diff golf-brand-note"><strong>Brand filter:</strong> drivers TaylorMade SIM2 or newer only · bags TaylorMade only · putters any brand · woods/hybrids TaylorMade only. Showing ${shown.length} of ${(bn.counts && bn.counts.tracked) || shown.length + (bn.hidden || 0)} tracked listings; ${bn.hidden || 0} others stay tracked but hidden.${noBag ? " No TaylorMade bag found yet." : ""}</div>`;
     const k = g.counts || {};
     const grades = k.grades_ranked || {};
     const gradeChips = GRADES.filter((x) => grades[x] || x === "STRONG" || x === "FAIR" || x === "WEAK" || x === "EXCEPTIONAL")
@@ -176,7 +188,7 @@
       <section class="golf-section golf-companions" aria-label="Golf Gear">
         <div class="golf-head">
           <div>
-            <h3>Golf Gear <span class="muted golf-sub">· drivers, woods/hybrids, putters and bags · ${esc(g.search_base || "Las Vegas")} first</span></h3>
+            <h3>Golf Gear <span class="muted golf-sub">· ${g.brand_narrowing && g.brand_narrowing.target_models ? "Spider putters, SIM2 Max drivers, SIM2 Max 3-woods and 5-woods, FlexTech bags" : "drivers, woods/hybrids, putters and bags"} · ${esc(g.search_base || "Las Vegas")} first</span></h3>
             <div class="strip-meta">
               <span>Latest run <strong>${esc(MartinData.formatTs(g.updated_at))}</strong></span>
               <span><strong>${k.shown || 0}</strong> listings · ${k.ranked || 0} ranked · ${k.screened_shown || 0} screened${k.folded ? ` · ${k.folded} duplicate${k.folded === 1 ? "" : "s"} merged` : ""}</span>
@@ -229,14 +241,14 @@
       <a class="listing-card golf-home-card" href="${esc(c.url || "#/marketplace")}" target="_blank" rel="noopener">
         <p class="title">#${c.top_rank} ${esc(c.title)}</p>
         <div class="price">${price(c.price)}</div>
-        <div class="sub">${esc(c.category || "")}</div>
+        <div class="sub">${esc(catOf(c))}</div>
         <div class="sub">${esc(c.seller_type || "—")} · ${esc(c.location || "—")}</div>
         <div class="chip-row"><span class="badge ${GRADE_CHIP[c.grade] || "fair"}">${esc(c.grade || "")}</span><span>Listing ↗</span></div>
       </a>`).join("");
     const p = g.purchased_irons;
     return `
       <div class="strip-meta">
-        <span>Golf Gear · drivers, woods/hybrids, putters, bags</span>
+        <span>Golf Gear · ${g.brand_narrowing && g.brand_narrowing.target_models ? "Spider putters, SIM2 Max drivers, SIM2 Max 3- and 5-woods, FlexTech bags" : "drivers, woods/hybrids, putters, bags"}</span>
         <span><strong>${k.ranked || 0}</strong> ranked · ${grades.STRONG || 0} Strong · ${grades.FAIR || 0} Fair</span>
         <span>${esc(MartinData.formatTs(g.updated_at))}</span>
       </div>

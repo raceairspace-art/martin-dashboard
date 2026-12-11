@@ -97,18 +97,15 @@
       "screened": 37,
       "watch": 83
     },
-    "with_photo_shown": 293,
+    "with_photo_shown": 296,
     "without_photo_shown": [
       "cl-bNgYprBncnAdAUq4mi4FGx",
-      "cl-b84HcQS6vd4t9wH4cpbnt9",
-      "cl-eK7YtFn7NPdh8oBcYEBufM",
       "cl-iyP2tYaTzutkyfDwRsgHJz",
       "cl-mcC471rrie1ZEYjA3Esp4m",
       "cl-udZLo2rAgu58TAzzscotje",
-      "cl-vHNNBakefojVexnaFTgRWJ",
       "cl-f9Kkb4b4C4ecyALKnaqASz"
     ],
-    "with_photo_all": 299
+    "with_photo_all": 302
   },
   "maggie_check": {
     "tracked": {
@@ -10156,8 +10153,10 @@
       "screen_reason": "No title: seller offers only a Bill of Sale (from a state with no title requirement)",
       "rank_overall": null,
       "rank_in_category": null,
-      "photos": [],
-      "photo": null,
+      "photos": [
+        "data/marketplace/photos/vehicles/cl-b84HcQS6vd4t9wH4cpbnt9.jpg"
+      ],
+      "photo": "data/marketplace/photos/vehicles/cl-b84HcQS6vd4t9wH4cpbnt9.jpg",
       "ranked": false,
       "top10": false
     },
@@ -10328,8 +10327,10 @@
       "screen_reason": "Salvage title (structured field) despite 'one owner, 58k mi'",
       "rank_overall": null,
       "rank_in_category": null,
-      "photos": [],
-      "photo": null,
+      "photos": [
+        "data/marketplace/photos/vehicles/cl-eK7YtFn7NPdh8oBcYEBufM.jpg"
+      ],
+      "photo": "data/marketplace/photos/vehicles/cl-eK7YtFn7NPdh8oBcYEBufM.jpg",
       "ranked": false,
       "top10": false
     },
@@ -11532,8 +11533,10 @@
       "screen_reason": "Repost of the earlier 2008 Prius ad (needs brakes, dash light); high mileage; possible reseller",
       "rank_overall": null,
       "rank_in_category": null,
-      "photos": [],
-      "photo": null,
+      "photos": [
+        "data/marketplace/photos/vehicles/cl-vHNNBakefojVexnaFTgRWJ.jpg"
+      ],
+      "photo": "data/marketplace/photos/vehicles/cl-vHNNBakefojVexnaFTgRWJ.jpg",
       "ranked": false,
       "top10": false
     },
