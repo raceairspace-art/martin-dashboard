@@ -6328,15 +6328,6 @@
           "title": "TaylorMade FlexTech Stand Golf Bag Blue/Yellow/Black 4-Way Divider Top",
           "duplicate_of": null
         },
-        "fb-2592402167919137": {
-          "price": 140,
-          "status": "active",
-          "grade": "FAIR",
-          "rank": 42,
-          "category": "putter",
-          "title": "TaylorMade Spider X putter 35in RH",
-          "duplicate_of": null
-        },
         "ebay-117557240425": {
           "price": 144.99,
           "status": "active",
@@ -6542,15 +6533,6 @@
           "rank": 65,
           "category": "putter",
           "title": "TaylorMade Spider X Copper Putter 34.0in RH (2nd Swing)",
-          "duplicate_of": null
-        },
-        "fb-1781255946275309": {
-          "price": 285,
-          "status": "active",
-          "grade": "WEAK",
-          "rank": 66,
-          "category": "putter",
-          "title": "TaylorMade Spider Tour Torched putter 35in RH",
           "duplicate_of": null
         },
         "2s-d2650414065": {
@@ -6812,6 +6794,33 @@
           "rank": 95,
           "category": "putter",
           "title": "Spider Tour X Midnight Howl Limited Release 34in KBS (OfferUp)",
+          "duplicate_of": null
+        },
+        "fb-2592402167919137": {
+          "price": 140,
+          "status": "sold_or_removed",
+          "grade": "FAIR",
+          "rank": 42,
+          "category": "putter",
+          "title": "TaylorMade Spider X putter 35in RH",
+          "duplicate_of": null
+        },
+        "fb-1781255946275309": {
+          "price": 285,
+          "status": "sold_or_removed",
+          "grade": "WEAK",
+          "rank": 66,
+          "category": "putter",
+          "title": "TaylorMade Spider Tour Torched putter 35in RH",
+          "duplicate_of": null
+        },
+        "ou-ab06253b-fe14-373f-b7a1-3d4ef105cc78": {
+          "price": 250,
+          "status": "active",
+          "grade": "WEAK",
+          "rank": null,
+          "category": "putter",
+          "title": "TaylorMade Custom MySpider Putter 35in RH (OfferUp)",
           "duplicate_of": null
         },
         "cl-h41GZpGFtHERnTH9Tvda5b": {
