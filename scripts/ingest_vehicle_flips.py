@@ -54,6 +54,9 @@ def host_photo(local):
     if not local:
         return None
     p = Path(local)
+    if not p.is_absolute():
+        # Maggie sometimes stores dashboard_photo relative to /workspace/vehicle-acquisition/.
+        p = SRC / p
     if not p.is_file():
         return None
     PHOTO_DIR.mkdir(parents=True, exist_ok=True)
