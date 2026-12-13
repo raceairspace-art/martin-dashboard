@@ -139,8 +139,8 @@
         fetchJsonOptional("data/marketplace/golf-companions.json"),
         // Vehicle flip hunt (since 2026-12-08); separate from the paused car search.
         fetchJsonOptional("data/marketplace/vehicle-flips.json"),
-        // Electric guitars hunt (since 2026-12-10); independent of the car pause.
-        fetchJsonOptional("data/marketplace/guitars.json"),
+        // Electric guitars removed 2026-12-13 (Michael); data no longer published. Restore: fetchJsonOptional("data/marketplace/guitars.json"),
+        Promise.resolve(null),
       ]);
     DATA.watchlist = watchlist;
     DATA.dailyHunt = dailyHunt;
