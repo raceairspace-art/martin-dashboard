@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T08:35:17-08:00",
+  "updated_at": "2026-12-13T09:08:17-08:00",
   "run_date": "2026-12-13",
   "daily_file": "daily-2026-12-13.json",
   "source_file": "/workspace/guitars/dashboard-feed.json",
@@ -66,15 +66,15 @@
     "CL rescanned via sapi (3630 items). Reverb/GC not rescanned. Only new local (<=100mi) listing: Fender Tele FMT HH $800 FAIR. Removed: 2 STRONG (PRS DGT $2200, Jackson JS32 $225). FB/OfferUp requested."
   ],
   "best_per_category": {
-    "guitar": "cl-ouLcGENGMEgrjjS7t4wgHM",
+    "guitar": "fb-1919075425879386",
     "guitar+amp bundle": "cl-nmSXFAYUApGZjNoEAPexrE",
     "amp": "cl-4DXd2xr4mvXW3RNCN2LVEH"
   },
   "top_3_source": "first three ranked listings by the feed's rank (daily file has no top3)",
   "top_3": [
-    "cl-ouLcGENGMEgrjjS7t4wgHM",
-    "rv-100591248",
-    "cl-awGy7DWpH4rCjT318gSQAt"
+    "fb-1919075425879386",
+    "fb-1422603836614641",
+    "rv-100591248"
   ],
   "maggie_counts": {
     "new": 1,
@@ -84,29 +84,29 @@
   "counts": {
     "total_tracked": 142,
     "shown": 142,
-    "ranked": 45,
-    "screened": 97,
+    "ranked": 43,
+    "screened": 99,
     "folded": 0,
     "by_category_ranked": {
-      "guitar": 33,
+      "guitar": 32,
       "guitar+amp bundle": 4,
-      "amp": 8
+      "amp": 7
     },
     "grades_ranked": {
       "STRONG": 13,
-      "FAIR": 26,
-      "WEAK": 6
+      "FAIR": 25,
+      "WEAK": 5
     },
     "grades_screened": {
-      "AVOID": 16,
-      "WEAK": 61,
-      "FAIR": 18,
-      "STRONG": 2
+      "STRONG": 2,
+      "FAIR": 19,
+      "WEAK": 62,
+      "AVOID": 16
     },
     "by_source": {
-      "craigslist": 93,
-      "reverb": 19,
       "facebook": 28,
+      "reverb": 19,
+      "craigslist": 93,
       "guitarcenter": 2
     },
     "with_photo_shown": 129,
@@ -125,7 +125,7 @@
       "gc-used-epiphone-lpc-summerlin",
       "gc-used-schecter-c1-elite"
     ],
-    "with_photo_ranked": 44,
+    "with_photo_ranked": 42,
     "without_photo_ranked": [
       "fb-1481187110748108"
     ],
@@ -135,152 +135,88 @@
   "diff": {
     "baseline": false,
     "first_run": false,
-    "prev_run": "2026-12-12T08:27:38-08:00",
-    "run": "2026-12-13T08:35:17-08:00",
-    "new": [
-      {
-        "id": "cl-3xQNMV2wevbRNGee9otYhp",
-        "title": "Fender Flamed Maple Telecaster Amber with Seymour Duncans",
-        "price": 800,
-        "grade": "FAIR",
-        "category": "guitar"
-      },
-      {
-        "id": "fb-1919075425879386",
-        "title": "Gibson Adam Jones Les Paul Standard 79 Antique Silverburst (w/ case)",
-        "price": 1995,
-        "grade": "STRONG",
-        "category": "guitar"
-      },
-      {
-        "id": "fb-1422603836614641",
-        "title": "Fender American Professional II Telecaster Roasted Pine HH (w/ HSC & COA)",
-        "price": 1160,
-        "grade": "STRONG",
-        "category": "guitar"
-      },
-      {
-        "id": "fb-2081731522536107",
-        "title": "Fender Hot Rod Deluxe IV Limited Edition Tweed (WGS speaker, cover, footswitch)",
-        "price": 600,
-        "grade": "FAIR",
-        "category": "amp"
-      },
-      {
-        "id": "fb-1723213819468982",
-        "title": "Laney VH100R 100W tube head + KSR 2x12 cab (Celestion G12-65 & Redback)",
-        "price": 1450,
-        "grade": "FAIR",
-        "category": "amp"
-      },
-      {
-        "id": "fb-1221255243772251",
-        "title": "2012 Epiphone Les Paul Custom Pro Silverburst (w/ matching case)",
-        "price": 550,
-        "grade": "FAIR",
-        "category": "guitar"
-      },
-      {
-        "id": "fb-2429179667892855",
-        "title": "Peavey Classic 30 tube combo amp",
-        "price": 590,
-        "grade": "FAIR",
-        "category": "amp"
-      },
-      {
-        "id": "fb-29380970588211573",
-        "title": "Epiphone SG Special (black)",
-        "price": 100,
-        "grade": "FAIR",
-        "category": "guitar"
-      }
-    ],
+    "prev_run": "2026-12-13T08:35:17-08:00",
+    "run": "2026-12-13T09:08:17-08:00",
+    "new": [],
     "price_changes": [],
     "status_changes": [],
     "grade_changes": [],
-    "removed": [
-      {
-        "id": "cl-ouLcGENGMEgrjjS7t4wgHM",
-        "title": "PRS DGT \"David Grissom Tremolo\" Signature -2020-Black Gold Wrap Finish",
-        "from": "active",
-        "to": "removed_or_sold (absent from CL search 2026-12-13)",
-        "last_price": 2200
-      },
-      {
-        "id": "cl-2PMe61VDPsEYSpiu2VPtUg",
-        "title": "Jackson JS32 guitar. Like new condition",
-        "from": "active",
-        "to": "removed_or_sold (absent from CL search 2026-12-13)",
-        "last_price": 225
-      },
-      {
-        "id": "cl-8cSxzhwaFjJGgtG39sey2J",
-        "title": "MESA BOOGIE DC-3 Dual Caliber",
-        "from": "active",
-        "to": "removed_or_sold (absent from CL search 2026-12-13)",
-        "last_price": 700
-      },
-      {
-        "id": "cl-5GLeDqHPxqCVDpswE6desU",
-        "title": "PRICE DROP! Peavey semi-hollow electric guitar + Quality Bag",
-        "from": "active",
-        "to": "removed_or_sold (absent from CL search 2026-12-13)",
-        "last_price": 490
-      }
-    ],
+    "removed": [],
     "dropped": []
   },
   "listings": [
     {
-      "id": "cl-ouLcGENGMEgrjjS7t4wgHM",
-      "source": "craigslist",
-      "cl_pid": 7983268311,
-      "url": "https://www.craigslist.org/view/d/las-vegas-prs-dgt-david-grissom-tremolo/ouLcGENGMEgrjjS7t4wgHM",
-      "title": "PRS DGT \"David Grissom Tremolo\" Signature -2020-Black Gold Wrap Finish",
-      "brand": "PRS",
-      "model": "DGT David Grissom Tremolo",
-      "year": "2020",
-      "country_of_origin": "UNKNOWN (PRS Core is normally USA; listing does not say)",
-      "condition": "excellent (seller: superb, minimal use)",
-      "hand": "UNKNOWN (assumed right-handed; confirm)",
-      "pickups": "UNKNOWN (stock DGT)",
-      "case_or_gigbag": "UNKNOWN (case not stated)",
-      "amp_included": "no",
-      "price": 2200,
-      "shipping": "local pickup (none); seller offers delivery",
-      "location": "lasvegas",
-      "distance_mi": 12,
-      "seller_type": "private (Craigslist by-owner)",
-      "comps_basis": "Reverb live used asks (n=33): lowest $2,199, median $5,240; Reverb sold listings (list price, n=25): lowest $2,852, median $5,370. Asking/sold-list basis, mixed years.",
-      "grade": "STRONG",
-      "rationale": "Priced at the very bottom of the Reverb used range for a signature PRS (about $650+ under the lowest sold). Dave Grissom classic-rock/blues tone. Verify serial/year in person.",
+      "id": "fb-1919075425879386",
+      "source": "facebook",
       "category": "guitar",
-      "flags": [
-        "verify serial and 2020 year before paying",
-        "CL shows \"delivery available\" - meet locally, do not prepay"
-      ],
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "title": "Gibson Adam Jones Les Paul Standard 79 Antique Silverburst (w/ case)",
+      "price": 1995,
+      "shipping": 0,
+      "location": "North Las Vegas, NV",
+      "distance_mi": null,
+      "seller_type": "private",
+      "hand": "right",
+      "condition": "Used - Good",
+      "grade": "STRONG",
+      "status": "active",
+      "duplicate_of": null,
+      "flags": [],
+      "notes": "Private seller Christopher Bilbo (joined FB 2008). Small chip on headstock corner, normal play wear, pictured in black hardshell case. Reverb sold comps $2,184-$2,999 (median ~$2,590 before tax/shipping).",
+      "url": "https://www.facebook.com/marketplace/item/1919075425879386/",
+      "link_verified": "opened in box browser 2026-12-13",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
-          "date": "2026-12-10",
-          "price": 2200
+          "date": "2026-12-13",
+          "price": 1995
         }
       ],
-      "status": "removed_or_sold (absent from CL search 2026-12-13)",
-      "link_verified": "HTTP 200 curl 2026-12-10 (page loaded, not deleted)",
-      "posted": "2026-10-14T03:58:01-0700",
-      "duplicate_of": null,
-      "screen_reason": null,
-      "rank": 1,
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t45.5328-4/958122497_1710061707499155_5545097470108083121_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_ohc=9NhrulR-ZwYQ7kNvwFeQ9dT&_nc_oc=AdqY6hOT_RgEQwJRV0AfX5ppzf4n6saof70774tzud6Nc1-XEJIpuxcG1veutzqri6HIJuW8g4RLISMm7qAE5f71&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=GM_kbbeZoDe-XWeSz4QRSA&_nc_ss=7b3a8&oh=00_AQWBzp_fm5WdugJ8sPK8fvQkbB6K9oZdz3D1T4hy5rxWqA&oe=6B24A750",
       "photos": [
-        "data/marketplace/photos/guitars/cl-ouLcGENGMEgrjjS7t4wgHM.jpg"
+        "data/marketplace/photos/guitars/fb-1919075425879386.jpg"
       ],
-      "photo_source_url": "https://images.craigslist.org/00D0D_la7L1Uqobmi_0lM0t2_600x450.jpg",
-      "photo_status": "downloaded",
       "photo_needs_refetch": false,
+      "rank": 1,
       "ranked": true,
       "top_rank": 1,
+      "bucket": "ranked"
+    },
+    {
+      "id": "fb-1422603836614641",
+      "source": "facebook",
+      "category": "guitar",
+      "title": "Fender American Professional II Telecaster Roasted Pine HH (w/ HSC & COA)",
+      "price": 1160,
+      "shipping": 0,
+      "location": "Las Vegas, NV",
+      "distance_mi": null,
+      "seller_type": "private",
+      "hand": "right",
+      "condition": "Used - Like New",
+      "grade": "STRONG",
+      "status": "active",
+      "duplicate_of": null,
+      "flags": [],
+      "notes": "Roasted pine body, roasted maple neck, dual Seymour Duncan humbuckers, black hardware, Fender molded hardshell case, COA, and case candy. Reverb sold comps $1,299-$1,750+ before tax/shipping.",
+      "url": "https://www.facebook.com/marketplace/item/1422603836614641/",
+      "link_verified": "opened in box browser 2026-12-13",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "price_history": [
+        {
+          "date": "2026-12-13",
+          "price": 1160
+        }
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t45.5328-4/945073176_1672481627684769_164883660526497709_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_ohc=X2dVwFMBE-AQ7kNvwErTWLN&_nc_oc=Adoc93B2PSDYJw38DdNSx8Bc43itQATi7CUf4_9F1dFSoIx_AVuMRVIQJsw5xkaQ3W_ZKdEtIxEIb_aDxJLgF3iE&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=Cqxy4AMEdIUZQ6f2pB6tig&_nc_ss=7b3a8&oh=00_AQUMEriwPQLtv-VaTiH0RsMid-hd5wj_XQmORxhAaVn4yA&oe=6B2481A0",
+      "photos": [
+        "data/marketplace/photos/guitars/fb-1422603836614641.jpg"
+      ],
+      "photo_needs_refetch": false,
+      "rank": 2,
+      "ranked": true,
+      "top_rank": 2,
       "bucket": "ranked"
     },
     {
@@ -326,7 +262,7 @@
       "screen_reason": null,
       "local_pickup_only": false,
       "shipping_note": "$65 US shipping from Plains, PA",
-      "rank": 2,
+      "rank": 3,
       "photos": [
         "data/marketplace/photos/guitars/rv-100591248.jpg"
       ],
@@ -335,7 +271,7 @@
       "web_http_status": "403",
       "photo_needs_refetch": false,
       "ranked": true,
-      "top_rank": 2,
+      "top_rank": 3,
       "bucket": "ranked"
     },
     {
@@ -378,7 +314,7 @@
       "posted": "2026-11-11T12:48:07-0800",
       "duplicate_of": null,
       "screen_reason": null,
-      "rank": 3,
+      "rank": 4,
       "photos": [
         "data/marketplace/photos/guitars/cl-awGy7DWpH4rCjT318gSQAt.jpg"
       ],
@@ -386,7 +322,7 @@
       "photo_status": "downloaded",
       "photo_needs_refetch": false,
       "ranked": true,
-      "top_rank": 3,
+      "top_rank": null,
       "bucket": "ranked"
     },
     {
@@ -434,7 +370,7 @@
       "posted": "2026-12-10T14:52:00-0800",
       "duplicate_of": null,
       "screen_reason": null,
-      "rank": 4,
+      "rank": 5,
       "photos": [
         "data/marketplace/photos/guitars/cl-jwk8GcjXD978Y7pM8CovLB.jpg"
       ],
@@ -486,7 +422,7 @@
       "posted": "2026-09-24T17:00:26-0700",
       "duplicate_of": null,
       "screen_reason": null,
-      "rank": 5,
+      "rank": 6,
       "photos": [
         "data/marketplace/photos/guitars/cl-oUq6MDCJsdEe4a3KAkJREu.jpg"
       ],
@@ -539,7 +475,7 @@
       "screen_reason": null,
       "local_pickup_only": false,
       "shipping_note": "$70 US shipping from Parkville, MO",
-      "rank": 6,
+      "rank": 7,
       "photos": [
         "data/marketplace/photos/guitars/rv-105479026.jpg"
       ],
@@ -591,7 +527,7 @@
       "posted": "2026-10-31T07:57:37-0700",
       "duplicate_of": null,
       "screen_reason": null,
-      "rank": 7,
+      "rank": 8,
       "photos": [
         "data/marketplace/photos/guitars/cl-doggTBNp4KwQ4MTeuDCuic.jpg"
       ],
@@ -644,7 +580,7 @@
       "screen_reason": null,
       "local_pickup_only": false,
       "shipping_note": "free shipping",
-      "rank": 8,
+      "rank": 9,
       "photos": [
         "data/marketplace/photos/guitars/rv-102092265.jpg"
       ],
@@ -698,7 +634,7 @@
       "posted": "2026-12-09T14:43:51-0800",
       "duplicate_of": null,
       "screen_reason": null,
-      "rank": 9,
+      "rank": 10,
       "photos": [
         "data/marketplace/photos/guitars/cl-nmSXFAYUApGZjNoEAPexrE.jpg"
       ],
@@ -749,7 +685,7 @@
       "posted": "2026-12-08T07:53:54-0800",
       "duplicate_of": null,
       "screen_reason": null,
-      "rank": 10,
+      "rank": 11,
       "photos": [
         "data/marketplace/photos/guitars/cl-4DXd2xr4mvXW3RNCN2LVEH.jpg"
       ],
@@ -803,65 +739,13 @@
       "screen_reason": null,
       "local_pickup_only": false,
       "shipping_note": "free US shipping from Rio Rico, AZ",
-      "rank": 11,
+      "rank": 12,
       "photos": [
         "data/marketplace/photos/guitars/rv-102844171.jpg"
       ],
       "photo_source_url": "https://rvb-img.reverb.com/i/s--QYIUnfVr--/quality=medium-low,height=800,width=800,fit=contain/0dcc355d-93c0-4852-885a-920ea9f0f0db.jpeg",
       "photo_status": "downloaded",
       "web_http_status": "403",
-      "photo_needs_refetch": false,
-      "ranked": true,
-      "top_rank": null,
-      "bucket": "ranked"
-    },
-    {
-      "id": "cl-2PMe61VDPsEYSpiu2VPtUg",
-      "source": "craigslist",
-      "cl_pid": 8002356750,
-      "url": "https://www.craigslist.org/view/d/pahrump-jackson-js32-guitar-like-new/2PMe61VDPsEYSpiu2VPtUg",
-      "title": "Jackson JS32 guitar. Like new condition",
-      "brand": "Jackson",
-      "model": "JS32 Dinky",
-      "year": "UNKNOWN",
-      "country_of_origin": "UNKNOWN (JS series is imported)",
-      "condition": "like new per seller",
-      "hand": "UNKNOWN (assumed right-handed; confirm)",
-      "pickups": "UNKNOWN",
-      "case_or_gigbag": "gig bag",
-      "amp_included": "no",
-      "price": 225,
-      "shipping": "local pickup (none)",
-      "location": "Pahrump",
-      "distance_mi": 50,
-      "seller_type": "private (Craigslist by-owner)",
-      "comps_basis": "Reverb live used Jackson JS32 asks (n=3): $349-475, median $400; sold n=2 median $435. Thin asking basis.",
-      "grade": "STRONG",
-      "rationale": "$225 like new with gig bag is about 55% of the few Reverb comps. 50 miles away (Pahrump).",
-      "category": "guitar",
-      "flags": [
-        "thin comps",
-        "50 miles from Las Vegas"
-      ],
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
-      "price_history": [
-        {
-          "date": "2026-12-10",
-          "price": 225
-        }
-      ],
-      "status": "removed_or_sold (absent from CL search 2026-12-13)",
-      "link_verified": "HTTP 200 curl 2026-12-10 (page loaded, not deleted)",
-      "posted": "2026-11-17T15:01:03-0800",
-      "duplicate_of": null,
-      "screen_reason": null,
-      "rank": 12,
-      "photos": [
-        "data/marketplace/photos/guitars/cl-2PMe61VDPsEYSpiu2VPtUg.jpg"
-      ],
-      "photo_source_url": "https://images.craigslist.org/00H0H_hrgDhPkKFFh_0lM0CI_600x450.jpg",
-      "photo_status": "downloaded",
       "photo_needs_refetch": false,
       "ranked": true,
       "top_rank": null,
@@ -2090,57 +1974,6 @@
       "bucket": "ranked"
     },
     {
-      "id": "cl-dKHN4JhouU1BunH4pJj18a",
-      "source": "craigslist",
-      "cl_pid": 7986886581,
-      "url": "https://www.craigslist.org/view/d/las-vegas-edwards-92-sd-les-paul-clone/dKHN4JhouU1BunH4pJj18a",
-      "title": "Edwards 92-SD (Les Paul Clone)",
-      "brand": "Edwards (ESP)",
-      "model": "92-SD Les Paul style (2007, DiMarzio upgrades)",
-      "year": "2007",
-      "country_of_origin": "Japan (Edwards is ESP Japan; not stated)",
-      "condition": "good per seller",
-      "hand": "UNKNOWN (assumed right-handed; confirm)",
-      "pickups": "DiMarzio (upgraded)",
-      "case_or_gigbag": "UNKNOWN",
-      "amp_included": "no",
-      "price": 750,
-      "shipping": "local pickup (none)",
-      "location": "lasvegas",
-      "distance_mi": 9,
-      "seller_type": "private (Craigslist by-owner)",
-      "comps_basis": "Reverb Edwards LP-style sold (n=2): $650-925. Very thin.",
-      "grade": "FAIR",
-      "rationale": "Quilt-top Japanese LP clone; thin comps.",
-      "category": "guitar",
-      "flags": [
-        "thin comps"
-      ],
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11",
-      "price_history": [
-        {
-          "date": "2026-12-10",
-          "price": 750
-        }
-      ],
-      "status": "removed_or_sold (absent from CL search 2026-12-12)",
-      "link_verified": "HTTP 200 curl 2026-12-10 (page loaded, not deleted)",
-      "posted": "2026-10-20T11:41:07-0700",
-      "duplicate_of": null,
-      "screen_reason": null,
-      "rank": 37,
-      "photos": [
-        "data/marketplace/photos/guitars/cl-dKHN4JhouU1BunH4pJj18a.jpg"
-      ],
-      "photo_source_url": "https://images.craigslist.org/00808_4Umqh6Y6fSF_0lN0t2_600x450.jpg",
-      "photo_status": "downloaded",
-      "photo_needs_refetch": false,
-      "ranked": true,
-      "top_rank": null,
-      "bucket": "ranked"
-    },
-    {
       "id": "cl-oGmXbeoKeQzPcA8otsxxFR",
       "source": "craigslist",
       "cl_pid": 7996226628,
@@ -2181,7 +2014,7 @@
       "posted": "2026-11-06T08:19:18-0800",
       "duplicate_of": null,
       "screen_reason": null,
-      "rank": 38,
+      "rank": 37,
       "photos": [
         "data/marketplace/photos/guitars/cl-oGmXbeoKeQzPcA8otsxxFR.jpg"
       ],
@@ -2230,7 +2063,7 @@
       "posted": "2026-11-11T12:53:32-0800",
       "duplicate_of": null,
       "screen_reason": null,
-      "rank": 39,
+      "rank": 38,
       "photos": [
         "data/marketplace/photos/guitars/cl-b3P8acHas4xDbZ2h2Z6RqF.jpg"
       ],
@@ -2279,7 +2112,7 @@
       "posted": "2026-10-31T07:58:45-0700",
       "duplicate_of": null,
       "screen_reason": null,
-      "rank": 40,
+      "rank": 39,
       "photos": [
         "data/marketplace/photos/guitars/cl-7LuhxP7XzwP4W4WuHeporg.jpg"
       ],
@@ -2331,7 +2164,7 @@
       "screen_reason": null,
       "photo_needs_refetch": false,
       "photo_note": "Facebook photo URL in sweep file was cut off after .jpg; curl returned HTTP 403 (12-byte text body), so no photo saved",
-      "rank": 41,
+      "rank": 40,
       "photos": [
         "data/marketplace/photos/guitars/fb-1010887238273628.jpg"
       ],
@@ -2383,7 +2216,7 @@
       "screen_reason": null,
       "photo_needs_refetch": true,
       "photo_note": "Facebook photo URL in sweep file was cut off after .jpg; curl returned HTTP 403 (12-byte text body), so no photo saved",
-      "rank": 42,
+      "rank": 41,
       "photos": [],
       "photo_status": "facebook photo 403",
       "ranked": true,
@@ -2430,62 +2263,11 @@
       "posted": "2026-10-22T09:19:18-0700",
       "duplicate_of": null,
       "screen_reason": null,
-      "rank": 43,
+      "rank": 42,
       "photos": [
         "data/marketplace/photos/guitars/cl-ef8o2EfQWF1DfJkPCUNGSe.jpg"
       ],
       "photo_source_url": "https://images.craigslist.org/00b0b_6pDvr1O7K5J_0ak07K_600x450.jpg",
-      "photo_status": "downloaded",
-      "photo_needs_refetch": false,
-      "ranked": true,
-      "top_rank": null,
-      "bucket": "ranked"
-    },
-    {
-      "id": "cl-8cSxzhwaFjJGgtG39sey2J",
-      "source": "craigslist",
-      "cl_pid": 7955147535,
-      "url": "https://www.craigslist.org/view/d/kingman-mesa-boogie-dc-dual-caliber/8cSxzhwaFjJGgtG39sey2J",
-      "title": "MESA BOOGIE DC-3 Dual Caliber",
-      "brand": "Mesa/Boogie",
-      "model": "Dual Caliber DC-3 (1998)",
-      "year": "1998",
-      "country_of_origin": "USA",
-      "condition": "very good per seller",
-      "hand": "UNKNOWN (assumed right-handed; confirm)",
-      "pickups": "n/a",
-      "case_or_gigbag": "n/a",
-      "amp_included": "n/a",
-      "price": 700,
-      "shipping": "local pickup (none)",
-      "location": "Kingman",
-      "distance_mi": 89,
-      "seller_type": "private (Craigslist by-owner)",
-      "comps_basis": "Reverb DC-3 sold/used (n=4): lowest $550, median $657. Thin.",
-      "grade": "WEAK",
-      "rationale": "$700 is above the thin Reverb median; pickup in Kingman, AZ (89 mi).",
-      "category": "amp",
-      "flags": [
-        "89 miles"
-      ],
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
-      "price_history": [
-        {
-          "date": "2026-12-10",
-          "price": 700
-        }
-      ],
-      "status": "removed_or_sold (absent from CL search 2026-12-13)",
-      "link_verified": "HTTP 200 curl 2026-12-10 (page loaded, not deleted)",
-      "posted": "2026-08-22T07:27:56-0700",
-      "duplicate_of": null,
-      "screen_reason": null,
-      "rank": 44,
-      "photos": [
-        "data/marketplace/photos/guitars/cl-8cSxzhwaFjJGgtG39sey2J.jpg"
-      ],
-      "photo_source_url": "https://images.craigslist.org/00H0H_3kbGd3OuZuA_0CI0t2_600x450.jpg",
       "photo_status": "downloaded",
       "photo_needs_refetch": false,
       "ranked": true,
@@ -2530,7 +2312,7 @@
       "posted": "2026-12-07T23:15:17-0800",
       "duplicate_of": null,
       "screen_reason": null,
-      "rank": 45,
+      "rank": 43,
       "photos": [
         "data/marketplace/photos/guitars/cl-aVxquE5bCZCH7mLutYHdJF.jpg"
       ],
@@ -2540,6 +2322,212 @@
       "ranked": true,
       "top_rank": null,
       "bucket": "ranked"
+    },
+    {
+      "id": "cl-ouLcGENGMEgrjjS7t4wgHM",
+      "source": "craigslist",
+      "cl_pid": 7983268311,
+      "url": "https://www.craigslist.org/view/d/las-vegas-prs-dgt-david-grissom-tremolo/ouLcGENGMEgrjjS7t4wgHM",
+      "title": "PRS DGT \"David Grissom Tremolo\" Signature -2020-Black Gold Wrap Finish",
+      "brand": "PRS",
+      "model": "DGT David Grissom Tremolo",
+      "year": "2020",
+      "country_of_origin": "UNKNOWN (PRS Core is normally USA; listing does not say)",
+      "condition": "excellent (seller: superb, minimal use)",
+      "hand": "UNKNOWN (assumed right-handed; confirm)",
+      "pickups": "UNKNOWN (stock DGT)",
+      "case_or_gigbag": "UNKNOWN (case not stated)",
+      "amp_included": "no",
+      "price": 2200,
+      "shipping": "local pickup (none); seller offers delivery",
+      "location": "lasvegas",
+      "distance_mi": 12,
+      "seller_type": "private (Craigslist by-owner)",
+      "comps_basis": "Reverb live used asks (n=33): lowest $2,199, median $5,240; Reverb sold listings (list price, n=25): lowest $2,852, median $5,370. Asking/sold-list basis, mixed years.",
+      "grade": "STRONG",
+      "rationale": "Priced at the very bottom of the Reverb used range for a signature PRS (about $650+ under the lowest sold). Dave Grissom classic-rock/blues tone. Verify serial/year in person.",
+      "category": "guitar",
+      "flags": [
+        "verify serial and 2020 year before paying",
+        "CL shows \"delivery available\" - meet locally, do not prepay"
+      ],
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-12",
+      "price_history": [
+        {
+          "date": "2026-12-10",
+          "price": 2200
+        }
+      ],
+      "status": "removed_or_sold (absent from CL search 2026-12-13)",
+      "link_verified": "HTTP 200 curl 2026-12-10 (page loaded, not deleted)",
+      "posted": "2026-10-14T03:58:01-0700",
+      "duplicate_of": null,
+      "screen_reason": null,
+      "rank": null,
+      "photos": [
+        "data/marketplace/photos/guitars/cl-ouLcGENGMEgrjjS7t4wgHM.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00D0D_la7L1Uqobmi_0lM0t2_600x450.jpg",
+      "photo_status": "downloaded",
+      "photo_needs_refetch": false,
+      "ranked": false,
+      "top_rank": null,
+      "bucket": "screened"
+    },
+    {
+      "id": "cl-2PMe61VDPsEYSpiu2VPtUg",
+      "source": "craigslist",
+      "cl_pid": 8002356750,
+      "url": "https://www.craigslist.org/view/d/pahrump-jackson-js32-guitar-like-new/2PMe61VDPsEYSpiu2VPtUg",
+      "title": "Jackson JS32 guitar. Like new condition",
+      "brand": "Jackson",
+      "model": "JS32 Dinky",
+      "year": "UNKNOWN",
+      "country_of_origin": "UNKNOWN (JS series is imported)",
+      "condition": "like new per seller",
+      "hand": "UNKNOWN (assumed right-handed; confirm)",
+      "pickups": "UNKNOWN",
+      "case_or_gigbag": "gig bag",
+      "amp_included": "no",
+      "price": 225,
+      "shipping": "local pickup (none)",
+      "location": "Pahrump",
+      "distance_mi": 50,
+      "seller_type": "private (Craigslist by-owner)",
+      "comps_basis": "Reverb live used Jackson JS32 asks (n=3): $349-475, median $400; sold n=2 median $435. Thin asking basis.",
+      "grade": "STRONG",
+      "rationale": "$225 like new with gig bag is about 55% of the few Reverb comps. 50 miles away (Pahrump).",
+      "category": "guitar",
+      "flags": [
+        "thin comps",
+        "50 miles from Las Vegas"
+      ],
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-12",
+      "price_history": [
+        {
+          "date": "2026-12-10",
+          "price": 225
+        }
+      ],
+      "status": "removed_or_sold (absent from CL search 2026-12-13)",
+      "link_verified": "HTTP 200 curl 2026-12-10 (page loaded, not deleted)",
+      "posted": "2026-11-17T15:01:03-0800",
+      "duplicate_of": null,
+      "screen_reason": null,
+      "rank": null,
+      "photos": [
+        "data/marketplace/photos/guitars/cl-2PMe61VDPsEYSpiu2VPtUg.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00H0H_hrgDhPkKFFh_0lM0CI_600x450.jpg",
+      "photo_status": "downloaded",
+      "photo_needs_refetch": false,
+      "ranked": false,
+      "top_rank": null,
+      "bucket": "screened"
+    },
+    {
+      "id": "cl-dKHN4JhouU1BunH4pJj18a",
+      "source": "craigslist",
+      "cl_pid": 7986886581,
+      "url": "https://www.craigslist.org/view/d/las-vegas-edwards-92-sd-les-paul-clone/dKHN4JhouU1BunH4pJj18a",
+      "title": "Edwards 92-SD (Les Paul Clone)",
+      "brand": "Edwards (ESP)",
+      "model": "92-SD Les Paul style (2007, DiMarzio upgrades)",
+      "year": "2007",
+      "country_of_origin": "Japan (Edwards is ESP Japan; not stated)",
+      "condition": "good per seller",
+      "hand": "UNKNOWN (assumed right-handed; confirm)",
+      "pickups": "DiMarzio (upgraded)",
+      "case_or_gigbag": "UNKNOWN",
+      "amp_included": "no",
+      "price": 750,
+      "shipping": "local pickup (none)",
+      "location": "lasvegas",
+      "distance_mi": 9,
+      "seller_type": "private (Craigslist by-owner)",
+      "comps_basis": "Reverb Edwards LP-style sold (n=2): $650-925. Very thin.",
+      "grade": "FAIR",
+      "rationale": "Quilt-top Japanese LP clone; thin comps.",
+      "category": "guitar",
+      "flags": [
+        "thin comps"
+      ],
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
+      "price_history": [
+        {
+          "date": "2026-12-10",
+          "price": 750
+        }
+      ],
+      "status": "removed_or_sold (absent from CL search 2026-12-12)",
+      "link_verified": "HTTP 200 curl 2026-12-10 (page loaded, not deleted)",
+      "posted": "2026-10-20T11:41:07-0700",
+      "duplicate_of": null,
+      "screen_reason": null,
+      "rank": null,
+      "photos": [
+        "data/marketplace/photos/guitars/cl-dKHN4JhouU1BunH4pJj18a.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00808_4Umqh6Y6fSF_0lN0t2_600x450.jpg",
+      "photo_status": "downloaded",
+      "photo_needs_refetch": false,
+      "ranked": false,
+      "top_rank": null,
+      "bucket": "screened"
+    },
+    {
+      "id": "cl-8cSxzhwaFjJGgtG39sey2J",
+      "source": "craigslist",
+      "cl_pid": 7955147535,
+      "url": "https://www.craigslist.org/view/d/kingman-mesa-boogie-dc-dual-caliber/8cSxzhwaFjJGgtG39sey2J",
+      "title": "MESA BOOGIE DC-3 Dual Caliber",
+      "brand": "Mesa/Boogie",
+      "model": "Dual Caliber DC-3 (1998)",
+      "year": "1998",
+      "country_of_origin": "USA",
+      "condition": "very good per seller",
+      "hand": "UNKNOWN (assumed right-handed; confirm)",
+      "pickups": "n/a",
+      "case_or_gigbag": "n/a",
+      "amp_included": "n/a",
+      "price": 700,
+      "shipping": "local pickup (none)",
+      "location": "Kingman",
+      "distance_mi": 89,
+      "seller_type": "private (Craigslist by-owner)",
+      "comps_basis": "Reverb DC-3 sold/used (n=4): lowest $550, median $657. Thin.",
+      "grade": "WEAK",
+      "rationale": "$700 is above the thin Reverb median; pickup in Kingman, AZ (89 mi).",
+      "category": "amp",
+      "flags": [
+        "89 miles"
+      ],
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-12",
+      "price_history": [
+        {
+          "date": "2026-12-10",
+          "price": 700
+        }
+      ],
+      "status": "removed_or_sold (absent from CL search 2026-12-13)",
+      "link_verified": "HTTP 200 curl 2026-12-10 (page loaded, not deleted)",
+      "posted": "2026-08-22T07:27:56-0700",
+      "duplicate_of": null,
+      "screen_reason": null,
+      "rank": null,
+      "photos": [
+        "data/marketplace/photos/guitars/cl-8cSxzhwaFjJGgtG39sey2J.jpg"
+      ],
+      "photo_source_url": "https://images.craigslist.org/00H0H_3kbGd3OuZuA_0CI0t2_600x450.jpg",
+      "photo_status": "downloaded",
+      "photo_needs_refetch": false,
+      "ranked": false,
+      "top_rank": null,
+      "bucket": "screened"
     },
     {
       "id": "cl-4WCJhWwtzuke7JDZAAaMkf",
@@ -6872,80 +6860,6 @@
       "photos": [
         "data/marketplace/photos/guitars/cl-3xQNMV2wevbRNGee9otYhp.jpg"
       ],
-      "rank": null,
-      "ranked": false,
-      "top_rank": null,
-      "bucket": "screened"
-    },
-    {
-      "id": "fb-1919075425879386",
-      "source": "facebook",
-      "category": "guitar",
-      "title": "Gibson Adam Jones Les Paul Standard 79 Antique Silverburst (w/ case)",
-      "price": 1995,
-      "shipping": 0,
-      "location": "North Las Vegas, NV",
-      "distance_mi": null,
-      "seller_type": "private",
-      "hand": "right",
-      "condition": "Used - Good",
-      "grade": "STRONG",
-      "status": "active",
-      "duplicate_of": null,
-      "flags": [],
-      "notes": "Private seller Christopher Bilbo (joined FB 2008). Small chip on headstock corner, normal play wear, pictured in black hardshell case. Reverb sold comps $2,184-$2,999 (median ~$2,590 before tax/shipping).",
-      "url": "https://www.facebook.com/marketplace/item/1919075425879386/",
-      "link_verified": "opened in box browser 2026-12-13",
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
-      "price_history": [
-        {
-          "date": "2026-12-13",
-          "price": 1995
-        }
-      ],
-      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t45.5328-4/958122497_1710061707499155_5545097470108083121_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_ohc=9NhrulR-ZwYQ7kNvwFeQ9dT&_nc_oc=AdqY6hOT_RgEQwJRV0AfX5ppzf4n6saof70774tzud6Nc1-XEJIpuxcG1veutzqri6HIJuW8g4RLISMm7qAE5f71&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=GM_kbbeZoDe-XWeSz4QRSA&_nc_ss=7b3a8&oh=00_AQWBzp_fm5WdugJ8sPK8fvQkbB6K9oZdz3D1T4hy5rxWqA&oe=6B24A750",
-      "photos": [
-        "data/marketplace/photos/guitars/fb-1919075425879386.jpg"
-      ],
-      "photo_needs_refetch": false,
-      "rank": null,
-      "ranked": false,
-      "top_rank": null,
-      "bucket": "screened"
-    },
-    {
-      "id": "fb-1422603836614641",
-      "source": "facebook",
-      "category": "guitar",
-      "title": "Fender American Professional II Telecaster Roasted Pine HH (w/ HSC & COA)",
-      "price": 1160,
-      "shipping": 0,
-      "location": "Las Vegas, NV",
-      "distance_mi": null,
-      "seller_type": "private",
-      "hand": "right",
-      "condition": "Used - Like New",
-      "grade": "STRONG",
-      "status": "active",
-      "duplicate_of": null,
-      "flags": [],
-      "notes": "Roasted pine body, roasted maple neck, dual Seymour Duncan humbuckers, black hardware, Fender molded hardshell case, COA, and case candy. Reverb sold comps $1,299-$1,750+ before tax/shipping.",
-      "url": "https://www.facebook.com/marketplace/item/1422603836614641/",
-      "link_verified": "opened in box browser 2026-12-13",
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
-      "price_history": [
-        {
-          "date": "2026-12-13",
-          "price": 1160
-        }
-      ],
-      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t45.5328-4/945073176_1672481627684769_164883660526497709_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_ohc=X2dVwFMBE-AQ7kNvwErTWLN&_nc_oc=Adoc93B2PSDYJw38DdNSx8Bc43itQATi7CUf4_9F1dFSoIx_AVuMRVIQJsw5xkaQ3W_ZKdEtIxEIb_aDxJLgF3iE&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=Cqxy4AMEdIUZQ6f2pB6tig&_nc_ss=7b3a8&oh=00_AQUMEriwPQLtv-VaTiH0RsMid-hd5wj_XQmORxhAaVn4yA&oe=6B2481A0",
-      "photos": [
-        "data/marketplace/photos/guitars/fb-1422603836614641.jpg"
-      ],
-      "photo_needs_refetch": false,
       "rank": null,
       "ranked": false,
       "top_rank": null,
