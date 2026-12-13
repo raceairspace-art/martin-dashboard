@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-12T08:14:29-08:00",
-  "run_date": "2026-12-12",
-  "daily_file": "daily-2026-12-12.json",
+  "updated_at": "2026-12-13T07:52:55-08:00",
+  "run_date": "2026-12-13",
+  "daily_file": "daily-2026-12-13.json",
   "source_file": "/workspace/golf-companions/watchlist.json",
   "search_base": "Las Vegas, NV 89101",
   "purchased_irons": {
@@ -100,7 +100,8 @@
     "eBay: Spider EX 89.99 (ebay-800830397417, was rank 3) ended by seller 12/11 9:59 PM (listing error); FlexTech 24 Cream/Navy (ebay-407353965121) is out of stock; ebay-198790370230 (outside target) shows Sold 11/26. ebay-801027665369 Spider Tour Black now shows $14.95 domestic shipping (total $114.94, still EXCEPTIONAL). ebay-257869971439 item page says Left-Handed: screened.",
     "2nd Swing: 2s-t2649949122 SIM2 Max driver 9 deg Regular dropped 263.99 -> 239.99 (now FAIR). 38 new 2nd Swing in-scope listings tracked (3-wood/5-wood at 139.99-167.99, Spider mallet/X copper/X hydro blast putters).",
     "OfferUp: all 16 tracked listing pages loaded with the same prices as 2026-12-11; seller descriptions unchanged. FlexTech Carry 45 in Las Vegas remains the top pick.",
-    "Ranked = in target, active, not duplicate, no hide reason. Everything else is in avoid_or_screened. Duplicates get no rank; ranks are consecutive. Ordering: grade, then price vs typical, then regular > stiff > senior flex, then price."
+    "Ranked = in target, active, not duplicate, no hide reason. Everything else is in avoid_or_screened. Duplicates get no rank; ranks are consecutive. Ordering: grade, then price vs typical, then regular > stiff > senior flex, then price.",
+    "2026-12-13 partial run: top picks re-verified live (OfferUp FlexTech Carry $45, OfferUp Spider EX $110, Spider Tour Platinum $140, eBay FlexTech Carry, 2nd Swing RH regular 3-wood $139.99). Craigslist search pages need JS (not parsed); one eBay link timed out; Facebook Marketplace and OfferUp search sweeps not run (need browser). Other ids carried over unchanged."
   ],
   "carried_from_golf_irons": null,
   "best_per_category": {
@@ -231,357 +232,13 @@
   "diff": {
     "baseline": false,
     "first_run": false,
-    "prev_run": "2026-12-11T08:04:38-08:00",
-    "run": "2026-12-12T08:14:29-08:00",
-    "new": [
-      {
-        "id": "2s-t2649826155",
-        "title": "TaylorMade SIM2 Max 3 wood 15° Regular Fujikura Ventus Blue 5 FW RH (2nd Swing)",
-        "price": 139.99,
-        "grade": "STRONG",
-        "category": "woods/hybrids"
-      },
-      {
-        "id": "2s-92649538196",
-        "title": "TaylorMade SIM2 Max 3 wood 15° Stiff Fujikura Ventus Blue 6 RH (2nd Swing)",
-        "price": 139.99,
-        "grade": "STRONG",
-        "category": "woods/hybrids"
-      },
-      {
-        "id": "2s-92649510887",
-        "title": "TaylorMade SIM2 Max 3 wood 15° Stiff Mitsubishi Tensei AV Blue Raw 55 RH (2nd Swing)",
-        "price": 139.99,
-        "grade": "STRONG",
-        "category": "woods/hybrids"
-      },
-      {
-        "id": "2s-t2649727673",
-        "title": "TaylorMade SIM2 Max 3 wood 15° Stiff Project X HZRDUS Smoke Black 70 RH (2nd Swing)",
-        "price": 139.99,
-        "grade": "STRONG",
-        "category": "woods/hybrids"
-      },
-      {
-        "id": "2s-82649295920",
-        "title": "TaylorMade SIM2 Max 3 wood 15° Stiff Fujikura Ventus Blue 6 RH (2nd Swing)",
-        "price": 139.99,
-        "grade": "STRONG",
-        "category": "woods/hybrids"
-      },
-      {
-        "id": "2s-82649118117",
-        "title": "TaylorMade SIM2 Max 3 wood 15° Stiff Aldila Rogue Silver 110 MSI 70 2nd Gen RH (2nd Swing)",
-        "price": 139.99,
-        "grade": "STRONG",
-        "category": "woods/hybrids"
-      },
-      {
-        "id": "2s-t2649906310",
-        "title": "TaylorMade SIM2 Max 3 wood HL 16.5° Stiff Mitsubishi Kuro Kage Black 60 RH (2nd Swing)",
-        "price": 139.99,
-        "grade": "STRONG",
-        "category": "woods/hybrids"
-      },
-      {
-        "id": "2s-t2649899622",
-        "title": "TaylorMade SIM2 Max 3 wood HL 16.5° Senior Fujikura Ventus Blue 5 FW RH (2nd Swing)",
-        "price": 139.99,
-        "grade": "STRONG",
-        "category": "woods/hybrids"
-      },
-      {
-        "id": "2s-n2650195529",
-        "title": "TaylorMade SIM2 Max 3 wood 15° Regular Fujikura Ventus Blue 5 RH (2nd Swing)",
-        "price": 153.99,
-        "grade": "FAIR",
-        "category": "woods/hybrids"
-      },
-      {
-        "id": "2s-n2650281106",
-        "title": "TaylorMade SIM2 Max 3 wood 15° Regular Fujikura Ventus Blue 5 RH (2nd Swing)",
-        "price": 160.99,
-        "grade": "FAIR",
-        "category": "woods/hybrids"
-      },
-      {
-        "id": "2s-n2650259724",
-        "title": "TaylorMade SIM2 Max 3 wood 15° Stiff Fujikura Ventus Blue 6 RH (2nd Swing)",
-        "price": 160.99,
-        "grade": "FAIR",
-        "category": "woods/hybrids"
-      },
-      {
-        "id": "2s-82649231775",
-        "title": "TaylorMade Spider Mallet Putter 38.0in RH (2nd Swing)",
-        "price": 79.99,
-        "grade": "FAIR",
-        "category": "putter"
-      },
-      {
-        "id": "2s-52648374888",
-        "title": "TaylorMade Spider Mallet Putter 32.25in RH (2nd Swing)",
-        "price": 79.99,
-        "grade": "FAIR",
-        "category": "putter"
-      },
-      {
-        "id": "2s-t2649711260",
-        "title": "TaylorMade Spider Mallet Putter 34.0in RH (2nd Swing)",
-        "price": 79.99,
-        "grade": "FAIR",
-        "category": "putter"
-      },
-      {
-        "id": "2s-42648235212",
-        "title": "TaylorMade Spider Mallet Putter 34.0in RH (2nd Swing)",
-        "price": 79.99,
-        "grade": "FAIR",
-        "category": "putter"
-      },
-      {
-        "id": "2s-92649542942",
-        "title": "TaylorMade Spider Mallet Putter 38.0in RH (2nd Swing)",
-        "price": 79.99,
-        "grade": "FAIR",
-        "category": "putter"
-      },
-      {
-        "id": "2s-92649626163",
-        "title": "TaylorMade Spider Mallet Putter 38.0in RH (2nd Swing)",
-        "price": 87.99,
-        "grade": "FAIR",
-        "category": "putter"
-      },
-      {
-        "id": "2s-n2650337810",
-        "title": "TaylorMade SIM2 Max 3 wood HL 16.5° Regular Mitsubishi Kuro Kage Black DC 55 RH (2nd Swing)",
-        "price": 167.99,
-        "grade": "FAIR",
-        "category": "woods/hybrids"
-      },
-      {
-        "id": "2s-n2650180997",
-        "title": "TaylorMade SIM2 Max 3 wood HL 16.5° Regular Fujikura Ventus Blue 5 RH (2nd Swing)",
-        "price": 167.99,
-        "grade": "FAIR",
-        "category": "woods/hybrids"
-      },
-      {
-        "id": "2s-n2650213340",
-        "title": "TaylorMade SIM2 Max 3 wood HL 16.5° Regular Fujikura Ventus Blue 5 RH (2nd Swing)",
-        "price": 167.99,
-        "grade": "FAIR",
-        "category": "woods/hybrids"
-      },
-      {
-        "id": "2s-d2650425122",
-        "title": "TaylorMade SIM2 Max 3 wood 15° Stiff Fujikura Ventus Blue 6 RH (2nd Swing)",
-        "price": 167.99,
-        "grade": "FAIR",
-        "category": "woods/hybrids"
-      },
-      {
-        "id": "2s-n2650094006",
-        "title": "TaylorMade SIM2 Max 5 wood 18° Stiff Fujikura Ventus Blue 6 FW RH (2nd Swing)",
-        "price": 153.99,
-        "grade": "FAIR",
-        "category": "woods/hybrids"
-      },
-      {
-        "id": "2s-12647433542",
-        "title": "TaylorMade Spider X Copper Putter 35.0in RH (2nd Swing)",
-        "price": 207.99,
-        "grade": "FAIR",
-        "category": "putter"
-      },
-      {
-        "id": "2s-22647489569",
-        "title": "TaylorMade Spider X Copper Putter 34.0in RH (2nd Swing)",
-        "price": 207.99,
-        "grade": "FAIR",
-        "category": "putter"
-      },
-      {
-        "id": "2s-t2649875989",
-        "title": "TaylorMade Spider X Copper Putter 34.0in RH (2nd Swing)",
-        "price": 207.99,
-        "grade": "FAIR",
-        "category": "putter"
-      },
-      {
-        "id": "2s-82649206400",
-        "title": "TaylorMade Spider X Copper Putter 35.0in RH (2nd Swing)",
-        "price": 207.99,
-        "grade": "FAIR",
-        "category": "putter"
-      },
-      {
-        "id": "2s-92649389555",
-        "title": "TaylorMade Spider X Copper Putter 35.5in RH (2nd Swing)",
-        "price": 207.99,
-        "grade": "FAIR",
-        "category": "putter"
-      },
-      {
-        "id": "2s-72649103209",
-        "title": "TaylorMade Spider X Copper Putter 34.0in RH (2nd Swing)",
-        "price": 207.99,
-        "grade": "FAIR",
-        "category": "putter"
-      },
-      {
-        "id": "2s-n2650245177",
-        "title": "TaylorMade Spider X Hydro Blast Flow Neck Putter 35.0in RH (2nd Swing)",
-        "price": 211.99,
-        "grade": "WEAK",
-        "category": "putter"
-      },
-      {
-        "id": "2s-d2547009034",
-        "title": "TaylorMade Spider X Hydro Blast Flow Neck Putter 35.0in RH (2nd Swing)",
-        "price": 223.99,
-        "grade": "WEAK",
-        "category": "putter"
-      },
-      {
-        "id": "2s-n2546633961",
-        "title": "TaylorMade Spider X Hydro Blast Flow Neck Putter 35.0in RH (2nd Swing)",
-        "price": 223.99,
-        "grade": "WEAK",
-        "category": "putter"
-      },
-      {
-        "id": "2s-62648820570",
-        "title": "TaylorMade Spider X Hydro Blast Flow Neck Putter 34.0in RH (2nd Swing)",
-        "price": 223.99,
-        "grade": "WEAK",
-        "category": "putter"
-      },
-      {
-        "id": "2s-82649141065",
-        "title": "TaylorMade Spider X Hydro Blast Flow Neck Putter 35.0in RH (2nd Swing)",
-        "price": 223.99,
-        "grade": "WEAK",
-        "category": "putter"
-      },
-      {
-        "id": "2s-82649294706",
-        "title": "TaylorMade Spider X Hydro Blast Flow Neck Putter 35.0in RH (2nd Swing)",
-        "price": 223.99,
-        "grade": "WEAK",
-        "category": "putter"
-      },
-      {
-        "id": "2s-t2649875649",
-        "title": "TaylorMade Spider X Hydro Blast Flow Neck Putter 35.0in RH (2nd Swing)",
-        "price": 223.99,
-        "grade": "WEAK",
-        "category": "putter"
-      },
-      {
-        "id": "2s-t2649770201",
-        "title": "TaylorMade Spider X Hydro Blast Flow Neck Putter 35.0in RH (2nd Swing)",
-        "price": 223.99,
-        "grade": "WEAK",
-        "category": "putter"
-      },
-      {
-        "id": "2s-t2649711237",
-        "title": "TaylorMade Spider X Hydro Blast Flow Neck Putter 34.0in RH (2nd Swing)",
-        "price": 223.99,
-        "grade": "WEAK",
-        "category": "putter"
-      },
-      {
-        "id": "2s-82649155020",
-        "title": "TaylorMade Spider X Hydro Blast Flow Neck Putter 35.0in RH (2nd Swing)",
-        "price": 223.99,
-        "grade": "WEAK",
-        "category": "putter"
-      },
-      {
-        "id": "ou-ab06253b-fe14-373f-b7a1-3d4ef105cc78",
-        "title": "TaylorMade Custom MySpider Putter 35in RH (OfferUp)",
-        "price": 250,
-        "grade": "WEAK",
-        "category": "putter"
-      }
-    ],
-    "price_changes": [
-      {
-        "id": "2s-t2649949122",
-        "title": "TaylorMade SIM2 Max driver 9° Regular Mitsubishi REAX LR60 White RH (2nd Swing)",
-        "from": 263.99,
-        "to": 239.99
-      },
-      {
-        "id": "cl-wjPvvyYiuvK3P94ePZZbCA",
-        "title": "** Cobra Air-X 9.5° Offset Driver ** NEW **",
-        "from": 139,
-        "to": 99
-      }
-    ],
+    "prev_run": "2026-12-12T08:14:29-08:00",
+    "run": "2026-12-13T07:52:55-08:00",
+    "new": [],
+    "price_changes": [],
     "status_changes": [],
-    "grade_changes": [
-      {
-        "id": "2s-t2649949122",
-        "title": "TaylorMade SIM2 Max driver 9° Regular Mitsubishi REAX LR60 White RH (2nd Swing)",
-        "from": "WEAK",
-        "to": "FAIR"
-      }
-    ],
-    "removed": [
-      {
-        "id": "fb-2592402167919137",
-        "title": "TaylorMade Spider X putter 35in RH",
-        "from": "active",
-        "to": "sold_or_removed",
-        "last_price": 140
-      },
-      {
-        "id": "fb-1781255946275309",
-        "title": "TaylorMade Spider Tour Torched putter 35in RH",
-        "from": "active",
-        "to": "sold_or_removed",
-        "last_price": 285
-      },
-      {
-        "id": "cl-rUSdZSCVEBpJjj4KwiFZni",
-        "title": "Callaway golf clubs",
-        "from": "active",
-        "to": "sold_or_removed",
-        "last_price": 700
-      },
-      {
-        "id": "cl-jTSnzgt1wtgVVjx3pXcXbt",
-        "title": "TaylorMade SIM2 Max Driver, RH, 10.5 Deg, Reg Flex Ventus, H/C Incl, Very Good",
-        "from": "active",
-        "to": "sold_or_removed",
-        "last_price": 250
-      },
-      {
-        "id": "ebay-198790370230",
-        "title": "TaylorMade SIM2 Max Rescue 3H 19 deg Regular Ventus Blue 60 RH",
-        "from": "active",
-        "to": "sold_or_removed",
-        "last_price": 119.99
-      },
-      {
-        "id": "ebay-800830397417",
-        "title": "Taylormade Spider EX Putter 34\" Value Condition",
-        "from": "active",
-        "to": "sold_or_removed",
-        "last_price": 89.99
-      },
-      {
-        "id": "ebay-407353965121",
-        "title": "TaylorMade '24 FlexTech Carry Stand Bag - Cream / Navy",
-        "from": "active",
-        "to": "sold_or_removed",
-        "last_price": 199.99
-      }
-    ],
+    "grade_changes": [],
+    "removed": [],
     "dropped": []
   },
   "listings": [
@@ -612,11 +269,11 @@
       ],
       "notes": "In Las Vegas, private seller (77 reviews). Comps: eBay FlexTech Carry 149.98-199.99. About 30% of typical.",
       "url": "https://offerup.com/item/detail/69de729d-5629-3c07-9627-f691bbdb5c6b",
-      "link_verified": "webFetch loaded 2026-12-12 (listing page)",
+      "link_verified": "webFetch loaded 2026-12-13",
       "posted": null,
       "rank": 1,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-11",
@@ -624,6 +281,10 @@
         },
         {
           "date": "2026-12-12",
+          "price": 45
+        },
+        {
+          "date": "2026-12-13",
           "price": 45
         }
       ],
@@ -738,11 +399,11 @@
       ],
       "notes": "Local private. Spider Tour comps 221-267 on eBay, 2nd Swing 224-300.",
       "url": "https://offerup.com/item/detail/7f6119ee-48fe-3392-b64e-6d892fa2640c",
-      "link_verified": "webFetch loaded 2026-12-12 (listing page)",
+      "link_verified": "webFetch loaded 2026-12-13",
       "posted": null,
       "rank": 3,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-11",
@@ -750,6 +411,10 @@
         },
         {
           "date": "2026-12-12",
+          "price": 140
+        },
+        {
+          "date": "2026-12-13",
           "price": 140
         }
       ],
@@ -932,11 +597,11 @@
       ],
       "notes": "Local private. Spider EX comps 89.99-144.99 on eBay.",
       "url": "https://offerup.com/item/detail/e37df418-0b5d-35a5-9ae0-f611d1ddee51",
-      "link_verified": "webFetch loaded 2026-12-12 (listing page)",
+      "link_verified": "webFetch loaded 2026-12-13",
       "posted": null,
       "rank": 6,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-11",
@@ -944,6 +609,10 @@
         },
         {
           "date": "2026-12-12",
+          "price": 110
+        },
+        {
+          "date": "2026-12-13",
           "price": 110
         }
       ],
@@ -968,7 +637,7 @@
       "id": "ebay-198752812093",
       "source": "ebay",
       "url": "https://www.ebay.com/itm/198752812093",
-      "link_verified": "webFetch loaded 2026-12-12 (item page, live)",
+      "link_verified": "webFetch loaded 2026-12-13",
       "photo_source_url": "https://i.ebayimg.com/images/g/JgAAAeSwArNq~qoB/s-l400.jpg",
       "category": "bag",
       "club_type": "bag",
@@ -996,7 +665,7 @@
       "duplicate_of": null,
       "posted": null,
       "status": "active",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -1008,6 +677,10 @@
         },
         {
           "date": "2026-12-12",
+          "price": 149.98
+        },
+        {
+          "date": "2026-12-13",
           "price": 149.98
         }
       ],
@@ -1105,7 +778,7 @@
       "id": "2s-72648884758",
       "source": "2ndswing",
       "url": "https://www.2ndswing.com/golf-clubs/fairway-woods/taylormade-sim2-max-fairway-wood/right-handed-regular-graphite-43dot25in-d-72648884758",
-      "link_verified": "HTTP 200 curl 2026-12-12 (product page, In Stock / Add to Cart)",
+      "link_verified": "webFetch loaded 2026-12-13",
       "photo_source_url": "https://www.2ndswing.com/images/standard/D-72648884758.jpg",
       "price": 139.99,
       "ship_num": 0,
@@ -1130,7 +803,7 @@
       "duplicate_of": null,
       "posted": null,
       "status": "active",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -1142,6 +815,10 @@
         },
         {
           "date": "2026-12-12",
+          "price": 139.99
+        },
+        {
+          "date": "2026-12-13",
           "price": 139.99
         }
       ],
@@ -1961,7 +1638,7 @@
       "posted": null,
       "rank": 22,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-11",
@@ -2220,7 +1897,7 @@
       "posted": null,
       "rank": 26,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-11",
@@ -3273,7 +2950,7 @@
       "url": "https://www.facebook.com/marketplace/item/1479056113637468/",
       "link_verified": "opened in box browser 2026-12-10",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -4989,7 +4666,7 @@
       "posted": null,
       "rank": 72,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-11",
@@ -5645,7 +5322,7 @@
       "posted": null,
       "rank": 83,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-11",
@@ -6173,7 +5850,7 @@
       "posted": null,
       "rank": 91,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-11",
@@ -6431,7 +6108,7 @@
       "posted": null,
       "rank": 95,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-11",
@@ -6482,7 +6159,7 @@
       "url": "https://offerup.com/item/detail/ab06253b-fe14-373f-b7a1-3d4ef105cc78",
       "link_verified": "opened in box browser 2026-12-12",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-12",

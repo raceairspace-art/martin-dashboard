@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-13T06:05:55-08:00",
+  "generated_at": "2026-12-13T08:36:40-08:00",
   "today": "2026-12-13",
   "max_age_days": 14,
   "total": 9,
-  "channels_posted_today": 1,
+  "channels_posted_today": 4,
   "channel_count": 24,
   "failed_channels": [],
   "unresolved_channels": [],
@@ -59,12 +59,12 @@
       "id": "UCtOV5M-T3GcsJAq8QKaf0lg",
       "name": "Bitcoin Magazine",
       "feed_ok": true,
-      "latest_id": "XPUGbtlr7UU",
-      "latest_title": "Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose",
-      "latest_published": "2026-12-12T15:00:16+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=XPUGbtlr7UU",
-      "new_today": false,
-      "today_count": 0
+      "latest_id": "AgUGQ420aK8",
+      "latest_title": "Cynthia Lummis’ Parting Advice to Bitcoiners: “The Government’s Going to Be Up to No Good”",
+      "latest_published": "2026-12-13T15:00:04+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=AgUGQ420aK8",
+      "new_today": true,
+      "today_count": 1
     },
     {
       "id": "UCru3nlhzHrbgK21x0MdB_eg",
@@ -149,24 +149,23 @@
       "id": "UCFQDtftsHGzSh1-TReNT4lA",
       "name": "IEEE Spectrum",
       "feed_ok": true,
-      "latest_id": "JXa2MfWfcNM",
-      "latest_title": "How Will AI Change Mathematics When OpenAI Can Solve the Navier-Stokes Millennium Prize Problem?",
-      "latest_published": "2026-09-08T17:46:51+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=JXa2MfWfcNM",
+      "latest_id": "VKxhip7PiNA",
+      "latest_title": "Packrat Mondays: How to Hack the Telephone Network, Old-School Style",
+      "latest_published": "2026-12-09T17:12:22+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=VKxhip7PiNA",
       "new_today": false,
-      "today_count": 0,
-      "note": "latest upload is older than 14 days"
+      "today_count": 0
     },
     {
       "id": "UCiDJtJKMICpb9B1qf7qjEOA",
       "name": "Adam Savage's Tested",
       "feed_ok": true,
-      "latest_id": "Y3AtOcacgy8",
-      "latest_title": "Is Adam Savage a Car Guy?",
-      "latest_published": "2026-12-12T15:00:04+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=Y3AtOcacgy8",
-      "new_today": false,
-      "today_count": 0
+      "latest_id": "WHVDXC-jAOs",
+      "latest_title": "Adam Savage on Why Time Can Replace Skill",
+      "latest_published": "2026-12-13T15:00:14+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=WHVDXC-jAOs",
+      "new_today": true,
+      "today_count": 1
     },
     {
       "id": "UCY1kMZp36IQSyNx_9h4mpCg",
@@ -271,22 +270,55 @@
       "id": "UCEIs9nkveW9WmYtsOcJBwTg",
       "name": "Itchy Boots",
       "feed_ok": true,
-      "latest_id": "6ohEkdsfsWk",
-      "latest_title": "Japan in Ruins… The Aftermath of a Massive Earthquake 🇯🇵 |S8, EP180",
-      "latest_published": "2026-12-09T15:00:19+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=6ohEkdsfsWk",
-      "new_today": false,
-      "today_count": 0
+      "latest_id": "2JzxXr_MhIA",
+      "latest_title": "I never thought I would say this about Japan 🇯🇵 |S8, EP181",
+      "latest_published": "2026-12-13T15:00:06+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=2JzxXr_MhIA",
+      "new_today": true,
+      "today_count": 1
     }
   ],
   "videos": [
+    {
+      "id": "WHVDXC-jAOs",
+      "title": "Adam Savage on Why Time Can Replace Skill",
+      "channel": "Adam Savage’s Tested",
+      "channel_id": "UCiDJtJKMICpb9B1qf7qjEOA",
+      "published": "2026-12-13T15:00:14+00:00",
+      "views": 2450,
+      "url": "https://www.youtube.com/watch?v=WHVDXC-jAOs",
+      "thumb": "https://i.ytimg.com/vi/WHVDXC-jAOs/hqdefault.jpg",
+      "new_today": true
+    },
+    {
+      "id": "2JzxXr_MhIA",
+      "title": "I never thought I would say this about Japan 🇯🇵 |S8, EP181",
+      "channel": "Itchy Boots",
+      "channel_id": "UCEIs9nkveW9WmYtsOcJBwTg",
+      "published": "2026-12-13T15:00:06+00:00",
+      "views": 55416,
+      "url": "https://www.youtube.com/watch?v=2JzxXr_MhIA",
+      "thumb": "https://i.ytimg.com/vi/2JzxXr_MhIA/hqdefault.jpg",
+      "new_today": true
+    },
+    {
+      "id": "AgUGQ420aK8",
+      "title": "Cynthia Lummis’ Parting Advice to Bitcoiners: “The Government’s Going to Be Up to No Good”",
+      "channel": "Bitcoin Magazine",
+      "channel_id": "UCtOV5M-T3GcsJAq8QKaf0lg",
+      "published": "2026-12-13T15:00:04+00:00",
+      "views": 836,
+      "url": "https://www.youtube.com/watch?v=AgUGQ420aK8",
+      "thumb": "https://i.ytimg.com/vi/AgUGQ420aK8/hqdefault.jpg",
+      "new_today": true
+    },
     {
       "id": "9tVtD0fUGz8",
       "title": "Tiny drones can finally fly HD ... without compromises! // CADDX NEXUS X5 AIO",
       "channel": "Joshua Bardwell",
       "channel_id": "UCX3eufnI7A2I7IkKHZn8KSQ",
       "published": "2026-12-13T14:00:02+00:00",
-      "views": 99,
+      "views": 4386,
       "url": "https://www.youtube.com/watch?v=9tVtD0fUGz8",
       "thumb": "https://i.ytimg.com/vi/9tVtD0fUGz8/hqdefault.jpg",
       "new_today": true
@@ -297,7 +329,7 @@
       "channel": "Simply Bitcoin",
       "channel_id": "UCB6Q0S1gUHXMe5-Jjx0_laQ",
       "published": "2026-12-13T00:37:34+00:00",
-      "views": 18187,
+      "views": 20626,
       "url": "https://www.youtube.com/watch?v=HHFpn8MFFe8",
       "thumb": "https://i.ytimg.com/vi/HHFpn8MFFe8/hqdefault.jpg",
       "new_today": false
@@ -308,31 +340,9 @@
       "channel": "Mentour Pilot",
       "channel_id": "UCwpHKudUkP5tNgmMdexB3ow",
       "published": "2026-12-12T16:00:06+00:00",
-      "views": 435211,
+      "views": 466180,
       "url": "https://www.youtube.com/watch?v=UcX-0P0-Xy0",
       "thumb": "https://i.ytimg.com/vi/UcX-0P0-Xy0/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "XPUGbtlr7UU",
-      "title": "Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose",
-      "channel": "Bitcoin Magazine",
-      "channel_id": "UCtOV5M-T3GcsJAq8QKaf0lg",
-      "published": "2026-12-12T15:00:16+00:00",
-      "views": 7964,
-      "url": "https://www.youtube.com/watch?v=XPUGbtlr7UU",
-      "thumb": "https://i.ytimg.com/vi/XPUGbtlr7UU/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "Y3AtOcacgy8",
-      "title": "Is Adam Savage a Car Guy?",
-      "channel": "Adam Savage’s Tested",
-      "channel_id": "UCiDJtJKMICpb9B1qf7qjEOA",
-      "published": "2026-12-12T15:00:04+00:00",
-      "views": 143399,
-      "url": "https://www.youtube.com/watch?v=Y3AtOcacgy8",
-      "thumb": "https://i.ytimg.com/vi/Y3AtOcacgy8/hqdefault.jpg",
       "new_today": false
     },
     {
@@ -341,7 +351,7 @@
       "channel": "RevZilla",
       "channel_id": "UCLQZTXj_AnL7fDC8sLrTGMw",
       "published": "2026-12-12T13:30:02+00:00",
-      "views": 10030,
+      "views": 10458,
       "url": "https://www.youtube.com/watch?v=4lHvHw-d1zc",
       "thumb": "https://i.ytimg.com/vi/4lHvHw-d1zc/hqdefault.jpg",
       "new_today": false
@@ -352,7 +362,7 @@
       "channel": "BTC Sessions",
       "channel_id": "UChzLnWVsl3puKQwc5PoO6Zg",
       "published": "2026-12-11T22:56:23+00:00",
-      "views": 19507,
+      "views": 19651,
       "url": "https://www.youtube.com/watch?v=d-1A06gWfgg",
       "thumb": "https://i.ytimg.com/vi/d-1A06gWfgg/hqdefault.jpg",
       "new_today": false
@@ -363,20 +373,9 @@
       "channel": "Unitree Robotics",
       "channel_id": "UCsMbp4V8oxzHCMdOUP-3oWw",
       "published": "2026-12-11T10:36:37+00:00",
-      "views": 168478,
+      "views": 183465,
       "url": "https://www.youtube.com/watch?v=-fgTYV2K5ZQ",
       "thumb": "https://i.ytimg.com/vi/-fgTYV2K5ZQ/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "bAywV8RgKHA",
-      "title": "NTSB Prelim N691DS Scud Running Como MT",
-      "channel": "blancolirio",
-      "channel_id": "UCphqjYZxxzjNbONVmY-0J7Q",
-      "published": "2026-12-10T22:59:49+00:00",
-      "views": 161046,
-      "url": "https://www.youtube.com/watch?v=bAywV8RgKHA",
-      "thumb": "https://i.ytimg.com/vi/bAywV8RgKHA/hqdefault.jpg",
       "new_today": false
     }
   ]
