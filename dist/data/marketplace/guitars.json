@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-12T08:27:38-08:00",
-  "run_date": "2026-12-12",
-  "daily_file": "daily-2026-12-12.json",
+  "updated_at": "2026-12-13T08:35:17-08:00",
+  "run_date": "2026-12-13",
+  "daily_file": "daily-2026-12-13.json",
   "source_file": "/workspace/guitars/dashboard-feed.json",
   "search_base": "Las Vegas, NV 89101",
   "criteria": {
@@ -63,7 +63,7 @@
     "Reverb price guide: endpoint closed to the public (403); used sold-listing prices instead"
   ],
   "run_notes": [
-    "CL rechecked via sapi (3614 items). Only new guitar-like posts: repeated 2008 Fernandes LE Strat spam duplicates (5x, AVOID-pattern), not added. Reverb/GC not rescanned. FB/OfferUp requested from parent."
+    "CL rescanned via sapi (3630 items). Reverb/GC not rescanned. Only new local (<=100mi) listing: Fender Tele FMT HH $800 FAIR. Removed: 2 STRONG (PRS DGT $2200, Jackson JS32 $225). FB/OfferUp requested."
   ],
   "best_per_category": {
     "guitar": "cl-ouLcGENGMEgrjjS7t4wgHM",
@@ -77,15 +77,15 @@
     "cl-awGy7DWpH4rCjT318gSQAt"
   ],
   "maggie_counts": {
-    "new": 0,
+    "new": 1,
     "removed": 4,
-    "price_changes": 2
+    "price_changes": 0
   },
   "counts": {
-    "total_tracked": 134,
-    "shown": 134,
+    "total_tracked": 142,
+    "shown": 142,
     "ranked": 45,
-    "screened": 89,
+    "screened": 97,
     "folded": 0,
     "by_category_ranked": {
       "guitar": 33,
@@ -100,15 +100,16 @@
     "grades_screened": {
       "AVOID": 16,
       "WEAK": 61,
-      "FAIR": 12
+      "FAIR": 18,
+      "STRONG": 2
     },
     "by_source": {
-      "craigslist": 92,
+      "craigslist": 93,
       "reverb": 19,
-      "facebook": 21,
+      "facebook": 28,
       "guitarcenter": 2
     },
-    "with_photo_shown": 121,
+    "with_photo_shown": 129,
     "without_photo_shown": [
       "fb-1481187110748108",
       "cl-2BoR329yhhAgNwReUSUxae",
@@ -128,95 +129,103 @@
     "without_photo_ranked": [
       "fb-1481187110748108"
     ],
-    "with_photo_all": 121
+    "with_photo_all": 129
   },
   "maggie_check": {},
   "diff": {
     "baseline": false,
     "first_run": false,
-    "prev_run": "2026-12-11T08:41:40-08:00",
-    "run": "2026-12-12T08:27:38-08:00",
+    "prev_run": "2026-12-12T08:27:38-08:00",
+    "run": "2026-12-13T08:35:17-08:00",
     "new": [
       {
-        "id": "fb-1504289715180128",
-        "title": "Fender Super-Sonic 112 60W Blonde tube combo (Eminence EM12N + footswitch)",
-        "price": 599,
+        "id": "cl-3xQNMV2wevbRNGee9otYhp",
+        "title": "Fender Flamed Maple Telecaster Amber with Seymour Duncans",
+        "price": 800,
+        "grade": "FAIR",
+        "category": "guitar"
+      },
+      {
+        "id": "fb-1919075425879386",
+        "title": "Gibson Adam Jones Les Paul Standard 79 Antique Silverburst (w/ case)",
+        "price": 1995,
+        "grade": "STRONG",
+        "category": "guitar"
+      },
+      {
+        "id": "fb-1422603836614641",
+        "title": "Fender American Professional II Telecaster Roasted Pine HH (w/ HSC & COA)",
+        "price": 1160,
+        "grade": "STRONG",
+        "category": "guitar"
+      },
+      {
+        "id": "fb-2081731522536107",
+        "title": "Fender Hot Rod Deluxe IV Limited Edition Tweed (WGS speaker, cover, footswitch)",
+        "price": 600,
         "grade": "FAIR",
         "category": "amp"
       },
       {
-        "id": "fb-1186794804041918",
-        "title": "Yamaha Revstar RS420",
-        "price": 400,
-        "grade": "FAIR",
-        "category": "guitar"
-      },
-      {
-        "id": "fb-29459274927063760",
-        "title": "Fender Blues Jr III hot rodded (EVH preamp tubes)",
-        "price": 500,
+        "id": "fb-1723213819468982",
+        "title": "Laney VH100R 100W tube head + KSR 2x12 cab (Celestion G12-65 & Redback)",
+        "price": 1450,
         "grade": "FAIR",
         "category": "amp"
       },
       {
-        "id": "fb-1216892144100031",
-        "title": "Ibanez SA 120",
-        "price": 220,
-        "grade": "WEAK",
+        "id": "fb-1221255243772251",
+        "title": "2012 Epiphone Les Paul Custom Pro Silverburst (w/ matching case)",
+        "price": 550,
+        "grade": "FAIR",
         "category": "guitar"
       },
       {
-        "id": "fb-1472087131675626",
-        "title": "2003 Epiphone Les Paul Special-II (upgraded pickups)",
-        "price": 225,
-        "grade": "WEAK",
+        "id": "fb-2429179667892855",
+        "title": "Peavey Classic 30 tube combo amp",
+        "price": 590,
+        "grade": "FAIR",
+        "category": "amp"
+      },
+      {
+        "id": "fb-29380970588211573",
+        "title": "Epiphone SG Special (black)",
+        "price": 100,
+        "grade": "FAIR",
         "category": "guitar"
       }
     ],
-    "price_changes": [
-      {
-        "id": "cl-jwk8GcjXD978Y7pM8CovLB",
-        "title": "Schecter exotic c-1",
-        "from": 225,
-        "to": 300
-      },
-      {
-        "id": "cl-994gvpvpzH7Mw4GrH1xiUj",
-        "title": "Gibson Les Paul Studio 1996",
-        "from": 700,
-        "to": 675
-      }
-    ],
+    "price_changes": [],
     "status_changes": [],
     "grade_changes": [],
     "removed": [
       {
-        "id": "cl-dKHN4JhouU1BunH4pJj18a",
-        "title": "Edwards 92-SD (Les Paul Clone)",
+        "id": "cl-ouLcGENGMEgrjjS7t4wgHM",
+        "title": "PRS DGT \"David Grissom Tremolo\" Signature -2020-Black Gold Wrap Finish",
         "from": "active",
-        "to": "removed_or_sold (absent from CL search 2026-12-12)",
-        "last_price": 750
+        "to": "removed_or_sold (absent from CL search 2026-12-13)",
+        "last_price": 2200
       },
       {
-        "id": "cl-rFj8Ce4rNUpfMjx9CCmYFN",
-        "title": "2024 Fender 60's Classic Player W/Upgraded Pickups",
+        "id": "cl-2PMe61VDPsEYSpiu2VPtUg",
+        "title": "Jackson JS32 guitar. Like new condition",
         "from": "active",
-        "to": "removed_or_sold (absent from CL search 2026-12-12)",
-        "last_price": 550
+        "to": "removed_or_sold (absent from CL search 2026-12-13)",
+        "last_price": 225
       },
       {
-        "id": "cl-vvQuRDYj4oKEk3Y5bzoGu8",
-        "title": "Gibson Les Paul Studio 2011 USA. Great condition",
+        "id": "cl-8cSxzhwaFjJGgtG39sey2J",
+        "title": "MESA BOOGIE DC-3 Dual Caliber",
         "from": "active",
-        "to": "removed_or_sold (absent from CL search 2026-12-12)",
-        "last_price": 750
+        "to": "removed_or_sold (absent from CL search 2026-12-13)",
+        "last_price": 700
       },
       {
-        "id": "cl-vtAcopgTZfEXpyhdQpJEix",
-        "title": "2011 Gibson Les Paul Studio Worn Brown Maple Top",
+        "id": "cl-5GLeDqHPxqCVDpswE6desU",
+        "title": "PRICE DROP! Peavey semi-hollow electric guitar + Quality Bag",
         "from": "active",
-        "to": "removed_or_sold (absent from CL search 2026-12-12)",
-        "last_price": 675
+        "to": "removed_or_sold (absent from CL search 2026-12-13)",
+        "last_price": 490
       }
     ],
     "dropped": []
@@ -258,7 +267,7 @@
           "price": 2200
         }
       ],
-      "status": "active",
+      "status": "removed_or_sold (absent from CL search 2026-12-13)",
       "link_verified": "HTTP 200 curl 2026-12-10 (page loaded, not deleted)",
       "posted": "2026-10-14T03:58:01-0700",
       "duplicate_of": null,
@@ -303,7 +312,7 @@
         "Reverb shipping $65 US"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -357,7 +366,7 @@
         "confirm AmPro II vs I and serial"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -409,7 +418,7 @@
         "posted today 2026-12-10"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -465,7 +474,7 @@
         "seller type UNKNOWN"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -516,7 +525,7 @@
         "model generation not stated"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -570,7 +579,7 @@
         "year not stated"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -621,7 +630,7 @@
         "no returns per listing; seller on vacation Dec 15-Feb 10 so order before that"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -677,7 +686,7 @@
         "text-only contact - meet in public"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -728,7 +737,7 @@
         "amp: Michael asked mainly for guitars"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -780,7 +789,7 @@
         "\"shows blemishes and signs of wear\", missing toggle cover"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -842,7 +851,7 @@
           "price": 225
         }
       ],
-      "status": "active",
+      "status": "removed_or_sold (absent from CL search 2026-12-13)",
       "link_verified": "HTTP 200 curl 2026-12-10 (page loaded, not deleted)",
       "posted": "2026-11-17T15:01:03-0800",
       "duplicate_of": null,
@@ -887,7 +896,7 @@
         "Hot Rod Deluxe generation not stated"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -939,7 +948,7 @@
         "\"cryptocurrency ok\" tag - pay cash in person only"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -990,7 +999,7 @@
         "dealer: Dave's Guitar Shop (27k feedback)"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -1044,7 +1053,7 @@
         "sale-price verification: Sweetwater current price after discount UNKNOWN"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -1096,7 +1105,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -1148,7 +1157,7 @@
         "50 miles away (Pahrump)"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -1198,7 +1207,7 @@
         "facebook photo not downloadable (403)"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -1248,7 +1257,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -1300,7 +1309,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -1352,7 +1361,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -1406,7 +1415,7 @@
         "50 miles away"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -1457,7 +1466,7 @@
         "80 miles away"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -1506,7 +1515,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -1555,7 +1564,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -1606,7 +1615,7 @@
         "year-specific comps UNKNOWN"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -1655,7 +1664,7 @@
       "category": "guitar+amp bundle",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -1706,7 +1715,7 @@
         "entry-level guitar"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -1756,7 +1765,7 @@
         "model UNKNOWN"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -1806,7 +1815,7 @@
       "category": "amp",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -1858,7 +1867,7 @@
         "78 miles"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -1907,7 +1916,7 @@
       "category": "amp",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -1955,7 +1964,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -2007,7 +2016,7 @@
         "entry-level model"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -2057,7 +2066,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -2108,7 +2117,7 @@
         "thin comps"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -2160,7 +2169,7 @@
         "price \"firm\""
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -2209,7 +2218,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -2258,7 +2267,7 @@
       "category": "amp",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -2308,7 +2317,7 @@
         "dealer"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -2360,7 +2369,7 @@
         "entry-level"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -2409,7 +2418,7 @@
         "89 miles"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -2467,7 +2476,7 @@
           "price": 700
         }
       ],
-      "status": "active",
+      "status": "removed_or_sold (absent from CL search 2026-12-13)",
       "link_verified": "HTTP 200 curl 2026-12-10 (page loaded, not deleted)",
       "posted": "2026-08-22T07:27:56-0700",
       "duplicate_of": null,
@@ -2509,7 +2518,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -2560,7 +2569,7 @@
         "possible scam/bait"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -2611,7 +2620,7 @@
         "possible scam/bait"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -2662,7 +2671,7 @@
         "obfuscated phone number"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -2713,7 +2722,7 @@
         "obfuscated phone number"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -2764,7 +2773,7 @@
         "obfuscated phone number"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -2815,7 +2824,7 @@
         "replica"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -2866,7 +2875,7 @@
         "replica"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -2917,7 +2926,7 @@
         "counterfeit-brand copy"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -2968,7 +2977,7 @@
         "copy"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -3019,7 +3028,7 @@
         "no-name"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -3068,7 +3077,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -3117,7 +3126,7 @@
       "category": "guitar+amp bundle",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -3163,7 +3172,7 @@
       "category": "guitar+amp bundle",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -3212,7 +3221,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -3261,7 +3270,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -3310,7 +3319,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -3359,7 +3368,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -3408,7 +3417,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -3457,7 +3466,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -3506,7 +3515,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -3555,7 +3564,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -3604,7 +3613,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -3653,7 +3662,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -3702,7 +3711,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -3753,7 +3762,7 @@
         "authenticity unverified"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -3802,7 +3811,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -3851,7 +3860,7 @@
       "category": "amp",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -3900,7 +3909,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -3949,7 +3958,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -3998,7 +4007,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -4047,7 +4056,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -4096,7 +4105,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -4145,7 +4154,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -4194,7 +4203,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -4243,7 +4252,7 @@
       "category": "guitar+amp bundle",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -4292,7 +4301,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -4341,7 +4350,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -4390,7 +4399,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -4488,7 +4497,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -4537,7 +4546,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -4586,7 +4595,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -4642,7 +4651,7 @@
           "price": 490
         }
       ],
-      "status": "active",
+      "status": "removed_or_sold (absent from CL search 2026-12-13)",
       "link_verified": "HTTP 200 curl 2026-12-10 (page loaded, not deleted)",
       "posted": "2026-10-25T16:22:33-0700",
       "duplicate_of": null,
@@ -4684,7 +4693,7 @@
       "category": "amp",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -4733,7 +4742,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -4782,7 +4791,7 @@
       "category": "amp",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -4831,7 +4840,7 @@
       "category": "amp",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -4880,7 +4889,7 @@
       "category": "amp",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -4929,7 +4938,7 @@
       "category": "guitar+amp bundle",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -4976,7 +4985,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -5025,7 +5034,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -5074,7 +5083,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -5123,7 +5132,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -5169,7 +5178,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -5222,7 +5231,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -5274,7 +5283,7 @@
         "delivery offered"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -5326,7 +5335,7 @@
         "crypto ok"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -5374,7 +5383,7 @@
         "repeat-posting spam"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -5425,7 +5434,7 @@
         "repeat-posting spam"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -5476,7 +5485,7 @@
         "local pickup only"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -5529,7 +5538,7 @@
         "local pickup only"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -5582,7 +5591,7 @@
         "local pickup only"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -5635,7 +5644,7 @@
         "local pickup only"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -5688,7 +5697,7 @@
         "local pickup only"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -5741,7 +5750,7 @@
         "local pickup only"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -5794,7 +5803,7 @@
         "local pickup only"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -5847,7 +5856,7 @@
         "local pickup only"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -5900,7 +5909,7 @@
         "local pickup only"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -5953,7 +5962,7 @@
         "local pickup only"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -6005,7 +6014,7 @@
         "duplicate of CL"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -6053,7 +6062,7 @@
         "duplicate of CL"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -6101,7 +6110,7 @@
         "duplicate of CL"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -6149,7 +6158,7 @@
         "may not be electric"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -6195,7 +6204,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -6241,7 +6250,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -6287,7 +6296,7 @@
       "category": "guitar",
       "flags": [],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -6333,7 +6342,7 @@
         "item page could not be fetched - link unverified"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "price_history": [
         {
           "date": "2026-12-10",
@@ -6377,7 +6386,7 @@
         "comps UNKNOWN"
       ],
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-11",
@@ -6421,7 +6430,7 @@
         "comps UNKNOWN"
       ],
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-11",
@@ -6465,7 +6474,7 @@
         "comps UNKNOWN"
       ],
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "price_history": [
         {
           "date": "2026-12-11",
@@ -6816,6 +6825,310 @@
       "photo_source_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.84726-6/932396984_2446286539447689_2532223912172957672_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=xmsuqCUX1ZEQ7kNvwH-D52w&_nc_oc=Adp0KdrSPhtbflm31ZC9nvNuLwQE9WtbOwPN_xWevpk8hX8onkcK6saT4RnvQrwpbpHhnWYbi4Yy4ALJ5idFJPkq&_nc_zt=14&_nc_ht=scontent-lax3-1.xx&_nc_gid=zLraLWR89eec3diJ_EuEtQ&_nc_ss=7b3a8&oh=00_AQW864VkgFKh_x-rZlR3mvaikqgN1562pyzBEP8Nj2-2jA&oe=6B2347D8",
       "photos": [
         "data/marketplace/photos/guitars/fb-1472087131675626.jpg"
+      ],
+      "photo_needs_refetch": false,
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "bucket": "screened"
+    },
+    {
+      "id": "cl-3xQNMV2wevbRNGee9otYhp",
+      "source": "craigslist",
+      "cl_pid": 8015102202,
+      "url": "https://www.craigslist.org/view/d/las-vegas-fender-flamed-maple/3xQNMV2wevbRNGee9otYhp",
+      "title": "Fender Flamed Maple Telecaster Amber with Seymour Duncans",
+      "brand": "Fender",
+      "model": "Special Edition Custom Telecaster FMT HH (per seller link)",
+      "year": "UNKNOWN",
+      "country_of_origin": "UNKNOWN",
+      "condition": "seller: setup impeccably, very light",
+      "hand": "UNKNOWN (assumed right-handed)",
+      "pickups": "Seymour Duncan humbuckers (SH6 bridge), coil tap",
+      "case_or_gigbag": "UNKNOWN",
+      "amp_included": "no",
+      "price": 800,
+      "shipping": "local pickup",
+      "location": "lasvegas",
+      "distance_mi": 8,
+      "seller_type": "UNKNOWN (CL, not confirmed owner)",
+      "comps_basis": "UNKNOWN - comps not pulled this run",
+      "grade": "FAIR",
+      "rationale": "Local, plausible but unverified value; comps not checked.",
+      "category": "guitar",
+      "flags": [],
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "price_history": [
+        {
+          "date": "2026-12-13",
+          "price": 800
+        }
+      ],
+      "status": "active",
+      "link_verified": true,
+      "photo_source_url": "https://images.craigslist.org/00k0k_23SxYlt1jwj_0CI0lN_600x450.jpg",
+      "photo_status": "downloaded",
+      "photos": [
+        "data/marketplace/photos/guitars/cl-3xQNMV2wevbRNGee9otYhp.jpg"
+      ],
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "bucket": "screened"
+    },
+    {
+      "id": "fb-1919075425879386",
+      "source": "facebook",
+      "category": "guitar",
+      "title": "Gibson Adam Jones Les Paul Standard 79 Antique Silverburst (w/ case)",
+      "price": 1995,
+      "shipping": 0,
+      "location": "North Las Vegas, NV",
+      "distance_mi": null,
+      "seller_type": "private",
+      "hand": "right",
+      "condition": "Used - Good",
+      "grade": "STRONG",
+      "status": "active",
+      "duplicate_of": null,
+      "flags": [],
+      "notes": "Private seller Christopher Bilbo (joined FB 2008). Small chip on headstock corner, normal play wear, pictured in black hardshell case. Reverb sold comps $2,184-$2,999 (median ~$2,590 before tax/shipping).",
+      "url": "https://www.facebook.com/marketplace/item/1919075425879386/",
+      "link_verified": "opened in box browser 2026-12-13",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "price_history": [
+        {
+          "date": "2026-12-13",
+          "price": 1995
+        }
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t45.5328-4/958122497_1710061707499155_5545097470108083121_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_ohc=9NhrulR-ZwYQ7kNvwFeQ9dT&_nc_oc=AdqY6hOT_RgEQwJRV0AfX5ppzf4n6saof70774tzud6Nc1-XEJIpuxcG1veutzqri6HIJuW8g4RLISMm7qAE5f71&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=GM_kbbeZoDe-XWeSz4QRSA&_nc_ss=7b3a8&oh=00_AQWBzp_fm5WdugJ8sPK8fvQkbB6K9oZdz3D1T4hy5rxWqA&oe=6B24A750",
+      "photos": [
+        "data/marketplace/photos/guitars/fb-1919075425879386.jpg"
+      ],
+      "photo_needs_refetch": false,
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "bucket": "screened"
+    },
+    {
+      "id": "fb-1422603836614641",
+      "source": "facebook",
+      "category": "guitar",
+      "title": "Fender American Professional II Telecaster Roasted Pine HH (w/ HSC & COA)",
+      "price": 1160,
+      "shipping": 0,
+      "location": "Las Vegas, NV",
+      "distance_mi": null,
+      "seller_type": "private",
+      "hand": "right",
+      "condition": "Used - Like New",
+      "grade": "STRONG",
+      "status": "active",
+      "duplicate_of": null,
+      "flags": [],
+      "notes": "Roasted pine body, roasted maple neck, dual Seymour Duncan humbuckers, black hardware, Fender molded hardshell case, COA, and case candy. Reverb sold comps $1,299-$1,750+ before tax/shipping.",
+      "url": "https://www.facebook.com/marketplace/item/1422603836614641/",
+      "link_verified": "opened in box browser 2026-12-13",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "price_history": [
+        {
+          "date": "2026-12-13",
+          "price": 1160
+        }
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t45.5328-4/945073176_1672481627684769_164883660526497709_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_ohc=X2dVwFMBE-AQ7kNvwErTWLN&_nc_oc=Adoc93B2PSDYJw38DdNSx8Bc43itQATi7CUf4_9F1dFSoIx_AVuMRVIQJsw5xkaQ3W_ZKdEtIxEIb_aDxJLgF3iE&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=Cqxy4AMEdIUZQ6f2pB6tig&_nc_ss=7b3a8&oh=00_AQUMEriwPQLtv-VaTiH0RsMid-hd5wj_XQmORxhAaVn4yA&oe=6B2481A0",
+      "photos": [
+        "data/marketplace/photos/guitars/fb-1422603836614641.jpg"
+      ],
+      "photo_needs_refetch": false,
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "bucket": "screened"
+    },
+    {
+      "id": "fb-2081731522536107",
+      "source": "facebook",
+      "category": "amp",
+      "title": "Fender Hot Rod Deluxe IV Limited Edition Tweed (WGS speaker, cover, footswitch)",
+      "price": 600,
+      "shipping": 0,
+      "location": "Las Vegas, NV",
+      "distance_mi": null,
+      "seller_type": "private",
+      "hand": "UNKNOWN",
+      "condition": "Used - Like New",
+      "grade": "FAIR",
+      "status": "active",
+      "duplicate_of": null,
+      "flags": [],
+      "notes": "Includes cover, 2-button footswitch, Warehouse Guitar Speakers speaker. Reverb sold comps $601-$700.",
+      "url": "https://www.facebook.com/marketplace/item/2081731522536107/",
+      "link_verified": "opened in box browser 2026-12-13",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "price_history": [
+        {
+          "date": "2026-12-13",
+          "price": 600
+        }
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t45.5328-4/956490222_1883921155973094_2681706189717927071_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_ohc=Y44Vu1dEbuEQ7kNvwHI6a9d&_nc_oc=AdrrM0mOTIdlaCYU7YW4TVJiG-dhHWLy1cJvyZs6XlrhlG7gRrRbhphWRzTL0T4QWOYBHFpsmNr29RrQzLUwDQyQ&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=_FLvnNtF8zxpYOb0y26P6Q&_nc_ss=7b3a8&oh=00_AQXgV8b4Nin_OTLwj6wBU9gny5ew6fQHcGXjnjCGnlLh7A&oe=6B2488D9",
+      "photos": [
+        "data/marketplace/photos/guitars/fb-2081731522536107.jpg"
+      ],
+      "photo_needs_refetch": false,
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "bucket": "screened"
+    },
+    {
+      "id": "fb-1723213819468982",
+      "source": "facebook",
+      "category": "amp",
+      "title": "Laney VH100R 100W tube head + KSR 2x12 cab (Celestion G12-65 & Redback)",
+      "price": 1450,
+      "shipping": 0,
+      "location": "Henderson, NV",
+      "distance_mi": null,
+      "seller_type": "private",
+      "hand": "UNKNOWN",
+      "condition": "Used - Like New",
+      "grade": "FAIR",
+      "status": "active",
+      "duplicate_of": null,
+      "flags": [],
+      "notes": "Includes footswitch; immaculate per seller.",
+      "url": "https://www.facebook.com/marketplace/item/1723213819468982/",
+      "link_verified": "opened in box browser 2026-12-13",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "price_history": [
+        {
+          "date": "2026-12-13",
+          "price": 1450
+        }
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/934378634_1158182283729010_6449303865959349922_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=gLrkhSBbh_oQ7kNvwFQKrNg&_nc_oc=AdpyqOTAq3g6r4sEeOCjv4Il3K2aPM5thgWNz4OyGeOavPe7WtYVL3cfMk9z5Ai1FmkRIsnZLUUywf2-Xa655X05&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=OHC9v-HdRJfLu211A9Wpxw&_nc_ss=7b3a8&oh=00_AQXMTowlKfgxFbVVMtUKP4js8E9ge4OrNm5GZUikokbqDg&oe=6B2488D2",
+      "photos": [
+        "data/marketplace/photos/guitars/fb-1723213819468982.jpg"
+      ],
+      "photo_needs_refetch": false,
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "bucket": "screened"
+    },
+    {
+      "id": "fb-1221255243772251",
+      "source": "facebook",
+      "category": "guitar",
+      "title": "2012 Epiphone Les Paul Custom Pro Silverburst (w/ matching case)",
+      "price": 550,
+      "shipping": 0,
+      "location": "Henderson, NV",
+      "distance_mi": null,
+      "seller_type": "private",
+      "hand": "right",
+      "condition": "Used - Like New",
+      "grade": "FAIR",
+      "status": "active",
+      "duplicate_of": null,
+      "flags": [],
+      "notes": "Coil-split, matching Epiphone hardshell case, set up. Seller Randy Saen (38 ratings). Reverb sold comps $450-$575.",
+      "url": "https://www.facebook.com/marketplace/item/1221255243772251/",
+      "link_verified": "opened in box browser 2026-12-13",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "price_history": [
+        {
+          "date": "2026-12-13",
+          "price": 550
+        }
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t45.5328-4/955082423_3014766455558920_1740972493059506395_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_ohc=K91ElBGrwaUQ7kNvwG7Frv1&_nc_oc=Adqw6PxhSi34gn3EGG4IuqAa-7F7UMHxJApACAo-sLHQKA1TxE3Owv03DcSa3zccsh0piCAHMjwrbsCeqIi0xSm8&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=WozZ1oFQntbKRDaoZzhExg&_nc_ss=7b3a8&oh=00_AQWLTsS49vLfh7IJYCBwqnCd9REnlhDtJ9MvWUt-W1AZmw&oe=6B2495A4",
+      "photos": [
+        "data/marketplace/photos/guitars/fb-1221255243772251.jpg"
+      ],
+      "photo_needs_refetch": false,
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "bucket": "screened"
+    },
+    {
+      "id": "fb-2429179667892855",
+      "source": "facebook",
+      "category": "amp",
+      "title": "Peavey Classic 30 tube combo amp",
+      "price": 590,
+      "shipping": 0,
+      "location": "North Las Vegas, NV",
+      "distance_mi": null,
+      "seller_type": "private",
+      "hand": "UNKNOWN",
+      "condition": "Used - Like New",
+      "grade": "FAIR",
+      "status": "active",
+      "duplicate_of": null,
+      "flags": [],
+      "notes": "Bought as Peavey factory refurb for $685+tax; seller Bob Grant.",
+      "url": "https://www.facebook.com/marketplace/item/2429179667892855/",
+      "link_verified": "opened in box browser 2026-12-13",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "price_history": [
+        {
+          "date": "2026-12-13",
+          "price": 590
+        }
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/932542334_29332223669774175_3850809753999608423_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=LXLPn3GgQ-gQ7kNvwFbUGZS&_nc_oc=AdoQzNeV59dKpdafY2IEU6cIEfQ3NG09vsPpbIiGzPECBhNM_oSnnLNrEH6e6ztCFHDln4XTx7cFCoow-4PCbXpI&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=eDHGKLBQcz6XKDotwe3p-Q&_nc_ss=7b3a8&oh=00_AQX6-EVp6GvMvbRXcRyd7qYYN713NjPjErock0QQADUVyw&oe=6B24897A",
+      "photos": [
+        "data/marketplace/photos/guitars/fb-2429179667892855.jpg"
+      ],
+      "photo_needs_refetch": false,
+      "rank": null,
+      "ranked": false,
+      "top_rank": null,
+      "bucket": "screened"
+    },
+    {
+      "id": "fb-29380970588211573",
+      "source": "facebook",
+      "category": "guitar",
+      "title": "Epiphone SG Special (black)",
+      "price": 100,
+      "shipping": 0,
+      "location": "Las Vegas, NV",
+      "distance_mi": null,
+      "seller_type": "private",
+      "hand": "right",
+      "condition": "Used - Good",
+      "grade": "FAIR",
+      "status": "active",
+      "duplicate_of": null,
+      "flags": [],
+      "notes": "Dropped from $125; entry-level bolt-on SG Special. Seller Steve Steadham (26 ratings).",
+      "url": "https://www.facebook.com/marketplace/item/29380970588211573/",
+      "link_verified": "opened in box browser 2026-12-13",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "price_history": [
+        {
+          "date": "2026-12-13",
+          "price": 100
+        }
+      ],
+      "photo_source_url": "https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/939699638_1509402127800270_4488489964358421317_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=PHZwRwZrjesQ7kNvwGjtBJV&_nc_oc=AdrixioCUM9X1Zu34OaRlAlXQEQfwgY5RCCJ_Z-3vTEkzY1rORVpPHLKZ2YCLKzznQeWlaeXcoGwEwU6ZnFz5lyx&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=EBy7qhpj02asLXZLgGmgRQ&_nc_ss=7b3a8&oh=00_AQWxUp6BSIldFgDtK69tuHjSKKTxII0BGjyL4P7czORRqg&oe=6B248C14",
+      "photos": [
+        "data/marketplace/photos/guitars/fb-29380970588211573.jpg"
       ],
       "photo_needs_refetch": false,
       "rank": null,
