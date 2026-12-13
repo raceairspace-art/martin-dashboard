@@ -76,7 +76,7 @@
   }
   const FILES = {
     golf: "data/marketplace/golf-companions.json",
-    guitars: "data/marketplace/guitars.json",
+    // guitars: "data/marketplace/guitars.json",  // Electric Guitars removed 2026-12-13 (Michael)
     vehicles: "data/marketplace/vehicle-flips.json",
     weather: "data/weather/forecast.json",
     calendar: "data/calendar/events.json",
@@ -617,7 +617,7 @@
   /* ---------- rotation ---------- */
   let slides = [], idx = -1, trans = 0, timer = null, cur = null;
   function buildSlides() {
-    slides = mixPhotos([overviewSlide()].concat(weatherSlide(), golfSlides(), guitarSlides(), calendarSlides(), vehicleSlides(), bitcoinSlide(), youtubeSlide(), newsSlide(), dealsSlide()));
+    slides = mixPhotos([overviewSlide()].concat(weatherSlide(), golfSlides(), /* guitarSlides() removed 2026-12-13 */ calendarSlides(), vehicleSlides(), bitcoinSlide(), youtubeSlide(), newsSlide(), dealsSlide()));
     if (HOLD) { const f = slides.filter((s) => s.key === HOLD); if (f.length) slides = f; }
     $("k-dots").innerHTML = slides.map(() => "<span></span>").join("");
     const stamps = [data.golf && data.golf.updated_at, data.vehicles && data.vehicles.updated_at, data.weather && data.weather.updated_at, data.calendar && data.calendar.generated_at].filter(Boolean).map((s) => new Date(s)).filter((d) => !isNaN(d));

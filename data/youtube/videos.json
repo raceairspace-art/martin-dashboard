@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T09:15:33-08:00",
+  "generated_at": "2026-12-13T14:14:16-08:00",
   "today": "2026-12-13",
   "max_age_days": 14,
   "total": 9,
@@ -12,12 +12,12 @@
       "id": "UCX3eufnI7A2I7IkKHZn8KSQ",
       "name": "Joshua Bardwell",
       "feed_ok": true,
-      "latest_id": "9tVtD0fUGz8",
-      "latest_title": "Tiny drones can finally fly HD ... without compromises! // CADDX NEXUS X5 AIO",
-      "latest_published": "2026-12-13T14:00:02+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=9tVtD0fUGz8",
+      "latest_id": "R77GiJllDeo",
+      "latest_title": "Q&A Livestream - December 13, 2026",
+      "latest_published": "2026-12-13T20:11:56+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=R77GiJllDeo",
       "new_today": true,
-      "today_count": 1
+      "today_count": 2
     },
     {
       "id": "UCKbNxgvT3mUtWWw6Sn4pHBQ",
@@ -47,10 +47,10 @@
       "id": "UCemG3VoNCmjP8ucHR2YY7hw",
       "name": "Rotor Riot",
       "feed_ok": true,
-      "latest_id": "Wbm-4sRK6aY",
-      "latest_title": "INSANE BLACK FRIDAY SALE!!!!",
-      "latest_published": "2026-11-27T04:00:10+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=Wbm-4sRK6aY",
+      "latest_id": "liSrLqV_Qr0",
+      "latest_title": "Black Friday Door-busters",
+      "latest_published": "2026-11-26T04:00:15+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=liSrLqV_Qr0",
       "new_today": false,
       "today_count": 0,
       "note": "latest upload is older than 14 days"
@@ -60,7 +60,7 @@
       "name": "Bitcoin Magazine",
       "feed_ok": true,
       "latest_id": "AgUGQ420aK8",
-      "latest_title": "Cynthia Lummis’ Parting Advice to Bitcoiners: “The Government’s Going to Be Up to No Good”",
+      "latest_title": "Cynthia Lummis’ Parting Warning to Bitcoiners: “The Government’s Going to Be Up to No Good”",
       "latest_published": "2026-12-13T15:00:04+00:00",
       "latest_url": "https://www.youtube.com/watch?v=AgUGQ420aK8",
       "new_today": true,
@@ -149,20 +149,19 @@
       "id": "UCFQDtftsHGzSh1-TReNT4lA",
       "name": "IEEE Spectrum",
       "feed_ok": true,
-      "latest_id": "-QDeUKwY6Lk",
-      "latest_title": "Packrat Mondays: Embers of an A-Bomb",
-      "latest_published": "2026-09-14T22:19:23+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=-QDeUKwY6Lk",
+      "latest_id": "VKxhip7PiNA",
+      "latest_title": "Packrat Mondays: How to Hack the Telephone Network, Old-School Style",
+      "latest_published": "2026-12-09T17:12:22+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=VKxhip7PiNA",
       "new_today": false,
-      "today_count": 0,
-      "note": "latest upload is older than 14 days"
+      "today_count": 0
     },
     {
       "id": "UCiDJtJKMICpb9B1qf7qjEOA",
       "name": "Adam Savage's Tested",
       "feed_ok": true,
       "latest_id": "WHVDXC-jAOs",
-      "latest_title": "Adam Savage on Why Time Can Replace Skill",
+      "latest_title": "Is Being Handy Innate or Learned? Adam Savage Weighs In",
       "latest_published": "2026-12-13T15:00:14+00:00",
       "latest_url": "https://www.youtube.com/watch?v=WHVDXC-jAOs",
       "new_today": true,
@@ -281,12 +280,23 @@
   ],
   "videos": [
     {
+      "id": "R77GiJllDeo",
+      "title": "Q&A Livestream - December 13, 2026",
+      "channel": "Joshua Bardwell",
+      "channel_id": "UCX3eufnI7A2I7IkKHZn8KSQ",
+      "published": "2026-12-13T20:11:56+00:00",
+      "views": 6957,
+      "url": "https://www.youtube.com/watch?v=R77GiJllDeo",
+      "thumb": "https://i.ytimg.com/vi/R77GiJllDeo/hqdefault.jpg",
+      "new_today": true
+    },
+    {
       "id": "WHVDXC-jAOs",
-      "title": "Adam Savage on Why Time Can Replace Skill",
+      "title": "Is Being Handy Innate or Learned? Adam Savage Weighs In",
       "channel": "Adam Savage’s Tested",
       "channel_id": "UCiDJtJKMICpb9B1qf7qjEOA",
       "published": "2026-12-13T15:00:14+00:00",
-      "views": 6111,
+      "views": 45790,
       "url": "https://www.youtube.com/watch?v=WHVDXC-jAOs",
       "thumb": "https://i.ytimg.com/vi/WHVDXC-jAOs/hqdefault.jpg",
       "new_today": true
@@ -297,31 +307,20 @@
       "channel": "Itchy Boots",
       "channel_id": "UCEIs9nkveW9WmYtsOcJBwTg",
       "published": "2026-12-13T15:00:06+00:00",
-      "views": 85827,
+      "views": 537183,
       "url": "https://www.youtube.com/watch?v=2JzxXr_MhIA",
       "thumb": "https://i.ytimg.com/vi/2JzxXr_MhIA/hqdefault.jpg",
       "new_today": true
     },
     {
       "id": "AgUGQ420aK8",
-      "title": "Cynthia Lummis’ Parting Advice to Bitcoiners: “The Government’s Going to Be Up to No Good”",
+      "title": "Cynthia Lummis’ Parting Warning to Bitcoiners: “The Government’s Going to Be Up to No Good”",
       "channel": "Bitcoin Magazine",
       "channel_id": "UCtOV5M-T3GcsJAq8QKaf0lg",
       "published": "2026-12-13T15:00:04+00:00",
-      "views": 1173,
+      "views": 8000,
       "url": "https://www.youtube.com/watch?v=AgUGQ420aK8",
       "thumb": "https://i.ytimg.com/vi/AgUGQ420aK8/hqdefault.jpg",
-      "new_today": true
-    },
-    {
-      "id": "9tVtD0fUGz8",
-      "title": "Tiny drones can finally fly HD ... without compromises! // CADDX NEXUS X5 AIO",
-      "channel": "Joshua Bardwell",
-      "channel_id": "UCX3eufnI7A2I7IkKHZn8KSQ",
-      "published": "2026-12-13T14:00:02+00:00",
-      "views": 8360,
-      "url": "https://www.youtube.com/watch?v=9tVtD0fUGz8",
-      "thumb": "https://i.ytimg.com/vi/9tVtD0fUGz8/hqdefault.jpg",
       "new_today": true
     },
     {
@@ -330,7 +329,7 @@
       "channel": "Simply Bitcoin",
       "channel_id": "UCB6Q0S1gUHXMe5-Jjx0_laQ",
       "published": "2026-12-13T00:37:34+00:00",
-      "views": 21274,
+      "views": 24477,
       "url": "https://www.youtube.com/watch?v=HHFpn8MFFe8",
       "thumb": "https://i.ytimg.com/vi/HHFpn8MFFe8/hqdefault.jpg",
       "new_today": false
@@ -341,7 +340,7 @@
       "channel": "Mentour Pilot",
       "channel_id": "UCwpHKudUkP5tNgmMdexB3ow",
       "published": "2026-12-12T16:00:06+00:00",
-      "views": 472048,
+      "views": 533813,
       "url": "https://www.youtube.com/watch?v=UcX-0P0-Xy0",
       "thumb": "https://i.ytimg.com/vi/UcX-0P0-Xy0/hqdefault.jpg",
       "new_today": false
@@ -352,7 +351,7 @@
       "channel": "RevZilla",
       "channel_id": "UCLQZTXj_AnL7fDC8sLrTGMw",
       "published": "2026-12-12T13:30:02+00:00",
-      "views": 10574,
+      "views": 11301,
       "url": "https://www.youtube.com/watch?v=4lHvHw-d1zc",
       "thumb": "https://i.ytimg.com/vi/4lHvHw-d1zc/hqdefault.jpg",
       "new_today": false
@@ -363,7 +362,7 @@
       "channel": "BTC Sessions",
       "channel_id": "UChzLnWVsl3puKQwc5PoO6Zg",
       "published": "2026-12-11T22:56:23+00:00",
-      "views": 19687,
+      "views": 20003,
       "url": "https://www.youtube.com/watch?v=d-1A06gWfgg",
       "thumb": "https://i.ytimg.com/vi/d-1A06gWfgg/hqdefault.jpg",
       "new_today": false
@@ -374,7 +373,7 @@
       "channel": "Unitree Robotics",
       "channel_id": "UCsMbp4V8oxzHCMdOUP-3oWw",
       "published": "2026-12-11T10:36:37+00:00",
-      "views": 190243,
+      "views": 257210,
       "url": "https://www.youtube.com/watch?v=-fgTYV2K5ZQ",
       "thumb": "https://i.ytimg.com/vi/-fgTYV2K5ZQ/hqdefault.jpg",
       "new_today": false

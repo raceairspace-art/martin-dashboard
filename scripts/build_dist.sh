@@ -167,9 +167,19 @@ fi
 # Electric guitars (MarketPlaceMaggie, since 2026-12-10): /workspace/guitars/ dashboard-feed.json + newest
 # daily-YYYY-MM-DD[-suffix].json (read-only) -> data/marketplace/guitars.json + hosted key photos.
 # Independent of the car pause. Non-fatal: on failure the last committed file is published.
-python3 "$ROOT/scripts/ingest_guitars.py" || echo "WARNING: guitars ingest failed; using last data"
-if [[ -f "$ROOT/data/marketplace/guitars.json" ]]; then
-  cp "$ROOT/data/marketplace/guitars.json" "$DIST/data/marketplace/guitars.json"
+# Paused 2026-12-13: Michael took electric guitars off the deal search and approved removing the section.
+# The ingest is no longer run and no guitar data is published. scripts/ingest_guitars.py stays in the repo.
+# Re-enable with GUITARS_INGEST=1 (then restore data/marketplace/guitars*.json, the guitar photos, and the UI hooks;
+# see the 2026-12-13 "Remove Electric Guitars" commit).
+if [[ "${GUITARS_INGEST:-0}" == "1" ]]; then
+  python3 "$ROOT/scripts/ingest_guitars.py" || echo "WARNING: guitars ingest failed; using last data"
+  if [[ -f "$ROOT/data/marketplace/guitars.json" ]]; then
+    cp "$ROOT/data/marketplace/guitars.json" "$DIST/data/marketplace/guitars.json"
+  fi
+else
+  echo "==> Guitars ingest paused (set GUITARS_INGEST=1 to re-enable); no guitar data published"
+  # Never serve leftover guitar data, photos, or renderer while paused.
+  rm -rf "$DIST/data/marketplace/guitars.json" "$DIST/data/marketplace/guitars-runs.json"          "$DIST/data/marketplace/photos/guitars" "$DIST/modules/marketplace/guitars.js"
 fi
 
 # Vehicle acquisition / flip hunt (MarketPlaceMaggie, since 2026-12-08): /workspace/vehicle-acquisition/

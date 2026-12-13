@@ -918,7 +918,8 @@
           global.MarketplaceHome && MarketplaceHome.pausedHtml
             ? MarketplaceHome.pausedHtml(data, !!golf)
             : `<p class="empty-state">Marketplace paused — no active searches</p>`;
-        const guitars = global.MarketplaceGuitars && data && data.guitars ? MarketplaceGuitars.renderSection(data) : "";
+        // Electric Guitars removed 2026-12-13 (Michael). Restore: const guitars = global.MarketplaceGuitars && data && data.guitars ? MarketplaceGuitars.renderSection(data) : "";
+        const guitars = "";
         root.innerHTML = golf
           ? (gear ? MarketplaceGolfGear.renderSection(data) : MarketplaceGolf.renderSection(data)) + guitars +
             `<section class="golf-cars-paused"><h3>Cars (EV/SUV search)</h3>${paused}</section>`
@@ -942,7 +943,7 @@
     paint(data);
     const body = document.getElementById("marketplace-module-body");
     if (body && global.MarketplaceGolfGear && data && data.golfCompanions) {
-      body.insertAdjacentHTML("afterbegin", MarketplaceGolfGear.renderSection(data) + (global.MarketplaceGuitars && data.guitars ? MarketplaceGuitars.renderSection(data) : ""));
+      body.insertAdjacentHTML("afterbegin", MarketplaceGolfGear.renderSection(data) /* + guitar section removed 2026-12-13 */);
     } else if (body && global.MarketplaceGolf && data && data.golfIrons) {
       body.insertAdjacentHTML("afterbegin", MarketplaceGolf.renderSection(data));
     }

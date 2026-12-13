@@ -272,7 +272,8 @@
       const gear = global.MarketplaceGolfGear && data && data.golfCompanions ? MarketplaceGolfGear.homeHtml(data) : "";
       const golf = gear || (global.MarketplaceGolf && data && data.golfIrons ? MarketplaceGolf.homeHtml(data) : "");
       if (h) h.textContent = gear ? "Marketplace — Golf Gear" : golf ? "Marketplace — Golf Irons" : "Marketplace";
-      const guitars = global.MarketplaceGuitars && data && data.guitars ? MarketplaceGuitars.homeHtml(data) : "";
+      // Electric Guitars removed 2026-12-13 (Michael). Restore: const guitars = global.MarketplaceGuitars && data && data.guitars ? MarketplaceGuitars.homeHtml(data) : "";
+      const guitars = "";
       el.innerHTML = golf ? golf + guitars : pausedHtml(data, true);
       return { banner: null };
     }
