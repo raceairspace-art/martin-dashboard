@@ -134,7 +134,10 @@
           ${cs.length ? `<div class="golf-grid">${cs.map((c) => card(c)).join("")}</div>` : `<p class="muted">No ${esc(catLabel(cat))} listing ranked this run.</p>`}
         </details>`;
     }).join("");
-    const rest = v.listings.filter((c) => !c.ranked);
+    // removed_or_sold listings are not shown (2026-12-14: Maggie marked removed FB/CL listings must not show).
+    const isRemoved = (c) => c.status === "removed_or_sold";
+    const rest = v.listings.filter((c) => !c.ranked && !isRemoved(c));
+    const removedCount = v.listings.filter(isRemoved).length;
     const groups = ["watch", "screened", "card_only"].map((st) => [st, rest.filter((c) => c.status === st)])
       .concat([["other", rest.filter((c) => !["watch", "screened", "card_only"].includes(c.status))]])
       .filter(([, xs]) => xs.length);
@@ -151,7 +154,7 @@
             <h3>Vehicle Flips <span class="muted golf-sub">· buy-to-resell hunt · within ${esc(cr.radius_miles || "—")} mi of Las Vegas · ${esc(cr.resale_window_days || "—")}-day resale window · target ROI ${esc(cr.target_roi_pct || "—")}%</span></h3>
             <div class="strip-meta">
               <span>Latest run <strong>${esc(MartinData.formatTs(String(v.updated_at || "").replace(/([+-]\d{2})(\d{2})$/, "$1:$2")))}</strong></span>
-              <span><strong>${k.shown || 0}</strong> listings · ${k.ranked || 0} ranked · <strong>${k.meets_25pct || 0}</strong> meet${k.meets_25pct === 1 ? "s" : ""} the ${esc(cr.target_roi_pct || 25)}% ROI target${k.folded_duplicates ? ` · ${k.folded_duplicates} duplicates merged` : ""}</span>
+              <span><strong>${Math.max(0, (k.shown || 0) - removedCount)}</strong> listings · ${k.ranked || 0} ranked · <strong>${k.meets_25pct || 0}</strong> meet${k.meets_25pct === 1 ? "s" : ""} the ${esc(cr.target_roi_pct || 25)}% ROI target${k.folded_duplicates ? ` · ${k.folded_duplicates} duplicates merged` : ""}</span>
             </div>
             <div class="chip-row">${cats.map((c) => `<span class="badge golf-cat">${esc(catLabel(c))} ${((v.ranked_by_category || {})[c] || []).length}</span>`).join(" ")}</div>
           </div>
