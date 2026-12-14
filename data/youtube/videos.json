@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-13T14:14:16-08:00",
-  "today": "2026-12-13",
+  "generated_at": "2026-12-14T06:12:11-08:00",
+  "today": "2026-12-14",
   "max_age_days": 14,
   "total": 9,
-  "channels_posted_today": 4,
+  "channels_posted_today": 0,
   "channel_count": 24,
   "failed_channels": [],
   "unresolved_channels": [],
@@ -16,8 +16,8 @@
       "latest_title": "Q&A Livestream - December 13, 2026",
       "latest_published": "2026-12-13T20:11:56+00:00",
       "latest_url": "https://www.youtube.com/watch?v=R77GiJllDeo",
-      "new_today": true,
-      "today_count": 2
+      "new_today": false,
+      "today_count": 0
     },
     {
       "id": "UCKbNxgvT3mUtWWw6Sn4pHBQ",
@@ -47,10 +47,10 @@
       "id": "UCemG3VoNCmjP8ucHR2YY7hw",
       "name": "Rotor Riot",
       "feed_ok": true,
-      "latest_id": "liSrLqV_Qr0",
-      "latest_title": "Black Friday Door-busters",
-      "latest_published": "2026-11-26T04:00:15+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=liSrLqV_Qr0",
+      "latest_id": "Wbm-4sRK6aY",
+      "latest_title": "INSANE BLACK FRIDAY SALE!!!!",
+      "latest_published": "2026-11-27T04:00:10+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=Wbm-4sRK6aY",
       "new_today": false,
       "today_count": 0,
       "note": "latest upload is older than 14 days"
@@ -63,8 +63,8 @@
       "latest_title": "Cynthia Lummis’ Parting Warning to Bitcoiners: “The Government’s Going to Be Up to No Good”",
       "latest_published": "2026-12-13T15:00:04+00:00",
       "latest_url": "https://www.youtube.com/watch?v=AgUGQ420aK8",
-      "new_today": true,
-      "today_count": 1
+      "new_today": false,
+      "today_count": 0
     },
     {
       "id": "UCru3nlhzHrbgK21x0MdB_eg",
@@ -104,10 +104,10 @@
       "id": "UCB6Q0S1gUHXMe5-Jjx0_laQ",
       "name": "Simply Bitcoin",
       "feed_ok": true,
-      "latest_id": "HHFpn8MFFe8",
-      "latest_title": "Bitcoin at $48K! What If Everyone Is Wrong?",
-      "latest_published": "2026-12-13T00:37:34+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=HHFpn8MFFe8",
+      "latest_id": "gdhOVnvsj-4",
+      "latest_title": "The Godfather of AI Just Said Banks Are NOT Safe! Don’t Sell Your Bitcoin!",
+      "latest_published": "2026-12-13T23:00:21+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=gdhOVnvsj-4",
       "new_today": false,
       "today_count": 0
     },
@@ -164,8 +164,8 @@
       "latest_title": "Is Being Handy Innate or Learned? Adam Savage Weighs In",
       "latest_published": "2026-12-13T15:00:14+00:00",
       "latest_url": "https://www.youtube.com/watch?v=WHVDXC-jAOs",
-      "new_today": true,
-      "today_count": 1
+      "new_today": false,
+      "today_count": 0
     },
     {
       "id": "UCY1kMZp36IQSyNx_9h4mpCg",
@@ -274,21 +274,32 @@
       "latest_title": "I never thought I would say this about Japan 🇯🇵 |S8, EP181",
       "latest_published": "2026-12-13T15:00:06+00:00",
       "latest_url": "https://www.youtube.com/watch?v=2JzxXr_MhIA",
-      "new_today": true,
-      "today_count": 1
+      "new_today": false,
+      "today_count": 0
     }
   ],
   "videos": [
+    {
+      "id": "gdhOVnvsj-4",
+      "title": "The Godfather of AI Just Said Banks Are NOT Safe! Don’t Sell Your Bitcoin!",
+      "channel": "Simply Bitcoin",
+      "channel_id": "UCB6Q0S1gUHXMe5-Jjx0_laQ",
+      "published": "2026-12-13T23:00:21+00:00",
+      "views": 23622,
+      "url": "https://www.youtube.com/watch?v=gdhOVnvsj-4",
+      "thumb": "https://i.ytimg.com/vi/gdhOVnvsj-4/hqdefault.jpg",
+      "new_today": false
+    },
     {
       "id": "R77GiJllDeo",
       "title": "Q&A Livestream - December 13, 2026",
       "channel": "Joshua Bardwell",
       "channel_id": "UCX3eufnI7A2I7IkKHZn8KSQ",
       "published": "2026-12-13T20:11:56+00:00",
-      "views": 6957,
+      "views": 10395,
       "url": "https://www.youtube.com/watch?v=R77GiJllDeo",
       "thumb": "https://i.ytimg.com/vi/R77GiJllDeo/hqdefault.jpg",
-      "new_today": true
+      "new_today": false
     },
     {
       "id": "WHVDXC-jAOs",
@@ -296,10 +307,10 @@
       "channel": "Adam Savage’s Tested",
       "channel_id": "UCiDJtJKMICpb9B1qf7qjEOA",
       "published": "2026-12-13T15:00:14+00:00",
-      "views": 45790,
+      "views": 94299,
       "url": "https://www.youtube.com/watch?v=WHVDXC-jAOs",
       "thumb": "https://i.ytimg.com/vi/WHVDXC-jAOs/hqdefault.jpg",
-      "new_today": true
+      "new_today": false
     },
     {
       "id": "2JzxXr_MhIA",
@@ -307,10 +318,10 @@
       "channel": "Itchy Boots",
       "channel_id": "UCEIs9nkveW9WmYtsOcJBwTg",
       "published": "2026-12-13T15:00:06+00:00",
-      "views": 537183,
+      "views": 1028376,
       "url": "https://www.youtube.com/watch?v=2JzxXr_MhIA",
       "thumb": "https://i.ytimg.com/vi/2JzxXr_MhIA/hqdefault.jpg",
-      "new_today": true
+      "new_today": false
     },
     {
       "id": "AgUGQ420aK8",
@@ -318,20 +329,9 @@
       "channel": "Bitcoin Magazine",
       "channel_id": "UCtOV5M-T3GcsJAq8QKaf0lg",
       "published": "2026-12-13T15:00:04+00:00",
-      "views": 8000,
+      "views": 15250,
       "url": "https://www.youtube.com/watch?v=AgUGQ420aK8",
       "thumb": "https://i.ytimg.com/vi/AgUGQ420aK8/hqdefault.jpg",
-      "new_today": true
-    },
-    {
-      "id": "HHFpn8MFFe8",
-      "title": "Bitcoin at $48K! What If Everyone Is Wrong?",
-      "channel": "Simply Bitcoin",
-      "channel_id": "UCB6Q0S1gUHXMe5-Jjx0_laQ",
-      "published": "2026-12-13T00:37:34+00:00",
-      "views": 24477,
-      "url": "https://www.youtube.com/watch?v=HHFpn8MFFe8",
-      "thumb": "https://i.ytimg.com/vi/HHFpn8MFFe8/hqdefault.jpg",
       "new_today": false
     },
     {
@@ -340,7 +340,7 @@
       "channel": "Mentour Pilot",
       "channel_id": "UCwpHKudUkP5tNgmMdexB3ow",
       "published": "2026-12-12T16:00:06+00:00",
-      "views": 533813,
+      "views": 643092,
       "url": "https://www.youtube.com/watch?v=UcX-0P0-Xy0",
       "thumb": "https://i.ytimg.com/vi/UcX-0P0-Xy0/hqdefault.jpg",
       "new_today": false
@@ -351,7 +351,7 @@
       "channel": "RevZilla",
       "channel_id": "UCLQZTXj_AnL7fDC8sLrTGMw",
       "published": "2026-12-12T13:30:02+00:00",
-      "views": 11301,
+      "views": 12641,
       "url": "https://www.youtube.com/watch?v=4lHvHw-d1zc",
       "thumb": "https://i.ytimg.com/vi/4lHvHw-d1zc/hqdefault.jpg",
       "new_today": false
@@ -362,7 +362,7 @@
       "channel": "BTC Sessions",
       "channel_id": "UChzLnWVsl3puKQwc5PoO6Zg",
       "published": "2026-12-11T22:56:23+00:00",
-      "views": 20003,
+      "views": 20703,
       "url": "https://www.youtube.com/watch?v=d-1A06gWfgg",
       "thumb": "https://i.ytimg.com/vi/d-1A06gWfgg/hqdefault.jpg",
       "new_today": false
@@ -373,7 +373,7 @@
       "channel": "Unitree Robotics",
       "channel_id": "UCsMbp4V8oxzHCMdOUP-3oWw",
       "published": "2026-12-11T10:36:37+00:00",
-      "views": 257210,
+      "views": 494192,
       "url": "https://www.youtube.com/watch?v=-fgTYV2K5ZQ",
       "thumb": "https://i.ytimg.com/vi/-fgTYV2K5ZQ/hqdefault.jpg",
       "new_today": false
