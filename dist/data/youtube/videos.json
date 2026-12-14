@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-14T06:12:11-08:00",
+  "generated_at": "2026-12-14T08:07:25-08:00",
   "today": "2026-12-14",
   "max_age_days": 14,
   "total": 9,
-  "channels_posted_today": 0,
+  "channels_posted_today": 3,
   "channel_count": 24,
   "failed_channels": [],
   "unresolved_channels": [],
@@ -70,12 +70,12 @@
       "id": "UCru3nlhzHrbgK21x0MdB_eg",
       "name": "Natalie Brunell",
       "feed_ok": true,
-      "latest_id": "tooSowbbXHs",
-      "latest_title": "Bitcoin’s Quantum Panic Is Setting the Stage for a Massive Reversal | Jordi Visser",
-      "latest_published": "2026-12-10T22:50:44+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=tooSowbbXHs",
-      "new_today": false,
-      "today_count": 0
+      "latest_id": "WrGuwwKPgwQ",
+      "latest_title": "Can Bitcoin Survive AI and Quantum Computing? | News Block",
+      "latest_published": "2026-12-14T14:52:13+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=WrGuwwKPgwQ",
+      "new_today": true,
+      "today_count": 1
     },
     {
       "id": "UChzLnWVsl3puKQwc5PoO6Zg",
@@ -115,12 +115,12 @@
       "id": "UC7vVhkEfw4nOGp8TyDk7RcQ",
       "name": "Boston Dynamics",
       "feed_ok": true,
-      "latest_id": "N91GvDYCJqo",
-      "latest_title": "Stretch Celebrates 50 Million | Boston Dynamics",
-      "latest_published": "2026-12-02T15:00:20+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=N91GvDYCJqo",
-      "new_today": false,
-      "today_count": 0
+      "latest_id": "dAGfdmZ6ZuY",
+      "latest_title": "Spot at Kia Georgia | Boston Dynamics",
+      "latest_published": "2026-12-14T15:00:00+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=dAGfdmZ6ZuY",
+      "new_today": true,
+      "today_count": 1
     },
     {
       "id": "UCUbDcUPed50Y_7KmfCXKohA",
@@ -160,12 +160,12 @@
       "id": "UCiDJtJKMICpb9B1qf7qjEOA",
       "name": "Adam Savage's Tested",
       "feed_ok": true,
-      "latest_id": "WHVDXC-jAOs",
-      "latest_title": "Is Being Handy Innate or Learned? Adam Savage Weighs In",
-      "latest_published": "2026-12-13T15:00:14+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=WHVDXC-jAOs",
-      "new_today": false,
-      "today_count": 0
+      "latest_id": "w78xMLVEj5I",
+      "latest_title": "Inside Beverly Downen's Baldur's Gate Armor Build",
+      "latest_published": "2026-12-14T15:00:25+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=w78xMLVEj5I",
+      "new_today": true,
+      "today_count": 1
     },
     {
       "id": "UCY1kMZp36IQSyNx_9h4mpCg",
@@ -280,12 +280,45 @@
   ],
   "videos": [
     {
+      "id": "w78xMLVEj5I",
+      "title": "Inside Beverly Downen's Baldur's Gate Armor Build",
+      "channel": "Adam Savage’s Tested",
+      "channel_id": "UCiDJtJKMICpb9B1qf7qjEOA",
+      "published": "2026-12-14T15:00:25+00:00",
+      "views": 1965,
+      "url": "https://www.youtube.com/watch?v=w78xMLVEj5I",
+      "thumb": "https://i.ytimg.com/vi/w78xMLVEj5I/hqdefault.jpg",
+      "new_today": true
+    },
+    {
+      "id": "dAGfdmZ6ZuY",
+      "title": "Spot at Kia Georgia | Boston Dynamics",
+      "channel": "Boston Dynamics",
+      "channel_id": "UC7vVhkEfw4nOGp8TyDk7RcQ",
+      "published": "2026-12-14T15:00:00+00:00",
+      "views": 1851,
+      "url": "https://www.youtube.com/watch?v=dAGfdmZ6ZuY",
+      "thumb": "https://i.ytimg.com/vi/dAGfdmZ6ZuY/hqdefault.jpg",
+      "new_today": true
+    },
+    {
+      "id": "WrGuwwKPgwQ",
+      "title": "Can Bitcoin Survive AI and Quantum Computing? | News Block",
+      "channel": "Natalie Brunell",
+      "channel_id": "UCru3nlhzHrbgK21x0MdB_eg",
+      "published": "2026-12-14T14:52:13+00:00",
+      "views": 1340,
+      "url": "https://www.youtube.com/watch?v=WrGuwwKPgwQ",
+      "thumb": "https://i.ytimg.com/vi/WrGuwwKPgwQ/hqdefault.jpg",
+      "new_today": true
+    },
+    {
       "id": "gdhOVnvsj-4",
       "title": "The Godfather of AI Just Said Banks Are NOT Safe! Don’t Sell Your Bitcoin!",
       "channel": "Simply Bitcoin",
       "channel_id": "UCB6Q0S1gUHXMe5-Jjx0_laQ",
       "published": "2026-12-13T23:00:21+00:00",
-      "views": 23622,
+      "views": 24910,
       "url": "https://www.youtube.com/watch?v=gdhOVnvsj-4",
       "thumb": "https://i.ytimg.com/vi/gdhOVnvsj-4/hqdefault.jpg",
       "new_today": false
@@ -296,20 +329,9 @@
       "channel": "Joshua Bardwell",
       "channel_id": "UCX3eufnI7A2I7IkKHZn8KSQ",
       "published": "2026-12-13T20:11:56+00:00",
-      "views": 10395,
+      "views": 10566,
       "url": "https://www.youtube.com/watch?v=R77GiJllDeo",
       "thumb": "https://i.ytimg.com/vi/R77GiJllDeo/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "WHVDXC-jAOs",
-      "title": "Is Being Handy Innate or Learned? Adam Savage Weighs In",
-      "channel": "Adam Savage’s Tested",
-      "channel_id": "UCiDJtJKMICpb9B1qf7qjEOA",
-      "published": "2026-12-13T15:00:14+00:00",
-      "views": 94299,
-      "url": "https://www.youtube.com/watch?v=WHVDXC-jAOs",
-      "thumb": "https://i.ytimg.com/vi/WHVDXC-jAOs/hqdefault.jpg",
       "new_today": false
     },
     {
@@ -318,7 +340,7 @@
       "channel": "Itchy Boots",
       "channel_id": "UCEIs9nkveW9WmYtsOcJBwTg",
       "published": "2026-12-13T15:00:06+00:00",
-      "views": 1028376,
+      "views": 1057509,
       "url": "https://www.youtube.com/watch?v=2JzxXr_MhIA",
       "thumb": "https://i.ytimg.com/vi/2JzxXr_MhIA/hqdefault.jpg",
       "new_today": false
@@ -329,7 +351,7 @@
       "channel": "Bitcoin Magazine",
       "channel_id": "UCtOV5M-T3GcsJAq8QKaf0lg",
       "published": "2026-12-13T15:00:04+00:00",
-      "views": 15250,
+      "views": 16199,
       "url": "https://www.youtube.com/watch?v=AgUGQ420aK8",
       "thumb": "https://i.ytimg.com/vi/AgUGQ420aK8/hqdefault.jpg",
       "new_today": false
@@ -340,7 +362,7 @@
       "channel": "Mentour Pilot",
       "channel_id": "UCwpHKudUkP5tNgmMdexB3ow",
       "published": "2026-12-12T16:00:06+00:00",
-      "views": 643092,
+      "views": 653827,
       "url": "https://www.youtube.com/watch?v=UcX-0P0-Xy0",
       "thumb": "https://i.ytimg.com/vi/UcX-0P0-Xy0/hqdefault.jpg",
       "new_today": false
@@ -351,31 +373,9 @@
       "channel": "RevZilla",
       "channel_id": "UCLQZTXj_AnL7fDC8sLrTGMw",
       "published": "2026-12-12T13:30:02+00:00",
-      "views": 12641,
+      "views": 12737,
       "url": "https://www.youtube.com/watch?v=4lHvHw-d1zc",
       "thumb": "https://i.ytimg.com/vi/4lHvHw-d1zc/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "d-1A06gWfgg",
-      "title": "Ledger Wallets Drained While Bitcoin Bleeds Toward Its Longest Losing Streak EVER",
-      "channel": "BTC Sessions",
-      "channel_id": "UChzLnWVsl3puKQwc5PoO6Zg",
-      "published": "2026-12-11T22:56:23+00:00",
-      "views": 20703,
-      "url": "https://www.youtube.com/watch?v=d-1A06gWfgg",
-      "thumb": "https://i.ytimg.com/vi/d-1A06gWfgg/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "-fgTYV2K5ZQ",
-      "title": "Unitree RobotSkills: Fully Open-Sourced, Continuously Updated",
-      "channel": "Unitree Robotics",
-      "channel_id": "UCsMbp4V8oxzHCMdOUP-3oWw",
-      "published": "2026-12-11T10:36:37+00:00",
-      "views": 494192,
-      "url": "https://www.youtube.com/watch?v=-fgTYV2K5ZQ",
-      "thumb": "https://i.ytimg.com/vi/-fgTYV2K5ZQ/hqdefault.jpg",
       "new_today": false
     }
   ]
