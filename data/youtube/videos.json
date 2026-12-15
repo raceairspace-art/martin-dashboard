@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-15T06:06:16-08:00",
+  "generated_at": "2026-12-15T08:10:55-08:00",
   "today": "2026-12-15",
   "max_age_days": 14,
   "total": 9,
-  "channels_posted_today": 1,
+  "channels_posted_today": 3,
   "channel_count": 24,
   "failed_channels": [],
   "unresolved_channels": [],
@@ -71,7 +71,7 @@
       "name": "Natalie Brunell",
       "feed_ok": true,
       "latest_id": "ABpHsX03SX0",
-      "latest_title": "Bitcoin to $20K or $200K? Anthony Scaramucci on What Comes Next",
+      "latest_title": "Anthony Scaramucci: I Was Wrong About Bitcoin’s Price",
       "latest_published": "2026-12-15T13:00:17+00:00",
       "latest_url": "https://www.youtube.com/watch?v=ABpHsX03SX0",
       "new_today": true,
@@ -81,12 +81,12 @@
       "id": "UChzLnWVsl3puKQwc5PoO6Zg",
       "name": "BTC Sessions",
       "feed_ok": true,
-      "latest_id": "6qhjtINiORA",
-      "latest_title": "Microsoft, Meta And 17 States Just Went Dark (Bitcoin Loses $47K)",
-      "latest_published": "2026-12-14T22:58:54+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=6qhjtINiORA",
-      "new_today": false,
-      "today_count": 0
+      "latest_id": "cjoTWvC4Cj0",
+      "latest_title": "WARNING: The Yield Curve Just Inverted, But They Say Everything's Fine | Jeff Snider",
+      "latest_published": "2026-12-15T16:00:28+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=cjoTWvC4Cj0",
+      "new_today": true,
+      "today_count": 1
     },
     {
       "id": "UCzv873y61SOt_70zJStsPJg",
@@ -160,12 +160,12 @@
       "id": "UCiDJtJKMICpb9B1qf7qjEOA",
       "name": "Adam Savage's Tested",
       "feed_ok": true,
-      "latest_id": "w78xMLVEj5I",
-      "latest_title": "Inside Beverly Downen's Baldur's Gate Armor Build",
-      "latest_published": "2026-12-14T15:00:25+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=w78xMLVEj5I",
-      "new_today": false,
-      "today_count": 0
+      "latest_id": "HGChutPhoe0",
+      "latest_title": "Tested: Google's New Smart Glasses Review",
+      "latest_published": "2026-12-15T15:00:23+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=HGChutPhoe0",
+      "new_today": true,
+      "today_count": 1
     },
     {
       "id": "UCY1kMZp36IQSyNx_9h4mpCg",
@@ -280,12 +280,34 @@
   ],
   "videos": [
     {
+      "id": "cjoTWvC4Cj0",
+      "title": "WARNING: The Yield Curve Just Inverted, But They Say Everything's Fine | Jeff Snider",
+      "channel": "BTC Sessions",
+      "channel_id": "UChzLnWVsl3puKQwc5PoO6Zg",
+      "published": "2026-12-15T16:00:28+00:00",
+      "views": 28,
+      "url": "https://www.youtube.com/watch?v=cjoTWvC4Cj0",
+      "thumb": "https://i.ytimg.com/vi/cjoTWvC4Cj0/hqdefault.jpg",
+      "new_today": true
+    },
+    {
+      "id": "HGChutPhoe0",
+      "title": "Tested: Google's New Smart Glasses Review",
+      "channel": "Adam Savage’s Tested",
+      "channel_id": "UCiDJtJKMICpb9B1qf7qjEOA",
+      "published": "2026-12-15T15:00:23+00:00",
+      "views": 1741,
+      "url": "https://www.youtube.com/watch?v=HGChutPhoe0",
+      "thumb": "https://i.ytimg.com/vi/HGChutPhoe0/hqdefault.jpg",
+      "new_today": true
+    },
+    {
       "id": "ABpHsX03SX0",
-      "title": "Bitcoin to $20K or $200K? Anthony Scaramucci on What Comes Next",
+      "title": "Anthony Scaramucci: I Was Wrong About Bitcoin’s Price",
       "channel": "Natalie Brunell",
       "channel_id": "UCru3nlhzHrbgK21x0MdB_eg",
       "published": "2026-12-15T13:00:17+00:00",
-      "views": 1713,
+      "views": 7681,
       "url": "https://www.youtube.com/watch?v=ABpHsX03SX0",
       "thumb": "https://i.ytimg.com/vi/ABpHsX03SX0/hqdefault.jpg",
       "new_today": true
@@ -296,7 +318,7 @@
       "channel": "Bitcoin Magazine",
       "channel_id": "UCtOV5M-T3GcsJAq8QKaf0lg",
       "published": "2026-12-15T04:41:45+00:00",
-      "views": 6115,
+      "views": 6163,
       "url": "https://www.youtube.com/watch?v=LPYfzXkmw3M",
       "thumb": "https://i.ytimg.com/vi/LPYfzXkmw3M/hqdefault.jpg",
       "new_today": false
@@ -307,7 +329,7 @@
       "channel": "Joshua Bardwell",
       "channel_id": "UCX3eufnI7A2I7IkKHZn8KSQ",
       "published": "2026-12-15T03:05:58+00:00",
-      "views": 6244,
+      "views": 6459,
       "url": "https://www.youtube.com/watch?v=-STvDie2Ho8",
       "thumb": "https://i.ytimg.com/vi/-STvDie2Ho8/hqdefault.jpg",
       "new_today": false
@@ -318,20 +340,9 @@
       "channel": "blancolirio",
       "channel_id": "UCphqjYZxxzjNbONVmY-0J7Q",
       "published": "2026-12-14T23:29:32+00:00",
-      "views": 122098,
+      "views": 126850,
       "url": "https://www.youtube.com/watch?v=Hd8GJ5PBXgs",
       "thumb": "https://i.ytimg.com/vi/Hd8GJ5PBXgs/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "6qhjtINiORA",
-      "title": "Microsoft, Meta And 17 States Just Went Dark (Bitcoin Loses $47K)",
-      "channel": "BTC Sessions",
-      "channel_id": "UChzLnWVsl3puKQwc5PoO6Zg",
-      "published": "2026-12-14T22:58:54+00:00",
-      "views": 19003,
-      "url": "https://www.youtube.com/watch?v=6qhjtINiORA",
-      "thumb": "https://i.ytimg.com/vi/6qhjtINiORA/hqdefault.jpg",
       "new_today": false
     },
     {
@@ -340,20 +351,9 @@
       "channel": "Simply Bitcoin",
       "channel_id": "UCB6Q0S1gUHXMe5-Jjx0_laQ",
       "published": "2026-12-14T22:00:36+00:00",
-      "views": 29323,
+      "views": 30772,
       "url": "https://www.youtube.com/watch?v=k1teUqsGz8Q",
       "thumb": "https://i.ytimg.com/vi/k1teUqsGz8Q/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "w78xMLVEj5I",
-      "title": "Inside Beverly Downen's Baldur's Gate Armor Build",
-      "channel": "Adam Savage’s Tested",
-      "channel_id": "UCiDJtJKMICpb9B1qf7qjEOA",
-      "published": "2026-12-14T15:00:25+00:00",
-      "views": 101661,
-      "url": "https://www.youtube.com/watch?v=w78xMLVEj5I",
-      "thumb": "https://i.ytimg.com/vi/w78xMLVEj5I/hqdefault.jpg",
       "new_today": false
     },
     {
@@ -362,7 +362,7 @@
       "channel": "Boston Dynamics",
       "channel_id": "UC7vVhkEfw4nOGp8TyDk7RcQ",
       "published": "2026-12-14T15:00:00+00:00",
-      "views": 51365,
+      "views": 53047,
       "url": "https://www.youtube.com/watch?v=dAGfdmZ6ZuY",
       "thumb": "https://i.ytimg.com/vi/dAGfdmZ6ZuY/hqdefault.jpg",
       "new_today": false
@@ -373,7 +373,7 @@
       "channel": "Itchy Boots",
       "channel_id": "UCEIs9nkveW9WmYtsOcJBwTg",
       "published": "2026-12-13T15:00:06+00:00",
-      "views": 1250177,
+      "views": 1260369,
       "url": "https://www.youtube.com/watch?v=2JzxXr_MhIA",
       "thumb": "https://i.ytimg.com/vi/2JzxXr_MhIA/hqdefault.jpg",
       "new_today": false
