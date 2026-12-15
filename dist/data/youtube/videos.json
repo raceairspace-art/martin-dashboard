@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-15T08:10:55-08:00",
+  "generated_at": "2026-12-15T09:22:34-08:00",
   "today": "2026-12-15",
   "max_age_days": 14,
   "total": 9,
-  "channels_posted_today": 3,
+  "channels_posted_today": 5,
   "channel_count": 24,
   "failed_channels": [],
   "unresolved_channels": [],
@@ -12,12 +12,12 @@
       "id": "UCX3eufnI7A2I7IkKHZn8KSQ",
       "name": "Joshua Bardwell",
       "feed_ok": true,
-      "latest_id": "-STvDie2Ho8",
-      "latest_title": "Q&A Livestream - December 14, 2026",
-      "latest_published": "2026-12-15T03:05:58+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=-STvDie2Ho8",
-      "new_today": false,
-      "today_count": 0
+      "latest_id": "DrkCh1iGSXA",
+      "latest_title": "The perfect size surface radio for little hands: Radiomaster MT8",
+      "latest_published": "2026-12-15T16:17:17+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=DrkCh1iGSXA",
+      "new_today": true,
+      "today_count": 1
     },
     {
       "id": "UCKbNxgvT3mUtWWw6Sn4pHBQ",
@@ -59,12 +59,12 @@
       "id": "UCtOV5M-T3GcsJAq8QKaf0lg",
       "name": "Bitcoin Magazine",
       "feed_ok": true,
-      "latest_id": "LPYfzXkmw3M",
-      "latest_title": "Bitcoin's Post-Quantum Race Heats Up As Developers Release Agent Swarm | BMTV Dec. 14, 2026",
-      "latest_published": "2026-12-15T04:41:45+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=LPYfzXkmw3M",
-      "new_today": false,
-      "today_count": 0
+      "latest_id": "N_J30r62RQc",
+      "latest_title": "AI Hacking Goes Mainstream - Is Bitcoin The High Ground? | BMTV Dec. 15, 2026",
+      "latest_published": "2026-12-15T16:35:52+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=N_J30r62RQc",
+      "new_today": true,
+      "today_count": 1
     },
     {
       "id": "UCru3nlhzHrbgK21x0MdB_eg",
@@ -280,12 +280,34 @@
   ],
   "videos": [
     {
+      "id": "N_J30r62RQc",
+      "title": "AI Hacking Goes Mainstream - Is Bitcoin The High Ground? | BMTV Dec. 15, 2026",
+      "channel": "Bitcoin Magazine",
+      "channel_id": "UCtOV5M-T3GcsJAq8QKaf0lg",
+      "published": "2026-12-15T16:35:52+00:00",
+      "views": 1647,
+      "url": "https://www.youtube.com/watch?v=N_J30r62RQc",
+      "thumb": "https://i.ytimg.com/vi/N_J30r62RQc/hqdefault.jpg",
+      "new_today": true
+    },
+    {
+      "id": "DrkCh1iGSXA",
+      "title": "The perfect size surface radio for little hands: Radiomaster MT8",
+      "channel": "Joshua Bardwell",
+      "channel_id": "UCX3eufnI7A2I7IkKHZn8KSQ",
+      "published": "2026-12-15T16:17:17+00:00",
+      "views": 495,
+      "url": "https://www.youtube.com/watch?v=DrkCh1iGSXA",
+      "thumb": "https://i.ytimg.com/vi/DrkCh1iGSXA/hqdefault.jpg",
+      "new_today": true
+    },
+    {
       "id": "cjoTWvC4Cj0",
       "title": "WARNING: The Yield Curve Just Inverted, But They Say Everything's Fine | Jeff Snider",
       "channel": "BTC Sessions",
       "channel_id": "UChzLnWVsl3puKQwc5PoO6Zg",
       "published": "2026-12-15T16:00:28+00:00",
-      "views": 28,
+      "views": 365,
       "url": "https://www.youtube.com/watch?v=cjoTWvC4Cj0",
       "thumb": "https://i.ytimg.com/vi/cjoTWvC4Cj0/hqdefault.jpg",
       "new_today": true
@@ -296,7 +318,7 @@
       "channel": "Adam Savage’s Tested",
       "channel_id": "UCiDJtJKMICpb9B1qf7qjEOA",
       "published": "2026-12-15T15:00:23+00:00",
-      "views": 1741,
+      "views": 3840,
       "url": "https://www.youtube.com/watch?v=HGChutPhoe0",
       "thumb": "https://i.ytimg.com/vi/HGChutPhoe0/hqdefault.jpg",
       "new_today": true
@@ -307,32 +329,10 @@
       "channel": "Natalie Brunell",
       "channel_id": "UCru3nlhzHrbgK21x0MdB_eg",
       "published": "2026-12-15T13:00:17+00:00",
-      "views": 7681,
+      "views": 14520,
       "url": "https://www.youtube.com/watch?v=ABpHsX03SX0",
       "thumb": "https://i.ytimg.com/vi/ABpHsX03SX0/hqdefault.jpg",
       "new_today": true
-    },
-    {
-      "id": "LPYfzXkmw3M",
-      "title": "Bitcoin's Post-Quantum Race Heats Up As Developers Release Agent Swarm | BMTV Dec. 14, 2026",
-      "channel": "Bitcoin Magazine",
-      "channel_id": "UCtOV5M-T3GcsJAq8QKaf0lg",
-      "published": "2026-12-15T04:41:45+00:00",
-      "views": 6163,
-      "url": "https://www.youtube.com/watch?v=LPYfzXkmw3M",
-      "thumb": "https://i.ytimg.com/vi/LPYfzXkmw3M/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "-STvDie2Ho8",
-      "title": "Q&A Livestream - December 14, 2026",
-      "channel": "Joshua Bardwell",
-      "channel_id": "UCX3eufnI7A2I7IkKHZn8KSQ",
-      "published": "2026-12-15T03:05:58+00:00",
-      "views": 6459,
-      "url": "https://www.youtube.com/watch?v=-STvDie2Ho8",
-      "thumb": "https://i.ytimg.com/vi/-STvDie2Ho8/hqdefault.jpg",
-      "new_today": false
     },
     {
       "id": "Hd8GJ5PBXgs",
@@ -340,7 +340,7 @@
       "channel": "blancolirio",
       "channel_id": "UCphqjYZxxzjNbONVmY-0J7Q",
       "published": "2026-12-14T23:29:32+00:00",
-      "views": 126850,
+      "views": 130231,
       "url": "https://www.youtube.com/watch?v=Hd8GJ5PBXgs",
       "thumb": "https://i.ytimg.com/vi/Hd8GJ5PBXgs/hqdefault.jpg",
       "new_today": false
@@ -351,7 +351,7 @@
       "channel": "Simply Bitcoin",
       "channel_id": "UCB6Q0S1gUHXMe5-Jjx0_laQ",
       "published": "2026-12-14T22:00:36+00:00",
-      "views": 30772,
+      "views": 31400,
       "url": "https://www.youtube.com/watch?v=k1teUqsGz8Q",
       "thumb": "https://i.ytimg.com/vi/k1teUqsGz8Q/hqdefault.jpg",
       "new_today": false
@@ -362,7 +362,7 @@
       "channel": "Boston Dynamics",
       "channel_id": "UC7vVhkEfw4nOGp8TyDk7RcQ",
       "published": "2026-12-14T15:00:00+00:00",
-      "views": 53047,
+      "views": 53844,
       "url": "https://www.youtube.com/watch?v=dAGfdmZ6ZuY",
       "thumb": "https://i.ytimg.com/vi/dAGfdmZ6ZuY/hqdefault.jpg",
       "new_today": false
@@ -373,7 +373,7 @@
       "channel": "Itchy Boots",
       "channel_id": "UCEIs9nkveW9WmYtsOcJBwTg",
       "published": "2026-12-13T15:00:06+00:00",
-      "views": 1260369,
+      "views": 1266926,
       "url": "https://www.youtube.com/watch?v=2JzxXr_MhIA",
       "thumb": "https://i.ytimg.com/vi/2JzxXr_MhIA/hqdefault.jpg",
       "new_today": false

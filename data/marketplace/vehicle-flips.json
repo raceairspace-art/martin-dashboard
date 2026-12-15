@@ -297,7 +297,7 @@
     "Fee and ROI assumptions reused unchanged from daily-2026-12-08.json (verified identical in every daily file through 12-13). No changes.",
     "Ranked list unchanged except the RZR 800 S price cut (ROI recomputed). No ranked listing was removed. Only 1 ranked listing clears 25% ROI: 1980 Mercedes 450SL (cl-9u83mf...) $11,000, 30.1%, rechecked live at the same price.",
     "No new listing cleared 25%. New: 2000 BMW Z3 2.8 (42k mi, one owner, $15,000) on watch with no ROI (no photos, no comps). Screened: 2003 Suburban 22k mi at $6,373 (about half of comps; NC title) as suspected scam pricing.",
-    "Facebook not rechecked (no browser); FB-based ranked entries may be stale.",
+    "Facebook Marketplace rechecked by browser sweep on 2026-12-14 (~9:15 AM PT): 30 ranked/watch FB listings rechecked; 8 FB entries remain ranked. 126 card_only FB entries not rechecked (last_seen 2026-12-08 or earlier).",
     "Photos: existing valid dashboard photos preserved; new listing photos downloaded only where the listing had one.",
     "Nevada dealer-license caveat still applies. No sellers contacted.",
     "FB browser sweep merged 2026-12-14; see fb-sweep-2026-12-14/results.json."
