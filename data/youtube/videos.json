@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:22:34-08:00",
+  "generated_at": "2026-12-15T09:38:41-08:00",
   "today": "2026-12-15",
   "max_age_days": 14,
   "total": 9,
@@ -149,12 +149,13 @@
       "id": "UCFQDtftsHGzSh1-TReNT4lA",
       "name": "IEEE Spectrum",
       "feed_ok": true,
-      "latest_id": "VKxhip7PiNA",
-      "latest_title": "Packrat Mondays: How to Hack the Telephone Network, Old-School Style",
-      "latest_published": "2026-12-09T17:12:22+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=VKxhip7PiNA",
+      "latest_id": "2JKBFKLozLA",
+      "latest_title": "Colossus Codebreaking Machine from World War II",
+      "latest_published": "2026-09-11T21:30:14+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=2JKBFKLozLA",
       "new_today": false,
-      "today_count": 0
+      "today_count": 0,
+      "note": "latest upload is older than 14 days"
     },
     {
       "id": "UCiDJtJKMICpb9B1qf7qjEOA",
@@ -285,7 +286,7 @@
       "channel": "Bitcoin Magazine",
       "channel_id": "UCtOV5M-T3GcsJAq8QKaf0lg",
       "published": "2026-12-15T16:35:52+00:00",
-      "views": 1647,
+      "views": 1954,
       "url": "https://www.youtube.com/watch?v=N_J30r62RQc",
       "thumb": "https://i.ytimg.com/vi/N_J30r62RQc/hqdefault.jpg",
       "new_today": true
@@ -296,7 +297,7 @@
       "channel": "Joshua Bardwell",
       "channel_id": "UCX3eufnI7A2I7IkKHZn8KSQ",
       "published": "2026-12-15T16:17:17+00:00",
-      "views": 495,
+      "views": 599,
       "url": "https://www.youtube.com/watch?v=DrkCh1iGSXA",
       "thumb": "https://i.ytimg.com/vi/DrkCh1iGSXA/hqdefault.jpg",
       "new_today": true
@@ -307,7 +308,7 @@
       "channel": "BTC Sessions",
       "channel_id": "UChzLnWVsl3puKQwc5PoO6Zg",
       "published": "2026-12-15T16:00:28+00:00",
-      "views": 365,
+      "views": 442,
       "url": "https://www.youtube.com/watch?v=cjoTWvC4Cj0",
       "thumb": "https://i.ytimg.com/vi/cjoTWvC4Cj0/hqdefault.jpg",
       "new_today": true
@@ -318,7 +319,7 @@
       "channel": "Adam Savage’s Tested",
       "channel_id": "UCiDJtJKMICpb9B1qf7qjEOA",
       "published": "2026-12-15T15:00:23+00:00",
-      "views": 3840,
+      "views": 5690,
       "url": "https://www.youtube.com/watch?v=HGChutPhoe0",
       "thumb": "https://i.ytimg.com/vi/HGChutPhoe0/hqdefault.jpg",
       "new_today": true
@@ -329,7 +330,7 @@
       "channel": "Natalie Brunell",
       "channel_id": "UCru3nlhzHrbgK21x0MdB_eg",
       "published": "2026-12-15T13:00:17+00:00",
-      "views": 14520,
+      "views": 16222,
       "url": "https://www.youtube.com/watch?v=ABpHsX03SX0",
       "thumb": "https://i.ytimg.com/vi/ABpHsX03SX0/hqdefault.jpg",
       "new_today": true
@@ -340,7 +341,7 @@
       "channel": "blancolirio",
       "channel_id": "UCphqjYZxxzjNbONVmY-0J7Q",
       "published": "2026-12-14T23:29:32+00:00",
-      "views": 130231,
+      "views": 130913,
       "url": "https://www.youtube.com/watch?v=Hd8GJ5PBXgs",
       "thumb": "https://i.ytimg.com/vi/Hd8GJ5PBXgs/hqdefault.jpg",
       "new_today": false
@@ -351,7 +352,7 @@
       "channel": "Simply Bitcoin",
       "channel_id": "UCB6Q0S1gUHXMe5-Jjx0_laQ",
       "published": "2026-12-14T22:00:36+00:00",
-      "views": 31400,
+      "views": 31612,
       "url": "https://www.youtube.com/watch?v=k1teUqsGz8Q",
       "thumb": "https://i.ytimg.com/vi/k1teUqsGz8Q/hqdefault.jpg",
       "new_today": false
@@ -362,7 +363,7 @@
       "channel": "Boston Dynamics",
       "channel_id": "UC7vVhkEfw4nOGp8TyDk7RcQ",
       "published": "2026-12-14T15:00:00+00:00",
-      "views": 53844,
+      "views": 53969,
       "url": "https://www.youtube.com/watch?v=dAGfdmZ6ZuY",
       "thumb": "https://i.ytimg.com/vi/dAGfdmZ6ZuY/hqdefault.jpg",
       "new_today": false
@@ -373,7 +374,7 @@
       "channel": "Itchy Boots",
       "channel_id": "UCEIs9nkveW9WmYtsOcJBwTg",
       "published": "2026-12-13T15:00:06+00:00",
-      "views": 1266926,
+      "views": 1268346,
       "url": "https://www.youtube.com/watch?v=2JzxXr_MhIA",
       "thumb": "https://i.ytimg.com/vi/2JzxXr_MhIA/hqdefault.jpg",
       "new_today": false
