@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T06:00:52-08:00",
+  "generated_at": "2026-12-15T06:05:40-08:00",
   "timezone": "America/Los_Angeles",
   "end_is_inclusive": true,
   "months": [
@@ -935,6 +935,12 @@
     },
     {
       "title": "Buses by the Bridge – VW bus gathering (Lake Havasu)",
+      "start": "2027-01-14",
+      "end": "2027-01-17",
+      "all_day": true
+    },
+    {
+      "title": "Desert Hawks Jet Fun Fly (RC turbine jets)",
       "start": "2027-01-14",
       "end": "2027-01-17",
       "all_day": true

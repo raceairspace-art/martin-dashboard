@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-14T09:20:48-08:00",
-  "today": "2026-12-14",
+  "generated_at": "2026-12-15T06:05:04-08:00",
+  "today": "2026-12-15",
   "max_age_days": 14,
   "total": 9,
-  "channels_posted_today": 3,
+  "channels_posted_today": 1,
   "channel_count": 24,
   "failed_channels": [],
   "unresolved_channels": [],
@@ -12,10 +12,10 @@
       "id": "UCX3eufnI7A2I7IkKHZn8KSQ",
       "name": "Joshua Bardwell",
       "feed_ok": true,
-      "latest_id": "R77GiJllDeo",
-      "latest_title": "Q&A Livestream - December 13, 2026",
-      "latest_published": "2026-12-13T20:11:56+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=R77GiJllDeo",
+      "latest_id": "-STvDie2Ho8",
+      "latest_title": "Q&A Livestream - December 14, 2026",
+      "latest_published": "2026-12-15T03:05:58+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=-STvDie2Ho8",
       "new_today": false,
       "today_count": 0
     },
@@ -59,10 +59,10 @@
       "id": "UCtOV5M-T3GcsJAq8QKaf0lg",
       "name": "Bitcoin Magazine",
       "feed_ok": true,
-      "latest_id": "AgUGQ420aK8",
-      "latest_title": "Cynthia Lummis’ Parting Warning to Bitcoiners: “The Government’s Going to Be Up to No Good”",
-      "latest_published": "2026-12-13T15:00:04+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=AgUGQ420aK8",
+      "latest_id": "LPYfzXkmw3M",
+      "latest_title": "Bitcoin's Post-Quantum Race Heats Up As Developers Release Agent Swarm | BMTV Dec. 14, 2026",
+      "latest_published": "2026-12-15T04:41:45+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=LPYfzXkmw3M",
       "new_today": false,
       "today_count": 0
     },
@@ -70,10 +70,10 @@
       "id": "UCru3nlhzHrbgK21x0MdB_eg",
       "name": "Natalie Brunell",
       "feed_ok": true,
-      "latest_id": "WrGuwwKPgwQ",
-      "latest_title": "Can Bitcoin Survive AI and Quantum Computing? | News Block",
-      "latest_published": "2026-12-14T14:52:13+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=WrGuwwKPgwQ",
+      "latest_id": "ABpHsX03SX0",
+      "latest_title": "Bitcoin to $20K or $200K? Anthony Scaramucci on What Comes Next",
+      "latest_published": "2026-12-15T13:00:17+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=ABpHsX03SX0",
       "new_today": true,
       "today_count": 1
     },
@@ -81,10 +81,10 @@
       "id": "UChzLnWVsl3puKQwc5PoO6Zg",
       "name": "BTC Sessions",
       "feed_ok": true,
-      "latest_id": "d-1A06gWfgg",
-      "latest_title": "Ledger Wallets Drained While Bitcoin Bleeds Toward Its Longest Losing Streak EVER",
-      "latest_published": "2026-12-11T22:56:23+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=d-1A06gWfgg",
+      "latest_id": "6qhjtINiORA",
+      "latest_title": "Microsoft, Meta And 17 States Just Went Dark (Bitcoin Loses $47K)",
+      "latest_published": "2026-12-14T22:58:54+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=6qhjtINiORA",
       "new_today": false,
       "today_count": 0
     },
@@ -104,10 +104,10 @@
       "id": "UCB6Q0S1gUHXMe5-Jjx0_laQ",
       "name": "Simply Bitcoin",
       "feed_ok": true,
-      "latest_id": "gdhOVnvsj-4",
-      "latest_title": "The Godfather of AI Just Said Banks Are NOT Safe! Don’t Sell Your Bitcoin!",
-      "latest_published": "2026-12-13T23:00:21+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=gdhOVnvsj-4",
+      "latest_id": "k1teUqsGz8Q",
+      "latest_title": "The Singularity Is Here! Only One Money Is Built to Survive it",
+      "latest_published": "2026-12-14T22:00:36+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=k1teUqsGz8Q",
       "new_today": false,
       "today_count": 0
     },
@@ -119,8 +119,8 @@
       "latest_title": "Spot at Kia Georgia | Boston Dynamics",
       "latest_published": "2026-12-14T15:00:00+00:00",
       "latest_url": "https://www.youtube.com/watch?v=dAGfdmZ6ZuY",
-      "new_today": true,
-      "today_count": 1
+      "new_today": false,
+      "today_count": 0
     },
     {
       "id": "UCUbDcUPed50Y_7KmfCXKohA",
@@ -164,8 +164,8 @@
       "latest_title": "Inside Beverly Downen's Baldur's Gate Armor Build",
       "latest_published": "2026-12-14T15:00:25+00:00",
       "latest_url": "https://www.youtube.com/watch?v=w78xMLVEj5I",
-      "new_today": true,
-      "today_count": 1
+      "new_today": false,
+      "today_count": 0
     },
     {
       "id": "UCY1kMZp36IQSyNx_9h4mpCg",
@@ -194,10 +194,10 @@
       "id": "UCphqjYZxxzjNbONVmY-0J7Q",
       "name": "blancolirio",
       "feed_ok": true,
-      "latest_id": "bAywV8RgKHA",
-      "latest_title": "NTSB Prelim N691DS Scud Running Como MT",
-      "latest_published": "2026-12-10T22:59:49+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=bAywV8RgKHA",
+      "latest_id": "Hd8GJ5PBXgs",
+      "latest_title": "Waco YMF-5 Forced Landing Flagler Beach FL 12 Dec 2026",
+      "latest_published": "2026-12-14T23:29:32+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=Hd8GJ5PBXgs",
       "new_today": false,
       "today_count": 0
     },
@@ -280,15 +280,81 @@
   ],
   "videos": [
     {
+      "id": "ABpHsX03SX0",
+      "title": "Bitcoin to $20K or $200K? Anthony Scaramucci on What Comes Next",
+      "channel": "Natalie Brunell",
+      "channel_id": "UCru3nlhzHrbgK21x0MdB_eg",
+      "published": "2026-12-15T13:00:17+00:00",
+      "views": 1612,
+      "url": "https://www.youtube.com/watch?v=ABpHsX03SX0",
+      "thumb": "https://i.ytimg.com/vi/ABpHsX03SX0/hqdefault.jpg",
+      "new_today": true
+    },
+    {
+      "id": "LPYfzXkmw3M",
+      "title": "Bitcoin's Post-Quantum Race Heats Up As Developers Release Agent Swarm | BMTV Dec. 14, 2026",
+      "channel": "Bitcoin Magazine",
+      "channel_id": "UCtOV5M-T3GcsJAq8QKaf0lg",
+      "published": "2026-12-15T04:41:45+00:00",
+      "views": 6115,
+      "url": "https://www.youtube.com/watch?v=LPYfzXkmw3M",
+      "thumb": "https://i.ytimg.com/vi/LPYfzXkmw3M/hqdefault.jpg",
+      "new_today": false
+    },
+    {
+      "id": "-STvDie2Ho8",
+      "title": "Q&A Livestream - December 14, 2026",
+      "channel": "Joshua Bardwell",
+      "channel_id": "UCX3eufnI7A2I7IkKHZn8KSQ",
+      "published": "2026-12-15T03:05:58+00:00",
+      "views": 6235,
+      "url": "https://www.youtube.com/watch?v=-STvDie2Ho8",
+      "thumb": "https://i.ytimg.com/vi/-STvDie2Ho8/hqdefault.jpg",
+      "new_today": false
+    },
+    {
+      "id": "Hd8GJ5PBXgs",
+      "title": "Waco YMF-5 Forced Landing Flagler Beach FL 12 Dec 2026",
+      "channel": "blancolirio",
+      "channel_id": "UCphqjYZxxzjNbONVmY-0J7Q",
+      "published": "2026-12-14T23:29:32+00:00",
+      "views": 121908,
+      "url": "https://www.youtube.com/watch?v=Hd8GJ5PBXgs",
+      "thumb": "https://i.ytimg.com/vi/Hd8GJ5PBXgs/hqdefault.jpg",
+      "new_today": false
+    },
+    {
+      "id": "6qhjtINiORA",
+      "title": "Microsoft, Meta And 17 States Just Went Dark (Bitcoin Loses $47K)",
+      "channel": "BTC Sessions",
+      "channel_id": "UChzLnWVsl3puKQwc5PoO6Zg",
+      "published": "2026-12-14T22:58:54+00:00",
+      "views": 19003,
+      "url": "https://www.youtube.com/watch?v=6qhjtINiORA",
+      "thumb": "https://i.ytimg.com/vi/6qhjtINiORA/hqdefault.jpg",
+      "new_today": false
+    },
+    {
+      "id": "k1teUqsGz8Q",
+      "title": "The Singularity Is Here! Only One Money Is Built to Survive it",
+      "channel": "Simply Bitcoin",
+      "channel_id": "UCB6Q0S1gUHXMe5-Jjx0_laQ",
+      "published": "2026-12-14T22:00:36+00:00",
+      "views": 29323,
+      "url": "https://www.youtube.com/watch?v=k1teUqsGz8Q",
+      "thumb": "https://i.ytimg.com/vi/k1teUqsGz8Q/hqdefault.jpg",
+      "new_today": false
+    },
+    {
       "id": "w78xMLVEj5I",
       "title": "Inside Beverly Downen's Baldur's Gate Armor Build",
       "channel": "Adam Savage’s Tested",
       "channel_id": "UCiDJtJKMICpb9B1qf7qjEOA",
       "published": "2026-12-14T15:00:25+00:00",
-      "views": 6259,
+      "views": 101661,
       "url": "https://www.youtube.com/watch?v=w78xMLVEj5I",
       "thumb": "https://i.ytimg.com/vi/w78xMLVEj5I/hqdefault.jpg",
-      "new_today": true
+      "new_today": false
     },
     {
       "id": "dAGfdmZ6ZuY",
@@ -296,42 +362,9 @@
       "channel": "Boston Dynamics",
       "channel_id": "UC7vVhkEfw4nOGp8TyDk7RcQ",
       "published": "2026-12-14T15:00:00+00:00",
-      "views": 4673,
+      "views": 51318,
       "url": "https://www.youtube.com/watch?v=dAGfdmZ6ZuY",
       "thumb": "https://i.ytimg.com/vi/dAGfdmZ6ZuY/hqdefault.jpg",
-      "new_today": true
-    },
-    {
-      "id": "WrGuwwKPgwQ",
-      "title": "Can Bitcoin Survive AI and Quantum Computing? | News Block",
-      "channel": "Natalie Brunell",
-      "channel_id": "UCru3nlhzHrbgK21x0MdB_eg",
-      "published": "2026-12-14T14:52:13+00:00",
-      "views": 2378,
-      "url": "https://www.youtube.com/watch?v=WrGuwwKPgwQ",
-      "thumb": "https://i.ytimg.com/vi/WrGuwwKPgwQ/hqdefault.jpg",
-      "new_today": true
-    },
-    {
-      "id": "gdhOVnvsj-4",
-      "title": "The Godfather of AI Just Said Banks Are NOT Safe! Don’t Sell Your Bitcoin!",
-      "channel": "Simply Bitcoin",
-      "channel_id": "UCB6Q0S1gUHXMe5-Jjx0_laQ",
-      "published": "2026-12-13T23:00:21+00:00",
-      "views": 25491,
-      "url": "https://www.youtube.com/watch?v=gdhOVnvsj-4",
-      "thumb": "https://i.ytimg.com/vi/gdhOVnvsj-4/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "R77GiJllDeo",
-      "title": "Q&A Livestream - December 13, 2026",
-      "channel": "Joshua Bardwell",
-      "channel_id": "UCX3eufnI7A2I7IkKHZn8KSQ",
-      "published": "2026-12-13T20:11:56+00:00",
-      "views": 10706,
-      "url": "https://www.youtube.com/watch?v=R77GiJllDeo",
-      "thumb": "https://i.ytimg.com/vi/R77GiJllDeo/hqdefault.jpg",
       "new_today": false
     },
     {
@@ -340,42 +373,9 @@
       "channel": "Itchy Boots",
       "channel_id": "UCEIs9nkveW9WmYtsOcJBwTg",
       "published": "2026-12-13T15:00:06+00:00",
-      "views": 1076500,
+      "views": 1250177,
       "url": "https://www.youtube.com/watch?v=2JzxXr_MhIA",
       "thumb": "https://i.ytimg.com/vi/2JzxXr_MhIA/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "AgUGQ420aK8",
-      "title": "Cynthia Lummis’ Parting Warning to Bitcoiners: “The Government’s Going to Be Up to No Good”",
-      "channel": "Bitcoin Magazine",
-      "channel_id": "UCtOV5M-T3GcsJAq8QKaf0lg",
-      "published": "2026-12-13T15:00:04+00:00",
-      "views": 16754,
-      "url": "https://www.youtube.com/watch?v=AgUGQ420aK8",
-      "thumb": "https://i.ytimg.com/vi/AgUGQ420aK8/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "UcX-0P0-Xy0",
-      "title": "The Most INFURIATING Crash I’ve Ever Covered…. | LaMia 2933",
-      "channel": "Mentour Pilot",
-      "channel_id": "UCwpHKudUkP5tNgmMdexB3ow",
-      "published": "2026-12-12T16:00:06+00:00",
-      "views": 660045,
-      "url": "https://www.youtube.com/watch?v=UcX-0P0-Xy0",
-      "thumb": "https://i.ytimg.com/vi/UcX-0P0-Xy0/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "4lHvHw-d1zc",
-      "title": "2026 Zero XE vs. Zero XE w/ Sirris Suspension | Circuit Test",
-      "channel": "RevZilla",
-      "channel_id": "UCLQZTXj_AnL7fDC8sLrTGMw",
-      "published": "2026-12-12T13:30:02+00:00",
-      "views": 12820,
-      "url": "https://www.youtube.com/watch?v=4lHvHw-d1zc",
-      "thumb": "https://i.ytimg.com/vi/4lHvHw-d1zc/hqdefault.jpg",
       "new_today": false
     }
   ]
