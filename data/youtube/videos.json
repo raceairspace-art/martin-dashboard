@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T08:11:06-08:00",
+  "generated_at": "2026-12-16T09:26:02-08:00",
   "today": "2026-12-16",
   "max_age_days": 14,
   "total": 9,
-  "channels_posted_today": 3,
+  "channels_posted_today": 4,
   "channel_count": 24,
   "failed_channels": [],
   "unresolved_channels": [],
@@ -149,12 +149,13 @@
       "id": "UCFQDtftsHGzSh1-TReNT4lA",
       "name": "IEEE Spectrum",
       "feed_ok": true,
-      "latest_id": "VKxhip7PiNA",
-      "latest_title": "Packrat Mondays: How to Hack the Telephone Network, Old-School Style",
-      "latest_published": "2026-12-09T17:12:22+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=VKxhip7PiNA",
+      "latest_id": "s_G5aPa1FQw",
+      "latest_title": "Breaking Rocks Open With Electronic Pulses to Create Hydrogen",
+      "latest_published": "2026-10-09T21:30:05+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=s_G5aPa1FQw",
       "new_today": false,
-      "today_count": 0
+      "today_count": 0,
+      "note": "latest upload is older than 14 days"
     },
     {
       "id": "UCiDJtJKMICpb9B1qf7qjEOA",
@@ -171,13 +172,12 @@
       "id": "UCY1kMZp36IQSyNx_9h4mpCg",
       "name": "Mark Rober",
       "feed_ok": true,
-      "latest_id": "cmGMlzXlbUQ",
-      "latest_title": "I Caught Lightning in a Bottle",
-      "latest_published": "2026-11-27T14:00:02+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=cmGMlzXlbUQ",
+      "latest_id": "s2k5dpgfy48",
+      "latest_title": "How To Win Tic-Tac-Toe Every Time",
+      "latest_published": "2026-12-11T14:00:20+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=s2k5dpgfy48",
       "new_today": false,
-      "today_count": 0,
-      "note": "latest upload is older than 14 days"
+      "today_count": 0
     },
     {
       "id": "UCj1VqrHhDte54oLgPG4xpuQ",
@@ -236,12 +236,12 @@
       "id": "UCNSMdQtn1SuFzCZjfK2C7dQ",
       "name": "FortNine",
       "feed_ok": true,
-      "latest_id": "3crounMMUEo",
-      "latest_title": "Restoring a Sunken Mini Boat: Episode 2",
-      "latest_published": "2026-12-06T15:00:37+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=3crounMMUEo",
-      "new_today": false,
-      "today_count": 0
+      "latest_id": "QdLxP8fOcY4",
+      "latest_title": "Killing the Unkillable BMW R1300GSA - Part 1",
+      "latest_published": "2026-12-16T16:33:43+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=QdLxP8fOcY4",
+      "new_today": true,
+      "today_count": 1
     },
     {
       "id": "UCLQZTXj_AnL7fDC8sLrTGMw",
@@ -280,12 +280,23 @@
   ],
   "videos": [
     {
+      "id": "QdLxP8fOcY4",
+      "title": "Killing the Unkillable BMW R1300GSA - Part 1",
+      "channel": "FortNine",
+      "channel_id": "UCNSMdQtn1SuFzCZjfK2C7dQ",
+      "published": "2026-12-16T16:33:43+00:00",
+      "views": 8895,
+      "url": "https://www.youtube.com/watch?v=QdLxP8fOcY4",
+      "thumb": "https://i.ytimg.com/vi/QdLxP8fOcY4/hqdefault.jpg",
+      "new_today": true
+    },
+    {
       "id": "ACkYzhEKyJY",
       "title": "Adam Savage Attempts to Fix an Automata Robot!",
       "channel": "Adam Savage’s Tested",
       "channel_id": "UCiDJtJKMICpb9B1qf7qjEOA",
       "published": "2026-12-16T15:00:39+00:00",
-      "views": 2128,
+      "views": 10298,
       "url": "https://www.youtube.com/watch?v=ACkYzhEKyJY",
       "thumb": "https://i.ytimg.com/vi/ACkYzhEKyJY/hqdefault.jpg",
       "new_today": true
@@ -296,7 +307,7 @@
       "channel": "Itchy Boots",
       "channel_id": "UCEIs9nkveW9WmYtsOcJBwTg",
       "published": "2026-12-16T15:00:03+00:00",
-      "views": 30855,
+      "views": 69738,
       "url": "https://www.youtube.com/watch?v=twrshloXqUI",
       "thumb": "https://i.ytimg.com/vi/twrshloXqUI/hqdefault.jpg",
       "new_today": true
@@ -307,7 +318,7 @@
       "channel": "Boston Dynamics",
       "channel_id": "UC7vVhkEfw4nOGp8TyDk7RcQ",
       "published": "2026-12-16T15:00:01+00:00",
-      "views": 4861,
+      "views": 14810,
       "url": "https://www.youtube.com/watch?v=icy5PYYiqi8",
       "thumb": "https://i.ytimg.com/vi/icy5PYYiqi8/hqdefault.jpg",
       "new_today": true
@@ -318,7 +329,7 @@
       "channel": "Bitcoin Magazine",
       "channel_id": "UCtOV5M-T3GcsJAq8QKaf0lg",
       "published": "2026-12-16T00:26:10+00:00",
-      "views": 591,
+      "views": 1692,
       "url": "https://www.youtube.com/watch?v=8lWlkPp4Go8",
       "thumb": "https://i.ytimg.com/vi/8lWlkPp4Go8/hqdefault.jpg",
       "new_today": false
@@ -329,7 +340,7 @@
       "channel": "Simply Bitcoin",
       "channel_id": "UCB6Q0S1gUHXMe5-Jjx0_laQ",
       "published": "2026-12-15T23:30:09+00:00",
-      "views": 27193,
+      "views": 28436,
       "url": "https://www.youtube.com/watch?v=l_p7X3HZwbU",
       "thumb": "https://i.ytimg.com/vi/l_p7X3HZwbU/hqdefault.jpg",
       "new_today": false
@@ -340,7 +351,7 @@
       "channel": "Joshua Bardwell",
       "channel_id": "UCX3eufnI7A2I7IkKHZn8KSQ",
       "published": "2026-12-15T16:17:17+00:00",
-      "views": 16001,
+      "views": 16302,
       "url": "https://www.youtube.com/watch?v=DrkCh1iGSXA",
       "thumb": "https://i.ytimg.com/vi/DrkCh1iGSXA/hqdefault.jpg",
       "new_today": false
@@ -351,7 +362,7 @@
       "channel": "BTC Sessions",
       "channel_id": "UChzLnWVsl3puKQwc5PoO6Zg",
       "published": "2026-12-15T16:00:28+00:00",
-      "views": 11649,
+      "views": 12376,
       "url": "https://www.youtube.com/watch?v=cjoTWvC4Cj0",
       "thumb": "https://i.ytimg.com/vi/cjoTWvC4Cj0/hqdefault.jpg",
       "new_today": false
@@ -362,20 +373,9 @@
       "channel": "Natalie Brunell",
       "channel_id": "UCru3nlhzHrbgK21x0MdB_eg",
       "published": "2026-12-15T13:00:17+00:00",
-      "views": 82022,
+      "views": 84155,
       "url": "https://www.youtube.com/watch?v=ABpHsX03SX0",
       "thumb": "https://i.ytimg.com/vi/ABpHsX03SX0/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "Hd8GJ5PBXgs",
-      "title": "Waco YMF-5 Forced Landing Flagler Beach FL 12 Dec 2026",
-      "channel": "blancolirio",
-      "channel_id": "UCphqjYZxxzjNbONVmY-0J7Q",
-      "published": "2026-12-14T23:29:32+00:00",
-      "views": 157774,
-      "url": "https://www.youtube.com/watch?v=Hd8GJ5PBXgs",
-      "thumb": "https://i.ytimg.com/vi/Hd8GJ5PBXgs/hqdefault.jpg",
       "new_today": false
     }
   ]
