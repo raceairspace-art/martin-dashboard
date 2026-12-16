@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T06:13:03-08:00",
+  "generated_at": "2026-12-16T08:11:06-08:00",
   "today": "2026-12-16",
   "max_age_days": 14,
   "total": 9,
-  "channels_posted_today": 0,
+  "channels_posted_today": 3,
   "channel_count": 24,
   "failed_channels": [],
   "unresolved_channels": [],
@@ -59,10 +59,10 @@
       "id": "UCtOV5M-T3GcsJAq8QKaf0lg",
       "name": "Bitcoin Magazine",
       "feed_ok": true,
-      "latest_id": "kTTWptGhRzI",
-      "latest_title": "Yale Cryptographer Reveals New Method to Make Your Bitcoin Quantum-Safe",
-      "latest_published": "2026-12-15T23:00:52+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=kTTWptGhRzI",
+      "latest_id": "8lWlkPp4Go8",
+      "latest_title": "Fed Has Markets on Knife's Edge, BTC Tests $43K | BMTV Dec. 16, 2026",
+      "latest_published": "2026-12-16T00:26:10+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=8lWlkPp4Go8",
       "new_today": false,
       "today_count": 0
     },
@@ -115,12 +115,12 @@
       "id": "UC7vVhkEfw4nOGp8TyDk7RcQ",
       "name": "Boston Dynamics",
       "feed_ok": true,
-      "latest_id": "dAGfdmZ6ZuY",
-      "latest_title": "Spot at Kia Georgia | Boston Dynamics",
-      "latest_published": "2026-12-14T15:00:00+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=dAGfdmZ6ZuY",
-      "new_today": false,
-      "today_count": 0
+      "latest_id": "icy5PYYiqi8",
+      "latest_title": "Tech Talk | End-to-End Sequencing at Hyundai Motor Group Metaplant America | Boston Dynamics",
+      "latest_published": "2026-12-16T15:00:01+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=icy5PYYiqi8",
+      "new_today": true,
+      "today_count": 1
     },
     {
       "id": "UCUbDcUPed50Y_7KmfCXKohA",
@@ -160,12 +160,12 @@
       "id": "UCiDJtJKMICpb9B1qf7qjEOA",
       "name": "Adam Savage's Tested",
       "feed_ok": true,
-      "latest_id": "HGChutPhoe0",
-      "latest_title": "Tested: Google's New Smart Glasses Review",
-      "latest_published": "2026-12-15T15:00:23+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=HGChutPhoe0",
-      "new_today": false,
-      "today_count": 0
+      "latest_id": "ACkYzhEKyJY",
+      "latest_title": "Adam Savage Attempts to Fix an Automata Robot!",
+      "latest_published": "2026-12-16T15:00:39+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=ACkYzhEKyJY",
+      "new_today": true,
+      "today_count": 1
     },
     {
       "id": "UCY1kMZp36IQSyNx_9h4mpCg",
@@ -270,35 +270,68 @@
       "id": "UCEIs9nkveW9WmYtsOcJBwTg",
       "name": "Itchy Boots",
       "feed_ok": true,
-      "latest_id": "2JzxXr_MhIA",
-      "latest_title": "I never thought I would say this about Japan 🇯🇵 |S8, EP181",
-      "latest_published": "2026-12-13T15:00:06+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=2JzxXr_MhIA",
-      "new_today": false,
-      "today_count": 0
+      "latest_id": "twrshloXqUI",
+      "latest_title": "What's REALLY hiding underneath this mysterious mountain 🇯🇵 |S8, EP182",
+      "latest_published": "2026-12-16T15:00:03+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=twrshloXqUI",
+      "new_today": true,
+      "today_count": 1
     }
   ],
   "videos": [
+    {
+      "id": "ACkYzhEKyJY",
+      "title": "Adam Savage Attempts to Fix an Automata Robot!",
+      "channel": "Adam Savage’s Tested",
+      "channel_id": "UCiDJtJKMICpb9B1qf7qjEOA",
+      "published": "2026-12-16T15:00:39+00:00",
+      "views": 2128,
+      "url": "https://www.youtube.com/watch?v=ACkYzhEKyJY",
+      "thumb": "https://i.ytimg.com/vi/ACkYzhEKyJY/hqdefault.jpg",
+      "new_today": true
+    },
+    {
+      "id": "twrshloXqUI",
+      "title": "What's REALLY hiding underneath this mysterious mountain 🇯🇵 |S8, EP182",
+      "channel": "Itchy Boots",
+      "channel_id": "UCEIs9nkveW9WmYtsOcJBwTg",
+      "published": "2026-12-16T15:00:03+00:00",
+      "views": 30855,
+      "url": "https://www.youtube.com/watch?v=twrshloXqUI",
+      "thumb": "https://i.ytimg.com/vi/twrshloXqUI/hqdefault.jpg",
+      "new_today": true
+    },
+    {
+      "id": "icy5PYYiqi8",
+      "title": "Tech Talk | End-to-End Sequencing at Hyundai Motor Group Metaplant America | Boston Dynamics",
+      "channel": "Boston Dynamics",
+      "channel_id": "UC7vVhkEfw4nOGp8TyDk7RcQ",
+      "published": "2026-12-16T15:00:01+00:00",
+      "views": 4861,
+      "url": "https://www.youtube.com/watch?v=icy5PYYiqi8",
+      "thumb": "https://i.ytimg.com/vi/icy5PYYiqi8/hqdefault.jpg",
+      "new_today": true
+    },
+    {
+      "id": "8lWlkPp4Go8",
+      "title": "Fed Has Markets on Knife's Edge, BTC Tests $43K | BMTV Dec. 16, 2026",
+      "channel": "Bitcoin Magazine",
+      "channel_id": "UCtOV5M-T3GcsJAq8QKaf0lg",
+      "published": "2026-12-16T00:26:10+00:00",
+      "views": 591,
+      "url": "https://www.youtube.com/watch?v=8lWlkPp4Go8",
+      "thumb": "https://i.ytimg.com/vi/8lWlkPp4Go8/hqdefault.jpg",
+      "new_today": false
+    },
     {
       "id": "l_p7X3HZwbU",
       "title": "Is The World’s Most Dangerous Developer Back To Save Bitcoin Or Destroy It?",
       "channel": "Simply Bitcoin",
       "channel_id": "UCB6Q0S1gUHXMe5-Jjx0_laQ",
       "published": "2026-12-15T23:30:09+00:00",
-      "views": 24786,
+      "views": 27193,
       "url": "https://www.youtube.com/watch?v=l_p7X3HZwbU",
       "thumb": "https://i.ytimg.com/vi/l_p7X3HZwbU/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "kTTWptGhRzI",
-      "title": "Yale Cryptographer Reveals New Method to Make Your Bitcoin Quantum-Safe",
-      "channel": "Bitcoin Magazine",
-      "channel_id": "UCtOV5M-T3GcsJAq8QKaf0lg",
-      "published": "2026-12-15T23:00:52+00:00",
-      "views": 12825,
-      "url": "https://www.youtube.com/watch?v=kTTWptGhRzI",
-      "thumb": "https://i.ytimg.com/vi/kTTWptGhRzI/hqdefault.jpg",
       "new_today": false
     },
     {
@@ -307,7 +340,7 @@
       "channel": "Joshua Bardwell",
       "channel_id": "UCX3eufnI7A2I7IkKHZn8KSQ",
       "published": "2026-12-15T16:17:17+00:00",
-      "views": 15551,
+      "views": 16001,
       "url": "https://www.youtube.com/watch?v=DrkCh1iGSXA",
       "thumb": "https://i.ytimg.com/vi/DrkCh1iGSXA/hqdefault.jpg",
       "new_today": false
@@ -318,20 +351,9 @@
       "channel": "BTC Sessions",
       "channel_id": "UChzLnWVsl3puKQwc5PoO6Zg",
       "published": "2026-12-15T16:00:28+00:00",
-      "views": 10663,
+      "views": 11649,
       "url": "https://www.youtube.com/watch?v=cjoTWvC4Cj0",
       "thumb": "https://i.ytimg.com/vi/cjoTWvC4Cj0/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "HGChutPhoe0",
-      "title": "Tested: Google's New Smart Glasses Review",
-      "channel": "Adam Savage’s Tested",
-      "channel_id": "UCiDJtJKMICpb9B1qf7qjEOA",
-      "published": "2026-12-15T15:00:23+00:00",
-      "views": 62449,
-      "url": "https://www.youtube.com/watch?v=HGChutPhoe0",
-      "thumb": "https://i.ytimg.com/vi/HGChutPhoe0/hqdefault.jpg",
       "new_today": false
     },
     {
@@ -340,7 +362,7 @@
       "channel": "Natalie Brunell",
       "channel_id": "UCru3nlhzHrbgK21x0MdB_eg",
       "published": "2026-12-15T13:00:17+00:00",
-      "views": 79266,
+      "views": 82022,
       "url": "https://www.youtube.com/watch?v=ABpHsX03SX0",
       "thumb": "https://i.ytimg.com/vi/ABpHsX03SX0/hqdefault.jpg",
       "new_today": false
@@ -351,31 +373,9 @@
       "channel": "blancolirio",
       "channel_id": "UCphqjYZxxzjNbONVmY-0J7Q",
       "published": "2026-12-14T23:29:32+00:00",
-      "views": 156980,
+      "views": 157774,
       "url": "https://www.youtube.com/watch?v=Hd8GJ5PBXgs",
       "thumb": "https://i.ytimg.com/vi/Hd8GJ5PBXgs/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "dAGfdmZ6ZuY",
-      "title": "Spot at Kia Georgia | Boston Dynamics",
-      "channel": "Boston Dynamics",
-      "channel_id": "UC7vVhkEfw4nOGp8TyDk7RcQ",
-      "published": "2026-12-14T15:00:00+00:00",
-      "views": 66878,
-      "url": "https://www.youtube.com/watch?v=dAGfdmZ6ZuY",
-      "thumb": "https://i.ytimg.com/vi/dAGfdmZ6ZuY/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "2JzxXr_MhIA",
-      "title": "I never thought I would say this about Japan 🇯🇵 |S8, EP181",
-      "channel": "Itchy Boots",
-      "channel_id": "UCEIs9nkveW9WmYtsOcJBwTg",
-      "published": "2026-12-13T15:00:06+00:00",
-      "views": 1355797,
-      "url": "https://www.youtube.com/watch?v=2JzxXr_MhIA",
-      "thumb": "https://i.ytimg.com/vi/2JzxXr_MhIA/hqdefault.jpg",
       "new_today": false
     }
   ]
