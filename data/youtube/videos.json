@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17T06:08:19-08:00",
+  "generated_at": "2026-12-17T08:12:43-08:00",
   "today": "2026-12-17",
   "max_age_days": 14,
   "total": 9,
-  "channels_posted_today": 0,
+  "channels_posted_today": 3,
   "channel_count": 24,
   "failed_channels": [],
   "unresolved_channels": [],
@@ -70,12 +70,12 @@
       "id": "UCru3nlhzHrbgK21x0MdB_eg",
       "name": "Natalie Brunell",
       "feed_ok": true,
-      "latest_id": "ABpHsX03SX0",
-      "latest_title": "Anthony Scaramucci: I Was Wrong About Bitcoin’s Price",
-      "latest_published": "2026-12-15T13:00:17+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=ABpHsX03SX0",
-      "new_today": false,
-      "today_count": 0
+      "latest_id": "lBSZig89pfE",
+      "latest_title": "Adam Back: Is Bitcoin Really in Danger? The Truth About AI & Quantum Computing",
+      "latest_published": "2026-12-17T15:30:13+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=lBSZig89pfE",
+      "new_today": true,
+      "today_count": 1
     },
     {
       "id": "UChzLnWVsl3puKQwc5PoO6Zg",
@@ -104,12 +104,12 @@
       "id": "UCB6Q0S1gUHXMe5-Jjx0_laQ",
       "name": "Simply Bitcoin",
       "feed_ok": true,
-      "latest_id": "OTy3g219tvg",
-      "latest_title": "Give Me 19 Minutes and You'll See Why Bitcoin RIPS To $435K in 2027",
-      "latest_published": "2026-12-16T23:23:07+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=OTy3g219tvg",
-      "new_today": false,
-      "today_count": 0
+      "latest_id": "Rg0jUDgnjpc",
+      "latest_title": "The Fed’s Next Multi-Trillion-Dollar Injection and What It Means for Bitcoin | Lawrence Lepard",
+      "latest_published": "2026-12-17T15:00:17+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=Rg0jUDgnjpc",
+      "new_today": true,
+      "today_count": 1
     },
     {
       "id": "UC7vVhkEfw4nOGp8TyDk7RcQ",
@@ -160,12 +160,12 @@
       "id": "UCiDJtJKMICpb9B1qf7qjEOA",
       "name": "Adam Savage's Tested",
       "feed_ok": true,
-      "latest_id": "ACkYzhEKyJY",
-      "latest_title": "Adam Savage Attempts to Fix an Automata Robot Bird!",
-      "latest_published": "2026-12-16T15:00:39+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=ACkYzhEKyJY",
-      "new_today": false,
-      "today_count": 0
+      "latest_id": "EDr0olzelCo",
+      "latest_title": "Why Museums Don't Always Fix Cracked Frames",
+      "latest_published": "2026-12-17T15:00:37+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=EDr0olzelCo",
+      "new_today": true,
+      "today_count": 1
     },
     {
       "id": "UCY1kMZp36IQSyNx_9h4mpCg",
@@ -280,25 +280,47 @@
   ],
   "videos": [
     {
+      "id": "lBSZig89pfE",
+      "title": "Adam Back: Is Bitcoin Really in Danger? The Truth About AI & Quantum Computing",
+      "channel": "Natalie Brunell",
+      "channel_id": "UCru3nlhzHrbgK21x0MdB_eg",
+      "published": "2026-12-17T15:30:13+00:00",
+      "views": 803,
+      "url": "https://www.youtube.com/watch?v=lBSZig89pfE",
+      "thumb": "https://i.ytimg.com/vi/lBSZig89pfE/hqdefault.jpg",
+      "new_today": true
+    },
+    {
+      "id": "EDr0olzelCo",
+      "title": "Why Museums Don't Always Fix Cracked Frames",
+      "channel": "Adam Savage’s Tested",
+      "channel_id": "UCiDJtJKMICpb9B1qf7qjEOA",
+      "published": "2026-12-17T15:00:37+00:00",
+      "views": 1066,
+      "url": "https://www.youtube.com/watch?v=EDr0olzelCo",
+      "thumb": "https://i.ytimg.com/vi/EDr0olzelCo/hqdefault.jpg",
+      "new_today": true
+    },
+    {
+      "id": "Rg0jUDgnjpc",
+      "title": "The Fed’s Next Multi-Trillion-Dollar Injection and What It Means for Bitcoin | Lawrence Lepard",
+      "channel": "Simply Bitcoin",
+      "channel_id": "UCB6Q0S1gUHXMe5-Jjx0_laQ",
+      "published": "2026-12-17T15:00:17+00:00",
+      "views": 753,
+      "url": "https://www.youtube.com/watch?v=Rg0jUDgnjpc",
+      "thumb": "https://i.ytimg.com/vi/Rg0jUDgnjpc/hqdefault.jpg",
+      "new_today": true
+    },
+    {
       "id": "8lWlkPp4Go8",
       "title": "Fed Has Markets on Knife's Edge, BTC Tests $43K | BMTV Dec. 16, 2026",
       "channel": "Bitcoin Magazine",
       "channel_id": "UCtOV5M-T3GcsJAq8QKaf0lg",
       "published": "2026-12-17T04:56:57+00:00",
-      "views": 5787,
+      "views": 5867,
       "url": "https://www.youtube.com/watch?v=8lWlkPp4Go8",
       "thumb": "https://i.ytimg.com/vi/8lWlkPp4Go8/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "OTy3g219tvg",
-      "title": "Give Me 19 Minutes and You'll See Why Bitcoin RIPS To $435K in 2027",
-      "channel": "Simply Bitcoin",
-      "channel_id": "UCB6Q0S1gUHXMe5-Jjx0_laQ",
-      "published": "2026-12-16T23:23:07+00:00",
-      "views": 31472,
-      "url": "https://www.youtube.com/watch?v=OTy3g219tvg",
-      "thumb": "https://i.ytimg.com/vi/OTy3g219tvg/hqdefault.jpg",
       "new_today": false
     },
     {
@@ -307,7 +329,7 @@
       "channel": "BTC Sessions",
       "channel_id": "UChzLnWVsl3puKQwc5PoO6Zg",
       "published": "2026-12-16T23:02:01+00:00",
-      "views": 12769,
+      "views": 13303,
       "url": "https://www.youtube.com/watch?v=HDyMWqvj1qk",
       "thumb": "https://i.ytimg.com/vi/HDyMWqvj1qk/hqdefault.jpg",
       "new_today": false
@@ -318,7 +340,7 @@
       "channel": "blancolirio",
       "channel_id": "UCphqjYZxxzjNbONVmY-0J7Q",
       "published": "2026-12-16T22:23:06+00:00",
-      "views": 128041,
+      "views": 132140,
       "url": "https://www.youtube.com/watch?v=0LyjiTmUw9g",
       "thumb": "https://i.ytimg.com/vi/0LyjiTmUw9g/hqdefault.jpg",
       "new_today": false
@@ -329,20 +351,9 @@
       "channel": "FortNine",
       "channel_id": "UCNSMdQtn1SuFzCZjfK2C7dQ",
       "published": "2026-12-16T16:33:43+00:00",
-      "views": 392898,
+      "views": 419196,
       "url": "https://www.youtube.com/watch?v=QdLxP8fOcY4",
       "thumb": "https://i.ytimg.com/vi/QdLxP8fOcY4/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "ACkYzhEKyJY",
-      "title": "Adam Savage Attempts to Fix an Automata Robot Bird!",
-      "channel": "Adam Savage’s Tested",
-      "channel_id": "UCiDJtJKMICpb9B1qf7qjEOA",
-      "published": "2026-12-16T15:00:39+00:00",
-      "views": 116893,
-      "url": "https://www.youtube.com/watch?v=ACkYzhEKyJY",
-      "thumb": "https://i.ytimg.com/vi/ACkYzhEKyJY/hqdefault.jpg",
       "new_today": false
     },
     {
@@ -351,7 +362,7 @@
       "channel": "Itchy Boots",
       "channel_id": "UCEIs9nkveW9WmYtsOcJBwTg",
       "published": "2026-12-16T15:00:03+00:00",
-      "views": 594383,
+      "views": 614505,
       "url": "https://www.youtube.com/watch?v=twrshloXqUI",
       "thumb": "https://i.ytimg.com/vi/twrshloXqUI/hqdefault.jpg",
       "new_today": false
@@ -362,20 +373,9 @@
       "channel": "Boston Dynamics",
       "channel_id": "UC7vVhkEfw4nOGp8TyDk7RcQ",
       "published": "2026-12-16T15:00:01+00:00",
-      "views": 160950,
+      "views": 165978,
       "url": "https://www.youtube.com/watch?v=icy5PYYiqi8",
       "thumb": "https://i.ytimg.com/vi/icy5PYYiqi8/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "DrkCh1iGSXA",
-      "title": "The perfect size surface radio for little hands: Radiomaster MT8",
-      "channel": "Joshua Bardwell",
-      "channel_id": "UCX3eufnI7A2I7IkKHZn8KSQ",
-      "published": "2026-12-15T16:17:17+00:00",
-      "views": 19570,
-      "url": "https://www.youtube.com/watch?v=DrkCh1iGSXA",
-      "thumb": "https://i.ytimg.com/vi/DrkCh1iGSXA/hqdefault.jpg",
       "new_today": false
     }
   ]
