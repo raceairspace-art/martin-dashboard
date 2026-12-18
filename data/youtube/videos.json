@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T06:10:48-08:00",
+  "generated_at": "2026-12-18T08:15:11-08:00",
   "today": "2026-12-18",
   "max_age_days": 14,
   "total": 9,
-  "channels_posted_today": 1,
+  "channels_posted_today": 3,
   "channel_count": 24,
   "failed_channels": [],
   "unresolved_channels": [],
@@ -104,12 +104,12 @@
       "id": "UCB6Q0S1gUHXMe5-Jjx0_laQ",
       "name": "Simply Bitcoin",
       "feed_ok": true,
-      "latest_id": "I1zdfi__WYU",
-      "latest_title": "You Won't Believe What Just Happened To Michael Saylors Bitcoin Plan...",
-      "latest_published": "2026-12-17T22:00:31+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=I1zdfi__WYU",
-      "new_today": false,
-      "today_count": 0
+      "latest_id": "eaeMOZdMGw0",
+      "latest_title": "Did Bill Gates Just Say Your Banks Are NOT Safe?! Don’t Sell Your Bitcoin!",
+      "latest_published": "2026-12-18T15:00:00+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=eaeMOZdMGw0",
+      "new_today": true,
+      "today_count": 1
     },
     {
       "id": "UC7vVhkEfw4nOGp8TyDk7RcQ",
@@ -149,36 +149,34 @@
       "id": "UCFQDtftsHGzSh1-TReNT4lA",
       "name": "IEEE Spectrum",
       "feed_ok": true,
-      "latest_id": "lfkOI0MvwOs",
-      "latest_title": "The first ever robot that could walk: The Honda P2",
-      "latest_published": "2026-09-18T21:30:09+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=lfkOI0MvwOs",
+      "latest_id": "VKxhip7PiNA",
+      "latest_title": "Packrat Mondays: How to Hack the Telephone Network, Old-School Style",
+      "latest_published": "2026-12-09T17:12:22+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=VKxhip7PiNA",
       "new_today": false,
-      "today_count": 0,
-      "note": "latest upload is older than 14 days"
+      "today_count": 0
     },
     {
       "id": "UCiDJtJKMICpb9B1qf7qjEOA",
       "name": "Adam Savage's Tested",
       "feed_ok": true,
-      "latest_id": "EDr0olzelCo",
-      "latest_title": "Why Museums Don't Always Fix Cracked Frames",
-      "latest_published": "2026-12-17T15:00:37+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=EDr0olzelCo",
-      "new_today": false,
-      "today_count": 0
+      "latest_id": "l3TgqYoVRpU",
+      "latest_title": "Adam Savage Learns about Faraday Cloth Radio Antennas!",
+      "latest_published": "2026-12-18T15:00:19+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=l3TgqYoVRpU",
+      "new_today": true,
+      "today_count": 1
     },
     {
       "id": "UCY1kMZp36IQSyNx_9h4mpCg",
       "name": "Mark Rober",
       "feed_ok": true,
-      "latest_id": "cmGMlzXlbUQ",
+      "latest_id": "mFfHRcFRvqk",
       "latest_title": "I Caught Lightning in a Bottle",
-      "latest_published": "2026-11-27T14:00:02+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=cmGMlzXlbUQ",
+      "latest_published": "2026-12-09T14:06:06+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=mFfHRcFRvqk",
       "new_today": false,
-      "today_count": 0,
-      "note": "latest upload is older than 14 days"
+      "today_count": 0
     },
     {
       "id": "UCj1VqrHhDte54oLgPG4xpuQ",
@@ -206,10 +204,10 @@
       "id": "UCwpHKudUkP5tNgmMdexB3ow",
       "name": "Mentour Pilot",
       "feed_ok": true,
-      "latest_id": "UcX-0P0-Xy0",
-      "latest_title": "The Most INFURIATING Crash I’ve Ever Covered…. | LaMia 2933",
-      "latest_published": "2026-12-12T16:00:06+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=UcX-0P0-Xy0",
+      "latest_id": "RL4e602ZrG4",
+      "latest_title": "Airplanes Collide, TAIL to TAIL!",
+      "latest_published": "2026-12-16T20:31:36+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=RL4e602ZrG4",
       "new_today": false,
       "today_count": 0
     },
@@ -281,12 +279,34 @@
   ],
   "videos": [
     {
+      "id": "l3TgqYoVRpU",
+      "title": "Adam Savage Learns about Faraday Cloth Radio Antennas!",
+      "channel": "Adam Savage’s Tested",
+      "channel_id": "UCiDJtJKMICpb9B1qf7qjEOA",
+      "published": "2026-12-18T15:00:19+00:00",
+      "views": 1893,
+      "url": "https://www.youtube.com/watch?v=l3TgqYoVRpU",
+      "thumb": "https://i.ytimg.com/vi/l3TgqYoVRpU/hqdefault.jpg",
+      "new_today": true
+    },
+    {
+      "id": "eaeMOZdMGw0",
+      "title": "Did Bill Gates Just Say Your Banks Are NOT Safe?! Don’t Sell Your Bitcoin!",
+      "channel": "Simply Bitcoin",
+      "channel_id": "UCB6Q0S1gUHXMe5-Jjx0_laQ",
+      "published": "2026-12-18T15:00:00+00:00",
+      "views": 638,
+      "url": "https://www.youtube.com/watch?v=eaeMOZdMGw0",
+      "thumb": "https://i.ytimg.com/vi/eaeMOZdMGw0/hqdefault.jpg",
+      "new_today": true
+    },
+    {
       "id": "ZCTCnZ_GyHU",
       "title": "How to Install Ultra Cool Oil Cooler",
       "channel": "RevZilla",
       "channel_id": "UCLQZTXj_AnL7fDC8sLrTGMw",
       "published": "2026-12-18T13:30:07+00:00",
-      "views": 12,
+      "views": 96,
       "url": "https://www.youtube.com/watch?v=ZCTCnZ_GyHU",
       "thumb": "https://i.ytimg.com/vi/ZCTCnZ_GyHU/hqdefault.jpg",
       "new_today": true
@@ -297,7 +317,7 @@
       "channel": "Bitcoin Magazine",
       "channel_id": "UCtOV5M-T3GcsJAq8QKaf0lg",
       "published": "2026-12-18T05:03:10+00:00",
-      "views": 4758,
+      "views": 4854,
       "url": "https://www.youtube.com/watch?v=_9WRC0LeVdY",
       "thumb": "https://i.ytimg.com/vi/_9WRC0LeVdY/hqdefault.jpg",
       "new_today": false
@@ -308,20 +328,9 @@
       "channel": "Joshua Bardwell",
       "channel_id": "UCX3eufnI7A2I7IkKHZn8KSQ",
       "published": "2026-12-17T22:43:28+00:00",
-      "views": 5508,
+      "views": 6039,
       "url": "https://www.youtube.com/watch?v=guh0bJNTjfc",
       "thumb": "https://i.ytimg.com/vi/guh0bJNTjfc/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "I1zdfi__WYU",
-      "title": "You Won't Believe What Just Happened To Michael Saylors Bitcoin Plan...",
-      "channel": "Simply Bitcoin",
-      "channel_id": "UCB6Q0S1gUHXMe5-Jjx0_laQ",
-      "published": "2026-12-17T22:00:31+00:00",
-      "views": 48947,
-      "url": "https://www.youtube.com/watch?v=I1zdfi__WYU",
-      "thumb": "https://i.ytimg.com/vi/I1zdfi__WYU/hqdefault.jpg",
       "new_today": false
     },
     {
@@ -330,7 +339,7 @@
       "channel": "BTC Sessions",
       "channel_id": "UChzLnWVsl3puKQwc5PoO6Zg",
       "published": "2026-12-17T16:45:29+00:00",
-      "views": 23914,
+      "views": 25643,
       "url": "https://www.youtube.com/watch?v=jxIheF6m6Qc",
       "thumb": "https://i.ytimg.com/vi/jxIheF6m6Qc/hqdefault.jpg",
       "new_today": false
@@ -341,20 +350,9 @@
       "channel": "Natalie Brunell",
       "channel_id": "UCru3nlhzHrbgK21x0MdB_eg",
       "published": "2026-12-17T15:30:13+00:00",
-      "views": 45248,
+      "views": 46966,
       "url": "https://www.youtube.com/watch?v=lBSZig89pfE",
       "thumb": "https://i.ytimg.com/vi/lBSZig89pfE/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "EDr0olzelCo",
-      "title": "Why Museums Don't Always Fix Cracked Frames",
-      "channel": "Adam Savage’s Tested",
-      "channel_id": "UCiDJtJKMICpb9B1qf7qjEOA",
-      "published": "2026-12-17T15:00:37+00:00",
-      "views": 88087,
-      "url": "https://www.youtube.com/watch?v=EDr0olzelCo",
-      "thumb": "https://i.ytimg.com/vi/EDr0olzelCo/hqdefault.jpg",
       "new_today": false
     },
     {
@@ -363,20 +361,20 @@
       "channel": "blancolirio",
       "channel_id": "UCphqjYZxxzjNbONVmY-0J7Q",
       "published": "2026-12-16T22:23:06+00:00",
-      "views": 163053,
+      "views": 164081,
       "url": "https://www.youtube.com/watch?v=0LyjiTmUw9g",
       "thumb": "https://i.ytimg.com/vi/0LyjiTmUw9g/hqdefault.jpg",
       "new_today": false
     },
     {
-      "id": "QdLxP8fOcY4",
-      "title": "Killing the Unkillable BMW R1300GSA - Part 1",
-      "channel": "FortNine",
-      "channel_id": "UCNSMdQtn1SuFzCZjfK2C7dQ",
-      "published": "2026-12-16T16:33:43+00:00",
-      "views": 590179,
-      "url": "https://www.youtube.com/watch?v=QdLxP8fOcY4",
-      "thumb": "https://i.ytimg.com/vi/QdLxP8fOcY4/hqdefault.jpg",
+      "id": "RL4e602ZrG4",
+      "title": "Airplanes Collide, TAIL to TAIL!",
+      "channel": "Mentour Pilot",
+      "channel_id": "UCwpHKudUkP5tNgmMdexB3ow",
+      "published": "2026-12-16T20:31:36+00:00",
+      "views": 102080,
+      "url": "https://www.youtube.com/watch?v=RL4e602ZrG4",
+      "thumb": "https://i.ytimg.com/vi/RL4e602ZrG4/hqdefault.jpg",
       "new_today": false
     }
   ]
