@@ -32,5 +32,6 @@ Manifest entry: `{id, file, thumb, w, h, bytes, enabled, caption, added}`. `enab
 ## Kiosk behavior
 - Reads `data/photos/manifest.json` with the other data files (re-read every 15 min, page reload every 6 h), so a publish reaches the TV without a kiosk rebuild.
 - Enabled photos are spread evenly between the content slides (never one block). With more photos than content slides, the set rotates each pass.
+- Since 2026-12-19 each photo slide shows **two** photos: photo A for the first half of the slide (7 s of 14 s), then at the midpoint a randomly chosen morph into photo B, which stays for the second half. Effects: cross-zoom, 3D card flip, soft blur-dissolve, horizontal slide + parallax, vertical slide + parallax, radial iris, diagonal wipe; never the same effect twice in a row; prefers-reduced-motion gets a gentle crossfade. Both photos are preloaded before the slide shows. A slide pairs distinct photos; with an odd count the last pair wraps to the first photo, and the rolling offset advances so pairings shift each pass. One enabled photo: that photo alone, no swap. Up to 2 photos per content slide per pass.
 - Full photo is always shown (contain, never cropped) on a blurred copy of itself in the room theme. No enabled photos -> no photo slides.
 - Preview a single photo: `kiosk.html?slide=photo&n=0`.
