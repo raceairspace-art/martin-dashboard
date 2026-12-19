@@ -74,7 +74,9 @@ def run_key(ts):
 
 
 def unconfirmed(c):
-    text = " ".join([*(str(f) for f in (c.get("flags") or [])), str(c.get("notes") or ""),
+    fl = c.get("flags") or []
+    fl = [fl] if isinstance(fl, str) else fl
+    text = " ".join([*(str(f) for f in fl), str(c.get("notes") or ""),
                      str(c.get("screen_reason") or "")]).lower()
     return any(t in text for t in UNCONFIRMED)
 
@@ -345,6 +347,17 @@ def main() -> int:
         # Tracked but NOT shown on any card, homepage pick or kiosk slide (brand narrowing). Kept with their flags.
         "hidden_listings": hidden,
     }
+    # Maggie sometimes stores a single flag as a plain string (2026-12-19: five new 2nd Swing
+    # listings). The golf cards expect a list, so wrap a string flag as a one-item list; text unchanged.
+    wrapped = []
+    for lst in (listings, hidden):
+        for c in lst:
+            if isinstance(c.get("flags"), str):
+                c["flags"] = [c["flags"]]
+                wrapped.append(c.get("id"))
+    if wrapped:
+        print(f"golf-companions: wrapped string flags as a list for {len(wrapped)} listing(s): {wrapped}")
+
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n")
     RUNS.write_text(json.dumps(runs, indent=2, ensure_ascii=False) + "\n")
