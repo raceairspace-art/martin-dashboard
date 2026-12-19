@@ -560,7 +560,13 @@
 
   /* ---------- personal photos (data/photos/manifest.json, managed from the dashboard Photos tab) ---------- */
   const PHOTO_MS = 14000;
+  const PHOTO_HALF_MS = Math.round(PHOTO_MS / 2);
   const PHOTO_OFFSET_KEY = "martin-kiosk-photo-offset";
+  const PHOTO_FX_KEY = "martin-kiosk-photo-fx";
+  // Mid-slide morph effects (A -> B at the halfway point). Reduced motion always uses the gentle crossfade.
+  const PHOTO_FX = ["crosszoom", "flip", "blurdissolve", "slideh", "slidev", "iris", "diagonal"];
+  const PHOTO_FX_MS = 1600;
+  let photoMidTimer = null, photoFxCleanup = null, lastPhotoFx = null;
   function enabledPhotos() {
     const m = data.photos;
     if (!m || !Array.isArray(m.photos)) return [];
@@ -568,38 +574,93 @@
   }
   const photoUrl = (p) => "data/photos/" + p.file;
   function preloadPhoto(p) {
-    return new Promise((res) => { const im = new Image(); const t = setTimeout(res, 6000); im.onload = im.onerror = () => { clearTimeout(t); res(); }; im.src = photoUrl(p); });
+    return new Promise((res) => {
+      const im = new Image();
+      const t = setTimeout(res, 6000);
+      const done = () => { clearTimeout(t); res(); };
+      im.onload = () => { if (im.decode) im.decode().then(done, done); else done(); };
+      im.onerror = done;
+      im.src = photoUrl(p);
+    });
   }
-  function photoSlide(p) {
+  function photoLayer(p, which) {
+    // Contain-fit (never crop faces): scale to the room, centred on a blurred copy of the same photo.
+    const room = $("k-room");
+    const aw = 1920 - 120, ah = (room && room.clientHeight || 880) - 64;
+    const sc = Math.min(aw / (p.w || 1600), ah / (p.h || 1200));
+    const w = Math.round((p.w || 1600) * sc), h = Math.round((p.h || 1200) * sc);
+    const u = esc(photoUrl(p));
+    return '<div class="k-player k-player-' + which + '"><div class="k-pbg" style="background-image:url(&quot;' + u + '&quot;)"></div><div class="k-pshade"></div>' +
+      '<div class="k-pframe" style="width:' + w + "px;height:" + h + 'px"><img src="' + u + '" alt="' + esc(p.alt || p.caption || "Photo") + '" width="' + w + '" height="' + h + '" />' +
+      (p.caption ? '<div class="k-pcap">' + esc(p.caption) + "</div>" : "") + "</div></div>";
+  }
+  function reducedMotion() {
+    try { return window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch (e) { return false; }
+  }
+  function pickPhotoFx() {
+    if (reducedMotion()) return "crossfade";
+    let prev = lastPhotoFx;
+    if (!prev) { try { prev = localStorage.getItem(PHOTO_FX_KEY); } catch (e) {} }
+    const pool = PHOTO_FX.filter((f) => f !== prev);
+    const fx = pool[Math.floor(Math.random() * pool.length)];
+    lastPhotoFx = fx;
+    try { localStorage.setItem(PHOTO_FX_KEY, fx); } catch (e) {}
+    return fx;
+  }
+  function clearPhotoMid() {
+    if (photoMidTimer) { clearTimeout(photoMidTimer); photoMidTimer = null; }
+    if (photoFxCleanup) { clearTimeout(photoFxCleanup); photoFxCleanup = null; }
+  }
+  // Swap layer A for layer B inside this slide element with one randomly chosen effect.
+  function runPhotoMorph(el) {
+    const stage = el && el.querySelector(".k-pstage");
+    if (!stage || !stage.querySelector(".k-player-b")) return;
+    const fx = pickPhotoFx();
+    stage.setAttribute("data-fx", fx);
+    stage.classList.add("k-pmorph");
+    void stage.offsetWidth;
+    stage.classList.add("k-pmorph-run");
+    photoFxCleanup = setTimeout(() => {
+      photoFxCleanup = null;
+      if (!stage.isConnected) return;
+      stage.classList.remove("k-pmorph", "k-pmorph-run");
+      stage.classList.add("k-pdone");
+    }, PHOTO_FX_MS + 150);
+  }
+  function photoSlide(pair) {
+    const a = pair[0], b = pair.length > 1 ? pair[1] : null;
     return {
-      key: "photo", section: "Photos", ms: PHOTO_MS, cls: "k-photoslide", prep: () => preloadPhoto(p),
-      html: () => {
-        // Contain-fit (never crop faces): scale to the room, centred on a blurred copy of the same photo.
-        const room = $("k-room");
-        const aw = 1920 - 120, ah = (room && room.clientHeight || 880) - 64;
-        const sc = Math.min(aw / (p.w || 1600), ah / (p.h || 1200));
-        const w = Math.round((p.w || 1600) * sc), h = Math.round((p.h || 1200) * sc);
-        const u = esc(photoUrl(p));
-        return '<div class="k-pbg" style="background-image:url(&quot;' + u + '&quot;)"></div><div class="k-pshade"></div>' +
-          '<div class="k-pframe" style="width:' + w + "px;height:" + h + 'px"><img src="' + u + '" alt="' + esc(p.alt || p.caption || "Photo") + '" width="' + w + '" height="' + h + '" />' +
-          (p.caption ? '<div class="k-pcap">' + esc(p.caption) + "</div>" : "") + "</div>";
-      },
+      key: "photo", section: "Photos", ms: PHOTO_MS, cls: "k-photoslide",
+      prep: () => Promise.all([preloadPhoto(a)].concat(b ? [preloadPhoto(b)] : [])),
+      html: () => '<div class="k-pstage' + (b ? " k-phasb" : "") + '">' + photoLayer(a, "a") + (b ? photoLayer(b, "b") : "") + "</div>",
+      afterShow: b ? (el) => {
+        const started = Date.now();
+        photoMidTimer = setTimeout(() => { photoMidTimer = null; runPhotoMorph(el); }, Math.max(0, PHOTO_HALF_MS - (Date.now() - started)));
+      } : null,
     };
   }
-  // Photos for this pass of the rotation. Capped at one photo between content slides; with more photos than
-  // that, the window rotates each pass (offset kept in localStorage so reloads continue where they left off).
+  // Photo slides for this pass. Each slide pairs two distinct photos (A, then B after the midpoint), so a pass can
+  // show up to 2 photos per content slide. Capped at one photo slide between content slides; the window rotates
+  // each pass (offset kept in localStorage so reloads continue where they left off).
   function photoSlides(maxN) {
     const all = enabledPhotos();
-    if (!all.length) return [];
-    let pick = all;
-    if (all.length > maxN) {
-      let off = 0;
-      try { off = Number(localStorage.getItem(PHOTO_OFFSET_KEY)) || 0; } catch (e) {}
-      off = off % all.length;
-      pick = Array.from({ length: maxN }, (_, i) => all[(off + i) % all.length]);
-      try { localStorage.setItem(PHOTO_OFFSET_KEY, String((off + maxN) % all.length)); } catch (e) {}
+    const n = all.length;
+    if (!n) return [];
+    if (n === 1) return [photoSlide([all[0]])];
+    const slots = Math.min(maxN, Math.ceil(n / 2));
+    let off = 0;
+    try { off = Number(localStorage.getItem(PHOTO_OFFSET_KEY)) || 0; } catch (e) {}
+    off = ((off % n) + n) % n;
+    const pairs = [];
+    for (let i = 0; i < slots; i++) {
+      const a = all[(off + 2 * i) % n], b = all[(off + 2 * i + 1) % n];
+      pairs.push(photoSlide(a === b ? [a] : [a, b]));
     }
-    return pick.map(photoSlide);
+    const shown = slots * 2;
+    if (n > shown || n % 2 === 1) {
+      try { localStorage.setItem(PHOTO_OFFSET_KEY, String((off + shown) % n)); } catch (e) {}
+    }
+    return pairs;
   }
   // Spread photos evenly between the content slides (never a block); none enabled -> unchanged rotation.
   function mixPhotos(content) {
@@ -626,6 +687,7 @@
   }
   async function next() {
     clearTimeout(timer);
+    clearPhotoMid();
     let i = idx + 1;
     if (i >= slides.length || idx < 0) {
       if (Date.now() - loadedAt > DATA_REFRESH_MS || !loadedAt) { try { await loadData(); } catch (e) {} }
@@ -646,6 +708,7 @@
     if (cur) { const old = cur; old.classList.add("k-out"); setTimeout(() => old.remove(), 950); }
     host.appendChild(el);
     cur = el;
+    if (s.afterShow) { try { s.afterShow(el); } catch (e) { console.error(e); } }
     $("k-section").textContent = s.section;
     Array.from($("k-dots").children).forEach((d, j) => d.classList.toggle("on", j === idx));
     const bar = $("k-progress");
