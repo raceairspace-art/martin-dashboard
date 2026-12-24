@@ -117,7 +117,9 @@
     "Play It Again Sports Henderson: curl connection failed / 403; webFetch HTTP 500. Not checked.",
     "Golf Galaxy: curl returned bot-check shell only."
   ],
-  "run_notes": "Full 2026-12-24 sweep (browser + non-browser). Headline new find: Brand New TaylorMade FlexTech Stand Bag with Tags for $100 on Las Vegas Facebook Marketplace (fb-1725022789210342, EXCEPTIONAL). Also new: ebay-387714479462 ($89 OBO FlexTech Lite, STRONG) and cl-qEiSoLPbZVg3KKqKU2fJnx ($150 Spider EX in San Juan Capistrano, hidden). Material price drop: ebay-920252030721 (Spider GTX 34\" RH) dropped $99.99 -> $84.99 (STRONG). 2nd Swing raised most SIM2 Max fairway woods from $139.99 -> $150.99. 7 tracked listings sold/removed (incl. Dick's SIM2 Max driver OOS, 5 eBay, 1 CL).",
+  "run_notes": [
+    "Full 2026-12-24 sweep (browser + non-browser). Headline new find: Brand New TaylorMade FlexTech Stand Bag with Tags for $100 on Las Vegas Facebook Marketplace (fb-1725022789210342, EXCEPTIONAL). Also new: ebay-387714479462 ($89 OBO FlexTech Lite, STRONG) and cl-qEiSoLPbZVg3KKqKU2fJnx ($150 Spider EX in San Juan Capistrano, hidden). Material price drop: ebay-920252030721 (Spider GTX 34\" RH) dropped $99.99 -> $84.99 (STRONG). 2nd Swing raised most SIM2 Max fairway woods from $139.99 -> $150.99. 7 tracked listings sold/removed (incl. Dick's SIM2 Max driver OOS, 5 eBay, 1 CL)."
+  ],
   "carried_from_golf_irons": null,
   "best_per_category": {
     "driver": "2s-52648412537",

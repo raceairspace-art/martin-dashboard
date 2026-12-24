@@ -326,6 +326,8 @@ def main() -> int:
         best_per_category = {k: v for k, v in best_per_category.items() if v in shown_ids}
     else:
         best_per_category = {k: (v.get("id") if isinstance(v, dict) else v) for k, v in (daily.get("best_per_category") or {}).items()}
+    # Maggie sometimes writes the run notes as one plain string (2026-12-24). The golf page maps over a list,
+    # so wrap a string as a one-item list; text unchanged.
     out = {
         "updated_at": run_at, "run_date": daily.get("date"), "daily_file": daily_path.name if daily_path else None,
         "source_file": str(wl_path), "search_base": wl.get("search_base"),
@@ -333,7 +335,7 @@ def main() -> int:
         "criteria": wl.get("criteria"), "market_notes": wl.get("market_notes"),
         "sources_checked": daily.get("sources_checked") or wl.get("sources_checked"),
         "sources_not_checked": daily.get("sources_not_checked") or wl.get("sources_not_checked_or_blocked"),
-        "run_notes": daily.get("notes"), "carried_from_golf_irons": daily.get("carried_from_golf_irons"),
+        "run_notes": ([daily.get("notes")] if isinstance(daily.get("notes"), str) else daily.get("notes")), "carried_from_golf_irons": daily.get("carried_from_golf_irons"),
         "best_per_category": best_per_category,
         "brand_narrowing": ({"rule": bn.get("rule"), "applied_at": bn.get("applied_at"), "counts": bn.get("counts"),
                              "no_taylormade_bag": bn.get("no_taylormade_bag"), "shown": len(listings), "hidden": len(hidden),
