@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T06:05:09-08:00",
+  "generated_at": "2026-12-25T06:55:41-08:00",
   "timezone": "America/Los_Angeles",
   "end_is_inclusive": true,
   "months": [
@@ -1288,6 +1288,12 @@
       "all_day": false
     },
     {
+      "title": "Salton Sea \"Gathering\" of Paramotor Pilots (PPG)",
+      "start": "2027-02-04",
+      "end": "2027-02-07",
+      "all_day": true
+    },
+    {
       "title": "Metallica at Sphere",
       "start": "2027-02-04",
       "end": "2027-02-04",
@@ -1658,6 +1664,12 @@
       "start": "2027-02-27",
       "end": "2027-02-27",
       "all_day": true
+    },
+    {
+      "title": "Red Rock Harley-Davidson Chilly Buns Poker Run",
+      "start": "2027-02-27",
+      "end": "2027-02-27",
+      "all_day": false
     },
     {
       "title": "Las Vegas BiWeekly Drone Race Event",
