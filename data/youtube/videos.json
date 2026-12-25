@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T06:10:45-08:00",
+  "generated_at": "2026-12-25T09:16:28-08:00",
   "today": "2026-12-25",
   "max_age_days": 14,
   "total": 9,
-  "channels_posted_today": 1,
+  "channels_posted_today": 3,
   "channel_count": 24,
   "failed_channels": [],
   "unresolved_channels": [],
@@ -58,12 +58,12 @@
       "id": "UCtOV5M-T3GcsJAq8QKaf0lg",
       "name": "Bitcoin Magazine",
       "feed_ok": true,
-      "latest_id": "xngz2HxH5_U",
-      "latest_title": "How to Talk Bitcoin to Your Relatives Over the Holidays",
-      "latest_published": "2026-12-24T19:30:24+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=xngz2HxH5_U",
-      "new_today": false,
-      "today_count": 0
+      "latest_id": "HZxDYo7v8Co",
+      "latest_title": "Bitcoin: The Fed Stole Christmas",
+      "latest_published": "2026-12-25T14:00:05+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=HZxDYo7v8Co",
+      "new_today": true,
+      "today_count": 1
     },
     {
       "id": "UCru3nlhzHrbgK21x0MdB_eg",
@@ -160,12 +160,12 @@
       "id": "UCiDJtJKMICpb9B1qf7qjEOA",
       "name": "Adam Savage's Tested",
       "feed_ok": true,
-      "latest_id": "y3nnyhVc4Po",
-      "latest_title": "Judge This 1864 \"Photoshop\" Attempt",
-      "latest_published": "2026-12-24T15:01:02+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=y3nnyhVc4Po",
-      "new_today": false,
-      "today_count": 0
+      "latest_id": "lcpAXx3qJ5k",
+      "latest_title": "Why MythBusters Never Did a Home Alone Christmas Special",
+      "latest_published": "2026-12-25T15:00:06+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=lcpAXx3qJ5k",
+      "new_today": true,
+      "today_count": 1
     },
     {
       "id": "UCY1kMZp36IQSyNx_9h4mpCg",
@@ -279,12 +279,34 @@
   ],
   "videos": [
     {
+      "id": "lcpAXx3qJ5k",
+      "title": "Why MythBusters Never Did a Home Alone Christmas Special",
+      "channel": "Adam Savage’s Tested",
+      "channel_id": "UCiDJtJKMICpb9B1qf7qjEOA",
+      "published": "2026-12-25T15:00:06+00:00",
+      "views": 8427,
+      "url": "https://www.youtube.com/watch?v=lcpAXx3qJ5k",
+      "thumb": "https://i.ytimg.com/vi/lcpAXx3qJ5k/hqdefault.jpg",
+      "new_today": true
+    },
+    {
+      "id": "HZxDYo7v8Co",
+      "title": "Bitcoin: The Fed Stole Christmas",
+      "channel": "Bitcoin Magazine",
+      "channel_id": "UCtOV5M-T3GcsJAq8QKaf0lg",
+      "published": "2026-12-25T14:00:05+00:00",
+      "views": 920,
+      "url": "https://www.youtube.com/watch?v=HZxDYo7v8Co",
+      "thumb": "https://i.ytimg.com/vi/HZxDYo7v8Co/hqdefault.jpg",
+      "new_today": true
+    },
+    {
       "id": "Vd0ZKnoib7A",
       "title": "I Built a Secret Engineering School",
       "channel": "Mark Rober",
       "channel_id": "UCY1kMZp36IQSyNx_9h4mpCg",
       "published": "2026-12-25T14:00:01+00:00",
-      "views": 14481,
+      "views": 416994,
       "url": "https://www.youtube.com/watch?v=Vd0ZKnoib7A",
       "thumb": "https://i.ytimg.com/vi/Vd0ZKnoib7A/hqdefault.jpg",
       "new_today": true
@@ -295,7 +317,7 @@
       "channel": "Simply Bitcoin",
       "channel_id": "UCB6Q0S1gUHXMe5-Jjx0_laQ",
       "published": "2026-12-25T01:35:38+00:00",
-      "views": 21215,
+      "views": 24489,
       "url": "https://www.youtube.com/watch?v=N7k1ipCWC-k",
       "thumb": "https://i.ytimg.com/vi/N7k1ipCWC-k/hqdefault.jpg",
       "new_today": false
@@ -306,20 +328,9 @@
       "channel": "blancolirio",
       "channel_id": "UCphqjYZxxzjNbONVmY-0J7Q",
       "published": "2026-12-24T22:11:41+00:00",
-      "views": 74122,
+      "views": 79605,
       "url": "https://www.youtube.com/watch?v=P0LxnxYv3ug",
       "thumb": "https://i.ytimg.com/vi/P0LxnxYv3ug/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "xngz2HxH5_U",
-      "title": "How to Talk Bitcoin to Your Relatives Over the Holidays",
-      "channel": "Bitcoin Magazine",
-      "channel_id": "UCtOV5M-T3GcsJAq8QKaf0lg",
-      "published": "2026-12-24T19:30:24+00:00",
-      "views": 1761,
-      "url": "https://www.youtube.com/watch?v=xngz2HxH5_U",
-      "thumb": "https://i.ytimg.com/vi/xngz2HxH5_U/hqdefault.jpg",
       "new_today": false
     },
     {
@@ -328,20 +339,9 @@
       "channel": "BTC Sessions",
       "channel_id": "UChzLnWVsl3puKQwc5PoO6Zg",
       "published": "2026-12-24T16:00:38+00:00",
-      "views": 9578,
+      "views": 9956,
       "url": "https://www.youtube.com/watch?v=ndDlQq8jwK4",
       "thumb": "https://i.ytimg.com/vi/ndDlQq8jwK4/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "y3nnyhVc4Po",
-      "title": "Judge This 1864 \"Photoshop\" Attempt",
-      "channel": "Adam Savage’s Tested",
-      "channel_id": "UCiDJtJKMICpb9B1qf7qjEOA",
-      "published": "2026-12-24T15:01:02+00:00",
-      "views": 89146,
-      "url": "https://www.youtube.com/watch?v=y3nnyhVc4Po",
-      "thumb": "https://i.ytimg.com/vi/y3nnyhVc4Po/hqdefault.jpg",
       "new_today": false
     },
     {
@@ -350,7 +350,7 @@
       "channel": "RevZilla",
       "channel_id": "UCLQZTXj_AnL7fDC8sLrTGMw",
       "published": "2026-12-24T13:30:15+00:00",
-      "views": 11747,
+      "views": 12337,
       "url": "https://www.youtube.com/watch?v=ObWi-DihN7Y",
       "thumb": "https://i.ytimg.com/vi/ObWi-DihN7Y/hqdefault.jpg",
       "new_today": false
@@ -361,7 +361,7 @@
       "channel": "FortNine",
       "channel_id": "UCNSMdQtn1SuFzCZjfK2C7dQ",
       "published": "2026-12-23T15:00:15+00:00",
-      "views": 398479,
+      "views": 408145,
       "url": "https://www.youtube.com/watch?v=NI8h9kAAPLk",
       "thumb": "https://i.ytimg.com/vi/NI8h9kAAPLk/hqdefault.jpg",
       "new_today": false
@@ -372,7 +372,7 @@
       "channel": "Joshua Bardwell",
       "channel_id": "UCX3eufnI7A2I7IkKHZn8KSQ",
       "published": "2026-12-23T14:00:33+00:00",
-      "views": 27956,
+      "views": 28348,
       "url": "https://www.youtube.com/watch?v=UaUzgOzHiwE",
       "thumb": "https://i.ytimg.com/vi/UaUzgOzHiwE/hqdefault.jpg",
       "new_today": false
