@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T09:16:28-08:00",
-  "today": "2026-12-25",
+  "generated_at": "2026-12-26T06:06:52-08:00",
+  "today": "2026-12-26",
   "max_age_days": 14,
   "total": 9,
-  "channels_posted_today": 3,
+  "channels_posted_today": 2,
   "channel_count": 24,
   "failed_channels": [],
   "unresolved_channels": [],
@@ -12,12 +12,12 @@
       "id": "UCX3eufnI7A2I7IkKHZn8KSQ",
       "name": "Joshua Bardwell",
       "feed_ok": true,
-      "latest_id": "UaUzgOzHiwE",
-      "latest_title": "I fixed the most ANNOYING thing Betaflight ever did",
-      "latest_published": "2026-12-23T14:00:33+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=UaUzgOzHiwE",
-      "new_today": false,
-      "today_count": 0
+      "latest_id": "LS6z1X0j-7c",
+      "latest_title": "Every part is open-source. So how does it fly? // OPENDRONE 5\" BUILD",
+      "latest_published": "2026-12-26T13:41:59+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=LS6z1X0j-7c",
+      "new_today": true,
+      "today_count": 1
     },
     {
       "id": "UCKbNxgvT3mUtWWw6Sn4pHBQ",
@@ -62,8 +62,8 @@
       "latest_title": "Bitcoin: The Fed Stole Christmas",
       "latest_published": "2026-12-25T14:00:05+00:00",
       "latest_url": "https://www.youtube.com/watch?v=HZxDYo7v8Co",
-      "new_today": true,
-      "today_count": 1
+      "new_today": false,
+      "today_count": 0
     },
     {
       "id": "UCru3nlhzHrbgK21x0MdB_eg",
@@ -103,10 +103,10 @@
       "id": "UCB6Q0S1gUHXMe5-Jjx0_laQ",
       "name": "Simply Bitcoin",
       "feed_ok": true,
-      "latest_id": "N7k1ipCWC-k",
-      "latest_title": "Wall Streets FAILED Bitcoin TAKEOVER CONFIRMS Bitcoin is About To EXPLODE in 2027",
-      "latest_published": "2026-12-25T01:35:38+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=N7k1ipCWC-k",
+      "latest_id": "AJYn1GQakJ0",
+      "latest_title": "There is A Bitcoin Supply SHOCK Coming, But NOT The One Everyone's Talking About....",
+      "latest_published": "2026-12-26T01:22:46+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=AJYn1GQakJ0",
       "new_today": false,
       "today_count": 0
     },
@@ -164,19 +164,19 @@
       "latest_title": "Why MythBusters Never Did a Home Alone Christmas Special",
       "latest_published": "2026-12-25T15:00:06+00:00",
       "latest_url": "https://www.youtube.com/watch?v=lcpAXx3qJ5k",
-      "new_today": true,
-      "today_count": 1
+      "new_today": false,
+      "today_count": 0
     },
     {
       "id": "UCY1kMZp36IQSyNx_9h4mpCg",
       "name": "Mark Rober",
       "feed_ok": true,
       "latest_id": "Vd0ZKnoib7A",
-      "latest_title": "I Built a Secret Engineering School",
+      "latest_title": "I Finally Have My Dream Job",
       "latest_published": "2026-12-25T14:00:01+00:00",
       "latest_url": "https://www.youtube.com/watch?v=Vd0ZKnoib7A",
-      "new_today": true,
-      "today_count": 1
+      "new_today": false,
+      "today_count": 0
     },
     {
       "id": "UCj1VqrHhDte54oLgPG4xpuQ",
@@ -246,12 +246,12 @@
       "id": "UCLQZTXj_AnL7fDC8sLrTGMw",
       "name": "RevZilla",
       "feed_ok": true,
-      "latest_id": "ObWi-DihN7Y",
-      "latest_title": "Holiday Update From Us At Highside/Lowside",
-      "latest_published": "2026-12-24T13:30:15+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=ObWi-DihN7Y",
-      "new_today": false,
-      "today_count": 0
+      "latest_id": "y_sgGb0F7L8",
+      "latest_title": "2026 Suzuki SV-7GX Review | Daily Rider",
+      "latest_published": "2026-12-26T13:30:36+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=y_sgGb0F7L8",
+      "new_today": true,
+      "today_count": 1
     },
     {
       "id": "UCRYSnygAnAZApkVm-LwTOkg",
@@ -279,15 +279,48 @@
   ],
   "videos": [
     {
+      "id": "LS6z1X0j-7c",
+      "title": "Every part is open-source. So how does it fly? // OPENDRONE 5\" BUILD",
+      "channel": "Joshua Bardwell",
+      "channel_id": "UCX3eufnI7A2I7IkKHZn8KSQ",
+      "published": "2026-12-26T13:41:59+00:00",
+      "views": 694,
+      "url": "https://www.youtube.com/watch?v=LS6z1X0j-7c",
+      "thumb": "https://i.ytimg.com/vi/LS6z1X0j-7c/hqdefault.jpg",
+      "new_today": true
+    },
+    {
+      "id": "y_sgGb0F7L8",
+      "title": "2026 Suzuki SV-7GX Review | Daily Rider",
+      "channel": "RevZilla",
+      "channel_id": "UCLQZTXj_AnL7fDC8sLrTGMw",
+      "published": "2026-12-26T13:30:36+00:00",
+      "views": 1111,
+      "url": "https://www.youtube.com/watch?v=y_sgGb0F7L8",
+      "thumb": "https://i.ytimg.com/vi/y_sgGb0F7L8/hqdefault.jpg",
+      "new_today": true
+    },
+    {
+      "id": "AJYn1GQakJ0",
+      "title": "There is A Bitcoin Supply SHOCK Coming, But NOT The One Everyone's Talking About....",
+      "channel": "Simply Bitcoin",
+      "channel_id": "UCB6Q0S1gUHXMe5-Jjx0_laQ",
+      "published": "2026-12-26T01:22:46+00:00",
+      "views": 16808,
+      "url": "https://www.youtube.com/watch?v=AJYn1GQakJ0",
+      "thumb": "https://i.ytimg.com/vi/AJYn1GQakJ0/hqdefault.jpg",
+      "new_today": false
+    },
+    {
       "id": "lcpAXx3qJ5k",
       "title": "Why MythBusters Never Did a Home Alone Christmas Special",
       "channel": "Adam Savage’s Tested",
       "channel_id": "UCiDJtJKMICpb9B1qf7qjEOA",
       "published": "2026-12-25T15:00:06+00:00",
-      "views": 8427,
+      "views": 224470,
       "url": "https://www.youtube.com/watch?v=lcpAXx3qJ5k",
       "thumb": "https://i.ytimg.com/vi/lcpAXx3qJ5k/hqdefault.jpg",
-      "new_today": true
+      "new_today": false
     },
     {
       "id": "HZxDYo7v8Co",
@@ -295,31 +328,20 @@
       "channel": "Bitcoin Magazine",
       "channel_id": "UCtOV5M-T3GcsJAq8QKaf0lg",
       "published": "2026-12-25T14:00:05+00:00",
-      "views": 920,
+      "views": 4606,
       "url": "https://www.youtube.com/watch?v=HZxDYo7v8Co",
       "thumb": "https://i.ytimg.com/vi/HZxDYo7v8Co/hqdefault.jpg",
-      "new_today": true
+      "new_today": false
     },
     {
       "id": "Vd0ZKnoib7A",
-      "title": "I Built a Secret Engineering School",
+      "title": "I Finally Have My Dream Job",
       "channel": "Mark Rober",
       "channel_id": "UCY1kMZp36IQSyNx_9h4mpCg",
       "published": "2026-12-25T14:00:01+00:00",
-      "views": 416994,
+      "views": 4247710,
       "url": "https://www.youtube.com/watch?v=Vd0ZKnoib7A",
       "thumb": "https://i.ytimg.com/vi/Vd0ZKnoib7A/hqdefault.jpg",
-      "new_today": true
-    },
-    {
-      "id": "N7k1ipCWC-k",
-      "title": "Wall Streets FAILED Bitcoin TAKEOVER CONFIRMS Bitcoin is About To EXPLODE in 2027",
-      "channel": "Simply Bitcoin",
-      "channel_id": "UCB6Q0S1gUHXMe5-Jjx0_laQ",
-      "published": "2026-12-25T01:35:38+00:00",
-      "views": 24489,
-      "url": "https://www.youtube.com/watch?v=N7k1ipCWC-k",
-      "thumb": "https://i.ytimg.com/vi/N7k1ipCWC-k/hqdefault.jpg",
       "new_today": false
     },
     {
@@ -328,7 +350,7 @@
       "channel": "blancolirio",
       "channel_id": "UCphqjYZxxzjNbONVmY-0J7Q",
       "published": "2026-12-24T22:11:41+00:00",
-      "views": 79605,
+      "views": 109523,
       "url": "https://www.youtube.com/watch?v=P0LxnxYv3ug",
       "thumb": "https://i.ytimg.com/vi/P0LxnxYv3ug/hqdefault.jpg",
       "new_today": false
@@ -339,20 +361,9 @@
       "channel": "BTC Sessions",
       "channel_id": "UChzLnWVsl3puKQwc5PoO6Zg",
       "published": "2026-12-24T16:00:38+00:00",
-      "views": 9956,
+      "views": 11945,
       "url": "https://www.youtube.com/watch?v=ndDlQq8jwK4",
       "thumb": "https://i.ytimg.com/vi/ndDlQq8jwK4/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "ObWi-DihN7Y",
-      "title": "Holiday Update From Us At Highside/Lowside",
-      "channel": "RevZilla",
-      "channel_id": "UCLQZTXj_AnL7fDC8sLrTGMw",
-      "published": "2026-12-24T13:30:15+00:00",
-      "views": 12337,
-      "url": "https://www.youtube.com/watch?v=ObWi-DihN7Y",
-      "thumb": "https://i.ytimg.com/vi/ObWi-DihN7Y/hqdefault.jpg",
       "new_today": false
     },
     {
@@ -361,20 +372,9 @@
       "channel": "FortNine",
       "channel_id": "UCNSMdQtn1SuFzCZjfK2C7dQ",
       "published": "2026-12-23T15:00:15+00:00",
-      "views": 408145,
+      "views": 457527,
       "url": "https://www.youtube.com/watch?v=NI8h9kAAPLk",
       "thumb": "https://i.ytimg.com/vi/NI8h9kAAPLk/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "UaUzgOzHiwE",
-      "title": "I fixed the most ANNOYING thing Betaflight ever did",
-      "channel": "Joshua Bardwell",
-      "channel_id": "UCX3eufnI7A2I7IkKHZn8KSQ",
-      "published": "2026-12-23T14:00:33+00:00",
-      "views": 28348,
-      "url": "https://www.youtube.com/watch?v=UaUzgOzHiwE",
-      "thumb": "https://i.ytimg.com/vi/UaUzgOzHiwE/hqdefault.jpg",
       "new_today": false
     }
   ]
