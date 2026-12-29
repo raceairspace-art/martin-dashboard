@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-28T09:08:34-08:00",
-  "today": "2026-12-28",
+  "generated_at": "2026-12-29T06:05:54-08:00",
+  "today": "2026-12-29",
   "max_age_days": 14,
   "total": 9,
-  "channels_posted_today": 3,
+  "channels_posted_today": 0,
   "channel_count": 24,
   "failed_channels": [],
   "unresolved_channels": [],
@@ -12,10 +12,10 @@
       "id": "UCX3eufnI7A2I7IkKHZn8KSQ",
       "name": "Joshua Bardwell",
       "feed_ok": true,
-      "latest_id": "X_lS2HVuvLk",
-      "latest_title": "Q&A Livestream - December 27, 2026",
-      "latest_published": "2026-12-27T20:11:29+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=X_lS2HVuvLk",
+      "latest_id": "8FGxKMdg0QM",
+      "latest_title": "Q&A Livestream - December 28, 2026",
+      "latest_published": "2026-12-29T03:11:32+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=8FGxKMdg0QM",
       "new_today": false,
       "today_count": 0
     },
@@ -58,10 +58,10 @@
       "id": "UCtOV5M-T3GcsJAq8QKaf0lg",
       "name": "Bitcoin Magazine",
       "feed_ok": true,
-      "latest_id": "tuXlWZgm-fA",
-      "latest_title": "Mark Valek: The Sovereign Debt Crisis Is Just Beginning",
-      "latest_published": "2026-12-27T15:00:07+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=tuXlWZgm-fA",
+      "latest_id": "k5_hAUFc36s",
+      "latest_title": "Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin",
+      "latest_published": "2026-12-28T17:30:23+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=k5_hAUFc36s",
       "new_today": false,
       "today_count": 0
     },
@@ -69,10 +69,10 @@
       "id": "UCru3nlhzHrbgK21x0MdB_eg",
       "name": "Natalie Brunell",
       "feed_ok": true,
-      "latest_id": "JWS4wEu7qOY",
-      "latest_title": "Brent Johnson: A Surging Dollar Could Trigger the Next Bitcoin Crash",
-      "latest_published": "2026-12-22T14:00:11+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=JWS4wEu7qOY",
+      "latest_id": "JPQSVq-q2NM",
+      "latest_title": "Even a 70% Bitcoin Rally Wouldn’t Erase This Year’s Losses",
+      "latest_published": "2026-12-28T17:16:06+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=JPQSVq-q2NM",
       "new_today": false,
       "today_count": 0
     },
@@ -80,10 +80,10 @@
       "id": "UChzLnWVsl3puKQwc5PoO6Zg",
       "name": "BTC Sessions",
       "feed_ok": true,
-      "latest_id": "ndDlQq8jwK4",
-      "latest_title": "Bitcoin Warned Us Months Before Gold & Stocks Fell, Now It's Flashing This | Consorti & Sullivan",
-      "latest_published": "2026-12-24T16:00:38+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=ndDlQq8jwK4",
+      "latest_id": "7nsvJ4W-4Wk",
+      "latest_title": "Trump Bombs Cuba, Global Markets Take The Hit (Bitcoin $47K)",
+      "latest_published": "2026-12-28T23:07:09+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=7nsvJ4W-4Wk",
       "new_today": false,
       "today_count": 0
     },
@@ -103,12 +103,12 @@
       "id": "UCB6Q0S1gUHXMe5-Jjx0_laQ",
       "name": "Simply Bitcoin",
       "feed_ok": true,
-      "latest_id": "Dqq23v1nwKs",
-      "latest_title": "This Chart is A WARNING For Bitcoins NEXT Move...",
-      "latest_published": "2026-12-28T16:30:13+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=Dqq23v1nwKs",
-      "new_today": true,
-      "today_count": 1
+      "latest_id": "snrdaog5V1Y",
+      "latest_title": "The Markets Just Triggered a Warning We Haven’t Seen in 95 Years…",
+      "latest_published": "2026-12-28T21:45:20+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=snrdaog5V1Y",
+      "new_today": false,
+      "today_count": 0
     },
     {
       "id": "UC7vVhkEfw4nOGp8TyDk7RcQ",
@@ -140,8 +140,8 @@
       "latest_title": "Fully Open Source: Unitree Dex5-S Pen Spinning and New Teleoperation Skills",
       "latest_published": "2026-12-28T10:37:16+00:00",
       "latest_url": "https://www.youtube.com/watch?v=JhUED_pOjqc",
-      "new_today": true,
-      "today_count": 1
+      "new_today": false,
+      "today_count": 0
     },
     {
       "id": "UCFQDtftsHGzSh1-TReNT4lA",
@@ -163,8 +163,8 @@
       "latest_title": "The Rest of Adam Savage's Favorite Things of 2026!",
       "latest_published": "2026-12-28T15:00:31+00:00",
       "latest_url": "https://www.youtube.com/watch?v=21jp3TCn2c0",
-      "new_today": true,
-      "today_count": 1
+      "new_today": false,
+      "today_count": 0
     },
     {
       "id": "UCY1kMZp36IQSyNx_9h4mpCg",
@@ -278,15 +278,59 @@
   ],
   "videos": [
     {
-      "id": "Dqq23v1nwKs",
-      "title": "This Chart is A WARNING For Bitcoins NEXT Move...",
+      "id": "8FGxKMdg0QM",
+      "title": "Q&A Livestream - December 28, 2026",
+      "channel": "Joshua Bardwell",
+      "channel_id": "UCX3eufnI7A2I7IkKHZn8KSQ",
+      "published": "2026-12-29T03:11:32+00:00",
+      "views": 7949,
+      "url": "https://www.youtube.com/watch?v=8FGxKMdg0QM",
+      "thumb": "https://i.ytimg.com/vi/8FGxKMdg0QM/hqdefault.jpg",
+      "new_today": false
+    },
+    {
+      "id": "7nsvJ4W-4Wk",
+      "title": "Trump Bombs Cuba, Global Markets Take The Hit (Bitcoin $47K)",
+      "channel": "BTC Sessions",
+      "channel_id": "UChzLnWVsl3puKQwc5PoO6Zg",
+      "published": "2026-12-28T23:07:09+00:00",
+      "views": 5956,
+      "url": "https://www.youtube.com/watch?v=7nsvJ4W-4Wk",
+      "thumb": "https://i.ytimg.com/vi/7nsvJ4W-4Wk/hqdefault.jpg",
+      "new_today": false
+    },
+    {
+      "id": "snrdaog5V1Y",
+      "title": "The Markets Just Triggered a Warning We Haven’t Seen in 95 Years…",
       "channel": "Simply Bitcoin",
       "channel_id": "UCB6Q0S1gUHXMe5-Jjx0_laQ",
-      "published": "2026-12-28T16:30:13+00:00",
-      "views": 653,
-      "url": "https://www.youtube.com/watch?v=Dqq23v1nwKs",
-      "thumb": "https://i.ytimg.com/vi/Dqq23v1nwKs/hqdefault.jpg",
-      "new_today": true
+      "published": "2026-12-28T21:45:20+00:00",
+      "views": 29137,
+      "url": "https://www.youtube.com/watch?v=snrdaog5V1Y",
+      "thumb": "https://i.ytimg.com/vi/snrdaog5V1Y/hqdefault.jpg",
+      "new_today": false
+    },
+    {
+      "id": "k5_hAUFc36s",
+      "title": "Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin",
+      "channel": "Bitcoin Magazine",
+      "channel_id": "UCtOV5M-T3GcsJAq8QKaf0lg",
+      "published": "2026-12-28T17:30:23+00:00",
+      "views": 14422,
+      "url": "https://www.youtube.com/watch?v=k5_hAUFc36s",
+      "thumb": "https://i.ytimg.com/vi/k5_hAUFc36s/hqdefault.jpg",
+      "new_today": false
+    },
+    {
+      "id": "JPQSVq-q2NM",
+      "title": "Even a 70% Bitcoin Rally Wouldn’t Erase This Year’s Losses",
+      "channel": "Natalie Brunell",
+      "channel_id": "UCru3nlhzHrbgK21x0MdB_eg",
+      "published": "2026-12-28T17:16:06+00:00",
+      "views": 50833,
+      "url": "https://www.youtube.com/watch?v=JPQSVq-q2NM",
+      "thumb": "https://i.ytimg.com/vi/JPQSVq-q2NM/hqdefault.jpg",
+      "new_today": false
     },
     {
       "id": "21jp3TCn2c0",
@@ -294,10 +338,10 @@
       "channel": "Adam Savage’s Tested",
       "channel_id": "UCiDJtJKMICpb9B1qf7qjEOA",
       "published": "2026-12-28T15:00:31+00:00",
-      "views": 3826,
+      "views": 101654,
       "url": "https://www.youtube.com/watch?v=21jp3TCn2c0",
       "thumb": "https://i.ytimg.com/vi/21jp3TCn2c0/hqdefault.jpg",
-      "new_today": true
+      "new_today": false
     },
     {
       "id": "JhUED_pOjqc",
@@ -305,20 +349,9 @@
       "channel": "Unitree Robotics",
       "channel_id": "UCsMbp4V8oxzHCMdOUP-3oWw",
       "published": "2026-12-28T10:37:16+00:00",
-      "views": 5870,
+      "views": 80884,
       "url": "https://www.youtube.com/watch?v=JhUED_pOjqc",
       "thumb": "https://i.ytimg.com/vi/JhUED_pOjqc/hqdefault.jpg",
-      "new_today": true
-    },
-    {
-      "id": "X_lS2HVuvLk",
-      "title": "Q&A Livestream - December 27, 2026",
-      "channel": "Joshua Bardwell",
-      "channel_id": "UCX3eufnI7A2I7IkKHZn8KSQ",
-      "published": "2026-12-27T20:11:29+00:00",
-      "views": 12478,
-      "url": "https://www.youtube.com/watch?v=X_lS2HVuvLk",
-      "thumb": "https://i.ytimg.com/vi/X_lS2HVuvLk/hqdefault.jpg",
       "new_today": false
     },
     {
@@ -327,20 +360,9 @@
       "channel": "Itchy Boots",
       "channel_id": "UCEIs9nkveW9WmYtsOcJBwTg",
       "published": "2026-12-27T15:00:34+00:00",
-      "views": 810891,
+      "views": 1044128,
       "url": "https://www.youtube.com/watch?v=57KcVBom1r4",
       "thumb": "https://i.ytimg.com/vi/57KcVBom1r4/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "tuXlWZgm-fA",
-      "title": "Mark Valek: The Sovereign Debt Crisis Is Just Beginning",
-      "channel": "Bitcoin Magazine",
-      "channel_id": "UCtOV5M-T3GcsJAq8QKaf0lg",
-      "published": "2026-12-27T15:00:07+00:00",
-      "views": 3752,
-      "url": "https://www.youtube.com/watch?v=tuXlWZgm-fA",
-      "thumb": "https://i.ytimg.com/vi/tuXlWZgm-fA/hqdefault.jpg",
       "new_today": false
     },
     {
@@ -349,31 +371,9 @@
       "channel": "RevZilla",
       "channel_id": "UCLQZTXj_AnL7fDC8sLrTGMw",
       "published": "2026-12-26T13:30:36+00:00",
-      "views": 108614,
+      "views": 122304,
       "url": "https://www.youtube.com/watch?v=y_sgGb0F7L8",
       "thumb": "https://i.ytimg.com/vi/y_sgGb0F7L8/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "Vd0ZKnoib7A",
-      "title": "I Finally Have My Dream Job",
-      "channel": "Mark Rober",
-      "channel_id": "UCY1kMZp36IQSyNx_9h4mpCg",
-      "published": "2026-12-25T14:00:01+00:00",
-      "views": 8283580,
-      "url": "https://www.youtube.com/watch?v=Vd0ZKnoib7A",
-      "thumb": "https://i.ytimg.com/vi/Vd0ZKnoib7A/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "P0LxnxYv3ug",
-      "title": "Final Report-Colgate Penstock failure 13 Feb 2026 Yuba Co. CA.",
-      "channel": "blancolirio",
-      "channel_id": "UCphqjYZxxzjNbONVmY-0J7Q",
-      "published": "2026-12-24T22:11:41+00:00",
-      "views": 149036,
-      "url": "https://www.youtube.com/watch?v=P0LxnxYv3ug",
-      "thumb": "https://i.ytimg.com/vi/P0LxnxYv3ug/hqdefault.jpg",
       "new_today": false
     }
   ]
