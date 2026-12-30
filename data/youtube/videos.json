@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-29T06:05:54-08:00",
-  "today": "2026-12-29",
+  "generated_at": "2026-12-30T09:06:25-08:00",
+  "today": "2026-12-30",
   "max_age_days": 14,
   "total": 9,
-  "channels_posted_today": 0,
+  "channels_posted_today": 3,
   "channel_count": 24,
   "failed_channels": [],
   "unresolved_channels": [],
@@ -69,10 +69,10 @@
       "id": "UCru3nlhzHrbgK21x0MdB_eg",
       "name": "Natalie Brunell",
       "feed_ok": true,
-      "latest_id": "JPQSVq-q2NM",
-      "latest_title": "Even a 70% Bitcoin Rally Wouldn’t Erase This Year’s Losses",
-      "latest_published": "2026-12-28T17:16:06+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=JPQSVq-q2NM",
+      "latest_id": "vOEV21I1HIQ",
+      "latest_title": "He Saw Bitcoin’s Crash Coming. Here’s His 2027 Forecast | Kevin Wadsworth",
+      "latest_published": "2026-12-29T16:37:42+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=vOEV21I1HIQ",
       "new_today": false,
       "today_count": 0
     },
@@ -80,12 +80,12 @@
       "id": "UChzLnWVsl3puKQwc5PoO6Zg",
       "name": "BTC Sessions",
       "feed_ok": true,
-      "latest_id": "7nsvJ4W-4Wk",
-      "latest_title": "Trump Bombs Cuba, Global Markets Take The Hit (Bitcoin $47K)",
-      "latest_published": "2026-12-28T23:07:09+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=7nsvJ4W-4Wk",
-      "new_today": false,
-      "today_count": 0
+      "latest_id": "QAfHZZb0pys",
+      "latest_title": "Everyone Fell For The Biggest Bull Trap In Bitcoin's History | Rational Root",
+      "latest_published": "2026-12-30T16:00:14+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=QAfHZZb0pys",
+      "new_today": true,
+      "today_count": 1
     },
     {
       "id": "UCzv873y61SOt_70zJStsPJg",
@@ -103,10 +103,10 @@
       "id": "UCB6Q0S1gUHXMe5-Jjx0_laQ",
       "name": "Simply Bitcoin",
       "feed_ok": true,
-      "latest_id": "snrdaog5V1Y",
-      "latest_title": "The Markets Just Triggered a Warning We Haven’t Seen in 95 Years…",
-      "latest_published": "2026-12-28T21:45:20+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=snrdaog5V1Y",
+      "latest_id": "xOHy-N5K2Ao",
+      "latest_title": "You Won't Believe What's Really Happening To Bitcoins LARGEST Exchange...",
+      "latest_published": "2026-12-30T00:00:30+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=xOHy-N5K2Ao",
       "new_today": false,
       "today_count": 0
     },
@@ -119,7 +119,8 @@
       "latest_published": "2026-12-16T15:00:01+00:00",
       "latest_url": "https://www.youtube.com/watch?v=icy5PYYiqi8",
       "new_today": false,
-      "today_count": 0
+      "today_count": 0,
+      "note": "latest upload is older than 14 days"
     },
     {
       "id": "UCUbDcUPed50Y_7KmfCXKohA",
@@ -159,12 +160,12 @@
       "id": "UCiDJtJKMICpb9B1qf7qjEOA",
       "name": "Adam Savage's Tested",
       "feed_ok": true,
-      "latest_id": "21jp3TCn2c0",
-      "latest_title": "The Rest of Adam Savage's Favorite Things of 2026!",
-      "latest_published": "2026-12-28T15:00:31+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=21jp3TCn2c0",
-      "new_today": false,
-      "today_count": 0
+      "latest_id": "2o1AIgjB5pY",
+      "latest_title": "Adam Savage's One Day Builds: Workshop Mailbox!",
+      "latest_published": "2026-12-30T15:00:03+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=2o1AIgjB5pY",
+      "new_today": true,
+      "today_count": 1
     },
     {
       "id": "UCY1kMZp36IQSyNx_9h4mpCg",
@@ -193,10 +194,10 @@
       "id": "UCphqjYZxxzjNbONVmY-0J7Q",
       "name": "blancolirio",
       "feed_ok": true,
-      "latest_id": "P0LxnxYv3ug",
-      "latest_title": "Final Report-Colgate Penstock failure 13 Feb 2026 Yuba Co. CA.",
-      "latest_published": "2026-12-24T22:11:41+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=P0LxnxYv3ug",
+      "latest_id": "zKetI7ktN-w",
+      "latest_title": "Big Winter Storm UPDATE \"Diffluent Flow\" 12/29/26",
+      "latest_published": "2026-12-30T01:09:08+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=zKetI7ktN-w",
       "new_today": false,
       "today_count": 0
     },
@@ -234,12 +235,12 @@
       "id": "UCNSMdQtn1SuFzCZjfK2C7dQ",
       "name": "FortNine",
       "feed_ok": true,
-      "latest_id": "NI8h9kAAPLk",
-      "latest_title": "Scooterland - Riding around the Busiest Island in the World",
-      "latest_published": "2026-12-23T15:00:15+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=NI8h9kAAPLk",
-      "new_today": false,
-      "today_count": 0
+      "latest_id": "orve_y5sjDs",
+      "latest_title": "Top 10 Non-Motorcycle Tools Every Rider Should Own",
+      "latest_published": "2026-12-30T15:00:32+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=orve_y5sjDs",
+      "new_today": true,
+      "today_count": 1
     },
     {
       "id": "UCLQZTXj_AnL7fDC8sLrTGMw",
@@ -278,36 +279,80 @@
   ],
   "videos": [
     {
+      "id": "QAfHZZb0pys",
+      "title": "Everyone Fell For The Biggest Bull Trap In Bitcoin's History | Rational Root",
+      "channel": "BTC Sessions",
+      "channel_id": "UChzLnWVsl3puKQwc5PoO6Zg",
+      "published": "2026-12-30T16:00:14+00:00",
+      "views": 588,
+      "url": "https://www.youtube.com/watch?v=QAfHZZb0pys",
+      "thumb": "https://i.ytimg.com/vi/QAfHZZb0pys/hqdefault.jpg",
+      "new_today": true
+    },
+    {
+      "id": "orve_y5sjDs",
+      "title": "Top 10 Non-Motorcycle Tools Every Rider Should Own",
+      "channel": "FortNine",
+      "channel_id": "UCNSMdQtn1SuFzCZjfK2C7dQ",
+      "published": "2026-12-30T15:00:32+00:00",
+      "views": 19526,
+      "url": "https://www.youtube.com/watch?v=orve_y5sjDs",
+      "thumb": "https://i.ytimg.com/vi/orve_y5sjDs/hqdefault.jpg",
+      "new_today": true
+    },
+    {
+      "id": "2o1AIgjB5pY",
+      "title": "Adam Savage's One Day Builds: Workshop Mailbox!",
+      "channel": "Adam Savage’s Tested",
+      "channel_id": "UCiDJtJKMICpb9B1qf7qjEOA",
+      "published": "2026-12-30T15:00:03+00:00",
+      "views": 5142,
+      "url": "https://www.youtube.com/watch?v=2o1AIgjB5pY",
+      "thumb": "https://i.ytimg.com/vi/2o1AIgjB5pY/hqdefault.jpg",
+      "new_today": true
+    },
+    {
+      "id": "zKetI7ktN-w",
+      "title": "Big Winter Storm UPDATE \"Diffluent Flow\" 12/29/26",
+      "channel": "blancolirio",
+      "channel_id": "UCphqjYZxxzjNbONVmY-0J7Q",
+      "published": "2026-12-30T01:09:08+00:00",
+      "views": 102418,
+      "url": "https://www.youtube.com/watch?v=zKetI7ktN-w",
+      "thumb": "https://i.ytimg.com/vi/zKetI7ktN-w/hqdefault.jpg",
+      "new_today": false
+    },
+    {
+      "id": "xOHy-N5K2Ao",
+      "title": "You Won't Believe What's Really Happening To Bitcoins LARGEST Exchange...",
+      "channel": "Simply Bitcoin",
+      "channel_id": "UCB6Q0S1gUHXMe5-Jjx0_laQ",
+      "published": "2026-12-30T00:00:30+00:00",
+      "views": 31607,
+      "url": "https://www.youtube.com/watch?v=xOHy-N5K2Ao",
+      "thumb": "https://i.ytimg.com/vi/xOHy-N5K2Ao/hqdefault.jpg",
+      "new_today": false
+    },
+    {
+      "id": "vOEV21I1HIQ",
+      "title": "He Saw Bitcoin’s Crash Coming. Here’s His 2027 Forecast | Kevin Wadsworth",
+      "channel": "Natalie Brunell",
+      "channel_id": "UCru3nlhzHrbgK21x0MdB_eg",
+      "published": "2026-12-29T16:37:42+00:00",
+      "views": 63492,
+      "url": "https://www.youtube.com/watch?v=vOEV21I1HIQ",
+      "thumb": "https://i.ytimg.com/vi/vOEV21I1HIQ/hqdefault.jpg",
+      "new_today": false
+    },
+    {
       "id": "8FGxKMdg0QM",
       "title": "Q&A Livestream - December 28, 2026",
       "channel": "Joshua Bardwell",
       "channel_id": "UCX3eufnI7A2I7IkKHZn8KSQ",
       "published": "2026-12-29T03:11:32+00:00",
-      "views": 7949,
+      "views": 10764,
       "url": "https://www.youtube.com/watch?v=8FGxKMdg0QM",
       "thumb": "https://i.ytimg.com/vi/8FGxKMdg0QM/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "7nsvJ4W-4Wk",
-      "title": "Trump Bombs Cuba, Global Markets Take The Hit (Bitcoin $47K)",
-      "channel": "BTC Sessions",
-      "channel_id": "UChzLnWVsl3puKQwc5PoO6Zg",
-      "published": "2026-12-28T23:07:09+00:00",
-      "views": 5956,
-      "url": "https://www.youtube.com/watch?v=7nsvJ4W-4Wk",
-      "thumb": "https://i.ytimg.com/vi/7nsvJ4W-4Wk/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "snrdaog5V1Y",
-      "title": "The Markets Just Triggered a Warning We Haven’t Seen in 95 Years…",
-      "channel": "Simply Bitcoin",
-      "channel_id": "UCB6Q0S1gUHXMe5-Jjx0_laQ",
-      "published": "2026-12-28T21:45:20+00:00",
-      "views": 29137,
-      "url": "https://www.youtube.com/watch?v=snrdaog5V1Y",
-      "thumb": "https://i.ytimg.com/vi/snrdaog5V1Y/hqdefault.jpg",
       "new_today": false
     },
     {
@@ -316,31 +361,9 @@
       "channel": "Bitcoin Magazine",
       "channel_id": "UCtOV5M-T3GcsJAq8QKaf0lg",
       "published": "2026-12-28T17:30:23+00:00",
-      "views": 14422,
+      "views": 23062,
       "url": "https://www.youtube.com/watch?v=k5_hAUFc36s",
       "thumb": "https://i.ytimg.com/vi/k5_hAUFc36s/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "JPQSVq-q2NM",
-      "title": "Even a 70% Bitcoin Rally Wouldn’t Erase This Year’s Losses",
-      "channel": "Natalie Brunell",
-      "channel_id": "UCru3nlhzHrbgK21x0MdB_eg",
-      "published": "2026-12-28T17:16:06+00:00",
-      "views": 50833,
-      "url": "https://www.youtube.com/watch?v=JPQSVq-q2NM",
-      "thumb": "https://i.ytimg.com/vi/JPQSVq-q2NM/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "21jp3TCn2c0",
-      "title": "The Rest of Adam Savage's Favorite Things of 2026!",
-      "channel": "Adam Savage’s Tested",
-      "channel_id": "UCiDJtJKMICpb9B1qf7qjEOA",
-      "published": "2026-12-28T15:00:31+00:00",
-      "views": 101654,
-      "url": "https://www.youtube.com/watch?v=21jp3TCn2c0",
-      "thumb": "https://i.ytimg.com/vi/21jp3TCn2c0/hqdefault.jpg",
       "new_today": false
     },
     {
@@ -349,31 +372,9 @@
       "channel": "Unitree Robotics",
       "channel_id": "UCsMbp4V8oxzHCMdOUP-3oWw",
       "published": "2026-12-28T10:37:16+00:00",
-      "views": 80884,
+      "views": 167437,
       "url": "https://www.youtube.com/watch?v=JhUED_pOjqc",
       "thumb": "https://i.ytimg.com/vi/JhUED_pOjqc/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "57KcVBom1r4",
-      "title": "Europe to Japan on a 1987 Yamaha: what happened & what's next |S8, EP184",
-      "channel": "Itchy Boots",
-      "channel_id": "UCEIs9nkveW9WmYtsOcJBwTg",
-      "published": "2026-12-27T15:00:34+00:00",
-      "views": 1044128,
-      "url": "https://www.youtube.com/watch?v=57KcVBom1r4",
-      "thumb": "https://i.ytimg.com/vi/57KcVBom1r4/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "y_sgGb0F7L8",
-      "title": "2026 Suzuki SV-7GX Review | Daily Rider",
-      "channel": "RevZilla",
-      "channel_id": "UCLQZTXj_AnL7fDC8sLrTGMw",
-      "published": "2026-12-26T13:30:36+00:00",
-      "views": 122304,
-      "url": "https://www.youtube.com/watch?v=y_sgGb0F7L8",
-      "thumb": "https://i.ytimg.com/vi/y_sgGb0F7L8/hqdefault.jpg",
       "new_today": false
     }
   ]
