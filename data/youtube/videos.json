@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T09:06:25-08:00",
-  "today": "2026-12-30",
+  "generated_at": "2026-12-31T06:09:47-08:00",
+  "today": "2026-12-31",
   "max_age_days": 14,
   "total": 9,
-  "channels_posted_today": 3,
+  "channels_posted_today": 0,
   "channel_count": 24,
   "failed_channels": [],
   "unresolved_channels": [],
@@ -80,12 +80,12 @@
       "id": "UChzLnWVsl3puKQwc5PoO6Zg",
       "name": "BTC Sessions",
       "feed_ok": true,
-      "latest_id": "QAfHZZb0pys",
-      "latest_title": "Everyone Fell For The Biggest Bull Trap In Bitcoin's History | Rational Root",
-      "latest_published": "2026-12-30T16:00:14+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=QAfHZZb0pys",
-      "new_today": true,
-      "today_count": 1
+      "latest_id": "bwSc9a1k4ac",
+      "latest_title": "Anthropic Kicked Elon Off Claude - Bitcoin's 17 Year Streak Is Dead",
+      "latest_published": "2026-12-30T23:13:41+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=bwSc9a1k4ac",
+      "new_today": false,
+      "today_count": 0
     },
     {
       "id": "UCzv873y61SOt_70zJStsPJg",
@@ -103,10 +103,10 @@
       "id": "UCB6Q0S1gUHXMe5-Jjx0_laQ",
       "name": "Simply Bitcoin",
       "feed_ok": true,
-      "latest_id": "xOHy-N5K2Ao",
-      "latest_title": "You Won't Believe What's Really Happening To Bitcoins LARGEST Exchange...",
-      "latest_published": "2026-12-30T00:00:30+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=xOHy-N5K2Ao",
+      "latest_id": "_KnGfykCxEs",
+      "latest_title": "Donald Trumps Latest Move CONFIRMED Bitcoin is About To Do The UNTHINKABLE in 2027!",
+      "latest_published": "2026-12-30T23:30:10+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=_KnGfykCxEs",
       "new_today": false,
       "today_count": 0
     },
@@ -161,11 +161,11 @@
       "name": "Adam Savage's Tested",
       "feed_ok": true,
       "latest_id": "2o1AIgjB5pY",
-      "latest_title": "Adam Savage's One Day Builds: Workshop Mailbox!",
+      "latest_title": "We Kept Losing Our Mail",
       "latest_published": "2026-12-30T15:00:03+00:00",
       "latest_url": "https://www.youtube.com/watch?v=2o1AIgjB5pY",
-      "new_today": true,
-      "today_count": 1
+      "new_today": false,
+      "today_count": 0
     },
     {
       "id": "UCY1kMZp36IQSyNx_9h4mpCg",
@@ -239,8 +239,8 @@
       "latest_title": "Top 10 Non-Motorcycle Tools Every Rider Should Own",
       "latest_published": "2026-12-30T15:00:32+00:00",
       "latest_url": "https://www.youtube.com/watch?v=orve_y5sjDs",
-      "new_today": true,
-      "today_count": 1
+      "new_today": false,
+      "today_count": 0
     },
     {
       "id": "UCLQZTXj_AnL7fDC8sLrTGMw",
@@ -279,15 +279,26 @@
   ],
   "videos": [
     {
-      "id": "QAfHZZb0pys",
-      "title": "Everyone Fell For The Biggest Bull Trap In Bitcoin's History | Rational Root",
+      "id": "_KnGfykCxEs",
+      "title": "Donald Trumps Latest Move CONFIRMED Bitcoin is About To Do The UNTHINKABLE in 2027!",
+      "channel": "Simply Bitcoin",
+      "channel_id": "UCB6Q0S1gUHXMe5-Jjx0_laQ",
+      "published": "2026-12-30T23:30:10+00:00",
+      "views": 28088,
+      "url": "https://www.youtube.com/watch?v=_KnGfykCxEs",
+      "thumb": "https://i.ytimg.com/vi/_KnGfykCxEs/hqdefault.jpg",
+      "new_today": false
+    },
+    {
+      "id": "bwSc9a1k4ac",
+      "title": "Anthropic Kicked Elon Off Claude - Bitcoin's 17 Year Streak Is Dead",
       "channel": "BTC Sessions",
       "channel_id": "UChzLnWVsl3puKQwc5PoO6Zg",
-      "published": "2026-12-30T16:00:14+00:00",
-      "views": 588,
-      "url": "https://www.youtube.com/watch?v=QAfHZZb0pys",
-      "thumb": "https://i.ytimg.com/vi/QAfHZZb0pys/hqdefault.jpg",
-      "new_today": true
+      "published": "2026-12-30T23:13:41+00:00",
+      "views": 7508,
+      "url": "https://www.youtube.com/watch?v=bwSc9a1k4ac",
+      "thumb": "https://i.ytimg.com/vi/bwSc9a1k4ac/hqdefault.jpg",
+      "new_today": false
     },
     {
       "id": "orve_y5sjDs",
@@ -295,21 +306,21 @@
       "channel": "FortNine",
       "channel_id": "UCNSMdQtn1SuFzCZjfK2C7dQ",
       "published": "2026-12-30T15:00:32+00:00",
-      "views": 19526,
+      "views": 382009,
       "url": "https://www.youtube.com/watch?v=orve_y5sjDs",
       "thumb": "https://i.ytimg.com/vi/orve_y5sjDs/hqdefault.jpg",
-      "new_today": true
+      "new_today": false
     },
     {
       "id": "2o1AIgjB5pY",
-      "title": "Adam Savage's One Day Builds: Workshop Mailbox!",
+      "title": "We Kept Losing Our Mail",
       "channel": "Adam Savage’s Tested",
       "channel_id": "UCiDJtJKMICpb9B1qf7qjEOA",
       "published": "2026-12-30T15:00:03+00:00",
-      "views": 5142,
+      "views": 106875,
       "url": "https://www.youtube.com/watch?v=2o1AIgjB5pY",
       "thumb": "https://i.ytimg.com/vi/2o1AIgjB5pY/hqdefault.jpg",
-      "new_today": true
+      "new_today": false
     },
     {
       "id": "zKetI7ktN-w",
@@ -317,20 +328,9 @@
       "channel": "blancolirio",
       "channel_id": "UCphqjYZxxzjNbONVmY-0J7Q",
       "published": "2026-12-30T01:09:08+00:00",
-      "views": 102418,
+      "views": 151667,
       "url": "https://www.youtube.com/watch?v=zKetI7ktN-w",
       "thumb": "https://i.ytimg.com/vi/zKetI7ktN-w/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "xOHy-N5K2Ao",
-      "title": "You Won't Believe What's Really Happening To Bitcoins LARGEST Exchange...",
-      "channel": "Simply Bitcoin",
-      "channel_id": "UCB6Q0S1gUHXMe5-Jjx0_laQ",
-      "published": "2026-12-30T00:00:30+00:00",
-      "views": 31607,
-      "url": "https://www.youtube.com/watch?v=xOHy-N5K2Ao",
-      "thumb": "https://i.ytimg.com/vi/xOHy-N5K2Ao/hqdefault.jpg",
       "new_today": false
     },
     {
@@ -339,7 +339,7 @@
       "channel": "Natalie Brunell",
       "channel_id": "UCru3nlhzHrbgK21x0MdB_eg",
       "published": "2026-12-29T16:37:42+00:00",
-      "views": 63492,
+      "views": 81348,
       "url": "https://www.youtube.com/watch?v=vOEV21I1HIQ",
       "thumb": "https://i.ytimg.com/vi/vOEV21I1HIQ/hqdefault.jpg",
       "new_today": false
@@ -350,7 +350,7 @@
       "channel": "Joshua Bardwell",
       "channel_id": "UCX3eufnI7A2I7IkKHZn8KSQ",
       "published": "2026-12-29T03:11:32+00:00",
-      "views": 10764,
+      "views": 11408,
       "url": "https://www.youtube.com/watch?v=8FGxKMdg0QM",
       "thumb": "https://i.ytimg.com/vi/8FGxKMdg0QM/hqdefault.jpg",
       "new_today": false
@@ -361,7 +361,7 @@
       "channel": "Bitcoin Magazine",
       "channel_id": "UCtOV5M-T3GcsJAq8QKaf0lg",
       "published": "2026-12-28T17:30:23+00:00",
-      "views": 23062,
+      "views": 26346,
       "url": "https://www.youtube.com/watch?v=k5_hAUFc36s",
       "thumb": "https://i.ytimg.com/vi/k5_hAUFc36s/hqdefault.jpg",
       "new_today": false
@@ -372,7 +372,7 @@
       "channel": "Unitree Robotics",
       "channel_id": "UCsMbp4V8oxzHCMdOUP-3oWw",
       "published": "2026-12-28T10:37:16+00:00",
-      "views": 167437,
+      "views": 235568,
       "url": "https://www.youtube.com/watch?v=JhUED_pOjqc",
       "thumb": "https://i.ytimg.com/vi/JhUED_pOjqc/hqdefault.jpg",
       "new_today": false
