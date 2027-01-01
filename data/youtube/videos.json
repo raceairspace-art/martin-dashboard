@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T06:16:36-08:00",
+  "generated_at": "2027-01-01T09:10:08-08:00",
   "today": "2027-01-01",
   "max_age_days": 14,
   "total": 9,
-  "channels_posted_today": 0,
+  "channels_posted_today": 3,
   "channel_count": 24,
   "failed_channels": [],
   "unresolved_channels": [],
@@ -12,12 +12,12 @@
       "id": "UCX3eufnI7A2I7IkKHZn8KSQ",
       "name": "Joshua Bardwell",
       "feed_ok": true,
-      "latest_id": "6Najyvr26mA",
-      "latest_title": "FPV New Product Roundup December 2026",
-      "latest_published": "2026-12-31T14:00:14+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=6Najyvr26mA",
-      "new_today": false,
-      "today_count": 0
+      "latest_id": "8yNg9U4yfZw",
+      "latest_title": "Drone wobbles and falls down? AM32 bug is the cause!",
+      "latest_published": "2027-01-01T14:00:03+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=8yNg9U4yfZw",
+      "new_today": true,
+      "today_count": 1
     },
     {
       "id": "UCKbNxgvT3mUtWWw6Sn4pHBQ",
@@ -160,12 +160,12 @@
       "id": "UCiDJtJKMICpb9B1qf7qjEOA",
       "name": "Adam Savage's Tested",
       "feed_ok": true,
-      "latest_id": "NbUZxQ37P5o",
-      "latest_title": "How Science Solved a 1705 Hand-Colored Book Mystery",
-      "latest_published": "2026-12-31T15:00:38+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=NbUZxQ37P5o",
-      "new_today": false,
-      "today_count": 0
+      "latest_id": "KgTGbDBLz3c",
+      "latest_title": "One Hoarder's Guide to Minimalism",
+      "latest_published": "2027-01-01T15:00:36+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=KgTGbDBLz3c",
+      "new_today": true,
+      "today_count": 1
     },
     {
       "id": "UCY1kMZp36IQSyNx_9h4mpCg",
@@ -235,12 +235,12 @@
       "id": "UCNSMdQtn1SuFzCZjfK2C7dQ",
       "name": "FortNine",
       "feed_ok": true,
-      "latest_id": "orve_y5sjDs",
-      "latest_title": "Top 10 Non-Motorcycle Tools Every Rider Should Own",
-      "latest_published": "2026-12-30T15:00:32+00:00",
-      "latest_url": "https://www.youtube.com/watch?v=orve_y5sjDs",
-      "new_today": false,
-      "today_count": 0
+      "latest_id": "biwvMDD6w7s",
+      "latest_title": "The Hunt for Big Chinook— Winter Catch & Cook",
+      "latest_published": "2027-01-01T15:00:23+00:00",
+      "latest_url": "https://www.youtube.com/watch?v=biwvMDD6w7s",
+      "new_today": true,
+      "today_count": 1
     },
     {
       "id": "UCLQZTXj_AnL7fDC8sLrTGMw",
@@ -279,25 +279,47 @@
   ],
   "videos": [
     {
+      "id": "KgTGbDBLz3c",
+      "title": "One Hoarder's Guide to Minimalism",
+      "channel": "Adam Savage’s Tested",
+      "channel_id": "UCiDJtJKMICpb9B1qf7qjEOA",
+      "published": "2027-01-01T15:00:36+00:00",
+      "views": 5356,
+      "url": "https://www.youtube.com/watch?v=KgTGbDBLz3c",
+      "thumb": "https://i.ytimg.com/vi/KgTGbDBLz3c/hqdefault.jpg",
+      "new_today": true
+    },
+    {
+      "id": "biwvMDD6w7s",
+      "title": "The Hunt for Big Chinook— Winter Catch & Cook",
+      "channel": "FortNine",
+      "channel_id": "UCNSMdQtn1SuFzCZjfK2C7dQ",
+      "published": "2027-01-01T15:00:23+00:00",
+      "views": 5891,
+      "url": "https://www.youtube.com/watch?v=biwvMDD6w7s",
+      "thumb": "https://i.ytimg.com/vi/biwvMDD6w7s/hqdefault.jpg",
+      "new_today": true
+    },
+    {
+      "id": "8yNg9U4yfZw",
+      "title": "Drone wobbles and falls down? AM32 bug is the cause!",
+      "channel": "Joshua Bardwell",
+      "channel_id": "UCX3eufnI7A2I7IkKHZn8KSQ",
+      "published": "2027-01-01T14:00:03+00:00",
+      "views": 2639,
+      "url": "https://www.youtube.com/watch?v=8yNg9U4yfZw",
+      "thumb": "https://i.ytimg.com/vi/8yNg9U4yfZw/hqdefault.jpg",
+      "new_today": true
+    },
+    {
       "id": "0yk2L_R277I",
       "title": "The Bitcoin Singularity Starts in 2027. You Are NOT Ready!",
       "channel": "Simply Bitcoin",
       "channel_id": "UCB6Q0S1gUHXMe5-Jjx0_laQ",
       "published": "2026-12-31T21:59:53+00:00",
-      "views": 30537,
+      "views": 34473,
       "url": "https://www.youtube.com/watch?v=0yk2L_R277I",
       "thumb": "https://i.ytimg.com/vi/0yk2L_R277I/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "NbUZxQ37P5o",
-      "title": "How Science Solved a 1705 Hand-Colored Book Mystery",
-      "channel": "Adam Savage’s Tested",
-      "channel_id": "UCiDJtJKMICpb9B1qf7qjEOA",
-      "published": "2026-12-31T15:00:38+00:00",
-      "views": 77592,
-      "url": "https://www.youtube.com/watch?v=NbUZxQ37P5o",
-      "thumb": "https://i.ytimg.com/vi/NbUZxQ37P5o/hqdefault.jpg",
       "new_today": false
     },
     {
@@ -306,20 +328,9 @@
       "channel": "Natalie Brunell",
       "channel_id": "UCru3nlhzHrbgK21x0MdB_eg",
       "published": "2026-12-31T14:15:33+00:00",
-      "views": 10121,
+      "views": 17024,
       "url": "https://www.youtube.com/watch?v=GMK7OF0yM2o",
       "thumb": "https://i.ytimg.com/vi/GMK7OF0yM2o/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "6Najyvr26mA",
-      "title": "FPV New Product Roundup December 2026",
-      "channel": "Joshua Bardwell",
-      "channel_id": "UCX3eufnI7A2I7IkKHZn8KSQ",
-      "published": "2026-12-31T14:00:14+00:00",
-      "views": 27214,
-      "url": "https://www.youtube.com/watch?v=6Najyvr26mA",
-      "thumb": "https://i.ytimg.com/vi/6Najyvr26mA/hqdefault.jpg",
       "new_today": false
     },
     {
@@ -328,20 +339,9 @@
       "channel": "BTC Sessions",
       "channel_id": "UChzLnWVsl3puKQwc5PoO6Zg",
       "published": "2026-12-30T23:13:41+00:00",
-      "views": 9542,
+      "views": 9627,
       "url": "https://www.youtube.com/watch?v=bwSc9a1k4ac",
       "thumb": "https://i.ytimg.com/vi/bwSc9a1k4ac/hqdefault.jpg",
-      "new_today": false
-    },
-    {
-      "id": "orve_y5sjDs",
-      "title": "Top 10 Non-Motorcycle Tools Every Rider Should Own",
-      "channel": "FortNine",
-      "channel_id": "UCNSMdQtn1SuFzCZjfK2C7dQ",
-      "published": "2026-12-30T15:00:32+00:00",
-      "views": 531605,
-      "url": "https://www.youtube.com/watch?v=orve_y5sjDs",
-      "thumb": "https://i.ytimg.com/vi/orve_y5sjDs/hqdefault.jpg",
       "new_today": false
     },
     {
@@ -350,7 +350,7 @@
       "channel": "blancolirio",
       "channel_id": "UCphqjYZxxzjNbONVmY-0J7Q",
       "published": "2026-12-30T01:09:08+00:00",
-      "views": 163771,
+      "views": 164567,
       "url": "https://www.youtube.com/watch?v=zKetI7ktN-w",
       "thumb": "https://i.ytimg.com/vi/zKetI7ktN-w/hqdefault.jpg",
       "new_today": false
@@ -361,7 +361,7 @@
       "channel": "Bitcoin Magazine",
       "channel_id": "UCtOV5M-T3GcsJAq8QKaf0lg",
       "published": "2026-12-28T17:30:23+00:00",
-      "views": 29473,
+      "views": 29854,
       "url": "https://www.youtube.com/watch?v=k5_hAUFc36s",
       "thumb": "https://i.ytimg.com/vi/k5_hAUFc36s/hqdefault.jpg",
       "new_today": false
@@ -372,7 +372,7 @@
       "channel": "Unitree Robotics",
       "channel_id": "UCsMbp4V8oxzHCMdOUP-3oWw",
       "published": "2026-12-28T10:37:16+00:00",
-      "views": 323578,
+      "views": 334331,
       "url": "https://www.youtube.com/watch?v=JhUED_pOjqc",
       "thumb": "https://i.ytimg.com/vi/JhUED_pOjqc/hqdefault.jpg",
       "new_today": false
